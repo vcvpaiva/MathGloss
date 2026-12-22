@@ -40,7 +40,7 @@ Pages of the nLab about people are left out, using their `category: people` tag 
 
 Wikidata used to place films below *mathematical concept*, so 409 terms were matched to a film or a television programme and then removed by the pruning. *Closure*, *trace*, *triangle*, *circle* and *scheme* were missing for this reason. The file `data/film_corrections_dec2026.csv` lists all of them with the new match, if there is one:
 
-- 188 have a new match, chosen from the other candidates for the term and compared with the page of the source where this could be read
+- 188 have a new match, chosen from the other candidates for the term; the ambiguous terms were compared with the text of the source, and the list has not yet had a full check by hand
 - 221 are left without a match, because no candidate was clearly right
 
 Wikidata's own links to the nLab and PlanetMath were not used for this, so the round trips are still a test. `scripts/building/mapper_new.py` now leaves out films and television programmes. The relations of the 84 new concepts were collected from Wikidata on 22 December 2026.
