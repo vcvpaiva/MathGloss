@@ -43,6 +43,12 @@ try:
 except Exception:  # pragma: no cover
     WikiMapper = None  # fallback handled at runtime
 
+try:
+    from scripts.building.best_match import choose_best
+except ModuleNotFoundError:  # run as a standalone script
+    from best_match import choose_best
+
+
 def _normalize_wikidata_id(raw: str) -> str:
     raw = (raw or '').strip()
     m = re.search(r"Q\d+", raw)
@@ -139,6 +145,8 @@ def merge_alignments(alignments_dir):
     data = defaultdict(dict)  # key -> {f"{source} Name": name, f"{source} Link": link}
     sources = []
     inferred_labels = {}
+    # (source, key) -> every (name, link) matched to this item, in file order
+    candidates = defaultdict(list)
     for fname in sorted(os.listdir(alignments_dir)):
         if not fname.endswith('.csv'):
             continue
@@ -146,13 +154,17 @@ def merge_alignments(alignments_dir):
         if source not in sources:
             sources.append(source)
         for key, name, link in rows:
-            if name:
-                data[key][f"{source} Name"] = name
-            if link:
-                data[key][f"{source} Link"] = link
+            candidates[(source, key)].append((name, link))
         for key, lbl in labels.items():
             if lbl and key not in inferred_labels:
                 inferred_labels[key] = lbl
+    # Prefer a term with the name of the item to other terms matched to it.
+    for (source, key), found in candidates.items():
+        name, link = choose_best(found, inferred_labels.get(key, ''))
+        if name:
+            data[key][f"{source} Name"] = name
+        if link:
+            data[key][f"{source} Link"] = link
     return sources, data, inferred_labels
 
 

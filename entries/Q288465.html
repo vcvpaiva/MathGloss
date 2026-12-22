@@ -37,7 +37,8 @@
     </section>
         <section class="mathgloss-definition">
       <h2>MathGloss Definition</h2>
-<p>Let $G$ be a <a href="../entries/Q83478.html" target="_blank" rel="noopener">group</a> <a href="https://mathgloss.github.io/MathGloss/chicago/group_action" target="_blank" rel="noopener">acting</a> on the set $X$. A point $x\in X$ is a <strong>fixed point</strong> for or an <strong>invariant</strong> of the $G$-action if $g\cdot x=x$ for every $g\in G$. The set of these points is denoted $X^G$.</p>
+<p>A <strong>group action</strong> of a <a href="../entries/Q83478.html" target="_blank" rel="noopener">group</a> $G$ on a set $X$ is a map $G\times A\to A$ such that 1. $g_1\cdot(g_2\cdot x)= (g_1g_2)\cdot x$ for all $g_1,g_2\in G$ and for all $x\in X$; 2. $e\cdot x = x$ for all $x\in X$.</p>
+<p>Equivalently, we can describe a group action in terms of the <a href="https://mathgloss.github.io/MathGloss/chicago/homomorphism" target="_blank" rel="noopener">homomorphism</a> $\rho:G\to S_X$ (to the <a href="../entries/Q849512.html" target="_blank" rel="noopener">symmetric group</a> on $X$) given by $\rho(g) = \sigma_g$ where $\sigma_g \in S_X$ is such that $x\mapsto g\cdot x$ under $\sigma_g$.</p>
     </section>
 <section class="sources">
       <h2>Sources</h2>
@@ -46,7 +47,7 @@
         <li><strong>Context</strong>: <a href="https://emilyriehl.github.io/files/context.pdf#page=36" target="_blank" rel="noopener">group action</a></li>
         <li><strong>Mathlib</strong>: <a href="https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Action/Defs.html#MulAction" target="_blank" rel="noopener">group action</a></li>
         <li><strong>nLab</strong>: <a href="https://ncatlab.org/nlab/show/coinvariant" target="_blank" rel="noopener">coinvariant</a></li>
-        <li><strong>PlanetMath</strong>: <a href="http://planetmath.org/simplytransitive" target="_blank" rel="noopener">simply transitive</a></li>
+        <li><strong>PlanetMath</strong>: <a href="http://planetmath.org/groupaction" target="_blank" rel="noopener">group action</a></li>
       </ul>
     </section>
 
