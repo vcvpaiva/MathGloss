@@ -9158,3 +9158,434 @@ Q867345,Euclidean domain,P279,subclass of,Q15713853,One
 Q867345,Euclidean domain,P279,subclass of,Q161172,ring
 Q867345,Euclidean domain,P279,subclass of,Q207348,semigroup
 Q867345,Euclidean domain,P279,subclass of,Q208237,monoid
+Q199,1,P31,instance of,Q2915234,Motzkin number
+Q199,1,P179,part of the series,Q23835349,Fibonacci sequence
+Q199,1,P155,follows,Q204,zero
+Q199,1,P156,followed by,Q200,2
+Q199,1,P31,instance of,Q50705,square number
+Q200,2,P31,instance of,Q816063,Bell number
+Q200,2,P31,instance of,Q2915234,Motzkin number
+Q200,2,P31,instance of,Q13366104,even number
+Q200,2,P155,follows,Q199,1
+Q200,2,P31,instance of,Q49008,prime number
+Q200,2,P1889,different from,Q28469712,second
+Q11412,gravity,P828,has cause,Q35758,matter
+Q11412,gravity,P2579,studied by,Q11452,general relativity
+Q11423,mass,P1542,has effect,Q11402,force
+Q11423,mass,P1552,has characteristic,Q11379,energy
+Q11423,mass,P8111,recommended unit of measurement,Q11570,kilogram
+Q11423,mass,P5869,model item,Q1097654,rest mass (invariant mass) or rest energy
+Q11471,time,P2579,studied by,Q11452,general relativity
+Q11471,time,P279,subclass of,Q133250,sequence
+Q11471,time,P361,part of,Q133327,spacetime
+Q11475,vacuum,P361,part of,Q413,physics
+Q11475,vacuum,P1889,different from,Q766202,vacuum state
+Q11538,mathematical proof,P2283,uses,Q8078,logic
+Q11538,mathematical proof,P2283,uses,Q17736,axiom
+Q11538,mathematical proof,P2283,uses,Q65943,theorem
+Q11538,mathematical proof,P3712,has goal,Q65943,theorem
+Q11538,mathematical proof,P2579,studied by,Q852732,proof theory
+Q11538,mathematical proof,P155,follows,Q319141,conjecture
+Q11573,metre,P111,measured physical quantity,Q35059,width
+Q11573,metre,P111,measured physical quantity,Q173817,radius
+Q17278,circle,P361,part of,Q12507,sphere
+Q17278,circle,P279,subclass of,Q124255,conic section
+Q17278,circle,P279,subclass of,Q211548,locus
+Q17278,circle,P31,instance of,Q207961,shape
+Q17278,circle,P279,subclass of,Q4751134,analytic manifold
+Q17278,circle,P1889,different from,Q204,zero
+Q17278,circle,P1552,has characteristic,Q173817,radius
+Q17285,plane,P1889,different from,Q78265144,hyperbolic plane
+Q17285,plane,P279,subclass of,Q211548,locus
+Q17285,plane,P279,subclass of,Q657586,hyperplane
+Q17285,plane,P1889,different from,Q1475760,projective plane
+Q17285,plane,P279,subclass of,Q3505239,surface
+Q11563,number,P461,opposite of,Q50701,variable
+Q11563,number,P279,subclass of,Q246672,mathematical object
+Q11563,number,P460,said to be the same as,Q1289248,scalar
+Q17736,axiom,P1535,used by,Q11538,mathematical proof
+Q17736,axiom,P1889,different from,Q792548,axion
+Q19821,triangle,P2670,has part(s) of the class,Q26401,vertex
+Q17949,false statement,P279,subclass of,Q108163,proposition
+Q17949,false statement,P1552,has characteristic,Q363948,logical contradiction
+Q19821,triangle,P1678,has vertex figure,Q166154,line segment
+Q19821,triangle,P1552,has characteristic,Q208216,triangle inequality theorem
+Q19821,triangle,P279,subclass of,Q331350,simplex
+Q19821,triangle,P156,followed by,Q160003,tetrahedron
+Q19821,triangle,P155,follows,Q166154,line segment
+Q127840,pentagon,P156,followed by,Q83043,hexagon
+Q127840,pentagon,P1312,has facet polytope,Q26401,vertex
+Q127840,pentagon,P2670,has part(s) of the class,Q26401,vertex
+Q127840,pentagon,P1678,has vertex figure,Q166154,line segment
+Q133673,spin,P279,subclass of,Q161254,angular momentum
+Q1052692,filter,P461,opposite of,Q1656686,ideal
+Q1052692,filter,P279,subclass of,Q2528262,upper set
+Q1062934,character,P921,main subject,Q600043,character of a group representation
+Q1062934,character,P921,main subject,Q17099189,multiplicative character
+Q1052692,filter,P361,part of,Q78054942,preordered set
+Q1155772,scheme,P1889,different from,Q648995,algebraic variety
+Q1155772,scheme,P279,subclass of,Q4724016,algebraic space
+Q1155772,scheme,P12322,underlying structure(s),Q8778429,sober space
+Q1155772,scheme,P279,subclass of,Q91438488,locally ringed space
+Q17103642,stalk,P361,part of,Q595298,sheaf
+Q17103642,stalk,P279,subclass of,Q906015,direct limit
+Q112601269,puncturing,P2283,uses,Q203920,manifold
+Q112601269,puncturing,P31,instance of,Q3884033,operation
+Q1760728,link,P279,subclass of,Q246672,mathematical object
+Q1760728,link,P527,has part(s),Q1188853,knot
+Q1303310,atlas,P527,has part(s),Q3828144,chart
+Q1621273,particle,P279,subclass of,Q223557,physical object
+Q320346,closure,P31,instance of,Q10564851,closure operator
+Q217594,class,P156,followed by,Q719395,category
+Q336,science,P461,opposite of,Q35277,metaphysics
+Q426221,reflection,P279,subclass of,Q12485,symmetry
+Q25203218,cosmos,P279,subclass of,Q4370335,complete category
+Q25203218,cosmos,P279,subclass of,Q5135347,closed monoidal category
+Q25203218,cosmos,P279,subclass of,Q47007889,cocomplete category
+Q336,science,P279,subclass of,Q9471,epistemology
+Q3198,photon,P279,subclass of,Q43116,elementary particle
+Q217594,class,P279,subclass of,Q246672,mathematical object
+Q2538708,false vacuum,P279,subclass of,Q11475,vacuum
+Q381287,white noise,P279,subclass of,Q11306265,noise
+Q426221,reflection,P279,subclass of,Q740207,isometry
+Q3198,photon,P279,subclass of,Q105580,gauge boson
+Q3064117,face,P361,part of,Q747980,polytope
+Q47091889,hemisphere,P361,part of,Q12507,sphere
+Q3711325,speed,P361,part of,Q11465,velocity
+Q204,zero,P461,opposite of,Q205,infinity
+Q205,infinity,P461,opposite of,Q204,zero
+Q205,infinity,P461,opposite of,Q193885,infinitesimal
+Q3198,photon,P517,interaction,Q11412,gravity
+Q3198,photon,P517,interaction,Q177625,electromagnetic field
+Q320346,closure,P1269,facet of,Q7754,mathematical analysis
+Q323,Big Bang,P1269,facet of,Q11452,general relativity
+Q47091889,hemisphere,P1552,has characteristic,Q17285,plane
+Q2538708,false vacuum,P1552,has characteristic,Q11379,energy
+Q472971,space,P1552,has characteristic,Q4440864,dimension
+Q323,Big Bang,P1542,has effect,Q15605,cosmic microwave background
+Q321,Milky Way,P1889,different from,Q318,galaxy
+Q204,zero,P1889,different from,Q17278,circle
+Q3711325,speed,P1889,different from,Q11465,velocity
+Q323,Big Bang,P2579,studied by,Q338,cosmology
+Q336,science,P2579,studied by,Q9471,epistemology
+Q336,science,P2579,studied by,Q59115,philosophy of science
+Q2329,chemistry,P2578,is the study of,Q11344,chemical element
+Q45003,entropy,P2579,studied by,Q11473,thermodynamics
+Q2538708,false vacuum,P2579,studied by,Q54505,quantum field theory
+Q41364,wavelength,P8111,recommended unit of measurement,Q11573,metre
+Q589,black hole,P527,has part(s),Q181741,event horizon
+Q589,black hole,P1552,has characteristic,Q1111,electric charge
+Q589,black hole,P1552,has characteristic,Q11423,mass
+Q589,black hole,P1552,has characteristic,Q161254,angular momentum
+Q589,black hole,P1534,end cause,Q497396,Hawking radiation
+Q589,black hole,P1542,has effect,Q497396,Hawking radiation
+Q589,black hole,P527,has part(s),Q2470767,Cauchy horizon
+Q623,carbon,P31,instance of,Q11344,chemical element
+Q9128,light,P2579,studied by,Q14620,optics
+Q48297,parabola,P279,subclass of,Q124255,conic section
+Q48297,parabola,P361,part of,Q124255,conic section
+Q48297,parabola,P279,subclass of,Q211548,locus
+Q48297,parabola,P279,subclass of,Q266237,algebraic curve
+Q79925,dark matter,P279,subclass of,Q35758,matter
+Q79925,dark matter,P1889,different from,Q18343,dark energy
+Q79925,dark matter,P2579,studied by,Q333,astronomy
+Q79925,dark matter,P2579,studied by,Q338,cosmology
+Q79925,dark matter,P361,part of,Q221392,observable universe
+Q79925,dark matter,P460,said to be the same as,Q1129252,Weakly interacting massive particle
+Q79925,dark matter,P361,part of,Q16919810,hidden sector
+Q9128,light,P527,has part(s),Q3198,photon
+Q483372,paradox,P527,has part(s),Q8078,logic
+Q483372,paradox,P527,has part(s),Q108163,proposition
+Q483372,paradox,P1552,has characteristic,Q8078,logic
+Q483372,paradox,P527,has part(s),Q363948,logical contradiction
+Q483372,paradox,P1552,has characteristic,Q363948,logical contradiction
+Q79988,24,P5236,prime factor,Q200,2
+Q79988,24,P31,instance of,Q13366104,even number
+Q577705,critical point,P13044,characteristic of,Q11345,equation
+Q574523,immersion,P279,subclass of,Q783507,differentiable function
+Q574523,immersion,P461,opposite of,Q1420023,submersion
+Q577705,critical point,P1889,different from,Q845060,maxima and minima
+Q597663,universe,P279,subclass of,Q217594,class
+Q655275,cusp,P279,subclass of,Q3847057,singular point of a curve
+Q679903,magma,P527,has part(s),Q164307,binary operation
+Q679903,magma,P279,subclass of,Q205464,algebraic structure
+Q679903,magma,P1889,different from,Q1196038,groupoid
+Q842346,equality,P527,has part(s),Q11345,equation
+Q842346,equality,P1269,facet of,Q395,mathematics
+Q842346,equality,P279,subclass of,Q130998,equivalence relation
+Q842346,equality,P461,opposite of,Q28113351,inequality
+Q753375,residue,P279,subclass of,Q50700,coefficient
+Q812880,cube,P2670,has part(s) of the class,Q26401,vertex
+Q812880,cube,P279,subclass of,Q188745,Platonic solid
+Q812880,cube,P279,subclass of,Q213723,hypercube
+Q812880,cube,P2670,has part(s) of the class,Q3064117,face
+Q7829620,tower,P279,subclass of,Q133250,sequence
+Q869338,G2,P279,subclass of,Q622679,Lie group
+Q869338,G2,P13044,characteristic of,Q743418,octonion
+Q869338,G2,P31,instance of,Q60790315,automorphism group
+Q863349,mathematical singularity,P361,part of,Q395,mathematics
+Q846862,involution,P279,subclass of,Q180907,bijection
+Q862761,interior,P279,subclass of,Q211548,locus
+Q862761,interior,P279,subclass of,Q213363,open set
+Q863349,mathematical singularity,P279,subclass of,Q246672,mathematical object
+Q862761,interior,P461,opposite of,Q1322786,exterior
+Q862761,interior,P2670,has part(s) of the class,Q5116525,interior point
+Q715396,solid-state physics,P279,subclass of,Q413,physics
+Q715396,solid-state physics,P361,part of,Q413,physics
+Q105095528,Convergence space,P31,instance of,Q472971,space
+Q101667,hadron,P517,interaction,Q11412,gravity
+Q102165,nucleon,P517,interaction,Q11412,gravity
+Q102742,meson,P517,interaction,Q11412,gravity
+Q103585,graviton,P517,interaction,Q11412,gravity
+Q105580,gauge boson,P517,interaction,Q11412,gravity
+Q1051902,superpartner,P517,interaction,Q11412,gravity
+Q1069891,transfinite number,P279,subclass of,Q11563,number
+Q1097654,rest mass (invariant mass) or rest energy,P279,subclass of,Q11423,mass
+Q110687273,adic space,P31,instance of,Q472971,space
+Q10858537,scale,P279,subclass of,Q11563,number
+Q111485852,unital magma,P279,subclass of,Q679903,magma
+Q100981463,de Broglie wavelength,P279,subclass of,Q41364,wavelength
+Q1010269,Burali-Forti paradox,P31,instance of,Q483372,paradox
+Q1047683,quasiparticle,P279,subclass of,Q1621273,particle
+Q1096353,Skolem's paradox,P31,instance of,Q483372,paradox
+Q106432207,relative entropy,P8111,recommended unit of measurement,Q199,1
+Q1141611,preon,P517,interaction,Q11412,gravity
+Q1140985,separation axiom,P31,instance of,Q17736,axiom
+Q1145377,Compton wavelength,P279,subclass of,Q41364,wavelength
+Q1145377,Compton wavelength,P8111,recommended unit of measurement,Q11573,metre
+Q1165112,singleton,P2820,cardinality of this set,Q199,1
+Q1193188,gravitino,P517,interaction,Q11412,gravity
+Q11344,chemical element,P2579,studied by,Q2329,chemistry
+Q11379,energy,P1552,has characteristic,Q11423,mass
+Q11369,molecule,P2579,studied by,Q2329,chemistry
+Q11567,complex number,P279,subclass of,Q11563,number
+Q11473,thermodynamics,P2578,is the study of,Q39552,pressure
+Q11473,thermodynamics,P2578,is the study of,Q45003,entropy
+Q11570,kilogram,P111,measured physical quantity,Q11423,mass
+Q1154996,fiber bundle,P279,subclass of,Q472971,space
+Q1154351,spectrum of a ring,P279,subclass of,Q1155772,scheme
+Q1188853,knot,P279,subclass of,Q1760728,link
+Q1196038,groupoid,P1889,different from,Q679903,magma
+Q115801140,empty type,P2820,cardinality of this set,Q204,zero
+Q11345,equation,P1557,manifestation of,Q842346,equality
+Q11465,velocity,P527,has part(s),Q3711325,speed
+Q11465,velocity,P1889,different from,Q3711325,speed
+Q124255,conic section,P527,has part(s),Q17278,circle
+Q124255,conic section,P527,has part(s),Q48297,parabola
+Q123172161,open subscheme,P279,subclass of,Q1155772,scheme
+Q123172485,closed subscheme,P279,subclass of,Q1155772,scheme
+Q123508622,reduced scheme,P279,subclass of,Q1155772,scheme
+Q1226939,division,P8864,identity element,Q199,1
+Q1289248,scalar,P460,said to be the same as,Q11563,number
+Q1307872,unit type,P2820,cardinality of this set,Q199,1
+Q124413314,octonionic projective space,P31,instance of,Q472971,space
+Q12507,sphere,P155,follows,Q17278,circle
+Q125539,submanifold,P279,subclass of,Q574523,immersion
+Q125977,vector space,P138,named after,Q472971,space
+Q1203075,point reflection,P279,subclass of,Q848368,rotation
+Q1211071,equivalence class,P279,subclass of,Q217594,class
+Q1322786,exterior,P461,opposite of,Q862761,interior
+Q12969754,electromagnetic radiation,P527,has part(s),Q3198,photon
+Q133327,spacetime,P527,has part(s),Q11471,time
+Q135268494,group of 2,P1557,manifestation of,Q200,2
+Q1361825,axiom schema of replacement,P279,subclass of,Q17736,axiom
+Q1451046,Gödel numbering,P5869,model item,Q199,1
+Q1477744,unordered pair,P2820,cardinality of this set,Q200,2
+Q14620,optics,P2578,is the study of,Q9128,light
+Q1420023,submersion,P461,opposite of,Q574523,immersion
+Q1471710,black hole information paradox,P31,instance of,Q483372,paradox
+Q1503423,quasigroup,P279,subclass of,Q679903,magma
+Q159731,baryon,P517,interaction,Q11412,gravity
+Q160003,tetrahedron,P1312,has facet polytope,Q19821,triangle
+Q160003,tetrahedron,P1678,has vertex figure,Q19821,triangle
+Q164321,law of cosines,P2384,statement describes,Q19821,triangle
+Q166154,line segment,P156,followed by,Q19821,triangle
+Q169917,Graphene,P527,has part(s),Q623,carbon
+Q16919810,hidden sector,P527,has part(s),Q79925,dark matter
+Q16959947,derived scheme,P279,subclass of,Q472971,space
+Q1546382,Mono-,P1268,represents,Q11563,number
+Q1617700,higgsino,P517,interaction,Q11412,gravity
+Q15605,cosmic microwave background,P527,has part(s),Q3198,photon
+Q167,pi,P138,named after,Q17278,circle
+Q160003,tetrahedron,P2670,has part(s) of the class,Q3064117,face
+Q16698747,divisor,P279,subclass of,Q11563,number
+Q1656686,ideal,P461,opposite of,Q1052692,filter
+Q173817,radius,P8111,recommended unit of measurement,Q11573,metre
+Q177045,second law of thermodynamics,P921,main subject,Q45003,entropy
+Q182717,antiparticle,P517,interaction,Q11412,gravity
+Q184899,proof by contradiction,P279,subclass of,Q11538,mathematical proof
+Q17104225,torsor,P279,subclass of,Q1155772,scheme
+Q1734160,diamond principle,P31,instance of,Q17736,axiom
+Q179899,topological space,P138,named after,Q472971,space
+Q178296,dodecahedron,P2670,has part(s) of the class,Q3064117,face
+Q182717,antiparticle,P279,subclass of,Q1621273,particle
+Q1760309,pitch class,P279,subclass of,Q217594,class
+Q17548110,uniqueness,P13044,characteristic of,Q199,1
+Q18343,dark energy,P1889,different from,Q79925,dark matter
+Q17295,Euclidean space,P138,named after,Q472971,space
+Q188403,quantum chemistry,P361,part of,Q2329,chemistry
+Q188392,tau,P517,interaction,Q11412,gravity
+Q188403,quantum chemistry,P31,instance of,Q336,science
+Q191290,ordered pair,P2820,cardinality of this set,Q200,2
+Q191780,ordinal number,P279,subclass of,Q11563,number
+Q193885,infinitesimal,P461,opposite of,Q205,infinity
+Q207014,parallel postulate,P31,instance of,Q17736,axiom
+Q208216,triangle inequality theorem,P2384,statement describes,Q19821,triangle
+Q208416,continuum hypothesis,P31,instance of,Q17736,axiom
+Q1987722,axiom of union,P31,instance of,Q17736,axiom
+Q2022629,Relativistic particle,P517,interaction,Q11412,gravity
+Q188758,icosahedron,P2670,has part(s) of the class,Q3064117,face
+Q188884,octahedron,P2670,has part(s) of the class,Q3064117,face
+Q207961,shape,P361,part of,Q472971,space
+Q2022629,Relativistic particle,P279,subclass of,Q1621273,particle
+Q2042963,Picard group,P279,subclass of,Q1155772,scheme
+Q19960391,Quot scheme,P279,subclass of,Q1155772,scheme
+Q211922,W or Z boson,P517,interaction,Q11412,gravity
+Q214856,tessellation,P12913,class of object(s) of occurrence,Q17285,plane
+Q219207,Galilean transformation,P527,has part(s),Q11471,time
+Q219708,magnetic monopole,P517,interaction,Q11412,gravity
+Q223557,physical object,P1552,has characteristic,Q11423,mass
+Q2110857,principle of bivalence,P31,instance of,Q17736,axiom
+Q2126,neutrino,P517,interaction,Q11412,gravity
+Q2225,electron,P517,interaction,Q11412,gravity
+Q2294,proton,P517,interaction,Q11412,gravity
+Q2348,neutron,P517,interaction,Q11412,gravity
+Q23809,atomic number,P8111,recommended unit of measurement,Q199,1
+Q2347008,sfermion,P517,interaction,Q11412,gravity
+Q213363,open set,P527,has part(s),Q862761,interior
+Q221392,observable universe,P2670,has part(s) of the class,Q79925,dark matter
+Q226843,Möbius strip,P2670,has part(s) of the class,Q3064117,face
+Q250974,gluino,P517,interaction,Q11412,gravity
+Q277816,pentaquark,P517,interaction,Q11412,gravity
+Q2610844,600-cell,P2670,has part(s) of the class,Q3064117,face
+Q2755127,wedge,P2670,has part(s) of the class,Q3064117,face
+Q28469712,second,P1889,different from,Q200,2
+Q2563571,vector boson,P517,interaction,Q11412,gravity
+Q2601295,Extremal black hole,P279,subclass of,Q589,black hole
+Q2755127,wedge,P1312,has facet polytope,Q19821,triangle
+Q25303606,odious number,P138,named after,Q11563,number
+Q25303608,evil number,P138,named after,Q11563,number
+Q28113351,inequality,P461,opposite of,Q842346,equality
+Q33387,liar paradox,P279,subclass of,Q483372,paradox
+Q33387,liar paradox,P31,instance of,Q483372,paradox
+Q33401,Russell's paradox,P31,instance of,Q483372,paradox
+Q306428,rho meson,P517,interaction,Q11412,gravity
+Q310647,club set,P2820,cardinality of this set,Q205,infinity
+Q311627,p-adic number,P279,subclass of,Q11563,number
+Q319141,conjecture,P156,followed by,Q11538,mathematical proof
+Q3058218,measurable space,P279,subclass of,Q472971,space
+Q3075242,reciprocal function,P31,instance of,Q846862,involution
+Q3275652,Local base,P279,subclass of,Q1052692,filter
+Q28727773,cardinality,P1269,facet of,Q336,science
+Q333,astronomy,P279,subclass of,Q336,science
+Q318,galaxy,P1889,different from,Q321,Milky Way
+Q318,galaxy,P5869,model item,Q321,Milky Way
+Q318,galaxy,P138,named after,Q321,Milky Way
+Q3151,muon,P517,interaction,Q11412,gravity
+Q3229,positron,P517,interaction,Q11412,gravity
+Q3299,gluon,P517,interaction,Q11412,gravity
+Q320357,closed set,P527,has part(s),Q862761,interior
+Q321119,identity function,P279,subclass of,Q846862,involution
+Q3044470,constructive proof,P279,subclass of,Q11538,mathematical proof
+Q29896155,difference,P279,subclass of,Q11563,number
+Q3083131,strain tensor,P8111,recommended unit of measurement,Q199,1
+Q3176558,positive real number,P1269,facet of,Q11563,number
+Q3269980,Boolean domain,P2820,cardinality of this set,Q200,2
+Q3828144,chart,P361,part of,Q1303310,atlas
+Q3844169,Dialetheism,P279,subclass of,Q483372,paradox
+Q3925845,regular singular point,P279,subclass of,Q863349,mathematical singularity
+Q344,future,P361,part of,Q11471,time
+Q395,mathematics,P366,has use,Q336,science
+Q402,Higgs boson,P517,interaction,Q11412,gravity
+Q402,Higgs boson,P816,decays to,Q3198,photon
+Q3913,binary numeral system,P3264,radix,Q200,2
+Q35059,width,P8111,recommended unit of measurement,Q11573,metre
+Q35758,matter,P1552,has characteristic,Q11423,mass
+Q37147,atomic nucleus,P517,interaction,Q11412,gravity
+Q37172,wave,P1552,has characteristic,Q41364,wavelength
+Q40276,multiplication,P8864,identity element,Q199,1
+Q379078,Cantor's paradox,P31,instance of,Q483372,paradox
+Q382698,affine space,P279,subclass of,Q472971,space
+Q3553768,eigenvalue,P279,subclass of,Q11563,number
+Q338,cosmology,P2578,is the study of,Q79925,dark matter
+Q402,Higgs boson,P138,named after,Q1621273,particle
+Q4836741,BTZ black hole,P279,subclass of,Q589,black hole
+Q408891,Laws of physics,P2579,studied by,Q336,science
+Q422819,Gallium arsenide,P366,has use,Q11456,semiconductor
+Q468422,principle of excluded middle,P31,instance of,Q17736,axiom
+Q4097,pion,P517,interaction,Q11412,gravity
+Q4440864,dimension,P13044,characteristic of,Q472971,space
+Q40754,subtraction,P8864,identity element,Q204,zero
+Q42848,data,P279,subclass of,Q11028,information
+Q43101,boson,P517,interaction,Q11412,gravity
+Q43116,elementary particle,P517,interaction,Q11412,gravity
+Q44363,fermion,P517,interaction,Q11412,gravity
+Q497396,Hawking radiation,P828,has cause,Q589,black hole
+Q50700,coefficient,P279,subclass of,Q11563,number
+Q50701,variable,P461,opposite of,Q11563,number
+Q523876,spin-statistics theorem,P2384,statement describes,Q133673,spin
+Q5054344,Cauchy space,P279,subclass of,Q472971,space
+Q5116525,interior point,P361,part of,Q862761,interior
+Q5380808,entropy of entanglement,P279,subclass of,Q45003,entropy
+Q544,Solar System,P361,part of,Q321,Milky Way
+Q539008,24-cell,P1678,has vertex figure,Q812880,cube
+Q539008,24-cell,P2670,has part(s) of the class,Q3064117,face
+Q5469967,formal scheme,P31,instance of,Q1155772,scheme
+Q5512692,G2 manifold,P138,named after,Q869338,G2
+Q5611270,group scheme,P279,subclass of,Q1155772,scheme
+Q592634,Planck mass,P111,measured physical quantity,Q11423,mass
+Q606387,tetraquark,P517,interaction,Q11412,gravity
+Q634579,Archimedean property,P31,instance of,Q17736,axiom
+Q638328,dynamical system,P527,has part(s),Q11471,time
+Q5958543,hyperreal number,P279,subclass of,Q11563,number
+Q5962,Boltzmann constant,P111,measured physical quantity,Q45003,entropy
+Q60190,principle of explosion,P279,subclass of,Q17736,axiom
+Q595298,sheaf,P1552,has characteristic,Q17103642,stalk
+Q648995,algebraic variety,P279,subclass of,Q1155772,scheme
+Q648995,algebraic variety,P1889,different from,Q1155772,scheme
+Q5957788,hyperbolic link,P279,subclass of,Q1760728,link
+Q65943,theorem,P527,has part(s),Q11538,mathematical proof
+Q7242162,Pretopological space,P279,subclass of,Q472971,space
+Q6549544,limited principle of omniscience,P31,instance of,Q17736,axiom
+Q6732,up quark,P517,interaction,Q11412,gravity
+Q6745,down quark,P517,interaction,Q11412,gravity
+Q6754,charm quark,P517,interaction,Q11412,gravity
+Q6763,strange quark,P517,interaction,Q11412,gravity
+Q6778,top quark,P517,interaction,Q11412,gravity
+Q6786,bottom quark,P517,interaction,Q11412,gravity
+Q6741225,Malament–Hogarth spacetime,P527,has part(s),Q589,black hole
+Q715358,opposite number,P1552,has characteristic,Q842346,equality
+Q715358,opposite number,P31,instance of,Q846862,involution
+Q719395,category,P155,follows,Q217594,class
+Q747702,Higgs mechanism,P1269,facet of,Q11423,mass
+Q751048,dual number,P279,subclass of,Q11563,number
+Q7524253,singular point of an algebraic variety,P279,subclass of,Q863349,mathematical singularity
+Q7546440,smooth structure,P279,subclass of,Q1303310,atlas
+Q7595945,stack,P279,subclass of,Q472971,space
+Q736191,120-cell,P2670,has part(s) of the class,Q3064117,face
+Q81294,Mathematica,P366,has use,Q336,science
+Q82586,lepton,P517,interaction,Q11412,gravity
+Q766202,vacuum state,P1889,different from,Q11475,vacuum
+Q766202,vacuum state,P138,named after,Q11475,vacuum
+Q792548,axion,P517,interaction,Q11412,gravity
+Q792548,axion,P1889,different from,Q17736,axiom
+Q837414,hypercomplex number,P279,subclass of,Q11563,number
+Q841893,Desargues' theorem,P2384,statement describes,Q19821,triangle
+Q842755,Peano postulates,P2670,has part(s) of the class,Q17736,axiom
+Q83043,hexagon,P155,follows,Q127840,pentagon
+Q836938,isospin,P138,named after,Q133673,spin
+Q7881385,umbral moonshine,P279,subclass of,Q11538,mathematical proof
+Q852732,proof theory,P2578,is the study of,Q11538,mathematical proof
+Q864145,Split-complex number,P279,subclass of,Q11563,number
+Q875333,surreal number,P279,subclass of,Q11563,number
+Q901768,entropic force,P828,has cause,Q45003,entropy
+Q845060,maxima and minima,P279,subclass of,Q577705,critical point
+Q849940,Virtual particle,P279,subclass of,Q1621273,particle
+Q899616,Curry's paradox,P31,instance of,Q483372,paradox
+Q917246,Brillouin zone,P2579,studied by,Q715396,solid-state physics
+Q934367,function space,P279,subclass of,Q472971,space
+Q91328142,subspace,P279,subclass of,Q472971,space
+Q91443379,projective scheme,P279,subclass of,Q1155772,scheme
+Q9471,epistemology,P2578,is the study of,Q336,science
+Q96440139,alpha particle mass,P111,measured physical quantity,Q11423,mass
+Q98929437,space of linear maps,P279,subclass of,Q472971,space

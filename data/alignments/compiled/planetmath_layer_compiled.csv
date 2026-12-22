@@ -25,7 +25,6 @@ Q4681316,addition chain,http://planetmath.org/additionchain,addition chain,layer
 Q1715792,addition formula,http://planetmath.org/additionformula,velocity-addition formula,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q95744479,additive function,http://planetmath.org/additivefunction,additive function,layer3.csv,1.000,exact_letters,Q95745348 (1.000; exact_letters) additive function [layer4.csv]; Q4057455 (0.867; token_jaccard=0.67) additive set function [layer3.csv]; Q95361345 (0.867; token_jaccard=0.67) completely additive function [layer5.csv],layer_match
 Q95744479,additive function,http://planetmath.org/additivefunction1,additive function,layer3.csv,1.000,exact_letters,Q95745348 (1.000; exact_letters) additive function [layer4.csv]; Q4057455 (0.867; token_jaccard=0.67) additive set function [layer3.csv]; Q95361345 (0.867; token_jaccard=0.67) completely additive function [layer5.csv],layer_match
-Q3605174,adèle,http://planetmath.org/adele,Adele,layer5.csv,1.000,exact_letters,,layer_match
 Q15217424,adherent point,http://planetmath.org/adherentpoint,adherent point,layer3.csv,1.000,exact_letters,,layer_match
 Q192683,ad hoc,http://planetmath.org/adhoc,ad hoc,layer5.csv,1.000,exact_letters,Q282072 (0.867; token_jaccard=0.67) ad hoc hypothesis [layer4.csv],layer_match
 Q727035,adjacency matrix,http://planetmath.org/adjacencymatrix,adjacency matrix,layer4.csv,1.000,exact_letters,Q7446630 (0.867; token_jaccard=0.67) Seidel adjacency matrix [layer3.csv],layer_match
@@ -56,7 +55,7 @@ Q78340703,almost complex structure,http://planetmath.org/almostcomplexstructure,
 Q4734003,almost convergent,http://planetmath.org/almostconvergent,Almost convergent sequence,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q1139334,almost everywhere,http://planetmath.org/almosteverywhere,almost everywhere,layer3.csv,1.000,exact_letters,,layer_match
 Q1526045,almost perfect number,http://planetmath.org/almostperfectnumber,almost perfect number,layer3.csv,1.000,exact_letters,Q10904467 (0.867; token_jaccard=0.67) Almost Perfect [layer5.csv]; Q41715396 (0.867; token_jaccard=0.67) Almost Perfect [layer5.csv]; Q170043 (0.867; token_jaccard=0.67) perfect number [layer4.csv]; Q7168024 (0.867; token_jaccard=0.67) Perfect Number [layer5.csv],layer_match
-Q15302777,alphabet,http://planetmath.org/alphabet,Alphabet,layer5.csv,1.000,exact_letters,Q837518 (1.000; exact_letters) alphabet [layer4.csv],layer_match
+Q837518,alphabet,http://planetmath.org/alphabet,alphabet,,,,,film_correction
 Q3890817,alternating factorial,http://planetmath.org/alternatingfactorial,Alternating factorial,layer1.csv,1.000,exact_letters,,layer_match
 Q3077468,alternating form,http://planetmath.org/alternatingform,alternating multilinear form,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q91251728,alternating harmonic series,http://planetmath.org/alternatingharmonicseries,alternating harmonic series,layer4.csv,1.000,exact_letters,Q438842 (0.867; token_jaccard=0.67) alternating series [layer5.csv]; Q263961 (0.867; token_jaccard=0.67) harmonic series [layer4.csv]; Q464100 (0.867; token_jaccard=0.67) harmonic series [layer4.csv],layer_match
@@ -128,7 +127,7 @@ Q2313686,automorphic number,http://planetmath.org/automorphicnumber,automorphic 
 Q4826702,automorphism group of a cyclic group,http://planetmath.org/automorphismgroupofacyclicgroup,automorphism group of a free group,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q749245,autonomous system,http://planetmath.org/autonomoussystem,autonomous system,layer2.csv,1.000,exact_letters,Q788009 (1.000; exact_letters) autonomous system [layer3.csv]; Q17104748 (0.867; token_jaccard=0.67) non-autonomous system [layer3.csv],layer_match
 Q2202883,autoregressive model,http://planetmath.org/autoregressivemodel,autoregressive model,layer3.csv,1.000,exact_letters,,layer_match
-Q110630372,axiom,http://planetmath.org/axiom,Axiom,layer5.csv,1.000,exact_letters,Q11850414 (1.000; exact_letters) axiom [layer2.csv]; Q17736 (1.000; exact_letters) axiom [layer1.csv],layer_match
+Q17736,axiom,http://planetmath.org/axiom,axiom,,,,,film_correction
 Q179692,axiom of choice,http://planetmath.org/axiomofchoice,axiom of choice,layer3.csv,1.000,exact_letters,Q1000116 (0.900; token_jaccard=0.75) axiom of countable choice [layer3.csv]; Q3303153 (0.900; token_jaccard=0.75) axiom of dependent choice [layer3.csv]; Q3511558 (0.900; token_jaccard=0.75) axiom of global choice [layer2.csv]; Q4478785 (0.840; token_jaccard=0.60) equivalent of the axiom of choice [layer2.csv],layer_match
 Q1000116,axiom of countable choice,http://planetmath.org/axiomofcountablechoice,axiom of countable choice,layer3.csv,1.000,exact_letters,Q179692 (0.900; token_jaccard=0.75) axiom of choice [layer3.csv]; Q3303153 (0.840; token_jaccard=0.60) axiom of dependent choice [layer3.csv]; Q3511558 (0.840; token_jaccard=0.60) axiom of global choice [layer2.csv],layer_match
 Q4830558,axiom of determinacy,http://planetmath.org/axiomofdeterminacy,axiom of determinacy,layer3.csv,1.000,exact_letters,Q4830557 (0.900; token_jaccard=0.75) axiom of projective determinacy [layer3.csv]; Q4830559 (0.900; token_jaccard=0.75) axiom of real determinacy [layer3.csv],layer_match
@@ -165,7 +164,7 @@ Q125179285,operator,http://planetmath.org/barpartialoperator,Operator,layer3.csv
 Q5786321,barycentric coordinates,http://planetmath.org/barycentriccoordinates,barycentric coordinates,layer3.csv,1.000,exact_letters,,layer_match
 Q810431,Basel problem,http://planetmath.org/baselproblem,Basel problem,layer1.csv,1.000,exact_letters,,layer_match
 Q810431,Basel problem derivation,http://planetmath.org/baselproblemderivation,Basel problem,layer2.csv,0.867,token_jaccard=0.67,,layer_match
-Q28776,BASIC,http://planetmath.org/basic,Basic,layer5.csv,1.000,exact_letters,,layer_match
+Q42979,BASIC,http://planetmath.org/basic,BASIC,,,,,film_correction
 Q189569,basis,http://planetmath.org/basis,basis,layer3.csv,1.000,exact_letters,Q810193 (1.000; exact_letters) basis [layer3.csv],layer_match
 Q44924150,basis (topology),http://planetmath.org/basistopology,basis element (topology),layer1.csv,0.867,token_jaccard=0.67,,layer_match
 Q2226602,Bauer-Fike theorem,http://planetmath.org/bauerfiketheorem,Bauer–Fike theorem,layer3.csv,1.000,exact_letters,,layer_match
@@ -174,7 +173,6 @@ Q1754809,Baye’s rule,http://planetmath.org/bayesrule,Bayes' rule,layer3.csv,1.
 Q182505,Bayes’ theorem,http://planetmath.org/bayestheorem,Bayes' theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q508173,Beal conjecture,http://planetmath.org/bealconjecture,Beal's conjecture,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q791663,Beatty sequence,http://planetmath.org/beattysequence,Beatty sequence,layer4.csv,1.000,exact_letters,,layer_match
-Q16551804,behavior,http://planetmath.org/behavior,Behavior,layer5.csv,1.000,exact_letters,,layer_match
 Q4880958,Behnke-Stein theorem,http://planetmath.org/behnkesteintheorem,Behnke–Stein theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q18002772,Belgian number,http://planetmath.org/belgiannumber,Belgian number,layer4.csv,1.000,exact_letters,,layer_match
 Q816063,Bell number,http://planetmath.org/bellnumber,Bell number,layer1.csv,1.000,exact_letters,Q7100706 (0.867; token_jaccard=0.67) ordered Bell number [layer5.csv],layer_match
@@ -217,9 +215,8 @@ Q124513067,Birkhoff-Kakutani theorem,http://planetmath.org/birkhoffkakutanitheor
 Q339000,birthday problem,http://planetmath.org/birthdayproblem,birthday problem,layer2.csv,1.000,exact_letters,,layer_match
 Q866364,bisimulation,http://planetmath.org/bisimulation,bisimulation,layer4.csv,1.000,exact_letters,,layer_match
 Q663908,bivector,http://planetmath.org/bivector,bivector,layer3.csv,1.000,exact_letters,,layer_match
-Q16159906,blackjack,http://planetmath.org/blackjack,Blackjack,layer5.csv,1.000,exact_letters,Q2034992 (1.000; exact_letters) BlackJack [layer5.csv]; Q22350714 (1.000; exact_letters) Blackjack [layer5.csv]; Q16163216 (1.000; exact_letters) Black Jack [layer5.csv]; Q21527492 (1.000; exact_letters) Black Jack [layer5.csv],layer_match
-Q2905630,blade,http://planetmath.org/blade,Blade,layer5.csv,1.000,exact_letters,Q3429263 (1.000; exact_letters) Blade [layer5.csv]; Q4835839 (1.000; exact_letters) BLADE [layer5.csv],layer_match
-Q3640833,Blaise Pascal,http://planetmath.org/blaisepascal,Blaise Pascal,layer5.csv,1.000,exact_letters,,layer_match
+Q228044,blackjack,http://planetmath.org/blackjack,blackjack,,,,,film_correction
+Q1290,Blaise Pascal,http://planetmath.org/blaisepascal,Blaise Pascal,,,,,film_correction
 Q4380191,Blaschke product,http://planetmath.org/blaschkeproduct,Blaschke product,layer1.csv,1.000,exact_letters,,layer_match
 Q266291,Bloch’s theorem,http://planetmath.org/blochstheorem,Bloch's theorem,layer3.csv,1.000,exact_letters,Q4454926 (0.867; token_jaccard=0.67) Bloch theorem [layer3.csv],layer_match
 Q1146944,block,http://planetmath.org/block,block,layer5.csv,1.000,exact_letters,Q19579921 (1.000; exact_letters) block [layer4.csv]; Q66319570 (1.000; exact_letters) block [layer5.csv],layer_match
@@ -230,7 +227,6 @@ Q3749578,Bolzano’s theorem,http://planetmath.org/bolzanostheorem,Bolzano’s t
 Q468391,Bolzano-Weierstrass theorem,http://planetmath.org/bolzanoweierstrasstheorem,Bolzano–Weierstrass theorem,layer3.csv,1.000,exact_letters,Q4454933 (0.867; token_jaccard=0.67) Weierstrass theorem [layer5.csv],layer_match
 Q2612539,Bombieri-Vinogradov theorem,http://planetmath.org/bombierivinogradovtheorem,Bombieri–Vinogradov theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q114043610,Bonferroni inequalities,http://planetmath.org/bonferroniinequalities,Bonferroni inequalities,layer2.csv,1.000,exact_letters,,layer_match
-Q21869195,Book of Numbers,http://planetmath.org/bookofnumbers,Book of Numbers,layer5.csv,1.000,exact_letters,,layer_match
 Q3269980,Boolean domain,http://planetmath.org/booleandomain,Boolean domain,layer4.csv,1.000,exact_letters,,layer_match
 Q114701995,Boolean lattice,http://planetmath.org/booleanlattice,Boolean lattice theory,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q872088,Boolean prime ideal theorem,http://planetmath.org/booleanprimeidealtheorem,Boolean prime ideal theorem,layer3.csv,1.000,exact_letters,Q6484331 (0.840; token_jaccard=0.60) Landau prime ideal theorem [layer5.csv],layer_match
@@ -258,7 +254,7 @@ Q65930067,branch,http://planetmath.org/branch,branch,layer4.csv,1.000,exact_lett
 Q900456,Brauer group,http://planetmath.org/brauergroup,Brauer group,layer1.csv,1.000,exact_letters,,layer_match
 Q4960382,Bregman divergence,http://planetmath.org/bregmandivergence,Bregman divergence,layer3.csv,1.000,exact_letters,,layer_match
 Q119450,Brianchon theorem,http://planetmath.org/brianchontheorem,Brianchon's theorem,layer5.csv,0.867,token_jaccard=0.67,,layer_match
-Q114332085,bridge,http://planetmath.org/bridge,Bridge,layer5.csv,1.000,exact_letters,Q2532492 (1.000; exact_letters) bridge [layer2.csv]; Q4966188 (1.000; exact_letters) Bridge [layer5.csv]; Q4966190 (1.000; exact_letters) Bridge [layer5.csv]; Q58169954 (1.000; exact_letters) Bridge [layer5.csv],layer_match
+Q2532492,bridge,http://planetmath.org/bridge,bridge,,,,,film_correction
 Q33100,bridges of Königsberg,http://planetmath.org/bridgesofkonigsberg,Seven Bridges of Königsberg,layer2.csv,0.900,token_jaccard=0.75,,layer_match
 Q509160,Brocard’s conjecture,http://planetmath.org/brocardsconjecture,Brocard's conjecture,layer3.csv,1.000,exact_letters,,layer_match
 Q1144897,Brouwer fixed point theorem,http://planetmath.org/brouwerfixedpointtheorem,Brouwer fixed-point theorem,layer3.csv,1.000,exact_letters,Q1422068 (0.900; token_jaccard=0.75) fixed-point theorem [layer4.csv]; Q220680 (0.840; token_jaccard=0.60) Banach fixed-point theorem [layer4.csv]; Q4944908 (0.840; token_jaccard=0.60) Borel fixed-point theorem [layer4.csv]; Q2687556 (0.840; token_jaccard=0.60) Browder fixed point theorem [layer3.csv],layer_match
@@ -278,7 +274,7 @@ Q843813,C++,http://planetmath.org/c,C,layer3.csv,1.000,exact_letters,Q87523795 (
 Q843813,C,http://planetmath.org/c1,C,layer3.csv,1.000,exact_letters,Q87523795 (1.000; exact_letters) ℂ [layer3.csv]; Q87523906 (1.000; exact_letters) ℂ [layer3.csv],layer_match
 Q2708644,cabtaxi number,http://planetmath.org/cabtaxinumber,cabtaxi number,layer3.csv,1.000,exact_letters,,layer_match
 Q1025756,Cahen’s constant,http://planetmath.org/cahensconstant,Cahen's constant,layer2.csv,1.000,exact_letters,,layer_match
-Q131462677,calculator,http://planetmath.org/calculator,Calculator,layer5.csv,1.000,exact_letters,,layer_match
+Q31087,calculator,http://planetmath.org/calculator,calculator,,,,,film_correction
 Q216861,calculus of variations,http://planetmath.org/calculusofvariations,calculus of variations,layer3.csv,1.000,exact_letters,Q21045278 (0.840; token_jaccard=0.60) fundamental lemma of calculus of variations [layer3.csv]; Q2474925 (0.840; token_jaccard=0.60) fundamental lemma of calculus of variations [layer3.csv],layer_match
 Q263809,C^*-algebra,http://planetmath.org/calgebra,C*-algebra,layer1.csv,1.000,exact_letters,Q85208389 (1.000; token_jaccard=1.00) C∞-algebra [layer3.csv]; Q2602075 (0.867; token_jaccard=0.67) nuclear C*-algebra [layer5.csv]; Q7893894 (0.867; token_jaccard=0.67) universal C*-algebra [layer4.csv],layer_match
 Q5031372,cancellative semigroup,http://planetmath.org/cancellativesemigroup,cancellative semigroup,layer5.csv,1.000,exact_letters,,layer_match
@@ -330,7 +326,6 @@ Q859174,Cayley graph,http://planetmath.org/cayleygraph,Cayley graph,layer1.csv,1
 Q656772,Cayley-Hamilton theorem,http://planetmath.org/cayleyhamiltontheorem,Cayley–Hamilton theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q179208,Cayley’s theorem,http://planetmath.org/cayleystheorem,Cayley's theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q1546924,Cayley table,http://planetmath.org/cayleytable,Cayley table,layer1.csv,1.000,exact_letters,,layer_match
-Q55237912,ceiling,http://planetmath.org/ceiling,Ceiling,layer5.csv,1.000,exact_letters,,layer_match
 Q189156,cellular automaton,http://planetmath.org/cellularautomaton,cellular automaton,layer2.csv,1.000,exact_letters,Q4505608 (0.867; token_jaccard=0.67) Cyclic cellular automaton [layer4.csv]; Q1875447 (0.867; token_jaccard=0.67) elementary cellular automaton [layer3.csv]; Q4291891 (0.867; token_jaccard=0.67) movable cellular automaton [layer5.csv]; Q7318293 (0.867; token_jaccard=0.67) reversible cellular automaton [layer3.csv],layer_match
 Q190899,centered hexagonal number,http://planetmath.org/centeredhexagonalnumber,centered hexagonal number,layer3.csv,1.000,exact_letters,Q1165838 (0.867; token_jaccard=0.67) hexagonal number [layer5.csv],layer_match
 Q1045966,central binomial coefficient,http://planetmath.org/centralbinomialcoefficient,central binomial coefficient,layer5.csv,1.000,exact_letters,Q209875 (0.867; token_jaccard=0.67) binomial coefficient [layer5.csv],layer_match
@@ -345,7 +340,7 @@ Q123461615,chain,http://planetmath.org/chain,Chain,layer4.csv,1.000,exact_letter
 Q17004731,chain rule,http://planetmath.org/chainrule,chain rule,layer3.csv,1.000,exact_letters,Q207455 (1.000; exact_letters) chain rule [layer3.csv]; Q2513399 (0.867; token_jaccard=0.67) generalized chain rule [layer3.csv],layer_match
 Q1061180,Champernowne’s constant,http://planetmath.org/champernownesconstant,Champernowne constant,layer1.csv,0.867,token_jaccard=0.67,,layer_match
 Q810255,change of basis,http://planetmath.org/changeofbasis,change of basis,layer3.csv,1.000,exact_letters,Q77971078 (0.900; token_jaccard=0.75) matrix of change of basis [layer4.csv],layer_match
-Q108183455,character,http://planetmath.org/character,Character,layer5.csv,1.000,exact_letters,Q928545 (1.000; exact_letters) Character [layer5.csv],layer_match
+Q1062934,character,http://planetmath.org/character,character,,,,,film_correction
 Q836088,characteristic,http://planetmath.org/characteristic,characteristic,layer3.csv,1.000,exact_letters,,layer_match
 Q3117616,characteristically simple group,http://planetmath.org/characteristicallysimplegroup,characteristically simple group,layer3.csv,1.000,exact_letters,Q571124 (0.867; token_jaccard=0.67) simple group [layer4.csv],layer_match
 Q5073765,characteristic function,http://planetmath.org/characteristicfunction,characteristic function,layer2.csv,1.000,exact_letters,Q822139 (1.000; exact_letters) characteristic function [layer2.csv]; Q1062955 (0.867; token_jaccard=0.67) characteristic state function [layer5.csv]; Q5073772 (0.867; token_jaccard=0.67) characteristic state function [layer2.csv],layer_match
@@ -359,7 +354,7 @@ Q249514,Chebyshev’s inequality,http://planetmath.org/chebyshevsinequality1,Che
 Q2344088,Chen prime,http://planetmath.org/chenprime,Chen prime,layer4.csv,1.000,exact_letters,,layer_match
 Q1317350,Chen’s theorem,http://planetmath.org/chenstheorem,Chen's theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q1070305,Chernoff-Cramer bound,http://planetmath.org/chernoffcramerbound,Chernoff bound,layer2.csv,0.867,token_jaccard=0.67,,layer_match
-Q5093291,chess,http://planetmath.org/chess,Chess,layer5.csv,1.000,exact_letters,,layer_match
+Q718,chess,http://planetmath.org/chess,chess,,,,,film_correction
 Q720469,Chevalley-Warning Theorem,http://planetmath.org/chevalleywarningtheorem,Chevalley–Warning theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q5100807,Chinese hypothesis,http://planetmath.org/chinesehypothesis,Chinese hypothesis,layer4.csv,1.000,exact_letters,,layer_match
 Q193878,Chinese remainder theorem,http://planetmath.org/chineseremaindertheorem,Chinese remainder theorem,layer3.csv,1.000,exact_letters,,layer_match
@@ -374,12 +369,11 @@ Q135974090,chord,http://planetmath.org/chord,chord,layer2.csv,1.000,exact_letter
 Q3879388,chromatic number,http://planetmath.org/chromaticnumber,chromatic number,layer3.csv,1.000,exact_letters,Q130442572 (0.867; token_jaccard=0.67) acyclic chromatic number [layer5.csv]; Q131684764 (0.867; token_jaccard=0.67) b-chromatic number [layer3.csv]; Q130554155 (0.867; token_jaccard=0.67) c-chromatic number [layer5.csv]; Q130442275 (0.867; token_jaccard=0.67) circular chromatic number [layer5.csv],layer_match
 Q1087609,chromatic polynomial,http://planetmath.org/chromaticpolynomial,chromatic polynomial,layer3.csv,1.000,exact_letters,,layer_match
 Q5115177,Chu space,http://planetmath.org/chuspace,Chu space,layer1.csv,1.000,exact_letters,,layer_match
-Q119087553,circle,http://planetmath.org/circle,Circle,layer5.csv,1.000,exact_letters,Q130318317 (1.000; exact_letters) Circle [layer5.csv]; Q17277912 (1.000; exact_letters) Circle [layer5.csv]; Q17278 (1.000; exact_letters) circle [layer2.csv]; Q21198138 (1.000; exact_letters) Circle [layer5.csv],layer_match
-Q115857773,circle line picking,http://planetmath.org/circlelinepicking,Circle Line,layer5.csv,0.867,token_jaccard=0.67,,layer_match
+Q17278,circle,http://planetmath.org/circle,circle,,,,,film_correction
 Q783081,circular segment,http://planetmath.org/circularsegment,circular segment,layer3.csv,1.000,exact_letters,,layer_match
 Q1094772,Clairaut’s equation,http://planetmath.org/clairautsequation,Clairaut's equation,layer4.csv,1.000,exact_letters,,layer_match
 Q1068385,Clairaut’s theorem,http://planetmath.org/clairautstheorem,Clairaut's theorem,layer3.csv,1.000,exact_letters,,layer_match
-Q1095987,class,http://planetmath.org/class,Class,layer5.csv,1.000,exact_letters,,layer_match
+Q217594,class,http://planetmath.org/class,class,,,,,film_correction
 Q986909,class function,http://planetmath.org/classfunction,class function,layer2.csv,1.000,exact_letters,Q25304510 (0.867; token_jaccard=0.67) learnable function class [layer3.csv],layer_match
 Q467756,classical Stokes’ theorem,http://planetmath.org/classicalstokestheorem,Stokes' theorem,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q3291120,class number formula,http://planetmath.org/classnumberformula,class number formula,layer3.csv,1.000,exact_letters,Q91783763 (0.867; token_jaccard=0.67) class number [layer5.csv]; Q126278518 (0.840; token_jaccard=0.60) Dirichlet's class number formula [layer3.csv],layer_match
@@ -393,19 +387,17 @@ Q5135342,closed immersion,http://planetmath.org/closedimmersion,closed immersion
 Q5135347,closed monoidal category,http://planetmath.org/closedmonoidalcategory,closed monoidal category,layer3.csv,1.000,exact_letters,Q5135329 (0.867; token_jaccard=0.67) closed category [layer5.csv]; Q1945014 (0.867; token_jaccard=0.67) monoidal category [layer3.csv],layer_match
 Q320370,closed operator,http://planetmath.org/closedoperator,closed operator,layer4.csv,1.000,exact_letters,Q56653747 (1.000; exact_letters) closed operator [layer5.csv],layer_match
 Q320357,closed set,http://planetmath.org/closedset,closed set,layer4.csv,1.000,exact_letters,Q2917823 (0.867; token_jaccard=0.67) multiplicatively closed set [layer5.csv],layer_match
-Q106504945,closure,http://planetmath.org/closure,Closure,layer5.csv,1.000,exact_letters,Q320346 (1.000; exact_letters) closure [layer3.csv]; Q4720939 (1.000; exact_letters) closure [layer1.csv],layer_match
+Q320346,closure,http://planetmath.org/closure,closure,,,,,film_correction
 Q10286397,closure axioms,http://planetmath.org/closureaxioms,Kuratowski closure axioms,layer1.csv,0.867,token_jaccard=0.67,,layer_match
 Q5136438,club filter,http://planetmath.org/clubfilter,club filter,layer5.csv,1.000,exact_letters,,layer_match
 Q125726042,C^n,http://planetmath.org/cn,"Crawford, C. N.",layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q1777803,coalgebra,http://planetmath.org/coalgebra,coalgebra,layer3.csv,1.000,exact_letters,,layer_match
 Q599876,Cochran’s theorem,http://planetmath.org/cochranstheorem,Cochran's theorem,layer3.csv,1.000,exact_letters,,layer_match
-Q28413496,code,http://planetmath.org/code,CODE,layer5.csv,1.000,exact_letters,Q5139990 (1.000; exact_letters) code [layer1.csv],layer_match
 Q1597436,coercive function,http://planetmath.org/coercivefunction,coercive function,layer1.csv,1.000,exact_letters,,layer_match
 Q1283623,cofinality,http://planetmath.org/cofinality,cofinality,layer3.csv,1.000,exact_letters,,layer_match
 Q906907,coherent analytic sheaf,http://planetmath.org/coherentanalyticsheaf,coherent sheaf,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q906907,coherent sheaf,http://planetmath.org/coherentsheaf,coherent sheaf,layer4.csv,1.000,exact_letters,,layer_match
 Q65281105,Collatz sequence,http://planetmath.org/collatzsequence,Collatz sequence,layer1.csv,1.000,exact_letters,,layer_match
-Q120378948,collection,http://planetmath.org/collection,Collection,layer5.csv,1.000,exact_letters,Q17008256 (1.000; exact_letters) collection [layer3.csv]; Q18029547 (1.000; exact_letters) collection [layer1.csv],layer_match
 Q5146123,collectionwise normal,http://planetmath.org/collectionwisenormal,collectionwise normal space,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q223722,colossally abundant number,http://planetmath.org/colossallyabundantnumber,abundant number,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q3850844,combinatorial principle,http://planetmath.org/combinatorialprinciple,combinatorial principle,layer2.csv,1.000,exact_letters,,layer_match
@@ -494,7 +486,7 @@ Q217219,continuity equation,http://planetmath.org/continuityequation,continuity 
 Q93430594,continuous nowhere monotonic function,http://planetmath.org/continuousnowheremonotonicfunction,nowhere continuous function,layer3.csv,0.900,token_jaccard=0.75,,layer_match
 Q113216894,continuous poset,http://planetmath.org/continuousposet,continuous poset,layer5.csv,1.000,exact_letters,,layer_match
 Q1090009,continuous proper map,http://planetmath.org/continuouspropermap,proper map,layer4.csv,0.867,token_jaccard=0.67,,layer_match
-Q123307735,continuum,http://planetmath.org/continuum,Continuum,layer5.csv,1.000,exact_letters,Q5165551 (1.000; exact_letters) continuum [layer3.csv],layer_match
+Q5165551,continuum,http://planetmath.org/continuum,continuum,,,,,film_correction
 Q208416,continuum hypothesis,http://planetmath.org/continuumhypothesis,continuum hypothesis,layer2.csv,1.000,exact_letters,Q45412229 (0.867; token_jaccard=0.67) generalized continuum hypothesis [layer5.csv]; Q124096694 (0.867; token_jaccard=0.67) second continuum hypothesis [layer4.csv]; Q124096710 (0.867; token_jaccard=0.67) weak continuum hypothesis [layer4.csv],layer_match
 Q116907694,contour integral,http://planetmath.org/contourintegral,contour integral,layer3.csv,1.000,exact_letters,,layer_match
 Q5165685,contraction,http://planetmath.org/contraction,contraction,layer5.csv,1.000,exact_letters,,layer_match
@@ -546,17 +538,14 @@ Q18349448,cumulative hierarchy,http://planetmath.org/cumulativehierarchy,cumulat
 Q1144029,Cunningham chain,http://planetmath.org/cunninghamchain,Cunningham chain,layer4.csv,1.000,exact_letters,,layer_match
 Q3388699,cup product,http://planetmath.org/cupproduct,cup product,layer4.csv,1.000,exact_letters,,layer_match
 Q206310,curl,http://planetmath.org/curl,curl,layer5.csv,1.000,exact_letters,,layer_match
-Q11056977,current,http://planetmath.org/current,Current,layer5.csv,1.000,exact_letters,Q3001145 (1.000; exact_letters) current [layer4.csv]; Q3424591 (1.000; exact_letters) Current [layer5.csv]; Q5195026 (1.000; exact_letters) Current [layer5.csv],layer_match
+Q3001145,current,http://planetmath.org/current,current,,,,,film_correction
 Q1144925,currying,http://planetmath.org/currying,currying,layer1.csv,1.000,exact_letters,,layer_match
 Q1060874,curvature (plane curve),http://planetmath.org/curvatureplanecurve,plane curve,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q161973,curve,http://planetmath.org/curve,curve,layer2.csv,1.000,exact_letters,Q21010851 (1.000; exact_letters) Curve [layer5.csv]; Q2442408 (1.000; exact_letters) curve [layer2.csv],layer_match
-Q121289098,cut,http://planetmath.org/cut,Cut,layer5.csv,1.000,exact_letters,Q1626444 (1.000; exact_letters) cut [layer3.csv]; Q26225677 (1.000; exact_letters) cut [layer5.csv]; Q5196614 (1.000; exact_letters) Cut [layer5.csv]; Q978522 (1.000; exact_letters) Cut [layer5.csv],layer_match
+Q1626444,cut,http://planetmath.org/cut,cut,,,,,film_correction
 Q5196602,cut-point,http://planetmath.org/cutpoint,cut-point,layer3.csv,1.000,exact_letters,,layer_match
 Q2300244,cut-vertex,http://planetmath.org/cutvertex,cut vertex,layer2.csv,1.000,exact_letters,,layer_match
 Q189061,CW complex,http://planetmath.org/cwcomplex,CW complex,layer1.csv,1.000,exact_letters,,layer_match
-Q105085931,cycle,http://planetmath.org/cycle,Cycle,layer5.csv,1.000,exact_letters,Q114979514 (1.000; exact_letters) Cycle [layer5.csv]; Q30601056 (1.000; exact_letters) Cycle [layer5.csv]; Q49827664 (1.000; exact_letters) Cycle [layer5.csv]; Q5198136 (1.000; exact_letters) Cycle [layer5.csv],layer_match
-Q105085931,cycle,http://planetmath.org/cycle1,Cycle,layer5.csv,1.000,exact_letters,Q114979514 (1.000; exact_letters) Cycle [layer5.csv]; Q30601056 (1.000; exact_letters) Cycle [layer5.csv]; Q49827664 (1.000; exact_letters) Cycle [layer5.csv]; Q5198136 (1.000; exact_letters) Cycle [layer5.csv],layer_match
-Q105085931,cycle,http://planetmath.org/cycle12,Cycle,layer5.csv,1.000,exact_letters,Q114979514 (1.000; exact_letters) Cycle [layer5.csv]; Q30601056 (1.000; exact_letters) Cycle [layer5.csv]; Q49827664 (1.000; exact_letters) Cycle [layer5.csv]; Q5198136 (1.000; exact_letters) Cycle [layer5.csv],layer_match
 Q78652918,cyclic extension,http://planetmath.org/cyclicextension,cyclic extension,layer2.csv,1.000,exact_letters,,layer_match
 Q245462,cyclic group,http://planetmath.org/cyclicgroup,cyclic group,layer2.csv,1.000,exact_letters,Q2790210 (0.867; token_jaccard=0.67) binary cyclic group [layer4.csv]; Q54806735 (0.867; token_jaccard=0.67) finite cyclic group [layer5.csv]; Q54806746 (0.867; token_jaccard=0.67) infinite cyclic group [layer5.csv]; Q16969335 (0.867; token_jaccard=0.67) primary cyclic group [layer5.csv],layer_match
 Q245463,cyclic number,http://planetmath.org/cyclicnumber,cyclic number,layer3.csv,1.000,exact_letters,Q5198222 (1.000; exact_letters) cyclic number [layer3.csv],layer_match
@@ -607,11 +596,10 @@ Q29175,derivative,http://planetmath.org/derivative,derivative,layer2.csv,1.000,e
 Q322340,derived set,http://planetmath.org/derivedset,derived set,layer3.csv,1.000,exact_letters,,layer_match
 Q841893,Desargues’ theorem,http://planetmath.org/desarguestheorem,Desargues' theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q1379344,Descartes’ rule of signs,http://planetmath.org/descartesruleofsigns,Descartes' rule of signs,layer3.csv,1.000,exact_letters,,layer_match
-Q17382751,design,http://planetmath.org/design,Design,layer5.csv,1.000,exact_letters,,layer_match
 Q178546,determinant,http://planetmath.org/determinant,determinant,layer4.csv,1.000,exact_letters,,layer_match
 Q378713,deterministic pushdown automaton,http://planetmath.org/deterministicpushdownautomaton,deterministic pushdown automaton,layer4.csv,1.000,exact_letters,Q751443 (0.867; token_jaccard=0.67) pushdown automaton [layer5.csv],layer_match
 Q336298,developable surface,http://planetmath.org/developablesurface,developable surface,layer5.csv,1.000,exact_letters,,layer_match
-Q1206739,deviance,http://planetmath.org/deviance,Deviance,layer5.csv,1.000,exact_letters,Q3706279 (1.000; exact_letters) deviance [layer3.csv],layer_match
+Q3706279,deviance,http://planetmath.org/deviance,deviance,,,,,film_correction
 Q15695796,diagonal,http://planetmath.org/diagonal,Diagonal,layer4.csv,1.000,exact_letters,Q189791 (1.000; exact_letters) diagonal [layer3.csv]; Q77966258 (1.000; exact_letters) diagonal [layer3.csv],layer_match
 Q952222,diagonally dominant matrix,http://planetmath.org/diagonallydominantmatrix,diagonally dominant matrix,layer4.csv,1.000,exact_letters,Q27212903 (0.900; token_jaccard=0.75) strict diagonally dominant matrix [layer5.csv]; Q28455755 (0.840; token_jaccard=0.60) weakly chained diagonally dominant matrix [layer5.csv],layer_match
 Q332791,diagonal matrix,http://planetmath.org/diagonalmatrix,diagonal matrix,layer2.csv,1.000,exact_letters,Q4774357 (0.867; token_jaccard=0.67) anti-diagonal matrix [layer5.csv]; Q2933833 (0.867; token_jaccard=0.67) block diagonal matrix [layer5.csv],layer_match
@@ -700,7 +688,6 @@ Q5295351,Donaldson’s theorem,http://planetmath.org/donaldsonstheorem,Donaldson
 Q5297210,door space,http://planetmath.org/doorspace,door space,layer3.csv,1.000,exact_letters,,layer_match
 Q135826439,dot product,http://planetmath.org/dotproduct,dot product dimension,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q1150100,Douady rabbit,http://planetmath.org/douadyrabbit,Douady rabbit,layer2.csv,1.000,exact_letters,,layer_match
-Q2006762,double angle identity,http://planetmath.org/doubleangleidentity,Double Identity,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q13520655,double factorial,http://planetmath.org/doublefactorial,double factorial,layer2.csv,1.000,exact_letters,,layer_match
 Q1318413,double Mersenne number,http://planetmath.org/doublemersennenumber,double Mersenne number,layer4.csv,1.000,exact_letters,Q10338607 (0.867; token_jaccard=0.67) Mersenne number [layer4.csv],layer_match
 Q135752634,doubly even number,http://planetmath.org/doublyevennumber,doubly even number,layer3.csv,1.000,exact_letters,Q13366104 (0.867; token_jaccard=0.67) even number [layer4.csv],layer_match
@@ -746,7 +733,7 @@ Q3527069,Engel’s theorem,http://planetmath.org/engelstheorem,Engel's theorem,l
 Q847600,entire function,http://planetmath.org/entirefunction,entire function,layer5.csv,1.000,exact_letters,,layer_match
 Q336787,enumerative combinatorics,http://planetmath.org/enumerativecombinatorics,enumerative combinatorics,layer3.csv,1.000,exact_letters,,layer_match
 Q1060372,envelope,http://planetmath.org/envelope,envelope,layer3.csv,1.000,exact_letters,Q290667 (1.000; exact_letters) envelope [layer3.csv]; Q4230406 (1.000; exact_letters) Envelope [layer5.csv]; Q5380913 (1.000; exact_letters) envelope [layer2.csv],layer_match
-Q5384166,equality,http://planetmath.org/equality,Equality,layer5.csv,1.000,exact_letters,,layer_match
+Q842346,equality,http://planetmath.org/equality,equality,,,,,film_correction
 Q11345,equation,http://planetmath.org/equation,equation,layer3.csv,1.000,exact_letters,,layer_match
 Q15807178,equation of plane,http://planetmath.org/equationofplane,plane equation,layer4.csv,0.940,of_swap:plane equation,,layer_match
 Q1577873,equidigital number,http://planetmath.org/equidigitalnumber,equidigital number,layer4.csv,1.000,exact_letters,,layer_match
@@ -793,7 +780,7 @@ Q2346904,Euler’s criterion,http://planetmath.org/eulerscriterion,Euler's crite
 Q82435,Euler’s lucky number,http://planetmath.org/eulersluckynumber,Euler's number,layer2.csv,0.900,token_jaccard=0.75,,layer_match
 Q12608025,Euler’s polyhedron theorem,http://planetmath.org/eulerspolyhedrontheorem,Euler's polyhedron theorem,layer3.csv,1.000,exact_letters,Q193910 (0.900; token_jaccard=0.75) Euler's theorem [layer5.csv]; Q3526990 (0.900; token_jaccard=0.75) Euler's theorem [layer2.csv]; Q16129782 (0.840; token_jaccard=0.60) Euler's partition theorem [layer3.csv]; Q516403 (0.840; token_jaccard=0.60) Euler's polyhedron formula [layer5.csv],layer_match
 Q12608025,"Euler’s polyhedron theorem, proof of",http://planetmath.org/eulerspolyhedrontheoremproofof,Euler's polyhedron theorem,layer3.csv,0.867,token_jaccard=0.67,,layer_match
-Q16685921,Évariste Galois,http://planetmath.org/evaristegalois,Evariste Galois,layer5.csv,1.000,exact_letters,,layer_match
+Q7091,Évariste Galois,http://planetmath.org/evaristegalois,Évariste Galois,,,,,film_correction
 Q126592,even and odd functions,http://planetmath.org/evenandoddfunctions,even and odd functions,layer2.csv,1.000,exact_letters,Q114679249 (0.867; token_jaccard=0.67) theory of even and odd functions [layer2.csv],layer_match
 Q13366104,even number,http://planetmath.org/evennumber,even number,layer3.csv,1.000,exact_letters,Q135752634 (0.867; token_jaccard=0.67) doubly even number [layer3.csv]; Q106868712 (0.867; token_jaccard=0.67) even house number [layer5.csv]; Q135752622 (0.867; token_jaccard=0.67) singly even number [layer3.csv],layer_match
 Q658654,evolute,http://planetmath.org/evolute,evolute,layer3.csv,1.000,exact_letters,,layer_match
@@ -854,7 +841,7 @@ Q493941,fibration,http://planetmath.org/fibration,fibration,layer5.csv,1.000,exa
 Q1172412,field,http://planetmath.org/field,field,layer5.csv,1.000,exact_letters,Q190109 (1.000; exact_letters) field [layer2.csv],layer_match
 Q15824823,field homomorphism,http://planetmath.org/fieldhomomorphism,field homomorphism,layer2.csv,1.000,exact_letters,,layer_match
 Q135524598,field of algebraic numbers,http://planetmath.org/fieldofalgebraicnumbers,field of algebraic numbers,layer5.csv,1.000,exact_letters,Q135524734 (0.920; token_jaccard=0.80) field of algebraic real numbers [layer5.csv]; Q18192650 (0.840; token_jaccard=0.60) field of complex numbers [layer5.csv]; Q135524982 (0.840; token_jaccard=0.60) field of hyperreal numbers [layer5.csv]; Q6585992 (0.840; token_jaccard=0.60) field of rational numbers [layer3.csv],layer_match
-Q1029390,filter,http://planetmath.org/filter,Filter,layer5.csv,1.000,exact_letters,Q1052692 (1.000; exact_letters) filter [layer4.csv]; Q16545258 (1.000; exact_letters) filter [layer5.csv]; Q2672873 (1.000; exact_letters) filter [layer5.csv]; Q2706314 (1.000; exact_letters) filter [layer5.csv],layer_match
+Q1052692,filter,http://planetmath.org/filter,filter,,,,,film_correction
 Q5449241,filtered algebra,http://planetmath.org/filteredalgebra,filtered algebra,layer4.csv,1.000,exact_letters,,layer_match
 Q623472,filtered probability space,http://planetmath.org/filteredprobabilityspace,probability space,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q1187724,filtration,http://planetmath.org/filtration,filtration,layer2.csv,1.000,exact_letters,Q55647796 (1.000; exact_letters) filtration [layer3.csv],layer_match
@@ -877,12 +864,10 @@ Q4055684,first order logic,http://planetmath.org/firstorderlogic,first-order log
 Q1420659,Fisher information matrix,http://planetmath.org/fisherinformationmatrix,Fisher information,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q3229338,Fitting’s lemma,http://planetmath.org/fittingslemma,Fitting lemma,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q5455495,Fitting’s theorem,http://planetmath.org/fittingstheorem,Fitting's theorem,layer3.csv,1.000,exact_letters,,layer_match
-Q8563507,fix,http://planetmath.org/fix,Fix,layer5.csv,1.000,exact_letters,,layer_match
 Q217608,fixed point,http://planetmath.org/fixedpoint,fixed point,layer2.csv,1.000,exact_letters,Q131832357 (0.867; token_jaccard=0.67) fixed point theory [layer3.csv]; Q2976255 (0.867; token_jaccard=0.67) fixed-point combinator [layer5.csv]; Q1030759 (0.867; token_jaccard=0.67) fixed-point iteration [layer4.csv]; Q5456331 (0.867; token_jaccard=0.67) fixed-point property [layer3.csv],layer_match
 Q217608,fixed-point arithmetic,http://planetmath.org/fixedpointarithmetic,fixed point,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q5456331,fixed point property,http://planetmath.org/fixedpointproperty,fixed-point property,layer2.csv,1.000,exact_letters,Q217608 (0.867; token_jaccard=0.67) fixed point [layer2.csv],layer_match
 Q217608,fixed-point subspace,http://planetmath.org/fixedpointsubspace,fixed point,layer2.csv,0.867,token_jaccard=0.67,,layer_match
-Q3073210,flag,http://planetmath.org/flag,Flag,layer5.csv,1.000,exact_letters,Q8563541 (1.000; exact_letters) flag [layer2.csv],layer_match
 Q78347520,flag variety,http://planetmath.org/flagvariety,flag variety,layer3.csv,1.000,exact_letters,Q60484318 (0.867; token_jaccard=0.67) complete flag variety [layer5.csv]; Q938283 (0.867; token_jaccard=0.67) generalized flag variety [layer3.csv],layer_match
 Q1426191,flat module,http://planetmath.org/flatmodule,flat module,layer4.csv,1.000,exact_letters,,layer_match
 Q3324325,flat morphism,http://planetmath.org/flatmorphism,flat morphism,layer5.csv,1.000,exact_letters,,layer_match
@@ -894,7 +879,7 @@ Q373045,formal grammar,http://planetmath.org/formalgrammar,formal grammar,layer2
 Q17097900,formally real field,http://planetmath.org/formallyrealfield,formally real field,layer3.csv,1.000,exact_letters,,layer_match
 Q1003025,formal power series,http://planetmath.org/formalpowerseries,formal power series,layer2.csv,1.000,exact_letters,Q206925 (0.867; token_jaccard=0.67) power series [layer5.csv],layer_match
 Q5151604,Fortunate number,http://planetmath.org/fortunatenumber,fortunate number,layer4.csv,1.000,exact_letters,,layer_match
-Q56379412,forty-two,http://planetmath.org/fortytwo,Forty Two,layer5.csv,1.000,exact_letters,,layer_match
+Q812996,forty-two,http://planetmath.org/fortytwo,42,,,,,film_correction
 Q5475668,four exponentials conjecture,http://planetmath.org/fourexponentialsconjecture,Four exponentials conjecture,layer3.csv,1.000,exact_letters,,layer_match
 Q829653,Fourier series of function of bounded variation,http://planetmath.org/fourierseriesoffunctionofboundedvariation,function of bounded variation,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q6520159,Fourier transform,http://planetmath.org/fouriertransform,Fourier transform,layer1.csv,1.000,exact_letters,Q1006032 (0.867; token_jaccard=0.67) discrete Fourier transform [layer2.csv]; Q2878 (0.867; token_jaccard=0.67) discrete Fourier transform [layer5.csv]; Q623950 (0.867; token_jaccard=0.67) fast Fourier transform [layer3.csv]; Q124684067 (0.867; token_jaccard=0.67) Fourier cosine transform [layer5.csv],layer_match
@@ -960,12 +945,9 @@ Q902630,Fürstenberg’s proof of the infinitude of primes,http://planetmath.org
 Q1491747,Galois connection,http://planetmath.org/galoisconnection,Galois connection,layer4.csv,1.000,exact_letters,,layer_match
 Q2020004,Galois extension,http://planetmath.org/galoisextension,Galois extension,layer5.csv,1.000,exact_letters,,layer_match
 Q730384,Galois group,http://planetmath.org/galoisgroup,Galois group,layer3.csv,1.000,exact_letters,Q332407 (0.867; token_jaccard=0.67) absolute Galois group [layer5.csv],layer_match
-Q123430226,game,http://planetmath.org/game,Game,layer5.csv,1.000,exact_letters,Q16248471 (1.000; exact_letters) Game [layer5.csv]; Q16345351 (1.000; exact_letters) Game [layer5.csv]; Q2402016 (1.000; exact_letters) Game [layer5.csv]; Q24837164 (1.000; exact_letters) Game [layer5.csv],layer_match
-Q48797770,Game of Life,http://planetmath.org/gameoflife,Game of Life,layer5.csv,1.000,exact_letters,Q131901797 (0.900; token_jaccard=0.75) Soloz: Game of Life [layer5.csv]; Q27959178 (0.900; token_jaccard=0.75) The Game of Life [layer5.csv]; Q244615 (0.840; token_jaccard=0.60) Conway's Game of Life [layer4.csv]; Q17188581 (0.840; token_jaccard=0.60) The Dice Game of Life [layer5.csv],layer_match
 Q44455,game theory,http://planetmath.org/gametheory,game theory,layer4.csv,1.000,exact_letters,Q623221 (0.867; token_jaccard=0.67) algorithmic game theory [layer5.csv]; Q25051509 (0.867; token_jaccard=0.67) behavioral game theory [layer5.csv]; Q1320931 (0.867; token_jaccard=0.67) combinatorial game theory [layer5.csv]; Q2298789 (0.867; token_jaccard=0.67) evolutionary game theory [layer5.csv],layer_match
 Q190573,gamma function,http://planetmath.org/gammafunction,gamma function,layer2.csv,1.000,exact_letters,Q1319246 (0.867; token_jaccard=0.67) incomplete gamma function [layer2.csv]; Q6935136 (0.867; token_jaccard=0.67) multivariate gamma function [layer4.csv]; Q7265303 (0.867; token_jaccard=0.67) q-gamma function [layer2.csv],layer_match
 Q176623,gamma random variable,http://planetmath.org/gammarandomvariable,random variable,layer3.csv,0.867,token_jaccard=0.67,,layer_match
-Q17090620,Garden of Eden,http://planetmath.org/gardenofeden,Garden of Eden,layer5.csv,1.000,exact_letters,Q1974793 (1.000; exact_letters) Garden of Eden [layer2.csv]; Q23900025 (1.000; exact_letters) Garden of Eden [layer5.csv]; Q105701973 (0.900; token_jaccard=0.75) The Garden of Eden [layer5.csv]; Q118746845 (0.900; token_jaccard=0.75) The Garden of Eden [layer5.csv],layer_match
 Q852568,Garfield’s proof of Pythagorean theorem,http://planetmath.org/garfieldsproofofpythagoreantheorem,James A. Garfield's proof of the Pythagorean theorem,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q11301672,gauge group,http://planetmath.org/gaugegroup,gauge group,layer4.csv,1.000,exact_letters,,layer_match
 Q742833,Gauss-Bonnet theorem,http://planetmath.org/gaussbonnettheorem,Gauss–Bonnet theorem,layer3.csv,1.000,exact_letters,Q11704319 (0.900; token_jaccard=0.75) Generalized Gauss-Bonnet theorem [layer4.csv]; Q4942215 (0.867; token_jaccard=0.67) Bonnet theorem [layer4.csv],layer_match
@@ -1017,7 +999,7 @@ Q185049,geometric mean,http://planetmath.org/geometricmean,geometric mean,layer3
 Q176623,geometric random variable,http://planetmath.org/geometricrandomvariable,random variable,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q1306887,geometric series,http://planetmath.org/geometricseries,geometric series,layer2.csv,1.000,exact_letters,,layer_match
 Q1751577,Gergonne point,http://planetmath.org/gergonnepoint,Gergonne point,layer1.csv,1.000,exact_letters,,layer_match
-Q124858125,germ,http://planetmath.org/germ,Germ,layer5.csv,1.000,exact_letters,,layer_match
+Q2520842,germ,http://planetmath.org/germ,germ,,,,,film_correction
 Q978688,Gershgorin’s circle theorem,http://planetmath.org/gershgorinscircletheorem,Gershgorin circle theorem,layer3.csv,0.900,token_jaccard=0.75,,layer_match
 Q959831,girth,http://planetmath.org/girth,girth,layer3.csv,1.000,exact_letters,,layer_match
 Q1418543,Giuga number,http://planetmath.org/giuganumber,Giuga number,layer3.csv,1.000,exact_letters,,layer_match
@@ -1067,7 +1049,6 @@ Q134376491,groupoid action,http://planetmath.org/groupoidaction,Action groupoid,
 Q1055807,group representation,http://planetmath.org/grouprepresentation,group representation,layer3.csv,1.000,exact_letters,Q7314219 (0.867; token_jaccard=0.67) representation-rigid group [layer5.csv],layer_match
 Q2602722,group ring,http://planetmath.org/groupring,group ring,layer4.csv,1.000,exact_letters,,layer_match
 Q5611270,group scheme,http://planetmath.org/groupscheme,group scheme,layer3.csv,1.000,exact_letters,Q5508957 (0.867; token_jaccard=0.67) fundamental group scheme [layer5.csv]; Q48975267 (0.867; token_jaccard=0.67) group-scheme action [layer5.csv]; Q8078425 (0.867; token_jaccard=0.67) Étale group scheme [layer4.csv],layer_match
-Q3777189,growth,http://planetmath.org/growth,Growth,layer5.csv,1.000,exact_letters,,layer_match
 Q133868384,G-Set,http://planetmath.org/gset,G-set,layer1.csv,1.000,exact_letters,Q127244 (1.000; token_jaccard=1.00) Gδ set [layer5.csv],layer_match
 Q176623,Gumbel random variable,http://planetmath.org/gumbelrandomvariable,random variable,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q1162676,Haar measure,http://planetmath.org/haarmeasure,Haar measure,layer1.csv,1.000,exact_letters,,layer_match
@@ -1163,7 +1144,6 @@ Q3205712,highly abundant number,http://planetmath.org/highlyabundantnumber,highl
 Q629958,highly composite number,http://planetmath.org/highlycompositenumber,highly composite number,layer3.csv,1.000,exact_letters,Q12355440 (0.900; token_jaccard=0.75) superior highly composite number [layer4.csv]; Q50707 (0.867; token_jaccard=0.67) composite number [layer3.csv],layer_match
 Q612991,Hilbert matrix,http://planetmath.org/hilbertmatrix,Hilbert matrix,layer2.csv,1.000,exact_letters,,layer_match
 Q5761182,Hilbert module,http://planetmath.org/hilbertmodule,Hilbert C*-module,layer4.csv,0.867,token_jaccard=0.67,,layer_match
-Q111659305,Hilbert’s hotel,http://planetmath.org/hilbertshotel,Hilbert's Grand Hotel,layer5.csv,0.900,token_jaccard=0.75,,layer_match
 Q5761142,Hilbert’s irreducibility theorem,http://planetmath.org/hilbertsirreducibilitytheorem,Hilbert's irreducibility theorem,layer3.csv,1.000,exact_letters,Q2008549 (0.900; token_jaccard=0.75) Hilbert's theorem [layer5.csv]; Q4666518 (0.840; token_jaccard=0.60) Abel's irreducibility theorem [layer1.csv]; Q656645 (0.840; token_jaccard=0.60) Hilbert's basis theorem [layer5.csv]; Q779220 (0.840; token_jaccard=0.60) Hilbert's syzygy theorem [layer3.csv],layer_match
 Q1068976,Hilbert’s Nullstellensatz,http://planetmath.org/hilbertsnullstellensatz,Hilbert's Nullstellensatz,layer3.csv,1.000,exact_letters,,layer_match
 Q190056,Hilbert space,http://planetmath.org/hilbertspace,Hilbert space,layer1.csv,1.000,exact_letters,Q3058230 (0.867; token_jaccard=0.67) projective Hilbert space [layer3.csv]; Q1262627 (0.867; token_jaccard=0.67) rigged Hilbert space [layer5.csv],layer_match
@@ -1227,10 +1207,9 @@ Q5988024,ideal triangle,http://planetmath.org/idealtriangle,ideal triangle,layer
 Q185813,identity element,http://planetmath.org/identityelement,identity element,layer3.csv,1.000,exact_letters,,layer_match
 Q193794,identity matrix,http://planetmath.org/identitymatrix,identity matrix,layer4.csv,1.000,exact_letters,Q1551745 (0.867; token_jaccard=0.67) Woodbury matrix identity [layer5.csv],layer_match
 Q1038716,identity theorem,http://planetmath.org/identitytheorem,identity theorem,layer3.csv,1.000,exact_letters,,layer_match
-Q120986976,imaginary,http://planetmath.org/imaginary,Imaginary,layer5.csv,1.000,exact_letters,Q1474563 (1.000; exact_letters) Imaginary [layer5.csv],layer_match
 Q625519,imaginary quadratic field,http://planetmath.org/imaginaryquadraticfield,quadratic field,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q193796,imaginary unit,http://planetmath.org/imaginaryunit,imaginary unit,layer2.csv,1.000,exact_letters,,layer_match
-Q111940723,immersion,http://planetmath.org/immersion,Immersion,layer5.csv,1.000,exact_letters,Q120333142 (1.000; exact_letters) Immersion [layer5.csv]; Q1660060 (1.000; exact_letters) immersion [layer4.csv]; Q574523 (1.000; exact_letters) immersion [layer4.csv],layer_match
+Q574523,immersion,http://planetmath.org/immersion,immersion,,,,,film_correction
 Q848375,implicit function theorem,http://planetmath.org/implicitfunctiontheorem,implicit function theorem,layer3.csv,1.000,exact_letters,Q1196523 (0.867; token_jaccard=0.67) implicit function [layer5.csv],layer_match
 Q464118,improper integral,http://planetmath.org/improperintegral,improper integral,layer2.csv,1.000,exact_letters,,layer_match
 Q1331373,inaccessible cardinal,http://planetmath.org/inaccessiblecardinal,inaccessible cardinal,layer5.csv,1.000,exact_letters,Q12054637 (0.867; token_jaccard=0.67) weakly inaccessible cardinal [layer4.csv],layer_match
@@ -1245,7 +1224,6 @@ Q3427423,induced representation,http://planetmath.org/inducedrepresentation,Indu
 Q670235,induction proof of fundamental theorem of arithmetic,http://planetmath.org/inductionproofoffundamentaltheoremofarithmetic,fundamental theorem of arithmetic,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q467602,inductive proof of Fermat’s little theorem proof,http://planetmath.org/inductiveproofoffermatslittletheoremproof,proofs of Fermat's little theorem,layer2.csv,0.850,token_jaccard=0.62,,layer_match
 Q504608,inductive set,http://planetmath.org/inductiveset,inductive set,layer2.csv,1.000,exact_letters,,layer_match
-Q64067920,infinite,http://planetmath.org/infinite,Infinite,layer5.csv,1.000,exact_letters,,layer_match
 Q92552,infinite Galois theory,http://planetmath.org/infinitegaloistheory,Galois theory,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q20819993,infinite graph,http://planetmath.org/infinitegraph,infinite graph,layer1.csv,1.000,exact_letters,,layer_match
 Q193885,infinitesimal,http://planetmath.org/infinitesimal,infinitesimal,layer3.csv,1.000,exact_letters,,layer_match
@@ -1272,13 +1250,12 @@ Q6043219,integration by parts,http://planetmath.org/integrationbyparts,Integrati
 Q3757563,intercept theorem,http://planetmath.org/intercepttheorem,intercept theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q170924,interest,http://planetmath.org/interest,interest,layer4.csv,1.000,exact_letters,,layer_match
 Q179179,interest rate,http://planetmath.org/interestrate,interest rate,layer5.csv,1.000,exact_letters,Q205273 (0.867; token_jaccard=0.67) interest rate risk [layer5.csv]; Q97377851 (0.867; token_jaccard=0.67) negative interest rate [layer5.csv],layer_match
-Q118215311,interior,http://planetmath.org/interior,Interior,layer5.csv,1.000,exact_letters,Q20653136 (1.000; exact_letters) Interior [layer5.csv]; Q2998430 (1.000; exact_letters) interior [layer4.csv]; Q862761 (1.000; exact_letters) interior [layer3.csv]; Q89127119 (1.000; exact_letters) Interior [layer5.csv],layer_match
+Q862761,interior,http://planetmath.org/interior,interior,,,,,film_correction
 Q245098,intermediate value theorem,http://planetmath.org/intermediatevaluetheorem,intermediate value theorem,layer3.csv,1.000,exact_letters,Q114440769 (0.900; token_jaccard=0.75) Intermediate value theorem (theory) [layer2.csv],layer_match
 Q6056535,interprime,http://planetmath.org/interprime,interprime,layer4.csv,1.000,exact_letters,,layer_match
-Q100964853,intersection,http://planetmath.org/intersection,Intersection,layer5.csv,1.000,exact_letters,Q127600244 (1.000; exact_letters) Intersection [layer5.csv]; Q17141489 (1.000; exact_letters) intersection [layer1.csv]; Q185837 (1.000; exact_letters) intersection [layer2.csv]; Q55717144 (1.000; exact_letters) Intersection [layer5.csv],layer_match
+Q185837,intersection,http://planetmath.org/intersection,intersection,,,,,film_correction
 Q109957042,intersection of sets,http://planetmath.org/intersectionofsets,intersection of several sets,layer5.csv,0.900,token_jaccard=0.75,,layer_match
-Q135475919,interval,http://planetmath.org/interval,Interval,layer5.csv,1.000,exact_letters,Q185148 (1.000; exact_letters) interval [layer4.csv]; Q189962 (1.000; exact_letters) interval [layer4.csv]; Q33541690 (1.000; exact_letters) Interval [layer5.csv]; Q6057257 (1.000; exact_letters) Interval [layer5.csv],layer_match
-Q105443659,Introduction,http://planetmath.org/introduction,Introduction,layer5.csv,1.000,exact_letters,,layer_match
+Q185148,interval,http://planetmath.org/interval,interval,,,,,film_correction
 Q188211,invariant,http://planetmath.org/invariant,invariant,layer2.csv,1.000,exact_letters,Q2370229 (1.000; exact_letters) invariant [layer3.csv]; Q385374 (1.000; exact_letters) invariant [layer4.csv],layer_match
 Q5275353,invariant differential form,http://planetmath.org/invariantdifferentialform,differential invariant,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q2920801,invariant polynomial,http://planetmath.org/invariantpolynomial,invariant polynomial,layer3.csv,1.000,exact_letters,,layer_match
@@ -1303,7 +1280,6 @@ Q1546820,isocline,http://planetmath.org/isocline,isocline,layer4.csv,1.000,exact
 Q1674414,isogeny,http://planetmath.org/isogeny,isogeny,layer3.csv,1.000,exact_letters,,layer_match
 Q1156867,isogonal conjugate,http://planetmath.org/isogonalconjugate,isogonal conjugate,layer2.csv,1.000,exact_letters,,layer_match
 Q2171178,isogonal trajectory,http://planetmath.org/isogonaltrajectory,isogonal trajectory,layer5.csv,1.000,exact_letters,,layer_match
-Q134173812,isolated,http://planetmath.org/isolated,Isolated,layer5.csv,1.000,exact_letters,Q56880008 (1.000; exact_letters) Isolated [layer5.csv],layer_match
 Q2297037,isolated singularity,http://planetmath.org/isolatedsingularity,isolated singularity,layer3.csv,1.000,exact_letters,,layer_match
 Q740207,isometry,http://planetmath.org/isometry,isometry,layer2.csv,1.000,exact_letters,,layer_match
 Q617417,isoperimetric inequality,http://planetmath.org/isoperimetricinequality,isoperimetric inequality,layer2.csv,1.000,exact_letters,Q5527842 (0.867; token_jaccard=0.67) Gaussian isoperimetric inequality [layer5.csv],layer_match
@@ -1346,9 +1322,7 @@ Q6387048,Kempe chain,http://planetmath.org/kempechain,Kempe chain,layer4.csv,1.0
 Q928481,Kempner series,http://planetmath.org/kempnerseries,Kempner series,layer5.csv,1.000,exact_letters,,layer_match
 Q2914509,kernel,http://planetmath.org/kernel,kernel,layer3.csv,1.000,exact_letters,Q2920416 (1.000; exact_letters) kernel [layer2.csv]; Q3345662 (1.000; exact_letters) kernel [layer3.csv]; Q574844 (1.000; exact_letters) kernel [layer3.csv]; Q687704 (1.000; exact_letters) kernel [layer1.csv],layer_match
 Q2914509,kernel,http://planetmath.org/kernel1,kernel,layer3.csv,1.000,exact_letters,Q2920416 (1.000; exact_letters) kernel [layer2.csv]; Q3345662 (1.000; exact_letters) kernel [layer3.csv]; Q574844 (1.000; exact_letters) kernel [layer3.csv]; Q687704 (1.000; exact_letters) kernel [layer1.csv],layer_match
-Q18703160,key,http://planetmath.org/key,Key,layer5.csv,1.000,exact_letters,Q471771 (1.000; exact_letters) key [layer1.csv]; Q534932 (1.000; exact_letters) key [layer4.csv],layer_match
 Q24725604,K-homology,http://planetmath.org/khomology,K Homology domain,layer5.csv,0.867,token_jaccard=0.67,,layer_match
-Q14948575,kite,http://planetmath.org/kite,Kite,layer5.csv,1.000,exact_letters,,layer_match
 Q2634506,Kleene algebra,http://planetmath.org/kleenealgebra,Kleene algebra,layer1.csv,1.000,exact_letters,,layer_match
 Q2634506,Kleene algebra,http://planetmath.org/kleenealgebra1,Kleene algebra,layer1.csv,1.000,exact_letters,,layer_match
 Q849775,Kleene star,http://planetmath.org/kleenestar,Kleene star,layer1.csv,1.000,exact_letters,,layer_match
@@ -1513,8 +1487,7 @@ Q1132755,logistic regression,http://planetmath.org/logisticregression,logistic r
 Q176623,lognormal random variable,http://planetmath.org/lognormalrandomvariable,random variable,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q1804923,long line,http://planetmath.org/longline,long line,layer3.csv,1.000,exact_letters,Q96390755 (0.867; token_jaccard=0.67) Long Green Line [layer5.csv]; Q127599762 (0.867; token_jaccard=0.67) The Long Line [layer5.csv],layer_match
 Q1129511,look and say sequence,http://planetmath.org/lookandsaysequence,Look-and-say sequence,layer4.csv,1.000,exact_letters,,layer_match
-Q22283522,loop,http://planetmath.org/loop,Loop,layer5.csv,1.000,exact_letters,Q25208973 (1.000; exact_letters) Loop [layer5.csv]; Q3836720 (1.000; exact_letters) loop [layer4.csv]; Q4360336 (1.000; exact_letters) Loop [layer5.csv]; Q4558786 (1.000; exact_letters) loop [layer4.csv],layer_match
-Q22283522,loop,http://planetmath.org/loop1,Loop,layer5.csv,1.000,exact_letters,Q25208973 (1.000; exact_letters) Loop [layer5.csv]; Q3836720 (1.000; exact_letters) loop [layer4.csv]; Q4360336 (1.000; exact_letters) Loop [layer5.csv]; Q4558786 (1.000; exact_letters) loop [layer4.csv],layer_match
+Q4558786,loop,http://planetmath.org/loop1,loop,,,,,film_correction
 Q2066070,loop space,http://planetmath.org/loopspace,loop space,layer2.csv,1.000,exact_letters,,layer_match
 Q3822213,loop theorem,http://planetmath.org/looptheorem,Loop theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q3822213,Loop theorem,http://planetmath.org/looptheorem12,Loop theorem,layer3.csv,1.000,exact_letters,,layer_match
@@ -1550,7 +1523,6 @@ Q656198,Maschke’s theorem,http://planetmath.org/maschkestheorem,Maschke's theo
 Q6783821,Mason-Stothers theorem,http://planetmath.org/masonstotherstheorem,Mason–Stothers theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q1065144,matching,http://planetmath.org/matching,matching,layer2.csv,1.000,exact_letters,Q122940417 (1.000; exact_letters) MATCHING [layer5.csv],layer_match
 Q8063346,ℤ_n,http://planetmath.org/mathbbzn,Z_N model,layer4.csv,0.867,token_jaccard=0.67,,layer_match
-Q3508319,𝒩⁢𝒥⁢p,http://planetmath.org/mathcalnjp,P.J.,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q44337,matrix,http://planetmath.org/matrix,matrix,layer2.csv,1.000,exact_letters,Q943436 (1.000; exact_letters) Matrix [layer5.csv],layer_match
 Q1147936,matrix condition number,http://planetmath.org/matrixconditionnumber,condition number,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q1191722,matrix exponential,http://planetmath.org/matrixexponential,matrix exponential,layer3.csv,1.000,exact_letters,Q15844961 (0.867; token_jaccard=0.67) matrix-exponential distribution [layer5.csv],layer_match
@@ -1618,7 +1590,6 @@ Q210841,modal logic S4,http://planetmath.org/modallogics4,modal logic,layer2.csv
 Q210841,modal logic S5,http://planetmath.org/modallogics5,modal logic,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q210841,modal logic T,http://planetmath.org/modallogict,modal logic,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q188224,mode,http://planetmath.org/mode,mode,layer4.csv,1.000,exact_letters,Q731978 (1.000; exact_letters) mode [layer2.csv],layer_match
-Q3317845,model,http://planetmath.org/model,Model,layer5.csv,1.000,exact_letters,Q33551297 (1.000; exact_letters) Model [layer5.csv]; Q65241326 (1.000; exact_letters) model [layer2.csv],layer_match
 Q467606,model theory,http://planetmath.org/modeltheory,model theory,layer2.csv,1.000,exact_letters,Q5157266 (0.867; token_jaccard=0.67) computable model theory [layer3.csv]; Q5450405 (0.867; token_jaccard=0.67) finite model theory [layer3.csv]; Q6035657 (0.867; token_jaccard=0.67) inner model theory [layer3.csv],layer_match
 Q870797,modular form,http://planetmath.org/modularform,modular form,layer5.csv,1.000,exact_letters,Q5761218 (0.867; token_jaccard=0.67) Hilbert modular form [layer3.csv]; Q3754575 (0.867; token_jaccard=0.67) mock modular form [layer1.csv]; Q7510567 (0.867; token_jaccard=0.67) Siegel modular form [layer3.csv]; Q16887592 (0.867; token_jaccard=0.67) Teichmüller modular form [layer1.csv],layer_match
 Q1538614,modular lattice,http://planetmath.org/modularlattice,modular lattice,layer2.csv,1.000,exact_letters,,layer_match
@@ -1686,14 +1657,13 @@ Q204037,natural logarithm,http://planetmath.org/naturallogarithm,natural logarit
 Q14994971,natural projection,http://planetmath.org/naturalprojection,natural Earth projection,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q1397835,near-ring,http://planetmath.org/nearring,near-ring,layer2.csv,1.000,exact_letters,,layer_match
 Q80903301,near-square prime,http://planetmath.org/nearsquareprime,near-square prime,layer3.csv,1.000,exact_letters,,layer_match
-Q26000062,needle-in-the-haystack,http://planetmath.org/needleinthehaystack,Needle in the Haystack,layer5.csv,1.000,exact_letters,,layer_match
 Q200227,negative number,http://planetmath.org/negativenumber,negative real number,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q77601480,negative semidefinite,http://planetmath.org/negativesemidefinite,negative-semidefinite matrix,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q2478475,neighborhood,http://planetmath.org/neighborhood,neighborhood,layer3.csv,1.000,exact_letters,,layer_match
 Q3275652,neighborhood system,http://planetmath.org/neighborhoodsystem,neighborhood system,layer5.csv,1.000,exact_letters,,layer_match
 Q7071450,Néron-Severi group,http://planetmath.org/neronseverigroup,Néron–Severi group,layer3.csv,1.000,exact_letters,,layer_match
 Q370642,Nesbitt’s inequality,http://planetmath.org/nesbittsinequality,Nesbitt's inequality,layer3.csv,1.000,exact_letters,,layer_match
-Q108696003,net,http://planetmath.org/net,Net,layer5.csv,1.000,exact_letters,Q1191147 (1.000; exact_letters) net [layer4.csv]; Q253829 (1.000; exact_letters) net [layer4.csv]; Q32032 (1.000; exact_letters) net [layer5.csv],layer_match
+Q1191147,net,http://planetmath.org/net,net,,,,,film_correction
 Q584910,Neumann series,http://planetmath.org/neumannseries,Neumann series,layer1.csv,1.000,exact_letters,Q4402528 (0.867; token_jaccard=0.67) Liouville–Neumann series [layer1.csv],layer_match
 Q1281926,Nevanlinna theory,http://planetmath.org/nevanlinnatheory,Nevanlinna theory,layer1.csv,1.000,exact_letters,,layer_match
 Q4382744,Newton-Gauss line,http://planetmath.org/newtongaussline,Newton line,layer5.csv,0.867,token_jaccard=0.67,,layer_match
@@ -1723,13 +1693,12 @@ Q2048257,nontotient,http://planetmath.org/nontotient,nontotient,layer4.csv,1.000
 Q91256217,non-uniformly continuous function,http://planetmath.org/nonuniformlycontinuousfunction,uniformly continuous function,layer3.csv,0.900,token_jaccard=0.75,,layer_match
 Q488630,non-zero vector,http://planetmath.org/nonzerovector,zero vector,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q7051414,norm,http://planetmath.org/norm,norm,layer4.csv,1.000,exact_letters,Q7051416 (1.000; exact_letters) norm [layer3.csv]; Q956437 (1.000; exact_letters) norm [layer2.csv],layer_match
-Q130907516,normal,http://planetmath.org/normal,Normal,layer5.csv,1.000,exact_letters,Q2347145 (1.000; exact_letters) Normal [layer5.csv]; Q2576243 (1.000; exact_letters) Normal [layer5.csv]; Q273176 (1.000; exact_letters) normal [layer3.csv]; Q3247759 (1.000; exact_letters) normal [layer5.csv],layer_match
 Q2370925,normal bundle,http://planetmath.org/normalbundle,normal bundle,layer4.csv,1.000,exact_letters,,layer_match
 Q91331036,normal closure,http://planetmath.org/normalclosure,normal closure,layer5.csv,1.000,exact_letters,,layer_match
 Q91331036,normal closure,http://planetmath.org/normalclosure1,normal closure,layer5.csv,1.000,exact_letters,,layer_match
 Q3889649,normal complex analytic variety,http://planetmath.org/normalcomplexanalyticvariety,complex-analytic variety,layer5.csv,0.900,token_jaccard=0.75,,layer_match
 Q2331395,normal extension,http://planetmath.org/normalextension,normal extension,layer4.csv,1.000,exact_letters,,layer_match
-Q120922062,normal family,http://planetmath.org/normalfamily,A Normal Family,layer5.csv,0.867,token_jaccard=0.67,,layer_match
+Q1049280,normal family,http://planetmath.org/normalfamily,normal family,,,,,film_correction
 Q1069099,normal form game,http://planetmath.org/normalformgame,normal-form game,layer3.csv,1.000,exact_letters,Q1999329 (0.867; token_jaccard=0.67) normal form [layer5.csv],layer_match
 Q1761121,normalizer,http://planetmath.org/normalizer,normalizer,layer4.csv,1.000,exact_letters,,layer_match
 Q21011981,normal line,http://planetmath.org/normalline,normal line,layer3.csv,1.000,exact_letters,,layer_match
@@ -1748,14 +1717,11 @@ Q601053,nth root,http://planetmath.org/nthroot,nth root,layer2.csv,1.000,exact_l
 Q601053,nth root formulas,http://planetmath.org/nthrootformulas,nth root,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q2602075,nuclear C*-algebra,http://planetmath.org/nuclearcalgebra,nuclear C*-algebra,layer2.csv,1.000,exact_letters,Q263809 (0.867; token_jaccard=0.67) C*-algebra [layer1.csv]; Q85208389 (0.867; token_jaccard=0.67) C∞-algebra [layer3.csv],layer_match
 Q283804,nuclear space,http://planetmath.org/nuclearspace,nuclear space,layer4.csv,1.000,exact_letters,,layer_match
-Q54819936,Nucleus,http://planetmath.org/nucleus,Nucleus,layer5.csv,1.000,exact_letters,,layer_match
-Q54819936,nucleus,http://planetmath.org/nucleus1,Nucleus,layer5.csv,1.000,exact_letters,,layer_match
 Q130369375,nullity,http://planetmath.org/nullity,nullity,layer3.csv,1.000,exact_letters,,layer_match
 Q7068969,null semigroup,http://planetmath.org/nullsemigroup,null semigroup,layer2.csv,1.000,exact_letters,,layer_match
-Q109685591,number,http://planetmath.org/number,Number,layer5.csv,1.000,exact_letters,Q11563 (1.000; exact_letters) number [layer1.csv]; Q122433280 (1.000; exact_letters) number [layer4.csv],layer_match
+Q11563,number,http://planetmath.org/number,number,,,,,film_correction
 Q666,number of the beast,http://planetmath.org/numberofthebeast,number of the beast,layer3.csv,1.000,exact_letters,Q10695699 (1.000; token_jaccard=1.00) The Number of the Beast [layer5.csv]; Q4829744 (0.840; token_jaccard=0.60) Awakening of the Beast [layer5.csv]; Q104865093 (0.840; token_jaccard=0.60) Belly of the Beast [layer5.csv]; Q125194871 (0.840; token_jaccard=0.60) Belly of the Beast [layer5.csv],layer_match
 Q140732,numerology,http://planetmath.org/numerology,numerology,layer5.csv,1.000,exact_letters,,layer_match
-Q107012631,O(2),http://planetmath.org/o2,O2,layer5.csv,1.000,exact_letters,Q112190804 (1.000; exact_letters) O2 [layer5.csv]; Q124883583 (1.000; exact_letters) O2 [layer5.csv]; Q3780363 (0.867; token_jaccard=0.67) Hate 2 O [layer5.csv]; Q10339114 (0.867; token_jaccard=0.67) O Estrondo 2 [layer5.csv],layer_match
 Q1369844,observability,http://planetmath.org/observability,observability,layer3.csv,1.000,exact_letters,,layer_match
 Q7076549,Ockham algebra,http://planetmath.org/ockhamalgebra,Ockham algebra,layer3.csv,1.000,exact_letters,,layer_match
 Q188884,octahedron,http://planetmath.org/octahedron,octahedron,layer5.csv,1.000,exact_letters,,layer_match
@@ -1777,7 +1743,6 @@ Q3117899,opposite group,http://planetmath.org/oppositegroup,Opposite group,layer
 Q715358,opposite number,http://planetmath.org/oppositenumber,opposite number,layer2.csv,1.000,exact_letters,,layer_match
 Q1940482,opposite ring,http://planetmath.org/oppositering,opposite ring,layer4.csv,1.000,exact_letters,,layer_match
 Q385271,opus number,http://planetmath.org/opusnumber,opus number,layer3.csv,1.000,exact_letters,,layer_match
-Q106652079,oracle,http://planetmath.org/oracle,Oracle,layer5.csv,1.000,exact_letters,Q113366078 (1.000; exact_letters) Oracle [layer5.csv],layer_match
 Q40460,orbifold,http://planetmath.org/orbifold,orbifold,layer4.csv,1.000,exact_letters,,layer_match
 Q3884964,orbit,http://planetmath.org/orbit,orbit,layer4.csv,1.000,exact_letters,Q4130 (1.000; exact_letters) orbit [layer4.csv],layer_match
 Q800350,orbit-stabilizer theorem,http://planetmath.org/orbitstabilizertheorem,orbit–stabilizer theorem,layer3.csv,1.000,exact_letters,,layer_match
@@ -1797,7 +1762,7 @@ Q225973,Ore’s theorem,http://planetmath.org/orestheorem,Ore's theorem,layer3.c
 Q225973,Ore’s theorem,http://planetmath.org/orestheorem1,Ore's theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q1052451,orientation,http://planetmath.org/orientation,orientation,layer1.csv,1.000,exact_letters,Q2235286 (1.000; exact_letters) orientation [layer2.csv]; Q7102401 (1.000; exact_letters) orientation [layer2.csv]; Q7102403 (1.000; exact_letters) orientation [layer3.csv],layer_match
 Q1052451,orientation,http://planetmath.org/orientation1,orientation,layer1.csv,1.000,exact_letters,Q2235286 (1.000; exact_letters) orientation [layer2.csv]; Q7102401 (1.000; exact_letters) orientation [layer2.csv]; Q7102403 (1.000; exact_letters) orientation [layer3.csv],layer_match
-Q116745152,origin,http://planetmath.org/origin,Origin,layer5.csv,1.000,exact_letters,,layer_match
+Q40735,origin,http://planetmath.org/origin,coordinate origin,,,,,film_correction
 Q1757587,Ornstein-Uhlenbeck process,http://planetmath.org/ornsteinuhlenbeckprocess,Ornstein–Uhlenbeck process,layer1.csv,1.000,exact_letters,,layer_match
 Q4337160,orthic triangle,http://planetmath.org/orthictriangle,orthic triangle,layer5.csv,1.000,exact_letters,,layer_match
 Q10621500,orthocenter,http://planetmath.org/orthocenter,orthocenter,layer4.csv,1.000,exact_letters,,layer_match
@@ -1823,7 +1788,7 @@ Q1196843,palindromic prime,http://planetmath.org/palindromicprime,palindromic pr
 Q1659695,pandigital number,http://planetmath.org/pandigitalnumber,Pandigital number,layer2.csv,1.000,exact_letters,,layer_match
 Q845088,Pappus’s centroid theorem,http://planetmath.org/pappusscentroidtheorem,Pappus's centroid theorem,layer3.csv,1.000,exact_letters,Q851166 (0.840; token_jaccard=0.60) Pappus's hexagon theorem [layer3.csv],layer_match
 Q7510569,parabolic subgroup,http://planetmath.org/parabolicsubgroup,Siegel parabolic subgroup,layer1.csv,0.867,token_jaccard=0.67,,layer_match
-Q26703707,paradox,http://planetmath.org/paradox,Paradox,layer5.csv,1.000,exact_letters,Q28019972 (1.000; exact_letters) Paradox [layer5.csv]; Q50803889 (1.000; exact_letters) Paradox [layer5.csv],layer_match
+Q483372,paradox,http://planetmath.org/paradox,paradox,,,,,film_correction
 Q1975075,parallel curve,http://planetmath.org/parallelcurve,parallel curve,layer3.csv,1.000,exact_letters,,layer_match
 Q45867,parallelogram,http://planetmath.org/parallelogram,parallelogram,layer5.csv,1.000,exact_letters,,layer_match
 Q919125,parallelogram law,http://planetmath.org/parallelogramlaw,parallelogram law,layer3.csv,1.000,exact_letters,,layer_match
@@ -1840,8 +1805,6 @@ Q7140375,(partial) linear space,http://planetmath.org/partiallinearspace,partial
 Q2715875,partially ordered group,http://planetmath.org/partiallyorderedgroup,ordered group,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q7140405,partially ordered ring,http://planetmath.org/partiallyorderedring,partially ordered ring,layer2.csv,1.000,exact_letters,Q3782642 (0.867; token_jaccard=0.67) ordered ring [layer4.csv],layer_match
 Q7140364,partial order,http://planetmath.org/partialorder,partial cyclic order,layer5.csv,0.867,token_jaccard=0.67,,layer_match
-Q2705467,partition,http://planetmath.org/partition,Partition,layer5.csv,1.000,exact_letters,Q7140628 (1.000; exact_letters) Partition [layer5.csv],layer_match
-Q2705467,partition,http://planetmath.org/partition1,Partition,layer5.csv,1.000,exact_letters,Q7140628 (1.000; exact_letters) Partition [layer5.csv],layer_match
 Q15846551,partition function,http://planetmath.org/partitionfunction,partition function,layer4.csv,1.000,exact_letters,Q230963 (1.000; exact_letters) partition function [layer5.csv]; Q96142389 (0.867; token_jaccard=0.67) canonical partition function [layer5.csv]; Q96106546 (0.867; token_jaccard=0.67) microcanonical partition function [layer5.csv]; Q96192064 (0.867; token_jaccard=0.67) molecular partition function [layer5.csv],layer_match
 Q191690,partition of unity,http://planetmath.org/partitionofunity,partition of unity,layer2.csv,1.000,exact_letters,Q9363325 (1.000; exact_letters) partition of unity [layer3.csv]; Q114706258 (0.900; token_jaccard=0.75) theory of partition of unity [layer2.csv],layer_match
 Q17099544,Pascal’s rule,http://planetmath.org/pascalsrule,Pascal's rule,layer3.csv,1.000,exact_letters,,layer_match
@@ -1860,12 +1823,12 @@ Q2387196,Peirce’s law,http://planetmath.org/peirceslaw,Peirce's law,layer3.csv
 Q1386491,Pell number,http://planetmath.org/pellnumber,Pell number,layer3.csv,1.000,exact_letters,,layer_match
 Q10321907,pencil,http://planetmath.org/pencil,pencil,layer5.csv,1.000,exact_letters,Q15410721 (1.000; exact_letters) Pencil [layer5.csv]; Q15736718 (1.000; exact_letters) pencil [layer4.csv],layer_match
 Q3064604,pencil of lines,http://planetmath.org/penciloflines,pencil of lines,layer2.csv,1.000,exact_letters,,layer_match
-Q121200713,pentagon,http://planetmath.org/pentagon,Pentagon,layer5.csv,1.000,exact_letters,Q127840 (1.000; exact_letters) pentagon [layer5.csv]; Q7164966 (1.000; exact_letters) Pentagon [layer5.csv],layer_match
+Q127840,pentagon,http://planetmath.org/pentagon,pentagon,,,,,film_correction
 Q282649,pentagonal number theorem,http://planetmath.org/pentagonalnumbertheorem,pentagonal number theorem,layer3.csv,1.000,exact_letters,Q674928 (0.867; token_jaccard=0.67) pentagonal number [layer4.csv],layer_match
 Q182186,pentagram,http://planetmath.org/pentagram,pentagram,layer4.csv,1.000,exact_letters,,layer_match
 Q282099,pentahedron,http://planetmath.org/pentahedron,pentahedron,layer5.csv,1.000,exact_letters,,layer_match
 Q11229,per cent,http://planetmath.org/percent,percent,layer3.csv,1.000,exact_letters,,layer_match
-Q50986055,percentage,http://planetmath.org/percentage,Percentage,layer5.csv,1.000,exact_letters,,layer_match
+Q11229,percentage,http://planetmath.org/percentage,percent,,,,,film_correction
 Q2913954,percentile,http://planetmath.org/percentile,percentile,layer3.csv,1.000,exact_letters,,layer_match
 Q837924,perfect bilinear form,http://planetmath.org/perfectbilinearform,bilinear form,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q2997817,perfect field,http://planetmath.org/perfectfield,perfect field,layer3.csv,1.000,exact_letters,,layer_match
@@ -1899,7 +1862,7 @@ Q3962249,pi-system,http://planetmath.org/pisystem,pi-system,layer3.csv,1.000,exa
 Q7199658,pivot theorem,http://planetmath.org/pivottheorem,Pivot theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q547823,planar graph,http://planetmath.org/planargraph,planar graph,layer4.csv,1.000,exact_letters,Q4545823 (0.867; token_jaccard=0.67) 1-planar graph [layer5.csv]; Q1257475 (0.867; token_jaccard=0.67) maximal planar graph [layer5.csv]; Q25304122 (0.867; token_jaccard=0.67) st-planar graph [layer5.csv],layer_match
 Q2096184,Plancherel’s theorem,http://planetmath.org/plancherelstheorem,Plancherel theorem,layer3.csv,0.867,token_jaccard=0.67,,layer_match
-Q100742605,plateau,http://planetmath.org/plateau,Plateau,layer5.csv,1.000,exact_letters,,layer_match
+Q4968575,plateau,http://planetmath.org/plateau,Plateau,,,,,film_correction
 Q1972021,Plateau’s Problem,http://planetmath.org/plateausproblem,Plateau's problem,layer1.csv,1.000,exact_letters,,layer_match
 Q110948876,Plemelj formulas,http://planetmath.org/plemeljformulas,Plemelj-Smithies formulas,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q7205923,Plücker’s conoid,http://planetmath.org/pluckersconoid,Plücker's conoid,layer5.csv,1.000,exact_letters,,layer_match
@@ -1921,7 +1884,7 @@ Q1145117,Poisson process,http://planetmath.org/poissonprocess,Poisson process,la
 Q176623,Poisson random variable,http://planetmath.org/poissonrandomvariable,random variable,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q827688,Poisson’s equation,http://planetmath.org/poissonsequation,Poisson's equation,layer5.csv,1.000,exact_letters,,layer_match
 Q387743,Poisson summation formula,http://planetmath.org/poissonsummationformula,Poisson summation formula,layer3.csv,1.000,exact_letters,,layer_match
-Q10635817,poker,http://planetmath.org/poker,Poker,layer5.csv,1.000,exact_letters,Q12738287 (1.000; exact_letters) Poker [layer5.csv]; Q28750080 (1.000; exact_letters) Poker [layer5.csv]; Q3393927 (1.000; exact_letters) Poker [layer5.csv],layer_match
+Q80131,poker,http://planetmath.org/poker,poker,,,,,film_correction
 Q6666761,polar coordinates,http://planetmath.org/polarcoordinates,log-polar coordinates,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q7209073,polar curve,http://planetmath.org/polarcurve,polar curve,layer4.csv,1.000,exact_letters,,layer_match
 Q1817177,polarization identity,http://planetmath.org/polarizationidentity,polarization identity,layer3.csv,1.000,exact_letters,,layer_match
@@ -1943,7 +1906,6 @@ Q747980,polytope,http://planetmath.org/polytope,polytope,layer3.csv,1.000,exact_
 Q1632419,Pontryagin duality,http://planetmath.org/pontryaginduality,Pontryagin duality,layer3.csv,1.000,exact_letters,,layer_match
 Q25210879,pop,http://planetmath.org/pop,pop,layer5.csv,1.000,exact_letters,,layer_match
 Q192388,position vector,http://planetmath.org/positionvector,position vector,layer3.csv,1.000,exact_letters,Q105533441 (0.867; token_jaccard=0.67) atom position vector [layer5.csv]; Q105533412 (0.867; token_jaccard=0.67) electron position vector [layer5.csv]; Q105533477 (0.867; token_jaccard=0.67) equilibrium position vector [layer5.csv]; Q105533324 (0.867; token_jaccard=0.67) particle position vector [layer5.csv],layer_match
-Q7233211,positive,http://planetmath.org/positive,Positive,layer5.csv,1.000,exact_letters,Q7233213 (1.000; exact_letters) Positive [layer5.csv]; Q7233214 (1.000; exact_letters) Positive [layer5.csv],layer_match
 Q124257255,positive element,http://planetmath.org/positiveelement,Positive element,layer3.csv,1.000,exact_letters,,layer_match
 Q7233279,positive linear functional,http://planetmath.org/positivelinearfunctional,positive linear functional,layer4.csv,1.000,exact_letters,Q261527 (0.867; token_jaccard=0.67) linear functional [layer4.csv],layer_match
 Q798572,Post correspondence problem,http://planetmath.org/postcorrespondenceproblem,Post correspondence problem,layer4.csv,1.000,exact_letters,,layer_match
@@ -2017,7 +1979,7 @@ Q877775,projective space,http://planetmath.org/projectivespace,projective space,
 Q78498942,projective special linear group,http://planetmath.org/projectivespeciallineargroup,projective special linear group,layer4.csv,1.000,exact_letters,Q2997419 (0.900; token_jaccard=0.75) projective linear group [layer5.csv]; Q2140900 (0.900; token_jaccard=0.75) special linear group [layer5.csv]; Q7574821 (0.840; token_jaccard=0.60) special linear algebraic group [layer5.csv],layer_match
 Q130203,promise problem,http://planetmath.org/promiseproblem,promise problem,layer4.csv,1.000,exact_letters,,layer_match
 Q7249944,pronormal subgroup,http://planetmath.org/pronormalsubgroup,pronormal subgroup,layer5.csv,1.000,exact_letters,,layer_match
-Q3407500,proof,http://planetmath.org/proof,Proof,layer5.csv,1.000,exact_letters,Q804163 (1.000; exact_letters) Proof [layer5.csv],layer_match
+Q11538,proof,http://planetmath.org/proof,mathematical proof,,,,,film_correction
 Q220680,proof of Banach fixed point theorem,http://planetmath.org/proofofbanachfixedpointtheorem,Banach fixed-point theorem,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q1144897,proof of Brouwer fixed point theorem,http://planetmath.org/proofofbrouwerfixedpointtheorem,Brouwer fixed-point theorem,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q1144897,proof of Brouwer fixed point theorem,http://planetmath.org/proofofbrouwerfixedpointtheorem1,Brouwer fixed-point theorem,layer3.csv,0.867,token_jaccard=0.67,,layer_match
@@ -2044,7 +2006,7 @@ Q7250192,properly discontinuous action,http://planetmath.org/properlydiscontinuo
 Q1090009,proper map,http://planetmath.org/propermap,proper map,layer3.csv,1.000,exact_letters,,layer_match
 Q59489332,proper subset,http://planetmath.org/propersubset,proper subset,layer3.csv,1.000,exact_letters,,layer_match
 Q1228885,properties of discriminant in algebraic number field,http://planetmath.org/propertiesofdiscriminantinalgebraicnumberfield,discriminant of an algebraic number field,layer3.csv,0.850,token_jaccard=0.62,,layer_match
-Q116251696,property,http://planetmath.org/property,Property,layer5.csv,1.000,exact_letters,Q636109 (1.000; exact_letters) property [layer3.csv],layer_match
+Q3924032,property,http://planetmath.org/property,mathematical property,,,,,film_correction
 Q7246615,pro-p group,http://planetmath.org/propgroup,pro-p group,layer4.csv,1.000,exact_letters,Q286972 (0.867; token_jaccard=0.67) 𝑝-group [layer4.csv],layer_match
 Q593418,Proth number,http://planetmath.org/prothnumber,Proth number,layer4.csv,1.000,exact_letters,,layer_match
 Q77717996,Proth prime,http://planetmath.org/prothprime,Proth prime,layer4.csv,1.000,exact_letters,,layer_match
@@ -2069,7 +2031,6 @@ Q2292874,pumping lemma (regular languages),http://planetmath.org/pumpinglemmareg
 Q7261176,purely inseparable,http://planetmath.org/purelyinseparable,purely inseparable extension,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q994399,pure simplicial complex,http://planetmath.org/puresimplicialcomplex,simplicial complex,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q7261158,pure subgroup,http://planetmath.org/puresubgroup,pure subgroup,layer4.csv,1.000,exact_letters,,layer_match
-Q1129313,push,http://planetmath.org/push,Push,layer5.csv,1.000,exact_letters,Q63432294 (1.000; exact_letters) Push [layer5.csv]; Q11239253 (1.000; exact_letters) PUSH! [layer5.csv]; Q7261716 (1.000; token_jaccard=1.00) Push! Push! [layer5.csv],layer_match
 Q2120067,Pythagorean field,http://planetmath.org/pythagoreanfield,Pythagorean field,layer3.csv,1.000,exact_letters,,layer_match
 Q600590,Pythagorean n-tuple,http://planetmath.org/pythagoreanntuple,𝑛-tuple,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q2654085,Pythagorean prime,http://planetmath.org/pythagoreanprime,Pythagorean prime,layer4.csv,1.000,exact_letters,,layer_match
@@ -2088,7 +2049,7 @@ Q7268353,quadratic Lie algebra,http://planetmath.org/quadraticliealgebra,quadrat
 Q472883,quadratic reciprocity rule,http://planetmath.org/quadraticreciprocityrule,quadratic reciprocity,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q878259,quadratic residue,http://planetmath.org/quadraticresidue,quadratic residue,layer1.csv,1.000,exact_letters,,layer_match
 Q91474415,quadratic space,http://planetmath.org/quadraticspace,quadratic space,layer3.csv,1.000,exact_letters,,layer_match
-Q130288561,quadrilateral,http://planetmath.org/quadrilateral,Quadrilateral,layer5.csv,1.000,exact_letters,Q36810 (1.000; exact_letters) quadrilateral [layer5.csv],layer_match
+Q36810,quadrilateral,http://planetmath.org/quadrilateral,quadrilateral,,,,,film_correction
 Q7268888,quantale,http://planetmath.org/quantale,quantale,layer4.csv,1.000,exact_letters,,layer_match
 Q592911,quantifier,http://planetmath.org/quantifier,quantifier,layer4.csv,1.000,exact_letters,,layer_match
 Q85174068,quantum fundamental groupoid,http://planetmath.org/quantumfundamentalgroupoid,fundamental groupoid,layer5.csv,0.867,token_jaccard=0.67,,layer_match
@@ -2109,9 +2070,6 @@ Q619436,quotient ring,http://planetmath.org/quotientring,quotient ring,layer3.cs
 Q23400563,quotient rule,http://planetmath.org/quotientrule,quotient rule,layer3.csv,1.000,exact_letters,Q531392 (1.000; exact_letters) quotient rule [layer3.csv],layer_match
 Q1393796,quotient space,http://planetmath.org/quotientspace,quotient space,layer3.csv,1.000,exact_letters,Q1139111 (0.867; token_jaccard=0.67) quotient topological space [layer4.csv],layer_match
 Q132427,Rademacher’s theorem,http://planetmath.org/rademacherstheorem,Rademacher's theorem,layer3.csv,1.000,exact_letters,,layer_match
-Q115686450,radical,http://planetmath.org/radical,Radical,layer5.csv,1.000,exact_letters,Q7280392 (1.000; exact_letters) Radical [layer5.csv],layer_match
-Q115686450,radical,http://planetmath.org/radical1,Radical,layer5.csv,1.000,exact_letters,Q7280392 (1.000; exact_letters) Radical [layer5.csv],layer_match
-Q115686450,radical,http://planetmath.org/radical12,Radical,layer5.csv,1.000,exact_letters,Q7280392 (1.000; exact_letters) Radical [layer5.csv],layer_match
 Q6588186,radical extension,http://planetmath.org/radicalextension,radical extension,layer5.csv,1.000,exact_letters,,layer_match
 Q1199022,radical of an ideal,http://planetmath.org/radicalofanideal,radical of an ideal,layer4.csv,1.000,exact_letters,Q2498974 (0.840; token_jaccard=0.60) radical of an integer [layer5.csv],layer_match
 Q2498974,radical of an integer,http://planetmath.org/radicalofaninteger,radical of an integer,layer5.csv,1.000,exact_letters,Q1199022 (0.840; token_jaccard=0.60) radical of an ideal [layer4.csv],layer_match
@@ -2190,11 +2148,10 @@ Q7314220,representation ring,http://planetmath.org/representationring,representa
 Q1199125,repunit,http://planetmath.org/repunit,repunit,layer5.csv,1.000,exact_letters,,layer_match
 Q287450,residual,http://planetmath.org/residual,residual,layer2.csv,1.000,exact_letters,,layer_match
 Q9462417,residuated lattice,http://planetmath.org/residuatedlattice,residuated lattice,layer3.csv,1.000,exact_letters,,layer_match
-Q111560513,residue,http://planetmath.org/residue,Residue,layer5.csv,1.000,exact_letters,Q753375 (1.000; exact_letters) residue [layer1.csv],layer_match
+Q753375,residue,http://planetmath.org/residue,residue,,,,,film_correction
 Q7316293,restricted Lie algebra,http://planetmath.org/restrictedliealgebra,restricted Lie algebra,layer3.csv,1.000,exact_letters,Q664495 (0.867; token_jaccard=0.67) Lie algebra [layer5.csv],layer_match
 Q1168321,resultant,http://planetmath.org/resultant,resultant,layer5.csv,1.000,exact_letters,,layer_match
 Q2141963,retract,http://planetmath.org/retract,retract,layer1.csv,1.000,exact_letters,Q7316893 (1.000; exact_letters) retract [layer1.csv],layer_match
-Q7318168,reversal,http://planetmath.org/reversal,Reversal,layer5.csv,1.000,exact_letters,,layer_match
 Q953062,Reynolds transport theorem,http://planetmath.org/reynoldstransporttheorem,Reynolds transport theorem,layer3.csv,1.000,exact_letters,Q110817837 (0.867; token_jaccard=0.67) Transport theorem [layer5.csv],layer_match
 Q851503,Riccati equation,http://planetmath.org/riccatiequation,Riccati equation,layer1.csv,1.000,exact_letters,Q4723989 (0.867; token_jaccard=0.67) algebraic Riccati equation [layer5.csv],layer_match
 Q632814,Riemannian manifold,http://planetmath.org/riemannianmanifold,Riemannian manifold,layer2.csv,1.000,exact_letters,Q68016849 (0.867; token_jaccard=0.67) generalized Riemannian manifold [layer5.csv]; Q1510587 (0.867; token_jaccard=0.67) pseudo-Riemannian manifold [layer3.csv]; Q7630587 (0.867; token_jaccard=0.67) sub-Riemannian manifold [layer2.csv],layer_match
@@ -2219,7 +2176,6 @@ Q1194212,ring homomorphism,http://planetmath.org/ringhomomorphism,ring homomorph
 Q2064647,ring of sets,http://planetmath.org/ringofsets,ring of sets,layer4.csv,1.000,exact_letters,,layer_match
 Q1473494,Rodrigues’ rotation formula,http://planetmath.org/rodriguesrotationformula,Rodrigues' rotation formula,layer3.csv,1.000,exact_letters,Q4491933 (0.867; token_jaccard=0.67) Rodrigues' formula [layer3.csv],layer_match
 Q193286,Rolle’s theorem,http://planetmath.org/rollestheorem,Rolle's theorem,layer3.csv,1.000,exact_letters,,layer_match
-Q16624409,root,http://planetmath.org/root,Root,layer5.csv,1.000,exact_letters,,layer_match
 Q223323,root-mean-square,http://planetmath.org/rootmeansquare,root mean square,layer3.csv,1.000,exact_letters,Q29037 (0.900; token_jaccard=0.75) root-mean-square deviation [layer5.csv]; Q369180 (0.900; token_jaccard=0.75) root-mean-square value [layer5.csv]; Q134237 (0.867; token_jaccard=0.67) square root [layer3.csv],layer_match
 Q756747,root of unity,http://planetmath.org/rootofunity,root of unity,layer3.csv,1.000,exact_letters,Q25303623 (0.900; token_jaccard=0.75) principal root of unity [layer1.csv]; Q4349566 (0.840; token_jaccard=0.60) primitive nth root of unity [layer4.csv]; Q7366581 (0.840; token_jaccard=0.60) root of unity modulo n [layer3.csv],layer_match
 Q534131,root system,http://planetmath.org/rootsystem,root system,layer2.csv,1.000,exact_letters,Q17099740 (0.867; token_jaccard=0.67) restricted root system [layer3.csv],layer_match
@@ -2236,7 +2192,6 @@ Q111940079,ruler function,http://planetmath.org/rulerfunction,ruler function,lay
 Q1505529,Runge’s theorem,http://planetmath.org/rungestheorem,Runge's theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q7382362,Russo-Dye theorem,http://planetmath.org/russodyetheorem,Russo–Dye theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q3099291,Ruth-Aaron pair,http://planetmath.org/ruthaaronpair,Ruth–Aaron pair,layer1.csv,1.000,exact_letters,,layer_match
-Q10659709,S,http://planetmath.org/s,S,layer5.csv,1.000,exact_letters,Q7395333 (1.000; exact_letters) S [layer4.csv]; Q5863250 (1.000; exact_letters) S. [layer5.csv]; Q4526306 (1.000; token_jaccard=1.00) ШОУМАSТГОУОН [layer5.csv]; Q87570446 (1.000; exact_letters) 𝕊 [layer3.csv],layer_match
 Q690935,saddle point approximation,http://planetmath.org/saddlepointapproximation,saddle point,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q2298723,safe prime,http://planetmath.org/safeprime,safe prime,layer4.csv,1.000,exact_letters,,layer_match
 Q3343049,Salem number,http://planetmath.org/salemnumber,Salem number,layer1.csv,1.000,exact_letters,,layer_match
@@ -2247,10 +2202,9 @@ Q135207726,saturated (set),http://planetmath.org/saturatedset,saturated set,laye
 Q1289248,scalar,http://planetmath.org/scalar,scalar,layer3.csv,1.000,exact_letters,Q1752813 (1.000; exact_letters) scalar [layer4.csv],layer_match
 Q4897191,scalene triangle,http://planetmath.org/scalenetriangle,scalene triangle,layer5.csv,1.000,exact_letters,,layer_match
 Q104841945,scattered space,http://planetmath.org/scatteredspace,Scattered space,layer2.csv,1.000,exact_letters,,layer_match
-Q17031127,scenario,http://planetmath.org/scenario,Scenario,layer5.csv,1.000,exact_letters,,layer_match
 Q1579982,Schanuel’s conjecture,http://planetmath.org/schanuelsconjecture,Schanuel's conjecture,layer3.csv,1.000,exact_letters,,layer_match
 Q656176,Schauder fixed point theorem,http://planetmath.org/schauderfixedpointtheorem,Schauder fixed point theorem,layer4.csv,1.000,exact_letters,Q1422068 (0.900; token_jaccard=0.75) fixed-point theorem [layer4.csv]; Q220680 (0.840; token_jaccard=0.60) Banach fixed-point theorem [layer4.csv]; Q4944908 (0.840; token_jaccard=0.60) Borel fixed-point theorem [layer4.csv]; Q1144897 (0.840; token_jaccard=0.60) Brouwer fixed-point theorem [layer4.csv],layer_match
-Q111033323,scheme,http://planetmath.org/scheme,Scheme,layer5.csv,1.000,exact_letters,Q1155772 (1.000; exact_letters) scheme [layer4.csv]; Q3951878 (1.000; exact_letters) scheme [layer2.csv],layer_match
+Q1155772,scheme,http://planetmath.org/scheme,scheme,,,,,film_correction
 Q137885,Schinzel’s Hypothesis H,http://planetmath.org/schinzelshypothesish,Schinzel's hypothesis H,layer3.csv,1.000,exact_letters,,layer_match
 Q25304092,Schinzel’s theorem,http://planetmath.org/schinzelstheorem,Schinzel's theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q2482753,Schnirelmann density,http://planetmath.org/schnirelmanndensity,Schnirelmann density,layer1.csv,1.000,exact_letters,,layer_match
@@ -2303,7 +2257,6 @@ Q18192466,semisimple ring,http://planetmath.org/semisimplering,semisimple ring,l
 Q2509500,sentence,http://planetmath.org/sentence,sentence,layer5.csv,1.000,exact_letters,,layer_match
 Q526205,separable closure,http://planetmath.org/separableclosure,separable closure,layer5.csv,1.000,exact_letters,,layer_match
 Q680081,separable space,http://planetmath.org/separablespace,separable space,layer2.csv,1.000,exact_letters,,layer_match
-Q130433651,separated,http://planetmath.org/separated,Separated,layer5.csv,1.000,exact_letters,,layer_match
 Q124663039,separated scheme,http://planetmath.org/separatedscheme,separated scheme,layer5.csv,1.000,exact_letters,,layer_match
 Q652446,separated uniform space,http://planetmath.org/separateduniformspace,uniform space,layer1.csv,0.867,token_jaccard=0.67,,layer_match
 Q110832802,sequence,http://planetmath.org/sequence,sequence,layer3.csv,1.000,exact_letters,Q133250 (1.000; exact_letters) sequence [layer2.csv]; Q1352777 (1.000; exact_letters) sequence [layer3.csv]; Q20820279 (1.000; exact_letters) Sequence [layer3.csv]; Q23767840 (1.000; exact_letters) Sequence [layer5.csv],layer_match
@@ -2363,7 +2316,7 @@ Q2268788,skew-Hermitian matrix,http://planetmath.org/skewhermitianmatrix,skew-He
 Q1455652,skew polynomial ring,http://planetmath.org/skewpolynomialring,polynomial ring,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q77584712,skew-symmetric bilinear form,http://planetmath.org/skewsymmetricbilinearform,skew-symmetric bilinear form,layer5.csv,1.000,exact_letters,Q2100018 (0.900; token_jaccard=0.75) symmetric bilinear form [layer5.csv],layer_match
 Q526790,skew-symmetric matrix,http://planetmath.org/skewsymmetricmatrix,skew-symmetric matrix,layer3.csv,1.000,exact_letters,Q339011 (0.867; token_jaccard=0.67) symmetric matrix [layer3.csv],layer_match
-Q122829696,slope,http://planetmath.org/slope,Slope,layer5.csv,1.000,exact_letters,Q12776614 (1.000; exact_letters) Slope [layer2.csv]; Q275447 (1.000; exact_letters) slope [layer5.csv],layer_match
+Q275447,slope,http://planetmath.org/slope,slope,,,,,film_correction
 Q1211057,slower convergent series,http://planetmath.org/slowerconvergentseries,convergent series,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q906520,slower divergent series,http://planetmath.org/slowerdivergentseries,divergent series,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q10567583,small category- alternative,http://planetmath.org/smallcategoryalternative,small category,layer2.csv,0.867,token_jaccard=0.67,,layer_match
@@ -2386,7 +2339,6 @@ Q624025,Sophie Germain prime,http://planetmath.org/sophiegermainprime,Sophie Ger
 Q4115573,Sophomore’s dream,http://planetmath.org/sophomoresdream,sophomore's dream,layer4.csv,1.000,exact_letters,,layer_match
 Q117921997,Sorgenfrey line,http://planetmath.org/sorgenfreyline,Sorgenfrey line,layer3.csv,1.000,exact_letters,,layer_match
 Q1685841,space curve,http://planetmath.org/spacecurve,space curve,layer3.csv,1.000,exact_letters,Q567843 (0.867; token_jaccard=0.67) space-filling curve [layer5.csv],layer_match
-Q3975836,spam,http://planetmath.org/spam,SPAM,layer5.csv,1.000,exact_letters,Q7573022 (1.000; exact_letters) spam [layer5.csv],layer_match
 Q1960395,span,http://planetmath.org/span,span,layer5.csv,1.000,exact_letters,Q7573053 (1.000; exact_letters) span [layer2.csv],layer_match
 Q831672,spanning tree,http://planetmath.org/spanningtree,spanning tree,layer2.csv,1.000,exact_letters,Q240464 (0.867; token_jaccard=0.67) minimum spanning tree [layer3.csv]; Q852555 (0.867; token_jaccard=0.67) Spanning Tree Protocol [layer4.csv],layer_match
 Q2140900,special linear group,http://planetmath.org/speciallineargroup,special linear group,layer4.csv,1.000,exact_letters,Q78498942 (0.900; token_jaccard=0.75) projective special linear group [layer4.csv]; Q7574821 (0.900; token_jaccard=0.75) special linear algebraic group [layer5.csv]; Q7574823 (0.867; token_jaccard=0.67) special group [layer5.csv],layer_match
@@ -2420,11 +2372,11 @@ Q620702,stable marriage problem,http://planetmath.org/stablemarriageproblem,stab
 Q176623,stable random variable,http://planetmath.org/stablerandomvariable,random variable,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q2705718,stable sorting algorithm,http://planetmath.org/stablesortingalgorithm,stable sorting algorithm,layer4.csv,1.000,exact_letters,Q181593 (0.867; token_jaccard=0.67) sorting algorithm [layer3.csv],layer_match
 Q177929,stack,http://planetmath.org/stack,stack,layer3.csv,1.000,exact_letters,Q7595945 (1.000; exact_letters) stack [layer2.csv],layer_match
-Q120979864,stalk,http://planetmath.org/stalk,Stalk,layer5.csv,1.000,exact_letters,Q17103642 (1.000; exact_letters) stalk [layer1.csv],layer_match
+Q17103642,stalk,http://planetmath.org/stalk,stalk,,,,,film_correction
 Q2000912,standard basis,http://planetmath.org/standardbasis,standard basis,layer3.csv,1.000,exact_letters,,layer_match
 Q159375,standard deviation,http://planetmath.org/standarddeviation,standard deviation,layer4.csv,1.000,exact_letters,Q114345272 (0.867; token_jaccard=0.67) repeatability standard deviation [layer5.csv]; Q114315969 (0.867; token_jaccard=0.67) reproducibility standard deviation [layer5.csv]; Q112076372 (0.867; token_jaccard=0.67) sample standard deviation [layer5.csv],layer_match
 Q7601219,star height,http://planetmath.org/starheight,star height problem,layer4.csv,0.867,token_jaccard=0.67,,layer_match
-Q16084000,state,http://planetmath.org/state,State,layer5.csv,1.000,exact_letters,Q2917249 (1.000; exact_letters) state [layer5.csv],layer_match
+Q2917249,state,http://planetmath.org/state,state,,,,,film_correction
 Q2500758,stationary point,http://planetmath.org/stationarypoint,stationary point,layer3.csv,1.000,exact_letters,,layer_match
 Q1192209,stationary process,http://planetmath.org/stationaryprocess,stationary process,layer2.csv,1.000,exact_letters,,layer_match
 Q1528401,stationary set,http://planetmath.org/stationaryset,stationary set,layer3.csv,1.000,exact_letters,,layer_match
@@ -2466,7 +2418,7 @@ Q91435750,structure sheaf,http://planetmath.org/structuresheaf,structure sheaf,l
 Q1632301,Sturm’s theorem,http://planetmath.org/sturmstheorem,Sturm's theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q7630879,subbundle,http://planetmath.org/subbundle,subbundle,layer3.csv,1.000,exact_letters,,layer_match
 Q6073577,subdirectly irreducible ring,http://planetmath.org/subdirectlyirreduciblering,irreducible ring,layer4.csv,0.867,token_jaccard=0.67,,layer_match
-Q12128471,subdivision,http://planetmath.org/subdivision,Subdivision,layer5.csv,1.000,exact_letters,,layer_match
+Q584521,subdivision,http://planetmath.org/subdivision,homeomorphism,,,,,film_correction
 Q91327913,subfield,http://planetmath.org/subfield,subfield,layer3.csv,1.000,exact_letters,,layer_match
 Q7631151,subgraph,http://planetmath.org/subgraph,subgraph,layer3.csv,1.000,exact_letters,,layer_match
 Q466109,subgroup,http://planetmath.org/subgroup,subgroup,layer3.csv,1.000,exact_letters,,layer_match
@@ -2481,8 +2433,7 @@ Q177646,subset,http://planetmath.org/subset,subset,layer2.csv,1.000,exact_letter
 Q660730,subspace topology,http://planetmath.org/subspacetopology,subspace topology,layer5.csv,1.000,exact_letters,,layer_match
 Q28458126,substitution,http://planetmath.org/substitution,substitution,layer4.csv,1.000,exact_letters,,layer_match
 Q859254,substructure,http://planetmath.org/substructure,Substructure,layer1.csv,1.000,exact_letters,,layer_match
-Q113952414,subtraction,http://planetmath.org/subtraction,Subtraction,layer5.csv,1.000,exact_letters,Q40754 (1.000; exact_letters) subtraction [layer1.csv],layer_match
-Q126942991,successor,http://planetmath.org/successor,Successor,layer5.csv,1.000,exact_letters,,layer_match
+Q40754,subtraction,http://planetmath.org/subtraction,subtraction,,,,,film_correction
 Q7632662,successor cardinal,http://planetmath.org/successorcardinal,successor cardinal operation,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q44914,sudoku,http://planetmath.org/sudoku,sudoku,layer3.csv,1.000,exact_letters,,layer_match
 Q1099110,sufficient statistic,http://planetmath.org/sufficientstatistic,sufficient statistic,layer4.csv,1.000,exact_letters,,layer_match
@@ -2571,7 +2522,6 @@ Q114498250,theory of algebraic and transcendental numbers,http://planetmath.org/
 Q114501421,theory of rational and irrational numbers,http://planetmath.org/theoryofrationalandirrationalnumbers,Theory of irrational numbers,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q1196881,therefore sign,http://planetmath.org/thereforesign,therefore sign,layer3.csv,1.000,exact_letters,,layer_match
 Q1065966,third isomorphism theorem,http://planetmath.org/thirdisomorphismtheorem,isomorphism theorem,layer5.csv,0.867,token_jaccard=0.67,,layer_match
-Q1141912,thirteen,http://planetmath.org/thirteen,Thirteen,layer5.csv,1.000,exact_letters,Q117752352 (1.000; exact_letters) Thirteen [layer5.csv]; Q18207998 (1.000; exact_letters) Thirteen [layer5.csv],layer_match
 Q16540178,Thom class,http://planetmath.org/thomclass,Thom class,layer5.csv,1.000,exact_letters,,layer_match
 Q2421733,Thom space,http://planetmath.org/thomspace,Thom space,layer1.csv,1.000,exact_letters,,layer_match
 Q948320,Thue’s lemma,http://planetmath.org/thueslemma,Thue's lemma,layer2.csv,1.000,exact_letters,,layer_match
@@ -2602,8 +2552,8 @@ Q1936288,total variation,http://planetmath.org/totalvariation,total variation,la
 Q7828278,totative,http://planetmath.org/totative,totative,layer4.csv,1.000,exact_letters,,layer_match
 Q1320634,tournament,http://planetmath.org/tournament,tournament,layer3.csv,1.000,exact_letters,,layer_match
 Q7830555,toy theorem,http://planetmath.org/toytheorem,toy theorem,layer3.csv,1.000,exact_letters,,layer_match
-Q27031549,trace,http://planetmath.org/trace,Trace,layer5.csv,1.000,exact_letters,Q321102 (1.000; exact_letters) trace [layer4.csv],layer_match
-Q27031549,trace,http://planetmath.org/trace1,Trace,layer5.csv,1.000,exact_letters,Q321102 (1.000; exact_letters) trace [layer4.csv],layer_match
+Q321102,trace,http://planetmath.org/trace,trace,,,,,film_correction
+Q321102,trace,http://planetmath.org/trace1,trace,,,,,film_correction
 Q1365281,tractrix,http://planetmath.org/tractrix,tractrix,layer3.csv,1.000,exact_letters,,layer_match
 Q1387602,transcendence degree,http://planetmath.org/transcendencedegree,transcendence degree,layer3.csv,1.000,exact_letters,,layer_match
 Q173091,transcendental number,http://planetmath.org/transcendentalnumber,transcendental number,layer3.csv,1.000,exact_letters,,layer_match
@@ -2615,15 +2565,15 @@ Q64861,transitive relation,http://planetmath.org/transitiverelation,transitive r
 Q382515,translation plane,http://planetmath.org/translationplane,translation plane,layer4.csv,1.000,exact_letters,,layer_match
 Q13168732,transposition,http://planetmath.org/transposition,transposition,layer4.csv,1.000,exact_letters,Q228539 (1.000; exact_letters) transposition [layer4.csv]; Q2514597 (1.000; exact_letters) transposition [layer4.csv]; Q2666112 (1.000; exact_letters) transposition [layer3.csv]; Q78082099 (1.000; exact_letters) transposition [layer3.csv],layer_match
 Q7835583,trapezoidal rule,http://planetmath.org/trapezoidalrule,trapezoidal rule,layer5.csv,1.000,exact_letters,Q833293 (1.000; exact_letters) trapezoidal rule [layer2.csv],layer_match
-Q109837757,tree,http://planetmath.org/tree,Tree,layer5.csv,1.000,exact_letters,Q119132579 (1.000; exact_letters) tree [layer5.csv]; Q223655 (1.000; exact_letters) tree [layer3.csv]; Q272735 (1.000; exact_letters) tree [layer1.csv]; Q2859736 (1.000; exact_letters) tree [layer5.csv],layer_match
+Q272735,tree,http://planetmath.org/tree,tree,,,,,film_correction
 Q115864189,triacontahedron,http://planetmath.org/triacontahedron,triacontahedron,layer5.csv,1.000,exact_letters,,layer_match
-Q1783930,triangle,http://planetmath.org/triangle,Triangle,layer5.csv,1.000,exact_letters,Q18648554 (1.000; exact_letters) Triangle [layer5.csv]; Q19821 (1.000; exact_letters) triangle [layer3.csv]; Q4462739 (1.000; exact_letters) Triangle [layer5.csv]; Q85810664 (1.000; exact_letters) Triangle [layer5.csv],layer_match
+Q19821,triangle,http://planetmath.org/triangle,triangle,,,,,film_correction
 Q778806,triangle center,http://planetmath.org/trianglecenter,triangle center,layer3.csv,1.000,exact_letters,,layer_match
 Q208216,triangle inequality,http://planetmath.org/triangleinequality,triangle inequality theorem,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q120567818,triangle inequality of complex numbers,http://planetmath.org/triangleinequalityofcomplexnumbers,triangle inequality for complex numbers,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q506265,triangular matrix,http://planetmath.org/triangularmatrix,triangular matrix,layer5.csv,1.000,exact_letters,,layer_match
 Q1755277,tridiagonal matrix,http://planetmath.org/tridiagonalmatrix,tridiagonal matrix,layer5.csv,1.000,exact_letters,Q77967267 (0.867; token_jaccard=0.67) block tridiagonal matrix [layer5.csv],layer_match
-Q97223092,trigonometry,http://planetmath.org/trigonometry,Trigonometry,layer5.csv,1.000,exact_letters,,layer_match
+Q8084,trigonometry,http://planetmath.org/trigonometry,trigonometry,,,,,film_correction
 Q4357614,trimorphic number,http://planetmath.org/trimorphicnumber,trimorphic number,layer2.csv,1.000,exact_letters,,layer_match
 Q733081,trisection of angle,http://planetmath.org/trisectionofangle,angle trisection,layer2.csv,0.940,of_swap:angle trisection,,layer_match
 Q913874,truth function,http://planetmath.org/truthfunction,truth function,layer2.csv,1.000,exact_letters,,layer_match
@@ -2641,7 +2591,7 @@ Q1784026,Ulam number,http://planetmath.org/ulamnumber,Ulam number,layer1.csv,1.0
 Q842172,Ulam spiral,http://planetmath.org/ulamspiral,Ulam spiral,layer1.csv,1.000,exact_letters,,layer_match
 Q106671513,ultrafilter,http://planetmath.org/ultrafilter,Ultrafilter,layer2.csv,1.000,exact_letters,Q1571831 (1.000; exact_letters) ultrafilter [layer1.csv],layer_match
 Q1897429,ultrametric space,http://planetmath.org/ultrametricspace,ultrametric space,layer4.csv,1.000,exact_letters,,layer_match
-Q1424930,uncertainty principle,http://planetmath.org/uncertaintyprinciple,The Uncertainty Principle,layer5.csv,0.867,token_jaccard=0.67,,layer_match
+Q44746,uncertainty principle,http://planetmath.org/uncertaintyprinciple,uncertainty principle,,,,,film_correction
 Q1630320,unconditional convergence,http://planetmath.org/unconditionalconvergence,unconditional convergence,layer3.csv,1.000,exact_letters,,layer_match
 Q7885096,Uniform Algebra,http://planetmath.org/uniformalgebra,uniform algebra,layer1.csv,1.000,exact_letters,,layer_match
 Q741865,uniform continuity,http://planetmath.org/uniformcontinuity,uniform continuity,layer1.csv,1.000,exact_letters,,layer_match
@@ -2657,7 +2607,7 @@ Q7885110,uniform module,http://planetmath.org/uniformmodule,uniform module,layer
 Q652446,uniform space,http://planetmath.org/uniformspace,uniform space,layer1.csv,1.000,exact_letters,Q105658671 (0.867; token_jaccard=0.67) uniform color space [layer3.csv],layer_match
 Q2794475,unimodular lattice,http://planetmath.org/unimodularlattice,unimodular lattice,layer4.csv,1.000,exact_letters,,layer_match
 Q1367055,unimodular matrix,http://planetmath.org/unimodularmatrix,unimodular matrix,layer5.csv,1.000,exact_letters,Q7885227 (0.867; token_jaccard=0.67) unimodular polynomial matrix [layer5.csv],layer_match
-Q123738054,union,http://planetmath.org/union,Union,layer5.csv,1.000,exact_letters,Q185359 (1.000; exact_letters) union [layer4.csv]; Q2669934 (1.000; exact_letters) UNION [layer5.csv],layer_match
+Q185359,union,http://planetmath.org/union,union,,,,,film_correction
 Q5156434,uniquely complemented lattice,http://planetmath.org/uniquelycomplementedlattice,complemented lattice,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q118084,unit,http://planetmath.org/unit,unit,layer1.csv,1.000,exact_letters,,layer_match
 Q1704865,unitary divisor,http://planetmath.org/unitarydivisor,unitary divisor,layer1.csv,1.000,exact_letters,,layer_match
@@ -2666,13 +2616,12 @@ Q10359539,unitary representation,http://planetmath.org/unitaryrepresentation,uni
 Q2390323,unit disk,http://planetmath.org/unitdisk,unit disk,layer3.csv,1.000,exact_letters,Q3115549 (0.867; token_jaccard=0.67) unit disk graph [layer5.csv],layer_match
 Q255388,unit fraction,http://planetmath.org/unitfraction,unit fraction,layer5.csv,1.000,exact_letters,Q108105123 (0.867; token_jaccard=0.67) non-unit fraction [layer5.csv],layer_match
 Q110914431,unit vector,http://planetmath.org/unitvector,unit vector,layer4.csv,1.000,exact_letters,Q36255 (1.000; exact_letters) unit vector [layer3.csv]; Q109533641 (0.867; token_jaccard=0.67) Cartesian unit vector [layer5.csv]; Q91093255 (0.867; token_jaccard=0.67) unit normal vector [layer5.csv]; Q106041131 (0.867; token_jaccard=0.67) unit tangent vector [layer5.csv],layer_match
-Q2495489,unity,http://planetmath.org/unity,Unity,layer5.csv,1.000,exact_letters,,layer_match
 Q7894108,universal bundle,http://planetmath.org/universalbundle,universal bundle,layer3.csv,1.000,exact_letters,,layer_match
 Q2495664,universal coefficient theorem,http://planetmath.org/universalcoefficienttheorem,universal coefficient theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q1673406,universal enveloping algebra,http://planetmath.org/universalenvelopingalgebra,universal enveloping algebra,layer1.csv,1.000,exact_letters,Q1636734 (0.867; token_jaccard=0.67) universal algebra [layer3.csv]; Q6853740 (0.867; token_jaccard=0.67) universal algebra [layer4.csv],layer_match
 Q91124530,universal relation,http://planetmath.org/universalrelation,universal relation,layer3.csv,1.000,exact_letters,,layer_match
 Q2703890,universal Turing machine,http://planetmath.org/universalturingmachine,universal Turing machine,layer1.csv,1.000,exact_letters,Q7902910 (0.900; token_jaccard=0.75) universal Turing machine theorem [layer3.csv]; Q163310 (0.867; token_jaccard=0.67) Turing machine [layer4.csv],layer_match
-Q13161077,universe,http://planetmath.org/universe,Universe,layer5.csv,1.000,exact_letters,Q17118219 (1.000; exact_letters) Universe [layer5.csv]; Q28068528 (1.000; exact_letters) UNIVERSE [layer4.csv]; Q597663 (1.000; exact_letters) universe [layer1.csv]; Q7894197 (1.000; exact_letters) Universe [layer5.csv],layer_match
+Q597663,universe,http://planetmath.org/universe,universe,,,,,film_correction
 Q1188344,unknot,http://planetmath.org/unknot,unknot,layer4.csv,1.000,exact_letters,,layer_match
 Q217608,unstable fixed point,http://planetmath.org/unstablefixedpoint,fixed point,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q1193504,untouchable number,http://planetmath.org/untouchablenumber,untouchable number,layer4.csv,1.000,exact_letters,,layer_match
@@ -2691,7 +2640,6 @@ Q7914952,vanish at infinity,http://planetmath.org/vanishatinfinity,vanish at inf
 Q50701,variable,http://planetmath.org/variable,variable,layer2.csv,1.000,exact_letters,,layer_match
 Q120504804,variance,http://planetmath.org/variance,Variance,layer4.csv,1.000,exact_letters,Q175199 (1.000; exact_letters) variance [layer4.csv]; Q7915758 (1.000; exact_letters) variance [layer3.csv],layer_match
 Q106645015,variation,http://planetmath.org/variation,variation,layer3.csv,1.000,exact_letters,Q3658674 (1.000; exact_letters) variation [layer1.csv],layer_match
-Q21647271,variety,http://planetmath.org/variety,Variety,layer5.csv,1.000,exact_letters,Q29107373 (1.000; exact_letters) Variety [layer5.csv]; Q3502010 (1.000; exact_letters) variety [layer3.csv]; Q3554826 (1.000; exact_letters) Variety [layer5.csv]; Q554984 (1.000; exact_letters) Variety [layer5.csv],layer_match
 Q921930,Veblen function,http://planetmath.org/veblenfunction,Veblen function,layer4.csv,1.000,exact_letters,,layer_match
 Q7917710,Veblen’s theorem,http://planetmath.org/veblenstheorem,Veblen's theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q115557945,vector,http://planetmath.org/vector,vector,layer5.csv,1.000,exact_letters,Q13471665 (1.000; exact_letters) vector [layer2.csv]; Q4010515 (1.000; exact_letters) vector [layer3.csv],layer_match
@@ -2765,7 +2713,6 @@ Q966601,Wieferich prime,http://planetmath.org/wieferichprime,Wieferich prime,lay
 Q3527182,Wielandt-Hoffman theorem,http://planetmath.org/wielandthoffmantheorem,Wielandt theorem,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q3527182,Wielandt-Kegel theorem,http://planetmath.org/wielandtkegeltheorem,Wielandt theorem,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q7999136,Wiener algebra,http://planetmath.org/wieneralgebra,Wiener algebra,layer1.csv,1.000,exact_letters,,layer_match
-Q17065888,wild,http://planetmath.org/wild,Wild,layer5.csv,1.000,exact_letters,Q22260096 (1.000; exact_letters) Wild [layer5.csv]; Q3221269 (1.000; exact_letters) Wild [layer5.csv]; Q52837008 (1.000; exact_letters) Wild [layer5.csv],layer_match
 Q1759811,Wilson prime,http://planetmath.org/wilsonprime,Wilson prime,layer4.csv,1.000,exact_letters,,layer_match
 Q3894437,Wilson quotient,http://planetmath.org/wilsonquotient,Wilson quotient,layer2.csv,1.000,exact_letters,,layer_match
 Q276082,Wilson’s theorem,http://planetmath.org/wilsonstheorem,Wilson's theorem,layer3.csv,1.000,exact_letters,,layer_match
@@ -2784,7 +2731,7 @@ Q8066794,Zariski lemma,http://planetmath.org/zariskilemma,Zariski's lemma,layer2
 Q147978,Zariski topology,http://planetmath.org/zariskitopology,Zariski topology,layer1.csv,1.000,exact_letters,,layer_match
 Q1188392,Zeckendorf’s theorem,http://planetmath.org/zeckendorfstheorem,Zeckendorf's theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q2334637,Zeisel number,http://planetmath.org/zeiselnumber,Zeisel number,layer3.csv,1.000,exact_letters,,layer_match
-Q11660139,zero,http://planetmath.org/zero,Zero,layer5.csv,1.000,exact_letters,Q12678912 (1.000; exact_letters) Zero [layer5.csv]; Q130571586 (1.000; exact_letters) Zero [layer5.csv]; Q133822918 (1.000; exact_letters) Zero [layer5.csv]; Q16684143 (1.000; exact_letters) Zero [layer5.csv],layer_match
+Q204,zero,http://planetmath.org/zero,zero,,,,,film_correction
 Q828111,zero divisor,http://planetmath.org/zerodivisor,zero divisor,layer3.csv,1.000,exact_letters,Q55638229 (0.867; token_jaccard=0.67) zero-divisor graph [layer4.csv],layer_match
 Q124407607,zero ideal,http://planetmath.org/zeroideal,zero ideal,layer3.csv,1.000,exact_letters,,layer_match
 Q124407607,zero ideal,http://planetmath.org/zeroideal1,zero ideal,layer3.csv,1.000,exact_letters,,layer_match

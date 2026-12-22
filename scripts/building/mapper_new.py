@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import json
 from pathlib import Path
 from typing import Iterable, List, Sequence
 
@@ -75,11 +76,21 @@ def parse_args(argv: Sequence[str] | None = None) -> argparse.Namespace:
         default=0.6,
         help="Minimum Jaccard score to keep token-based candidates",
     )
+    ap.add_argument(
+        "--p31-cache",
+        type=Path,
+        default=Path("data/cache/prune_p31.json"),
+        help="Cache of Wikidata classes, used to leave out films and television programmes",
+    )
     return ap.parse_args(argv)
 
 
 def format_candidate(cand: MatchCandidate) -> str:
     return f"{cand.item.qid} ({cand.score:.3f}; {cand.reason}) {cand.item.label} [{cand.item.layer}]"
+
+
+# film, television program
+EXCLUDED_CLASSES = {"Q11424", "Q15416"}
 
 
 def format_candidates(cands: Iterable[MatchCandidate], skip: int = 0) -> str:
@@ -125,6 +136,19 @@ def decide_accept(top: MatchCandidate | None, others: Sequence[MatchCandidate], 
     return (top.score - second.score) >= args.min_gap
 
 
+def load_excluded(cache_path: Path | None) -> set[str]:
+    """Items that must never be matched: films and television programmes.
+
+    Wikidata has at times placed these below "mathematical concept", so they can
+    be in the layers, and many have the name of a concept ("Triangle", "Scheme").
+    """
+    if cache_path is None or not cache_path.exists():
+        return set()
+    with cache_path.open("r", encoding="utf-8") as f:
+        p31 = json.load(f)
+    return {qid for qid, classes in p31.items() if EXCLUDED_CLASSES & set(classes or [])}
+
+
 def write_matches(path: Path, rows: List[List[str]]) -> None:
     headers = [
         "Wikidata ID",
@@ -159,6 +183,7 @@ def main(argv: Sequence[str] | None = None) -> int:
 
     catalog = load_catalog(args)
     rows = load_termlist(csv_path)
+    excluded = load_excluded(args.p31_cache)
 
     matches: List[List[str]] = []
     misses: List[List[str]] = []
@@ -168,9 +193,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         link = (row.get("link") or "").strip()
         candidates = catalog.find_candidates(
             title,
-            max_candidates=max(1, args.max_candidates),
+            max_candidates=max(1, args.max_candidates) + len(excluded),
             token_threshold=max(0.0, min(1.0, args.token_threshold)),
         )
+        candidates = [c for c in candidates if c.item.qid not in excluded][: args.max_candidates]
         top = candidates[0] if candidates else None
         normalized = normalize_letters(title)
         alternates = format_candidates(candidates, skip=1)
