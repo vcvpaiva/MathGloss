@@ -1608,7 +1608,7 @@ Q191839,Aerial photography,aerial photography,https://arxiv.org/pdf/1612.09375#p
 Q191849,Zermelo–Fraenkel set theory,,,,,,,,,,,ZFC,https://ncatlab.org/nlab/show/ZFC,Zermelo-Fraenkel axioms,http://planetmath.org/zermelofraenkelaxioms
 Q191884,inverse function,,,inverse function,https://mathgloss.github.io/MathGloss/chicago/inverse_function,,,,,,,inverse function,https://ncatlab.org/nlab/show/inverse+function,inverse function,http://planetmath.org/inversefunction
 Q192161,Formal language,,,,,,,,,language,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/Language.html#Language,language,https://ncatlab.org/nlab/show/language,language,http://planetmath.org/language
-Q192276,Measure theory,,,measurable,https://mathgloss.github.io/MathGloss/chicago/measurable,,,,,,,measurable subset,https://ncatlab.org/nlab/show/measurable+subset,measure,http://planetmath.org/measure
+Q192276,Measure theory,,,measurable,https://mathgloss.github.io/MathGloss/chicago/measurable,,,,,positive measure,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/MeasureSpaceDef.html#MeasureTheory.Measure,measurable subset,https://ncatlab.org/nlab/show/measurable+subset,measure,http://planetmath.org/measure
 Q192487,discriminant,,,discriminant,https://mathgloss.github.io/MathGloss/chicago/discriminant,,,,,,,discriminant,https://ncatlab.org/nlab/show/discriminant,discriminant,http://planetmath.org/discriminant1
 Q192726,Virtual machine,,,,,,,,,,,virtual machine,https://ncatlab.org/nlab/show/virtual+machine,,
 Q192760,fundamental theorem of algebra,,,,,,,,,fundamental theorem of algebra,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Polynomial/Basic.html#Complex.isAlgClosed,fundamental theorem of algebra,https://ncatlab.org/nlab/show/fundamental+theorem+of+algebra,fundamental theorem of algebra,http://planetmath.org/fundamentaltheoremofalgebra
@@ -2791,7 +2791,6 @@ Q40139,Curvature of Riemannian manifolds,,,,,,,,,,,Riemann curvature,https://nca
 Q4016655,Taub–NUT space,,,,,,,,,,,Taub-NUT space,https://ncatlab.org/nlab/show/Taub-NUT+space,,
 Q402,Higgs Boson,,,,,,,,,,,Higgs boson,https://ncatlab.org/nlab/show/Higgs+boson,,
 Q4024260,zero set,,,,,,,,,,,zero-set structure,https://ncatlab.org/nlab/show/zero-set+structure,,
-Q4025690,Strictly positive measure,,,,,,,,,positive measure,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/MeasureSpaceDef.html#MeasureTheory.Measure,,,,
 Q40276,multiplication,,,,,,,,,,,multiplication,https://ncatlab.org/nlab/show/multiplication,multiplication,http://planetmath.org/multiplication
 Q4038982,free,,,,,,,free,https://emilyriehl.github.io/files/context.pdf#page=71,,,,,,
 Q404130,Dasein,,,,,,,,,,,Dasein,https://ncatlab.org/nlab/show/Dasein,,

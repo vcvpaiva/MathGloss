@@ -4976,6 +4976,7 @@ id,subject,subject_label,relation,object,object_label,origin,confidence,model
 7d9a7c44ac8f5dfa3bd06ea0f3c952a9ef644cb8,Q35689,number line,has_part,Q44528,Euclidean vector,Wikidata,,
 7d9f2e338bff41185ffc7d6d4408e17b81ded2d2,Q633815,real projective plane,is_a,Q1475760,projective plane,Wikidata,,
 7dae5c5d5eef32eac90cfbcaed06ad05406ac3dc,Q110535030,natural isomorphism,is_a,Q1442189,natural transformation,Wikidata,,
+7db50ff9bf7ced0adcfd0f8b7c50540bc538395b,Q192276,measure,is_a,Q258374,outer measure,Mathlib,,
 7dc03c20bf64a9445ba4ee6d9a2f910c7bcfe3b4,Q47091889,hemisphere,part_of,Q12507,sphere,Wikidata,,
 7dcd6c91ef637661b817b1f603fd796be7539dd7,Q3502010,Variety (universal algebra),subclass_of,Q217594,class,nLab LLM,0.85,deepseek-v3.1:671b-cloud
 7dcdfa718f216fef7448ec2a7fbf5d78555e52d8,Q133250,sequence,different_from,Q600590,𝑛-tuple,Wikidata,,
@@ -7522,7 +7523,6 @@ bd13c0d1aa2273b66eb398316566372e98adc4a5,Q116907694,contour integral,different_f
 bd18d5de45b2e6f3389124a89495cb23a41a0b37,Q25098768,∞-topos,is_a,Q7269442,quasi-category,Wikidata,,
 bd3584c0ef0d459bb020891da5d8e51c8dfe5a30,Q257,Mandelbrot set,instance_of,Q177646,subset,Wikidata,,
 bd3d45389195b9017de7776bf48988e7ad3b0c9d,Q1855669,invariant theory,part_of,Q727659,commutative algebra,Wikidata,,
-bd40416c763de3ff86a19b3d15a725b3e138a712,Q4025690,Strictly positive measure,is_a,Q258374,outer measure,Mathlib,,
 bd454f30bcb5045b3c486c5036823c36ffce7a18,Q209675,Dirac delta function,is_a,Q192276,measure,Wikidata,,
 bd49b0be4d73686f13be45a64a726562ac6821c8,Q7996766,Whitney extension theorem,instance_of,Q65943,theorem,Wikidata,,
 bd4b3f2d6c181bbd2395f66316b31182ddf470fd,Q8519884,elliptic surface,is_a,Q1434805,algebraic surface,Wikidata,,

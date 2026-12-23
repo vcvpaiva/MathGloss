@@ -31,7 +31,7 @@ Pages of the nLab about people are left out, using their `category: people` tag 
 
 `graph/` holds the graph made by the two Neo4j loading programs of MathGloss, as tables that can be read without Neo4j. The programs were run unchanged, with a small in-memory store in place of the Neo4j server.
 
-- `concepts.csv`: 6,546 concepts, 4,898 of them in the present database
+- `concepts.csv`: 6,546 concepts, 4,897 of them in the present database
 - `mentions.csv`: 7,363 mentions of a concept in a source
 - `assertions.csv`: 10,184 relations, with their origin (9,590 from Wikidata, 23 from Mathlib, 571 from the language model)
 - `build_graph.py`: the program which does this; run it with the path to a copy of MathGloss
@@ -42,5 +42,7 @@ Wikidata used to place films below *mathematical concept*, so 409 terms were mat
 
 - 188 have a new match, chosen from the other candidates for the term; the ambiguous terms were compared with the text of the source, and the list has not yet had a full check by hand
 - 221 are left without a match, because no candidate was clearly right
+
+One more match was corrected on 23 December: the measures of Mathlib (`MeasureTheory.Measure`) now have the item for *measure*, Q192276, and not the one for *strictly positive measure*, Q4025690. No other source used that item, so it is no longer in the database.
 
 Wikidata's own links to the nLab and PlanetMath were not used for this, so the round trips are still a test. `scripts/building/mapper_new.py` now leaves out films and television programmes. The relations of the 84 new concepts were collected from Wikidata on 22 December 2026.
