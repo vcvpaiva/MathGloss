@@ -6,6 +6,8 @@ These tables support the paper *MathGloss: Linking Mathematical Concepts Through
 
 Wikidata records the nLab page of an item in property P4215, and the PlanetMath entry in P7726. MathGloss did not use these links in its matching, so they give a test of it: does MathGloss match a page to the item that Wikidata links to the page?
 
+These are the figures from before the pages which fail the test were reviewed.
+
 | Source | Pages compared | Same item | Same item, single match |
 |---|---|---|---|
 | nLab | 2,774 | 2,694 (97%) | 2,549 of 2,616 (97%) |
@@ -21,19 +23,21 @@ Wikidata records the nLab page of an item in property P4215, and the PlanetMath 
 - `match_rule`: how MathGloss made the match; `corrected` means one of the corrections below
 - `item_in_database`: whether the item is still in `data/database.csv` after pruning
 
+`roundtrip/after_review/` has the same tables after the review of the failures described at the end. That review used the links of Wikidata, so these tables are not a test. They agree with 2,754 of 2,770 pages for the nLab and 772 of 774 for PlanetMath.
+
 The MathGloss items come from `data/alignments/compiled/`, the matches from which the present database was made, and not from the older files `data/alignments/*_mappings.csv`.
 
 Pages of the nLab about people are left out, using their `category: people` tag in the version of 31 August 2025. Links in Wikidata are joined to pages by title, or by the last part of the address for PlanetMath, ignoring capitals. Of the 4,352 links to the nLab, 54 lead to no page title in the list, some of them because they use a redirect.
 
-`python paper/check_roundtrip.py .`, run from the top folder of MathGloss, recomputes the figures and compares the tables with the repository.
+`python paper/check_roundtrip.py .`, run from the top folder of MathGloss, recomputes the figures and compares the tables made after the review with the repository.
 
 ## Graph
 
 `graph/` holds the graph made by the two Neo4j loading programs of MathGloss, as tables that can be read without Neo4j. The programs were run unchanged, with a small in-memory store in place of the Neo4j server.
 
-- `concepts.csv`: 7,223 concepts, 6,495 of them in the present database
-- `mentions.csv`: 8,929 mentions of a concept in a source
-- `assertions.csv`: 11,498 relations, with their origin (10,879 from Wikidata, 48 from Mathlib, 571 from the language model)
+- `concepts.csv`: 7,266 concepts, 6,516 of them in the present database
+- `mentions.csv`: 8,959 mentions of a concept in a source
+- `assertions.csv`: 11,704 relations, with their origin (11,085 from Wikidata, 48 from Mathlib, 571 from the language model)
 - `build_graph.py`: the program which does this; run it with the path to a copy of MathGloss
 
 ## Items from the developers of Mathlib
@@ -49,7 +53,7 @@ Two of the items added have since been merged with others in Wikidata, and the d
 
 ## Sample for checking by hand
 
-`evaluation/sample200.csv` has 200 of the 5,767 links of the database which cannot be compared with a link in Wikidata. They were drawn on 23 December 2026 (commit `39d0d412`) at equal steps from the list ordered by source and rule, so each source and rule has its share, and then put in random order. The verdicts have still to be given.
+`evaluation/sample200.csv` has 200 of the 5,767 links of the database which cannot be compared with a link in Wikidata. They were drawn on 23 December 2026 (commit `39d0d412`) at equal steps from the list ordered by source and rule, so each source and rule has its share, and then put in random order. The verdicts have still to be given. The links reviewed later because they fail the round trip are not among the 200, since these have no link to compare. The item of *adherent point* has been merged with another in Wikidata, and has the new identifier here.
 
 ## Corrections of December 2026
 
@@ -99,5 +103,21 @@ Terms which are not in the layers were looked up as titles of Wikipedia articles
 - 940 were removed
 
 Wikidata's links to the nLab and PlanetMath were not used. Before the review 865 of the 957 matches with such a link agreed with it, and now 910 of 929. `scripts/building/check_title_lookups.py` sets aside the lookups which lead to another name, so that they can be read before they are merged.
+
+### Round trips which failed
+
+The 110 pages for which MathGloss and Wikidata gave different items were compared with the text of the pages, or with the descriptions of the two items where these settle the question. `data/roundtrip_review_dec2026.csv` lists them with the decision:
+
+- 85 now have the item which Wikidata links to the page. For 28 of them the item had been a disambiguation page: *Ext*, *Tor*, *quantization* and *stabilizer* were missing from the database for this reason
+- 5 matches were removed, since the page is not about one concept
+- 9 links are wrong in Wikidata. They are in `data/wikidata_links_to_correct.csv`, with the item to which each belongs, and have not been changed in Wikidata
+- 8 are left as they are, since both items are acceptable
+- 3 are the same item, since Wikidata has merged the two
+
+The same mistake was found for 15 terms of other sources, of which 13 were corrected and two removed. Fourteen items of the alignments had been merged with others in Wikidata, and now have the new identifier. *Linear algebra* left the database in this way, because the item it was merged into is classified as an area of mathematics, and the pruning removes those.
+
+### All the terms of a concept
+
+`data/database.csv` has one term for each source and concept. `data/terms.csv` has all of them, 9,424 terms, of which 465 are not in `data/database.csv`. The pages in `entries/` also show them. The table is made by `scripts/building/build_terms.py`.
 
 The reviews were made with the help of a language model, and have not yet been checked by hand.

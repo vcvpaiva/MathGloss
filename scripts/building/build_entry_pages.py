@@ -52,6 +52,8 @@ PAGE_TEMPLATE = """<!DOCTYPE html>
 
 SOURCES_TEMPLATE = """<section class=\"sources\">\n      <h2>Sources</h2>\n      <ul>\n{items}\n      </ul>\n    </section>\n"""
 
+MORE_TERMS_TEMPLATE = "        <li><strong>{source}</strong>, other terms: {links}</li>"
+
 SOURCE_ITEM_TEMPLATE = "        <li><strong>{source}</strong>: <a href=\"{link}\" target=\"_blank\" rel=\"noopener\">{name}</a></li>"
 
 
@@ -72,20 +74,49 @@ def detect_sources(headers: Iterable[str]) -> List[Tuple[str, str, str]]:
     return pairs
 
 
-def build_sources_block(row: Dict[str, str], source_pairs: List[Tuple[str, str, str]]) -> str:
+def load_more_terms(terms_path: Optional[Path]) -> Dict[Tuple[str, str], List[Tuple[str, str]]]:
+    """(Wikidata ID, source) -> the terms which are not in database.csv, from build_terms.py."""
+    more: Dict[Tuple[str, str], List[Tuple[str, str]]] = {}
+    if terms_path is None or not terms_path.exists():
+        return more
+    with terms_path.open('r', newline='', encoding='utf-8') as handle:
+        for row in csv.DictReader(handle):
+            if row['In database.csv'] == 'no':
+                more.setdefault((row['Wikidata ID'], row['Source']), []).append((row['Term'], row['Link']))
+    return more
+
+
+def build_sources_block(
+    row: Dict[str, str],
+    source_pairs: List[Tuple[str, str, str]],
+    more_terms: Optional[Dict[Tuple[str, str], List[Tuple[str, str]]]] = None,
+    definition_source: str = '',
+) -> str:
+    """List the term of each source, and then the other terms matched to the item.
+
+    The term of definition_source is left out, since its definition is on the page."""
     items: List[str] = []
+    qid = (row.get('Wikidata ID') or '').strip()
     for source, name_key, link_key in source_pairs:
         name = (row.get(name_key) or "").strip()
         link = (row.get(link_key) or "").strip()
         if not (name and link):
             continue
-        items.append(
-            SOURCE_ITEM_TEMPLATE.format(
-                source=html_escape(source),
-                name=html_escape(name),
-                link=html_escape(link),
+        if source != definition_source:
+            items.append(
+                SOURCE_ITEM_TEMPLATE.format(
+                    source=html_escape(source),
+                    name=html_escape(name),
+                    link=html_escape(link),
+                )
             )
-        )
+        others = (more_terms or {}).get((qid, source), [])
+        if others:
+            links = ', '.join(
+                f'<a href="{html_escape(url)}" target="_blank" rel="noopener">{html_escape(term)}</a>'
+                for term, url in others
+            )
+            items.append(MORE_TERMS_TEMPLATE.format(source=html_escape(source), links=links))
     if not items:
         return ""
     return SOURCES_TEMPLATE.format(items="\n".join(items))
@@ -232,7 +263,8 @@ def build_chicago_slug_to_qid(database_path: Path) -> Dict[str, str]:
     return mapping
 
 
-def generate_pages(database_path: Path, out_dir: Path, clean: bool, chicago_defs: Dict[str, str]) -> int:
+def generate_pages(database_path: Path, out_dir: Path, clean: bool, chicago_defs: Dict[str, str],
+                   more_terms: Optional[Dict[Tuple[str, str], List[Tuple[str, str]]]] = None) -> int:
     if clean and out_dir.exists():
         for path in out_dir.iterdir():
             if path.is_file():
@@ -252,7 +284,6 @@ def generate_pages(database_path: Path, out_dir: Path, clean: bool, chicago_defs
             if pair[0].lower() == 'chicago':
                 chicago_pair = pair
                 break
-        reduced_pairs = [p for p in source_pairs if p != chicago_pair]
 
         count = 0
         for row in reader:
@@ -271,7 +302,8 @@ def generate_pages(database_path: Path, out_dir: Path, clean: bool, chicago_defs
                         f'{html_snippet}\n'
                         '    </section>\n'
                     )
-            sources_block = build_sources_block(row, reduced_pairs)
+            sources_block = build_sources_block(
+                row, source_pairs, more_terms, chicago_pair[0] if chicago_pair else '')
             page_html = PAGE_TEMPLATE.format(
                 title=html_escape(label),
                 qid=html_escape(qid),
@@ -292,6 +324,7 @@ def main() -> None:
     parser.add_argument('--out-dir', required=True, help='Directory to write HTML pages into')
     parser.add_argument('--clean', action='store_true', help='Remove existing files in the output directory before generating pages')
     parser.add_argument('--chicago-dir', default='chicago', help='Path to local Chicago markdown directory')
+    parser.add_argument('--terms', help='Table made by build_terms.py, to list every term matched to a concept')
     args = parser.parse_args()
 
     db_path = Path(args.database)
@@ -302,7 +335,8 @@ def main() -> None:
     chicago_defs = load_chicago_definitions(Path(args.chicago_dir), slug_to_qid)
 
     out_dir = Path(args.out_dir)
-    count = generate_pages(db_path, out_dir, clean=args.clean, chicago_defs=chicago_defs)
+    count = generate_pages(db_path, out_dir, clean=args.clean, chicago_defs=chicago_defs,
+                           more_terms=load_more_terms(Path(args.terms) if args.terms else None))
     print(f'Generated {count} pages in {out_dir}')
 
 

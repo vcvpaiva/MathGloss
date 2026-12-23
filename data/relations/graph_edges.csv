@@ -189,7 +189,7 @@ Q1052678,Baire category theorem,P2579,studied by,Q621550,general topology
 Q1051983,cyclotomic polynomial,P2579,studied by,Q613048,algebraic number theory
 Q1050230,maximum modulus principle,P31,instance of,Q65943,theorem
 Q1052752,Stolz–Cesàro theorem,P31,instance of,Q65943,theorem
-Q1050203,Cantor's intersection theorem,P31,instance of,Q65943,theorem
+Q858052,Cantor's intersection theorem,P31,instance of,Q65943,theorem
 Q1052678,Baire category theorem,P31,instance of,Q65943,theorem
 Q1052021,Craig interpolation,P31,instance of,Q65943,theorem
 Q1054170,Hadwiger–Finsler inequality,P31,instance of,Q65943,theorem
@@ -219,7 +219,7 @@ Q1064405,parity of a permutation,P13044,characteristic of,Q161519,permutation
 Q1061180,Champernowne constant,P31,instance of,Q173091,transcendental number
 Q1057968,finite group,P1552,has characteristic,Q18408315,group order
 Q1064276,full and faithful functor,P1552,has characteristic,Q180907,bijection
-Q106323967,semi-simplicity,P2579,studied by,Q180969,algebraic geometry
+Q3478415,Semisimple,P2579,studied by,Q180969,algebraic geometry
 Q1058314,diffeomorphism,P2579,studied by,Q188444,differential geometry
 Q1056761,significant figure,P1889,different from,Q19685717,decimal place
 Q10564851,closure operator,P279,subclass of,Q194404,monotonic function
@@ -232,7 +232,7 @@ Q10567583,small category,P2579,studied by,Q217413,category theory
 Q1058662,Darboux's theorem,P2579,studied by,Q2190991,symplectic geometry
 Q1062242,Grothendieck topology,P2579,studied by,Q217413,category theory
 Q1064342,snake lemma,P2579,studied by,Q217413,category theory
-Q106323967,semi-simplicity,P2579,studied by,Q217413,category theory
+Q3478415,Semisimple,P2579,studied by,Q217413,category theory
 Q1058314,diffeomorphism,P279,subclass of,Q2276721,local diffeomorphism
 Q1064276,full and faithful functor,P2579,studied by,Q217413,category theory
 Q1062242,Grothendieck topology,P279,subclass of,Q246672,mathematical object
@@ -525,7 +525,7 @@ Q1128796,uncountable set,P461,opposite of,Q66707394,countable set
 Q1129636,Lehmann–Scheffé theorem,P31,instance of,Q65943,theorem
 Q112927,rank of a group,P2283,uses,Q734209,generating set of a group
 Q1133024,Lie superalgebra,P279,subclass of,Q7642975,super vector space
-Q112943973,combinatorial geometry,P279,subclass of,Q76592,combinatorics
+Q3760341,combinatorial geometry,P279,subclass of,Q76592,combinatorics
 Q112927,rank of a group,P13044,characteristic of,Q83478,group
 Q112927,rank of a group,P2579,studied by,Q874429,group theory
 Q1129196,tangent,P31,instance of,Q93344,trigonometric function
@@ -664,7 +664,7 @@ Q1148215,Mitchell's embedding theorem,P2579,studied by,Q217413,category theory
 Q1144915,lexicographical order,P828,has cause,Q2303697,sorting
 Q1148098,harmonic,P361,part of,Q263961,harmonic series
 Q11452,general relativity,P527,has part(s),Q273711,Einstein field equations
-Q114728146,linear algebra,P361,part of,Q3968,algebra
+Q82571,linear algebra,P361,part of,Q3968,algebra
 Q1147936,condition number,P1269,facet of,Q395,mathematics
 Q11473,thermodynamics,P361,part of,Q413,physics
 Q1146944,block,P31,instance of,Q47574,unit of measurement
@@ -1000,7 +1000,7 @@ Q121231201,star semiring,P279,subclass of,Q205464,algebraic structure
 Q1208706,Newman's lemma,P31,instance of,Q207505,lemma
 Q12134,celestial sphere,P180,depicts,Q221392,observable universe
 Q1208187,diagonal functor,P2579,studied by,Q217413,category theory
-Q121224584,thin category,P2579,studied by,Q217413,category theory
+Q7233031,thin category,P2579,studied by,Q217413,category theory
 Q1210082,tree traversal,P2283,uses,Q223655,tree
 Q120868099,lower set,P461,opposite of,Q2528262,upper set
 Q1211057,convergent series,P279,subclass of,Q2996364,convergent sequence
@@ -1021,7 +1021,7 @@ Q120812,absolute value,P279,subclass of,Q4669840,absolute value
 Q120812,absolute value,P1889,different from,Q4669840,absolute value
 Q1207972,Polish space,P279,subclass of,Q5156532,completely metrizable space
 Q1210941,Lectures on the Philosophy of History,P921,main subject,Q5891,philosophy
-Q121224584,thin category,P279,subclass of,Q719395,category
+Q7233031,thin category,P279,subclass of,Q719395,category
 Q1207972,Polish space,P279,subclass of,Q680081,separable space
 Q120868055,cofiltered category,P279,subclass of,Q719395,category
 Q120976,factorial,P2579,studied by,Q76592,combinatorics
@@ -1926,9 +1926,9 @@ Q1535225,ultraproduct,P279,subclass of,Q1851710,structure
 Q1517914,closed manifold,P279,subclass of,Q2721559,topological manifold
 Q1510587,pseudo-Riemannian manifold,P527,has part(s),Q3552958,differentiable manifold
 Q1510587,pseudo-Riemannian manifold,P279,subclass of,Q3552958,differentiable manifold
-Q15217424,adherent point,P279,subclass of,Q379825,element
+Q10351535,adherent point,P279,subclass of,Q379825,element
 Q1517914,closed manifold,P279,subclass of,Q381892,compact space
-Q15217424,adherent point,P1269,facet of,Q395,mathematics
+Q10351535,adherent point,P1269,facet of,Q395,mathematics
 Q1528019,Chern–Simons theory,P138,named after,Q375489,Chern–Simons form
 Q15241040,differential graded Lie algebra,P279,subclass of,Q42614797,L∞-algebra
 Q1535225,ultraproduct,P2579,studied by,Q467606,model theory
@@ -1943,10 +1943,10 @@ Q1529941,Peter–Weyl theorem,P31,instance of,Q65943,theorem
 Q1505529,Runge's theorem,P31,instance of,Q65943,theorem
 Q1528019,Chern–Simons theory,P31,instance of,Q721094,topological quantum field theory
 Q15148889,nilpotent Lie algebra,P279,subclass of,Q7558992,solvable Lie algebra
-Q15241040,differential graded Lie algebra,P279,subclass of,Q7756337,differential algebra
+Q15241040,differential graded Lie algebra,P279,subclass of,Q2997772,differential algebra
 Q1510587,pseudo-Riemannian manifold,P527,has part(s),Q78341368,pseudo-Riemannian metric
 Q1513048,upward directed set,P279,subclass of,Q78054942,preordered set
-Q15217424,adherent point,P1889,different from,Q858223,limit point
+Q10351535,adherent point,P1889,different from,Q858223,limit point
 Q1530564,cuban prime,P138,named after,Q861555,cube
 Q152415,sine,P31,instance of,Q93344,trigonometric function
 Q1540413,quarkonium,P279,subclass of,Q102742,meson
@@ -4635,7 +4635,7 @@ Q2914432,no-go theorem,P279,subclass of,Q65943,theorem
 Q2919100,Artinian module,P2579,studied by,Q727659,commutative algebra
 Q2915729,matrix ring,P2579,studied by,Q727659,commutative algebra
 Q2914509,kernel,P279,subclass of,Q728435,linear subspace
-Q2916283,differential graded algebra,P279,subclass of,Q7756337,differential algebra
+Q2916283,differential graded algebra,P279,subclass of,Q2997772,differential algebra
 Q29175,derivative,P8865,mathematical inverse,Q80091,integral
 Q2920412,Archimedean field,P279,subclass of,Q909412,ordered field
 Q2916283,differential graded algebra,P279,subclass of,Q85756866,differential graded module
@@ -5821,7 +5821,7 @@ Q44914,sudoku,P144,based on,Q679367,Latin square
 Q45715,complete graph,P279,subclass of,Q733004,Kneser graph
 Q4596974,2-transitive group,P279,subclass of,Q7243579,primitive permutation group
 Q451881,discrete Laplace operator,P2283,uses,Q772067,Laplacian matrix
-Q451323,derivation,P361,part of,Q7756337,differential algebra
+Q451323,derivation,P361,part of,Q2997772,differential algebra
 Q4516291,Zuckerman number,P31,instance of,Q77359186,type of natural numbers
 Q4480008,ground state,P460,said to be the same as,Q766202,vacuum state
 Q44924150,basis element (topology),P361,part of,Q810214,base
@@ -7112,7 +7112,7 @@ Q622682,Apéry's constant,P31,instance of,Q607728,irrational number
 Q623818,binary search tree,P279,subclass of,Q621673,search tree
 Q62577207,7-sphere,P155,follows,Q63197244,6-sphere
 Q622679,Lie group,P279,subclass of,Q765994,group object
-Q62561074,isotopy,P279,subclass of,Q746083,homotopy
+Q13424747,isotopy,P279,subclass of,Q746083,homotopy
 Q622849,halting problem,P1269,facet of,Q818930,computability theory
 Q620622,kernel method,P279,subclass of,Q8366,algorithm
 Q628036,NP,P31,instance of,Q908207,complexity class
@@ -7429,7 +7429,7 @@ Q6951483,N-group,P279,subclass of,Q1057968,finite group
 Q694114,Bernoulli number,P279,subclass of,Q1244890,rational number
 Q6897853,monad transformer,P366,has use,Q1579914,monad
 Q6906971,monus,P31,instance of,Q164307,binary operation
-Q6901866,monopole,P279,subclass of,Q1879813,solution
+Q354685,monopole,P279,subclass of,Q1879813,solution
 Q6889727,Modular invariant theory,P279,subclass of,Q188211,invariant
 Q6901592,monogenic semigroup,P279,subclass of,Q207348,semigroup
 Q692689,coproduct,P2579,studied by,Q217413,category theory
@@ -8008,7 +8008,7 @@ Q77980689,outer automorphism group,P279,subclass of,Q1138961,quotient group
 Q77978698,linear representation,P279,subclass of,Q11348,function
 Q77980592,inner automorphism group,P2670,has part(s) of the class,Q1139583,inner automorphism
 Q77345920,composite knot,P279,subclass of,Q1188853,knot
-Q78054942,preordered set,P279,subclass of,Q121224584,thin category
+Q78054942,preordered set,P279,subclass of,Q7233031,thin category
 Q773483,existential quantification,P461,opposite of,Q126695,universal quantification
 Q7783545,theta characteristic,P279,subclass of,Q134237,square root
 Q7754,mathematical analysis,P527,has part(s),Q149972,calculus
@@ -8041,7 +8041,7 @@ Q7754,mathematical analysis,P361,part of,Q395,mathematics
 Q77615305,boundary point,P279,subclass of,Q379825,element
 Q77880977,regular value,P279,subclass of,Q379825,element
 Q77980689,outer automorphism group,P2670,has part(s) of the class,Q3630548,outer automorphism
-Q7756337,differential algebra,P527,has part(s),Q451323,derivation
+Q2997772,differential algebra,P527,has part(s),Q451323,derivation
 Q77717996,Proth prime,P279,subclass of,Q49008,prime number
 Q778806,triangle center,P527,has part(s),Q511093,centroid
 Q7754,mathematical analysis,P527,has part(s),Q5498822,ergodic theory
@@ -8054,8 +8054,8 @@ Q780239,multi-index notation,P279,subclass of,Q600590,𝑛-tuple
 Q776578,Artin–Wedderburn theorem,P31,instance of,Q65943,theorem
 Q77980592,inner automorphism group,P279,subclass of,Q743179,normal subgroup
 Q7783545,theta characteristic,P279,subclass of,Q7577418,spin structure
-Q7756337,differential algebra,P279,subclass of,Q744960,associative algebra
-Q7756337,differential algebra,P527,has part(s),Q744960,associative algebra
+Q2997772,differential algebra,P279,subclass of,Q744960,associative algebra
+Q2997772,differential algebra,P527,has part(s),Q744960,associative algebra
 Q77989741,differentiable map,P1889,different from,Q783507,differentiable function
 Q780487,axiom schema of specification,P31,instance of,Q792536,axiom schema
 Q778947,writhe of a link diagram,P361,part of,Q849798,knot theory
@@ -8566,8 +8566,8 @@ Q858684,NaN,P279,subclass of,Q1196827,value
 Q866364,bisimulation,P279,subclass of,Q130901,binary relation
 Q864413,complementary angles,P279,subclass of,Q135268494,group of 2
 Q859174,Cayley graph,P279,subclass of,Q141488,graph
-Q858223,limit point,P279,subclass of,Q15217424,adherent point
-Q858223,limit point,P1889,different from,Q15217424,adherent point
+Q858223,limit point,P279,subclass of,Q10351535,adherent point
+Q858223,limit point,P1889,different from,Q10351535,adherent point
 Q860929,pushforward measure,P1269,facet of,Q15614122,measure theory
 Q863912,prime ideal,P279,subclass of,Q17098198,irreducible ideal
 Q863912,prime ideal,P1889,different from,Q17098198,irreducible ideal
@@ -9974,7 +9974,6 @@ Q862761,Interior (topology),P279,subclass of,Q77613467,topological subspace
 Q91050456,connected component,P279,subclass of,Q77613467,topological subspace
 Q919125,Parallelogram law,P144,based on,Q877489,Apollonius' theorem
 Q3527028,Cantor's isomorphism theorem,P31,instance of,Q65943,theorem
-Q858052,Cantor's intersection theorem,P31,instance of,Q65943,theorem
 Q104962,hypotenuse,P1552,has characteristic,Q36253,Length
 Q1049280,normal family,P31,instance of,Q65943,theorem
 Q1051921,string field theory,P279,subclass of,Q33198,string theory
@@ -10878,3 +10877,210 @@ Q840810,transfinite induction,P1889,different from,Q13368660,transfinite recursi
 Q854457,complex system,P527,has part(s),Q2362312,subsystem
 Q858656,commutative ring,P460,said to be the same as,Q91435997,affine scheme
 Q834211,Wallace–Bolyai–Gerwien theorem,P518,applies to part,Q138643938,scissors congruence
+Q2111,speed of light in vacuum,P111,measured physical quantity,Q3711325,speed
+Q2111,speed of light in vacuum,P1269,facet of,Q11406,electromagnetism
+Q2111,speed of light in vacuum,P1269,facet of,Q11455,special relativity
+Q2111,speed of light in vacuum,P1269,facet of,Q11475,vacuum
+Q20479,Agda,P31,instance of,Q9143,programming language
+Q20479,Agda,P31,instance of,Q11387554,proof assistant
+Q20479,Agda,P277,programmed in,Q34010,Haskell
+Q20479,Agda,P737,influenced by,Q34010,Haskell
+Q20479,Agda,P737,influenced by,Q1131652,Rocq
+Q20479,Agda,P4428,implementation of,Q5891840,homotopy type theory
+Q20479,Agda,P7078,typing discipline,Q56232424,dependent typing
+Q1154351,spectrum of a ring,P31,instance of,Q864475,functor
+Q1154351,spectrum of a ring,P279,subclass of,Q91438488,locally ringed space
+Q172891,Elements,P921,main subject,Q395,mathematics
+Q2518298,category of sets,P14614,morphisms,Q11348,function
+Q2518298,category of sets,P14615,terminal object,Q1165112,singleton
+Q2518298,category of sets,P14616,initial object,Q226183,empty set
+Q2518298,category of sets,P14617,products (category theory),Q173740,Cartesian product
+Q2518298,category of sets,P14618,coproducts (category theory),Q842620,disjoint union
+Q2518298,category of sets,P14619,isomorphisms,Q180907,bijection
+Q2518298,category of sets,P14620,monomorphisms,Q182003,injection
+Q2518298,category of sets,P14621,epimorphisms,Q229102,surjective function
+Q2518298,category of sets,P14622,regular monomorphisms,Q182003,injection
+Q2518298,category of sets,P14623,regular epimorphisms,Q229102,surjective function
+Q10452359,stabilizer subgroup,P279,subclass of,Q466109,subgroup
+Q1384902,Ext functor,P279,subclass of,Q320245,derived functor
+Q2367171,volunteer computing,P279,subclass of,Q180634,distributed computing
+Q2518298,category of sets,P31,instance of,Q3502010,variety
+Q1209467,density,P279,subclass of,Q904927,tensor density
+Q1209467,density,P279,subclass of,Q11703678,section
+Q10492887,exact differential form,P279,subclass of,Q38581752,closed differential form
+Q10492887,exact differential form,P361,part of,Q2100733,closed and exact differential forms
+Q10492887,exact differential form,P1889,different from,Q2256719,Exact differential
+Q10861254,generalized Stokes' theorem,P31,instance of,Q65943,theorem
+Q187672,Kirchhoff's circuit laws,P31,instance of,Q214070,physical law
+Q10861254,generalized Stokes' theorem,P7719,generalization of,Q321237,Green's theorem
+Q11079271,hashing,P279,subclass of,Q12525525,computation
+Q11079271,hashing,P366,has use,Q207440,Hash table
+Q15140913,prosthaphaeresis formula,P31,instance of,Q58437145,trigonometric identity
+Q17030435,HOL,P279,subclass of,Q11387554,proof assistant
+Q18456248,Dirac spinor field,P279,subclass of,Q3254711,spinor field
+Q18456248,Dirac spinor field,P527,has part(s),Q688945,Dirac spinor
+Q116881111,classical Gaudin model,P279,subclass of,Q8009704,Hitchin system
+Q11573,metre,P2283,uses,Q2111,speed of light in vacuum
+Q11573,metre,P4934,calculated from,Q2111,speed of light in vacuum
+Q189061,CW complex,P2579,studied by,Q212803,algebraic topology
+Q3503315,spectral sequence,P2579,studied by,Q212803,algebraic topology
+Q3526767,supersymmetric gauge theory,P279,subclass of,Q214850,gauge theory
+Q800350,orbit–stabilizer theorem,P2384,statement describes,Q10452359,stabilizer subgroup
+Q2981610,Stabilizer code,P138,named after,Q10452359,stabilizer subgroup
+Q2256719,Exact differential,P279,subclass of,Q10492887,exact differential form
+Q2256719,Exact differential,P1889,different from,Q10492887,exact differential form
+Q58437145,trigonometric identity,P527,has part(s),Q15140913,prosthaphaeresis formula
+Q1149279,Neumann boundary condition,P31,instance of,Q18382796,boundary condition
+Q6718,quark,P1552,has characteristic,Q1111,electric charge
+Q6718,quark,P1552,has characteristic,Q380528,color charge
+Q6718,quark,P156,followed by,Q102742,meson
+Q6718,quark,P156,followed by,Q265326,diquark
+Q6718,quark,P361,part of,Q101667,hadron
+Q636027,quantization,P1269,facet of,Q944,quantum mechanics
+Q2752849,BRST quantization,P279,subclass of,Q636027,quantization
+Q2752849,BRST quantization,P2579,studied by,Q54505,quantum field theory
+Q3526767,supersymmetric gauge theory,P1552,has characteristic,Q193442,supersymmetry
+Q2642629,loopless multigraph,P279,subclass of,Q118574724,pseudograph
+Q2642629,loopless multigraph,P461,opposite of,Q15838309,simple graph
+Q2642629,loopless multigraph,P2670,has part(s) of the class,Q3297804,edge
+Q677161,GAP,P31,instance of,Q9143,programming language
+Q5051859,category of rings,P14613,P14613,Q161172,ring
+Q3527040,Chomsky–Schützenberger representation theorem,P31,instance of,Q65943,theorem
+Q3527040,Chomsky–Schützenberger representation theorem,P921,main subject,Q729271,context-free language
+Q3527040,Chomsky–Schützenberger representation theorem,P2283,uses,Q752532,regular language
+Q3527040,Chomsky–Schützenberger representation theorem,P2283,uses,Q1268618,Dyck language
+Q3755543,principal homogeneous space,P279,subclass of,Q1324364,homogeneous space
+Q430001,decidability,P1382,partially coincident with,Q877945,recursive set
+Q576728,winding number,P279,subclass of,Q188211,invariant
+Q5051859,category of rings,P14614,morphisms,Q1194212,ring homomorphism
+Q5051859,category of rings,P14615,terminal object,Q1652969,trivial ring
+Q5051859,category of rings,P14618,coproducts (category theory),Q1454165,free product
+Q5283215,distributive law between monads,P31,instance of,Q1442189,natural transformation
+Q3984193,teraelectronvolt,P111,measured physical quantity,Q11379,energy
+Q5597987,Gravitation,P921,main subject,Q413,physics
+Q49001120,fiber product of schemes,P279,subclass of,Q1397439,pullback
+Q56232424,dependent typing,P527,has part(s),Q997433,Dependent type
+Q6509476,Lean,P31,instance of,Q9143,programming language
+Q6509476,Lean,P31,instance of,Q11387554,proof assistant
+Q6509476,Lean,P737,influenced by,Q1131652,Rocq
+Q6509476,Lean,P2283,uses,Q997433,Dependent type
+Q6509476,Lean,P3966,programming paradigm,Q193076,functional programming
+Q6732,up quark,P279,subclass of,Q6718,quark
+Q6745,down quark,P279,subclass of,Q6718,quark
+Q6754,charm quark,P279,subclass of,Q6718,quark
+Q6763,strange quark,P279,subclass of,Q6718,quark
+Q6778,top quark,P279,subclass of,Q6718,quark
+Q6786,bottom quark,P279,subclass of,Q6718,quark
+Q101667,hadron,P527,has part(s),Q6718,quark
+Q101667,hadron,P2670,has part(s) of the class,Q6718,quark
+Q102165,nucleon,P527,has part(s),Q6718,quark
+Q102742,meson,P155,follows,Q6718,quark
+Q102742,meson,P2670,has part(s) of the class,Q6718,quark
+Q159731,baryon,P2670,has part(s) of the class,Q6718,quark
+Q265326,diquark,P155,follows,Q6718,quark
+Q265326,diquark,P527,has part(s),Q6718,quark
+Q277816,pentaquark,P527,has part(s),Q6718,quark
+Q606387,tetraquark,P527,has part(s),Q6718,quark
+Q733096,quark–gluon plasma,P527,has part(s),Q6718,quark
+Q49938,Peano arithmetic,P6477,does not have characteristic,Q430001,decidability
+Q877945,recursive set,P1382,partially coincident with,Q430001,decidability
+Q928884,Robinson arithmetic,P6477,does not have characteristic,Q430001,decidability
+Q956059,Presburger arithmetic,P1552,has characteristic,Q430001,decidability
+Q630426,Geometric quantization,P279,subclass of,Q636027,quantization
+Q1353947,second quantization,P279,subclass of,Q636027,quantization
+Q5961083,Canonical quantization,P279,subclass of,Q636027,quantization
+Q7617833,Stochastic quantization,P279,subclass of,Q636027,quantization
+Q131143202,Deformation quantization,P279,subclass of,Q636027,quantization
+Q1165184,Sage,P1547,depends on software,Q677161,GAP
+Q15838309,simple graph,P279,subclass of,Q2642629,loopless multigraph
+Q15838309,simple graph,P461,opposite of,Q2642629,loopless multigraph
+Q7578720,Split supersymmetry,P279,subclass of,Q3526767,supersymmetric gauge theory
+Q7642664,Super QCD,P31,instance of,Q3526767,supersymmetric gauge theory
+Q898575,power of a point,P279,subclass of,Q3760348,plane geometry
+Q10364247,rhomboid,P2579,studied by,Q3760348,plane geometry
+Q1644136,higher-order logic,P2283,uses,Q4055684,first-order logic
+Q997433,Dependent type,P361,part of,Q56232424,dependent typing
+Q354685,monopole,P1269,facet of,Q413,physics
+Q354685,monopole,P2159,computes solution to,Q16963296,Bogomolny equation
+Q679903,magma,P527,has part(s),Q36161,Set (mathematics)
+Q748349,mathematical structure,P279,subclass of,Q246672,mathematical object
+Q748349,mathematical structure,P2579,studied by,Q467606,model theory
+Q834884,type,P279,subclass of,Q246672,mathematical object
+Q834884,type,P1269,facet of,Q467606,model theory
+Q745116,associated elements,P279,subclass of,Q130998,equivalence relation
+Q91432807,zero object,P279,subclass of,Q10535634,initial object
+Q91432807,zero object,P279,subclass of,Q91432273,terminal object
+Q94578760,commutator,P31,instance of,Q164307,binary operation
+Q94578760,commutator,P279,subclass of,Q379825,element
+Q4240689,spacetime curvature,P279,subclass of,Q214881,curvature
+Q4240689,spacetime curvature,P828,has cause,Q35758,matter
+Q4240689,spacetime curvature,P1542,has effect,Q11412,gravity
+Q4240689,spacetime curvature,P1552,has characteristic,Q213488,geodesic curve
+Q4240689,spacetime curvature,P1552,has characteristic,Q855112,Riemann curvature tensor
+Q4240689,spacetime curvature,P2579,studied by,Q11452,general relativity
+Q7209102,polar set,P279,subclass of,Q177646,subset
+Q7233031,thin category,P279,subclass of,Q121771058,locally small category
+Q988381,Tor functor,P279,subclass of,Q320245,derived functor
+Q10351535,adherent point,P361,part of,Q320346,Closure (topology)
+Q7543576,small set,P279,subclass of,Q36161,Set (mathematics)
+Q94578760,commutator,P361,part of,Q2989763,commutator
+Q94578760,commutator,P1889,different from,Q17176512,commutator
+Q96694917,neighborhood basis,P527,has part(s),Q2478475,neighborhood
+Q72081071,megaelectronvolt,P111,measured physical quantity,Q11379,energy
+Q219708,magnetic monopole,P279,subclass of,Q354685,monopole
+Q62542,phase space,P279,subclass of,Q748349,mathematical structure
+Q179899,topological space,P279,subclass of,Q748349,mathematical structure
+Q189061,CW complex,P279,subclass of,Q748349,mathematical structure
+Q205464,algebraic structure,P279,subclass of,Q748349,mathematical structure
+Q217594,class,P279,subclass of,Q748349,mathematical structure
+Q472971,space,P527,has part(s),Q748349,mathematical structure
+Q472971,space,P1552,has characteristic,Q748349,mathematical structure
+Q622679,Lie group,P279,subclass of,Q748349,mathematical structure
+Q652446,uniform space,P279,subclass of,Q748349,mathematical structure
+Q654081,Spin network,P279,subclass of,Q748349,mathematical structure
+Q843237,diagram,P31,instance of,Q748349,mathematical structure
+Q859254,Substructure,P279,subclass of,Q748349,mathematical structure
+Q1052451,orientation,P279,subclass of,Q748349,mathematical structure
+Q1317188,"(B, N) pair",P31,instance of,Q748349,mathematical structure
+Q1365548,principal bundle,P279,subclass of,Q748349,mathematical structure
+Q1419329,pointed space,P279,subclass of,Q748349,mathematical structure
+Q1575634,concrete category,P279,subclass of,Q748349,mathematical structure
+Q2943034,braided monoidal category,P279,subclass of,Q748349,mathematical structure
+Q3552958,differentiable manifold,P279,subclass of,Q748349,mathematical structure
+Q4391173,exponential object,P279,subclass of,Q748349,mathematical structure
+Q4781718,approach space,P279,subclass of,Q748349,mathematical structure
+Q4810150,Association scheme,P279,subclass of,Q748349,mathematical structure
+Q5155179,comodule,P279,subclass of,Q748349,mathematical structure
+Q5275263,Diffeology,P279,subclass of,Q748349,mathematical structure
+Q5379515,enriched category,P279,subclass of,Q748349,mathematical structure
+Q5428747,factorization system,P31,instance of,Q748349,mathematical structure
+Q5506747,Frölicher space,P279,subclass of,Q748349,mathematical structure
+Q5511959,G-structure,P279,subclass of,Q748349,mathematical structure
+Q5638159,Haefliger structure,P279,subclass of,Q748349,mathematical structure
+Q6047782,internal category,P279,subclass of,Q748349,mathematical structure
+Q6666857,Log structure,P279,subclass of,Q748349,mathematical structure
+Q6742129,Malcev-Lie algebra,P279,subclass of,Q748349,mathematical structure
+Q6823154,metaplectic structure,P279,subclass of,Q748349,mathematical structure
+Q6934590,multicategory,P279,subclass of,Q748349,mathematical structure
+Q7140407,partially ordered space,P279,subclass of,Q748349,mathematical structure
+Q7252877,proximity space,P279,subclass of,Q748349,mathematical structure
+Q7456758,setoid,P279,subclass of,Q748349,mathematical structure
+Q7546440,smooth structure,P279,subclass of,Q748349,mathematical structure
+Q7663731,System of imprimitivity,P279,subclass of,Q748349,mathematical structure
+Q7825039,topological module,P279,subclass of,Q748349,mathematical structure
+Q7840150,triangulated category,P31,instance of,Q748349,mathematical structure
+Q16155113,oriented matroid,P279,subclass of,Q748349,mathematical structure
+Q16827071,algebra over an operad,P279,subclass of,Q748349,mathematical structure
+Q16937241,derived stack,P279,subclass of,Q748349,mathematical structure
+Q16949216,Clifford module bundle,P31,instance of,Q748349,mathematical structure
+Q55616791,level structure,P279,subclass of,Q748349,mathematical structure
+Q78340703,almost complex structure,P279,subclass of,Q748349,mathematical structure
+Q124168363,type,P1889,different from,Q834884,type
+Q11412,gravity,P828,has cause,Q4240689,spacetime curvature
+Q11412,gravity,P1552,has characteristic,Q4240689,spacetime curvature
+Q133327,spacetime,P279,subclass of,Q4240689,spacetime curvature
+Q320346,Closure (topology),P2670,has part(s) of the class,Q10351535,adherent point
+Q4718108,Alexander's trick,P2283,uses,Q13424747,isotopy
+Q522216,commutator subgroup,P2670,has part(s) of the class,Q94578760,commutator
+Q2989763,commutator,P921,main subject,Q94578760,commutator
+Q17176512,commutator,P1889,different from,Q94578760,commutator

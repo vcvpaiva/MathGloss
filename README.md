@@ -68,7 +68,10 @@ You can read about [MathGloss](https://mathgloss.github.io/MathGloss/)
    (`Q5`, `Q4167410`, `Q22808320`, `Q13406463`, `Q1936384`, `Q11448906`).
    Additional flags (e.g., `--drop-nlab-only`, `--keep-people`) tailor the
    output to project needs.
-7. **Publish** the resulting CSVs (`data/database.csv`,
+7. **List all terms** with `scripts/building/build_terms.py`, which writes
+   `data/terms.csv`, and make the pages with
+   `scripts/building/build_entry_pages.py --terms data/terms.csv`.
+8. **Publish** the resulting CSVs (`data/database.csv`,
    `data/database_pruned.csv`, or compiled variants) and update the static UI
    or downstream analyses.
 

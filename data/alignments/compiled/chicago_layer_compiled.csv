@@ -301,7 +301,7 @@ Q7977932,weak Hausdorff,https://mathgloss.github.io/MathGloss/chicago/weak_Hausd
 Q11861938,weak convergence,https://mathgloss.github.io/MathGloss/chicago/weak_convergence,weak convergence,layer3.csv,1.000,exact_letters,Q7977941 (1.000; exact_letters) weak convergence [layer3.csv],layer_match
 Q1781358,wedge sum,https://mathgloss.github.io/MathGloss/chicago/wedge_sum,wedge sum,layer2.csv,1.000,exact_letters,,layer_match
 Q35059,width,https://mathgloss.github.io/MathGloss/chicago/width,width,layer5.csv,1.000,exact_letters,,layer_match
-Q120755990,winding number,https://mathgloss.github.io/MathGloss/chicago/winding_number,winding number,layer4.csv,1.000,exact_letters,Q576728 (1.000; exact_letters) winding number [layer3.csv],layer_match
+Q576728,winding number,https://mathgloss.github.io/MathGloss/chicago/winding_number,winding number,,,,,roundtrip_correction
 Q828111,zero divisor,https://mathgloss.github.io/MathGloss/chicago/zero_divisor,zero divisor,layer3.csv,1.000,exact_letters,Q55638229 (0.867; token_jaccard=0.67) zero-divisor graph [layer4.csv],layer_match
 Q3532117,Alexandroff space,https://mathgloss.github.io/MathGloss/chicago/Alexandroff_space,Alexandrov topology,,,,,wikimapper
 Q2976036,Baire class,https://mathgloss.github.io/MathGloss/chicago/Baire_class,Baire class,,,,,title_lookup_correction
@@ -336,7 +336,7 @@ Q320357,closed,https://mathgloss.github.io/MathGloss/chicago/closed,Closed set,,
 Q165474,commutative,https://mathgloss.github.io/MathGloss/chicago/commutative,Commutative,,,,,wikimapper
 Q522216,commutator subgroup,https://mathgloss.github.io/MathGloss/chicago/commutator_subgroup,Commutator subgroup,,,,,wikimapper
 Q381892,compact,https://mathgloss.github.io/MathGloss/chicago/compact,Compact space,,,,,wikimapper
-Q106323967,complete reducibility,https://mathgloss.github.io/MathGloss/chicago/complete_reducibility,Semisimple,,,,,wikimapper
+Q3478415,complete reducibility,https://mathgloss.github.io/MathGloss/chicago/complete_reducibility,Semisimple,,,,,wikimapper
 Q207476,complex differentiability,https://mathgloss.github.io/MathGloss/chicago/complex_differentiability,Holomorphic function,,,,,wikimapper
 Q2160418,complex integral,https://mathgloss.github.io/MathGloss/chicago/complex_integral,complex integral,,,,,title_lookup_correction
 Q11567,complex numbers,https://mathgloss.github.io/MathGloss/chicago/complex_numbers,Complex numbers,,,,,wikimapper

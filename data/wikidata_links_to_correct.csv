@@ -1,0 +1,10 @@
+Item with the link,Label,Property,Value,Item it belongs to,Label of that item,Value which the first item could have instead,Reason,Page
+Q6664699,locally free sheaf,P4215,algebraic vector bundle,Q23807936,algebraic vector bundle,,"the page is on algebraic vector bundles, which have an item of their own",https://ncatlab.org/nlab/show/algebraic+vector+bundle
+Q803936,Baire space,P4215,Baire space,Q1150180,Baire space,Baire space of sequences,the page is on spaces satisfying the Baire category theorem,https://ncatlab.org/nlab/show/Baire+space
+Q96702378,Compositionality,P4215,compositionality,Q936559,principle of compositionality,,"the page is on the principle, and the item with the link is a journal",https://ncatlab.org/nlab/show/compositionality
+Q174196,ergodic hypothesis,P4215,ergodic theory,Q5498822,ergodic theory,,"the page is on the theory, not on the hypothesis",https://ncatlab.org/nlab/show/ergodic+theory
+Q1096885,lattice,P4215,lattice,Q595364,lattice,lattice (discrete subgroup),the page says that it is on lattices in order theory,https://ncatlab.org/nlab/show/lattice
+Q315434,Paul Painlevé,P4215,Painleve transcendent,Q907724,Painlevé transcendents,,the item with the link is the person,https://ncatlab.org/nlab/show/Painleve+transcendent
+Q4008379,valuation,P4215,valuation,Q852757,valuation,,"the page is on valuations of rings and fields, not on finance",https://ncatlab.org/nlab/show/valuation
+Q3267583,tag system,P7726,PostSystem,Q7233738,Post canonical system,,the page defines Post canonical systems and does not mention tag systems,http://planetmath.org/postsystem
+Q1623338,pseudorandom number generator,P7726,PseudorandomGenerator,Q7255474,pseudorandom generator,,the page gives the definition of complexity theory,http://planetmath.org/pseudorandomgenerator

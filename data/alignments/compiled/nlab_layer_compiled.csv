@@ -84,7 +84,7 @@ Q1687845,algebraic stack,https://ncatlab.org/nlab/show/algebraic+stack,algebraic
 Q205464,algebraic structure,https://ncatlab.org/nlab/show/algebraic+structure,algebraic structure,layer1.csv,1.000,exact_letters,Q121295317 (0.867; token_jaccard=0.67) ordered algebraic structure [layer3.csv]; Q135734842 (0.867; token_jaccard=0.67) trivial algebraic structure [layer4.csv],layer_match
 Q1434805,algebraic surface,https://ncatlab.org/nlab/show/algebraic+surface,algebraic surface,layer3.csv,1.000,exact_letters,,layer_match
 Q4724020,algebraic theory,https://ncatlab.org/nlab/show/algebraic+theory,algebraic theory,,,,,shared_words_correction
-Q4724021,algebraic topology,https://ncatlab.org/nlab/show/algebraic+topology,algebraic topology,layer5.csv,1.000,exact_letters,,layer_match
+Q212803,algebraic topology,https://ncatlab.org/nlab/show/algebraic+topology,algebraic topology,,,,,roundtrip_correction
 Q648995,algebraic variety,https://ncatlab.org/nlab/show/algebraic+variety,algebraic variety,layer5.csv,1.000,exact_letters,,layer_match
 Q23807936,algebraic vector bundle,https://ncatlab.org/nlab/show/algebraic+vector+bundle,algebraic vector bundle,layer4.csv,1.000,exact_letters,Q658429 (0.867; token_jaccard=0.67) vector bundle [layer5.csv],layer_match
 Q1047547,algebraically closed field,https://ncatlab.org/nlab/show/algebraically+closed+field,algebraically closed field,layer4.csv,1.000,exact_letters,Q7254461 (0.900; token_jaccard=0.75) pseudo algebraically closed field [layer4.csv]; Q283684 (0.900; token_jaccard=0.75) quasi-algebraically closed field [layer5.csv],layer_match
@@ -229,7 +229,6 @@ Q174733,bipartite graph,https://ncatlab.org/nlab/show/bipartite+graph,bipartite 
 Q4915506,biproduct,https://ncatlab.org/nlab/show/biproduct,biproduct,layer3.csv,1.000,exact_letters,,layer_match
 Q124684348,birational map,https://ncatlab.org/nlab/show/birational+map,birational map,layer3.csv,1.000,exact_letters,,layer_match
 Q527863,Birch and Swinnerton-Dyer conjecture,https://ncatlab.org/nlab/show/Birch+and+Swinnerton-Dyer+conjecture,Birch and Swinnerton-Dyer conjecture,layer3.csv,1.000,exact_letters,,layer_match
-Q85747361,Birkhoff's theorem,https://ncatlab.org/nlab/show/Birkhoff%27s+theorem,Birkhoff's theorem,layer1.csv,1.000,exact_letters,Q865665 (1.000; exact_letters) Birkhoff's theorem [layer3.csv]; Q17005116 (0.900; token_jaccard=0.75) Birkhoff's representation theorem [layer3.csv],layer_match
 Q866364,bisimulation,https://ncatlab.org/nlab/show/bisimulation,bisimulation,layer4.csv,1.000,exact_letters,,layer_match
 Q131723,bitcoin,https://ncatlab.org/nlab/show/bitcoin,bitcoin,layer5.csv,1.000,exact_letters,,layer_match
 Q663908,bivector,https://ncatlab.org/nlab/show/bivector,bivector,layer3.csv,1.000,exact_letters,,layer_match
@@ -289,7 +288,7 @@ Q2386260,Bézout domain,https://ncatlab.org/nlab/show/B%C3%A9zout+domain,Bézout
 Q1542114,Bézout's theorem,https://ncatlab.org/nlab/show/B%C3%A9zout%27s+theorem,Bézout's theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q5005965,c-theorem,https://ncatlab.org/nlab/show/c-theorem,C-theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q149972,calculus,https://ncatlab.org/nlab/show/calculus,calculus,layer3.csv,1.000,exact_letters,Q602886 (1.000; token_jaccard=1.00) π-calculus [layer5.csv],layer_match
-Q736777,calibration,https://ncatlab.org/nlab/show/calibration,calibration,layer5.csv,1.000,exact_letters,,layer_match
+Q5019833,calibration,https://ncatlab.org/nlab/show/calibration,calibrated geometry,,,,,roundtrip_correction
 Q1027067,Calkin algebra,https://ncatlab.org/nlab/show/Calkin+algebra,Calkin algebra,layer2.csv,1.000,exact_letters,,layer_match
 Q1220611,canonical basis,https://ncatlab.org/nlab/show/canonical+basis,canonical basis,layer2.csv,1.000,exact_letters,,layer_match
 Q844128,canonical bundle,https://ncatlab.org/nlab/show/canonical+bundle,canonical bundle,layer5.csv,1.000,exact_letters,,layer_match
@@ -418,7 +417,7 @@ Q2893695,Cohen-Macaulay ring,https://ncatlab.org/nlab/show/Cohen-Macaulay+ring,C
 Q5141341,coherence theorem,https://ncatlab.org/nlab/show/coherence+theorem,coherence theorem,layer3.csv,1.000,exact_letters,Q7081700 (0.867; token_jaccard=0.67) Oka coherence theorem [layer4.csv],layer_match
 Q2851410,coherent ring,https://ncatlab.org/nlab/show/coherent+ring,coherent ring,layer4.csv,1.000,exact_letters,,layer_match
 Q906907,coherent sheaf,https://ncatlab.org/nlab/show/coherent+sheaf,coherent sheaf,layer4.csv,1.000,exact_letters,,layer_match
-Q5141363,coherent space,https://ncatlab.org/nlab/show/coherent+space,coherent space,layer1.csv,1.000,exact_letters,,layer_match
+Q7575210,coherent space,https://ncatlab.org/nlab/show/coherent+space,spectral space,,,,,roundtrip_correction
 Q97354613,coherent topos,https://ncatlab.org/nlab/show/coherent+topos,coherent topos,layer2.csv,1.000,exact_letters,,layer_match
 Q5141396,cohomological dimension,https://ncatlab.org/nlab/show/cohomological+dimension,cohomological dimension,layer3.csv,1.000,exact_letters,,layer_match
 Q1198376,cohomology,https://ncatlab.org/nlab/show/cohomology,cohomology,layer3.csv,1.000,exact_letters,,layer_match
@@ -432,7 +431,7 @@ Q390741,collineation,https://ncatlab.org/nlab/show/collineation,collineation,lay
 Q5147873,Colombeau algebra,https://ncatlab.org/nlab/show/Colombeau+algebra,Colombeau algebra,layer4.csv,1.000,exact_letters,,layer_match
 Q380528,color charge,https://ncatlab.org/nlab/show/color+charge,color charge,layer3.csv,1.000,exact_letters,,layer_match
 Q5150824,combinatorial design,https://ncatlab.org/nlab/show/combinatorial+design,combinatorial design,layer3.csv,1.000,exact_letters,Q113303619 (0.867; token_jaccard=0.67) quantum combinatorial design [layer4.csv],layer_match
-Q112943973,combinatorial geometry,https://ncatlab.org/nlab/show/combinatorial+geometry,combinatorial geometry,layer3.csv,1.000,exact_letters,,layer_match
+Q3760341,combinatorial geometry,https://ncatlab.org/nlab/show/combinatorial+geometry,combinatorial geometry,layer3.csv,1.000,exact_letters,,layer_match
 Q3526736,combinatorial group theory,https://ncatlab.org/nlab/show/combinatorial+group+theory,combinatorial group theory,layer2.csv,1.000,exact_letters,Q874429 (0.867; token_jaccard=0.67) group theory [layer2.csv],layer_match
 Q2940480,combinatorial map,https://ncatlab.org/nlab/show/combinatorial+map,combinatorial map,layer1.csv,1.000,exact_letters,,layer_match
 Q76592,combinatorics,https://ncatlab.org/nlab/show/combinatorics,combinatorics,layer2.csv,1.000,exact_letters,,layer_match
@@ -640,7 +639,7 @@ Q5252320,Dehn twist,https://ncatlab.org/nlab/show/Dehn+twist,Dehn twist,layer1.c
 Q2067112,del Pezzo surface,https://ncatlab.org/nlab/show/del+Pezzo+surface,del Pezzo surface,layer4.csv,1.000,exact_letters,,layer_match
 Q5253964,Deligne cohomology,https://ncatlab.org/nlab/show/Deligne+cohomology,Deligne cohomology,layer3.csv,1.000,exact_letters,,layer_match
 Q16955706,Deligne-Mumford stack,https://ncatlab.org/nlab/show/Deligne-Mumford+stack,Deligne–Mumford stack,layer2.csv,1.000,exact_letters,,layer_match
-Q5259331,density,https://ncatlab.org/nlab/show/density,density,layer1.csv,1.000,exact_letters,,layer_match
+Q1209467,density,https://ncatlab.org/nlab/show/density,density,,,,,roundtrip_correction
 Q831774,density matrix,https://ncatlab.org/nlab/show/density+matrix,density matrix,layer4.csv,1.000,exact_letters,,layer_match
 Q451323,derivation,https://ncatlab.org/nlab/show/derivation,derivation,layer3.csv,1.000,exact_letters,,layer_match
 Q29175,derivative,https://ncatlab.org/nlab/show/derivative,derivative,layer2.csv,1.000,exact_letters,Q5262614 (1.000; exact_letters) Derivative [layer5.csv],layer_match
@@ -797,7 +796,7 @@ Q938102,elliptic function,https://ncatlab.org/nlab/show/elliptic+function,ellipt
 Q13605872,elliptization conjecture,https://ncatlab.org/nlab/show/elliptization+conjecture,Thurston elliptization conjecture,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q980509,embedding,https://ncatlab.org/nlab/show/embedding,embedding,layer2.csv,1.000,exact_letters,,layer_match
 Q2295354,empty function,https://ncatlab.org/nlab/show/empty+function,empty function,layer2.csv,1.000,exact_letters,,layer_match
-Q3033506,empty graph,https://ncatlab.org/nlab/show/empty+graph,edgeless graph,,,,,shared_words_correction
+Q15838314,empty graph,https://ncatlab.org/nlab/show/empty+graph,order-zero graph,,,,,roundtrip_correction
 Q226183,empty set,https://ncatlab.org/nlab/show/empty+set,empty set,layer2.csv,1.000,exact_letters,Q18160253 (1.000; exact_letters) Emptyset [layer3.csv]; Q10533491 (0.867; token_jaccard=0.67) non-empty set [layer2.csv],layer_match
 Q115801140,empty type,https://ncatlab.org/nlab/show/empty+type,empty type,layer3.csv,1.000,exact_letters,,layer_match
 Q5375781,end,https://ncatlab.org/nlab/show/end,end,layer1.csv,1.000,exact_letters,Q5375782 (1.000; exact_letters) End [layer5.csv]; Q5375783 (1.000; exact_letters) end [layer1.csv],layer_match
@@ -857,7 +856,7 @@ Q5419510,exceptional inverse image,https://ncatlab.org/nlab/show/exceptional+inv
 Q85760041,exceptional Lie algebra,https://ncatlab.org/nlab/show/exceptional+Lie+algebra,exceptional Lie algebra,,,,,shared_words_correction
 Q2436606,exotic R^4,https://ncatlab.org/nlab/show/exotic+R%5E4,exotic R4,layer2.csv,1.000,exact_letters,,layer_match
 Q5420776,expansion,https://ncatlab.org/nlab/show/expansion,expansion,layer4.csv,1.000,exact_letters,,layer_match
-Q2918589,expectation value,https://ncatlab.org/nlab/show/expectation+value,expectation value,layer5.csv,1.000,exact_letters,,layer_match
+Q200125,expectation value,https://ncatlab.org/nlab/show/expectation+value,expectation,,,,,roundtrip_correction
 Q32998717,exponent of a group,https://ncatlab.org/nlab/show/exponent+of+a+group,exponent of a group,layer3.csv,1.000,exact_letters,Q3139500 (0.840; token_jaccard=0.60) holomorph of a group [layer3.csv]; Q915906 (0.840; token_jaccard=0.60) presentation of a group [layer1.csv]; Q112927 (0.840; token_jaccard=0.60) rank of a group [layer2.csv],layer_match
 Q1384674,exponential map,https://ncatlab.org/nlab/show/exponential+map,exponential map,layer3.csv,1.000,exact_letters,,layer_match
 Q4391173,exponential object,https://ncatlab.org/nlab/show/exponential+object,exponential object,layer1.csv,1.000,exact_letters,,layer_match
@@ -1039,7 +1038,7 @@ Q3427418,Galois module,https://ncatlab.org/nlab/show/Galois+module,Galois module
 Q92552,Galois theory,https://ncatlab.org/nlab/show/Galois+theory,Galois theory,layer2.csv,1.000,exact_letters,,layer_match
 Q44455,game theory,https://ncatlab.org/nlab/show/game+theory,game theory,layer4.csv,1.000,exact_letters,Q623221 (0.867; token_jaccard=0.67) algorithmic game theory [layer5.csv]; Q25051509 (0.867; token_jaccard=0.67) behavioral game theory [layer5.csv]; Q1320931 (0.867; token_jaccard=0.67) combinatorial game theory [layer5.csv]; Q2298789 (0.867; token_jaccard=0.67) evolutionary game theory [layer5.csv],layer_match
 Q190573,Gamma function,https://ncatlab.org/nlab/show/Gamma+function,gamma function,layer2.csv,1.000,exact_letters,Q1319246 (0.867; token_jaccard=0.67) incomplete gamma function [layer2.csv]; Q6935136 (0.867; token_jaccard=0.67) multivariate gamma function [layer4.csv]; Q7265303 (0.867; token_jaccard=0.67) q-gamma function [layer2.csv],layer_match
-Q114585938,Gaudin integrable model,https://ncatlab.org/nlab/show/Gaudin+integrable+model,Gaudin model,layer5.csv,0.867,token_jaccard=0.67,,layer_match
+Q116881111,Gaudin integrable model,https://ncatlab.org/nlab/show/Gaudin+integrable+model,classical Gaudin model,,,,,roundtrip_correction
 Q4209335,gauge,https://ncatlab.org/nlab/show/gauge,gauge,layer5.csv,1.000,exact_letters,,layer_match
 Q11301672,gauge group,https://ncatlab.org/nlab/show/gauge+group,gauge group,layer4.csv,1.000,exact_letters,,layer_match
 Q173356,Gauss law,https://ncatlab.org/nlab/show/Gauss+law,Gauss's law,,,,,shared_words_correction
@@ -1097,7 +1096,7 @@ Q569347,graph product,https://ncatlab.org/nlab/show/graph+product,graph product,
 Q25098847,graph quotient,https://ncatlab.org/nlab/show/graph+quotient,quotient graph,layer5.csv,1.000,token_jaccard=1.00,,layer_match
 Q129638,Grassmannian,https://ncatlab.org/nlab/show/Grassmannian,Grassmannian,layer1.csv,1.000,exact_letters,,layer_match
 Q844302,graviphoton,https://ncatlab.org/nlab/show/graviphoton,graviphoton,layer4.csv,1.000,exact_letters,,layer_match
-Q11412,Gravitation,https://ncatlab.org/nlab/show/Gravitation,gravity,,,,,film_correction
+Q5597987,Gravitation,https://ncatlab.org/nlab/show/Gravitation,Gravitation,,,,,roundtrip_correction
 Q18373,gravitational constant,https://ncatlab.org/nlab/show/gravitational+constant,gravitational constant,layer5.csv,1.000,exact_letters,Q78337869 (1.000; exact_letters) gravitational constant [layer5.csv]; Q1496380 (0.867; token_jaccard=0.67) Gaussian gravitational constant [layer5.csv]; Q32021 (0.867; token_jaccard=0.67) gravitational coupling constant [layer5.csv],layer_match
 Q5597999,gravitational instanton,https://ncatlab.org/nlab/show/gravitational+instanton,gravitational instanton,layer4.csv,1.000,exact_letters,,layer_match
 Q11412,gravity,https://ncatlab.org/nlab/show/gravity,gravity,,,,,film_correction
@@ -1351,7 +1350,7 @@ Q7017933,inverse,https://ncatlab.org/nlab/show/inverse,inverse,layer1.csv,1.000,
 Q191884,inverse function,https://ncatlab.org/nlab/show/inverse+function,inverse function,layer2.csv,1.000,exact_letters,Q931001 (0.867; token_jaccard=0.67) inverse function theorem [layer3.csv]; Q640600 (0.867; token_jaccard=0.67) inverse hyperbolic function [layer4.csv]; Q674533 (0.867; token_jaccard=0.67) inverse trigonometric function [layer2.csv],layer_match
 Q931001,inverse function theorem,https://ncatlab.org/nlab/show/inverse+function+theorem,inverse function theorem,layer3.csv,1.000,exact_letters,Q191884 (0.867; token_jaccard=0.67) inverse function [layer2.csv],layer_match
 Q2358071,inverse Galois problem,https://ncatlab.org/nlab/show/inverse+Galois+problem,inverse Galois problem,layer2.csv,1.000,exact_letters,Q1567213 (0.867; token_jaccard=0.67) inverse problem [layer5.csv],layer_match
-Q5637899,inverse image,https://ncatlab.org/nlab/show/inverse+image,preimage,,,,,shared_words_correction
+Q6060386,inverse image,https://ncatlab.org/nlab/show/inverse+image,inverse image functor,,,,,roundtrip_correction
 Q2634828,inverse limit,https://ncatlab.org/nlab/show/inverse+limit,inverse limit,layer2.csv,1.000,exact_letters,,layer_match
 Q17123743,inverse matrix,https://ncatlab.org/nlab/show/inverse+matrix,inverse matrix,layer4.csv,1.000,exact_letters,Q22666682 (0.867; token_jaccard=0.67) inverse-positive matrix [layer4.csv],layer_match
 Q3022118,inverse semigroup,https://ncatlab.org/nlab/show/inverse+semigroup,inverse semigroup,layer4.csv,1.000,exact_letters,Q7661309 (0.867; token_jaccard=0.67) Symmetric inverse semigroup [layer5.csv],layer_match
@@ -1374,7 +1373,7 @@ Q2211166,isometry group,https://ncatlab.org/nlab/show/isometry+group,isometry gr
 Q8346687,isomorphism class,https://ncatlab.org/nlab/show/isomorphism+class,isomorphism class,layer3.csv,1.000,exact_letters,,layer_match
 Q836938,isospin,https://ncatlab.org/nlab/show/isospin,isospin,layer3.csv,1.000,exact_letters,,layer_match
 Q1311829,isosurface,https://ncatlab.org/nlab/show/isosurface,isosurface,layer3.csv,1.000,exact_letters,,layer_match
-Q62561074,isotopy,https://ncatlab.org/nlab/show/isotopy,isotopy,layer4.csv,1.000,exact_letters,,layer_match
+Q13424747,isotopy,https://ncatlab.org/nlab/show/isotopy,isotopy,layer4.csv,1.000,exact_letters,,layer_match
 Q1012612,Iwahori–Hecke algebra,https://ncatlab.org/nlab/show/Iwahori%E2%80%93Hecke+algebra,Iwahori–Hecke algebra,layer1.csv,1.000,exact_letters,,layer_match
 Q6100701,Iwasawa algebra,https://ncatlab.org/nlab/show/Iwasawa+algebra,Iwasawa algebra,layer2.csv,1.000,exact_letters,,layer_match
 Q750099,Iwasawa decomposition,https://ncatlab.org/nlab/show/Iwasawa+decomposition,Iwasawa decomposition,layer3.csv,1.000,exact_letters,,layer_match
@@ -1533,7 +1532,7 @@ Q2379128,Lindström's theorem,https://ncatlab.org/nlab/show/Lindstr%C3%B6m%27s+t
 Q1509762,line bundle,https://ncatlab.org/nlab/show/line+bundle,line bundle,layer4.csv,1.000,exact_letters,Q4748472 (0.867; token_jaccard=0.67) ample line bundle [layer5.csv]; Q6987000 (0.867; token_jaccard=0.67) nef line bundle [layer5.csv],layer_match
 Q467699,line integral,https://ncatlab.org/nlab/show/line+integral,line integral,layer2.csv,1.000,exact_letters,,layer_match
 Q166154,line segment,https://ncatlab.org/nlab/show/line+segment,line segment,layer3.csv,1.000,exact_letters,Q130243373 (0.867; token_jaccard=0.67) directed line segment [layer4.csv]; Q6553330 (0.867; token_jaccard=0.67) line segment intersection [layer3.csv],layer_match
-Q114728146,linear algebra,https://ncatlab.org/nlab/show/linear+algebra,linear algebra,layer2.csv,1.000,exact_letters,Q16977077 (0.867; token_jaccard=0.67) linear Lie algebra [layer5.csv],layer_match
+Q82571,linear algebra,https://ncatlab.org/nlab/show/linear+algebra,linear algebra,layer2.csv,1.000,exact_letters,Q16977077 (0.867; token_jaccard=0.67) linear Lie algebra [layer5.csv],layer_match
 Q6553407,linear algebraic group,https://ncatlab.org/nlab/show/linear+algebraic+group,linear algebraic group,layer4.csv,1.000,exact_letters,Q7574821 (0.900; token_jaccard=0.75) special linear algebraic group [layer5.csv]; Q1695400 (0.867; token_jaccard=0.67) algebraic group [layer5.csv],layer_match
 Q27628,linear combination,https://ncatlab.org/nlab/show/linear+combination,linear combination,layer2.csv,1.000,exact_letters,,layer_match
 Q1129902,linear differential equation,https://ncatlab.org/nlab/show/linear+differential+equation,linear differential equation,layer3.csv,1.000,exact_letters,Q106642755 (0.900; token_jaccard=0.75) homogeneous linear differential equation [layer4.csv]; Q106642756 (0.900; token_jaccard=0.75) inhomogeneous linear differential equation [layer4.csv]; Q11214 (0.867; token_jaccard=0.67) differential equation [layer3.csv]; Q177555 (0.867; token_jaccard=0.67) linear equation [layer5.csv],layer_match
@@ -1687,7 +1686,7 @@ Q6901642,monoidal functor,https://ncatlab.org/nlab/show/monoidal+functor,monoida
 Q6901644,monoidal natural transformation,https://ncatlab.org/nlab/show/monoidal+natural+transformation,monoidal natural transformation,,,,,shared_words_correction
 Q243723,monomial,https://ncatlab.org/nlab/show/monomial,monomial,layer2.csv,1.000,exact_letters,,layer_match
 Q1945067,monomorphism,https://ncatlab.org/nlab/show/monomorphism,monomorphism,layer4.csv,1.000,exact_letters,,layer_match
-Q6901866,monopole,https://ncatlab.org/nlab/show/monopole,monopole,layer2.csv,1.000,exact_letters,,layer_match
+Q354685,monopole,https://ncatlab.org/nlab/show/monopole,monopole,layer2.csv,1.000,exact_letters,,layer_match
 Q392663,Monster group,https://ncatlab.org/nlab/show/Monster+group,monster group,layer2.csv,1.000,exact_letters,Q797816 (0.867; token_jaccard=0.67) baby monster group [layer2.csv]; Q7686763 (0.867; token_jaccard=0.67) Tarski monster group [layer4.csv],layer_match
 Q232207,Monte Carlo method,https://ncatlab.org/nlab/show/Monte+Carlo+method,Monte Carlo method,layer3.csv,1.000,exact_letters,Q1369580 (0.867; token_jaccard=0.67) Monte Carlo [layer5.csv]; Q19894435 (0.867; token_jaccard=0.67) Monte Carlo [layer5.csv]; Q2017186 (0.867; token_jaccard=0.67) Monte Carlo [layer5.csv]; Q21869636 (0.867; token_jaccard=0.67) Monte Carlo [layer5.csv],layer_match
 Q6906971,monus,https://ncatlab.org/nlab/show/monus,monus,layer4.csv,1.000,exact_letters,,layer_match
@@ -1710,8 +1709,8 @@ Q2915234,Motzkin number,https://ncatlab.org/nlab/show/Motzkin+number,Motzkin num
 Q6918890,Moufang loop,https://ncatlab.org/nlab/show/Moufang+loop,Moufang loop,layer1.csv,1.000,exact_letters,Q39485777 (0.867; token_jaccard=0.67) commutative Moufang loop [layer1.csv],layer_match
 Q629085,multi-valued function,https://ncatlab.org/nlab/show/multi-valued+function,multivalued function,layer2.csv,1.000,exact_letters,,layer_match
 Q6934590,multicategory,https://ncatlab.org/nlab/show/multicategory,multicategory,layer1.csv,1.000,exact_letters,,layer_match
-Q15139721,multigraph,https://ncatlab.org/nlab/show/multigraph,multigraph,layer3.csv,1.000,exact_letters,,layer_match
-Q114722758,multilinear algebra,https://ncatlab.org/nlab/show/multilinear+algebra,multilinear algebra (field),layer2.csv,0.867,token_jaccard=0.67,,layer_match
+Q2642629,multigraph,https://ncatlab.org/nlab/show/multigraph,loopless multigraph,,,,,roundtrip_correction
+Q1197190,multilinear algebra,https://ncatlab.org/nlab/show/multilinear+algebra,multilinear algebra,,,,,roundtrip_correction
 Q20820114,multinomial coefficient,https://ncatlab.org/nlab/show/multinomial+coefficient,multinomial coefficient,layer3.csv,1.000,exact_letters,,layer_match
 Q40276,multiplication,https://ncatlab.org/nlab/show/multiplication,multiplication,layer4.csv,1.000,exact_letters,,layer_match
 Q1169249,multiplicative group of integers modulo n,https://ncatlab.org/nlab/show/multiplicative+group+of+integers+modulo+n,multiplicative group of integers modulo n,layer5.csv,1.000,exact_letters,,layer_match
@@ -1857,7 +1856,6 @@ Q7116914,p-adic Teichmüller theory,https://ncatlab.org/nlab/show/p-adic+Teichm%
 Q2043496,p-norm,https://ncatlab.org/nlab/show/p-norm,p-norm,layer3.csv,1.000,exact_letters,,layer_match
 Q286972,p-primary group,https://ncatlab.org/nlab/show/p-primary+group,𝑝-group,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q17118682,P-space,https://ncatlab.org/nlab/show/P-space,P-space,layer2.csv,1.000,exact_letters,Q500716 (1.000; exact_letters) PSPACE [layer2.csv],layer_match
-Q2570803,pair,https://ncatlab.org/nlab/show/pair,pair,layer5.csv,1.000,exact_letters,,layer_match
 Q11681459,pairing,https://ncatlab.org/nlab/show/pairing,pairing,layer5.csv,1.000,exact_letters,,layer_match
 Q48297,parabola,https://ncatlab.org/nlab/show/parabola,parabola,,,,,film_correction
 Q426592,paraconsistent logic,https://ncatlab.org/nlab/show/paraconsistent+logic,paraconsistent logic,layer3.csv,1.000,exact_letters,,layer_match
@@ -1895,7 +1893,7 @@ Q1344007,permanent,https://ncatlab.org/nlab/show/permanent,permanent,layer2.csv,
 Q161519,permutation,https://ncatlab.org/nlab/show/permutation,permutation,layer1.csv,1.000,exact_letters,,layer_match
 Q1412905,permutation group,https://ncatlab.org/nlab/show/permutation+group,permutation group,layer3.csv,1.000,exact_letters,Q7243579 (0.867; token_jaccard=0.67) primitive permutation group [layer4.csv],layer_match
 Q851512,permutation matrix,https://ncatlab.org/nlab/show/permutation+matrix,permutation matrix,layer3.csv,1.000,exact_letters,Q5532500 (0.867; token_jaccard=0.67) generalized permutation matrix [layer5.csv]; Q21045276 (0.867; token_jaccard=0.67) signed permutation matrix [layer5.csv],layer_match
-Q911364,perturbation theory,https://ncatlab.org/nlab/show/perturbation+theory,perturbation theory,layer2.csv,1.000,exact_letters,,layer_match
+Q10886678,perturbation theory,https://ncatlab.org/nlab/show/perturbation+theory,perturbation theory,,,,,roundtrip_correction
 Q17086746,perverse sheaf,https://ncatlab.org/nlab/show/perverse+sheaf,perverse sheaf,layer3.csv,1.000,exact_letters,,layer_match
 Q1529941,Peter-Weyl theorem,https://ncatlab.org/nlab/show/Peter-Weyl+theorem,Peter–Weyl theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q724168,Petri net,https://ncatlab.org/nlab/show/Petri+net,Petri net,layer3.csv,1.000,exact_letters,Q5149232 (0.867; token_jaccard=0.67) coloured Petri net [layer5.csv]; Q67167737 (0.867; token_jaccard=0.67) Hierarchical Petri net [layer4.csv]; Q119412197 (0.867; token_jaccard=0.67) hybrid Petri net [layer4.csv]; Q7617809 (0.867; token_jaccard=0.67) Stochastic Petri net [layer4.csv],layer_match
@@ -1965,7 +1963,7 @@ Q7239192,pre-abelian category,https://ncatlab.org/nlab/show/pre-abelian+category
 Q2099981,pre-additive category,https://ncatlab.org/nlab/show/pre-additive+category,preadditive category,layer2.csv,1.000,exact_letters,Q4681343 (0.867; token_jaccard=0.67) additive category [layer4.csv],layer_match
 Q7239170,pre-Lie algebra,https://ncatlab.org/nlab/show/pre-Lie+algebra,pre-Lie algebra,layer1.csv,1.000,exact_letters,Q664495 (0.867; token_jaccard=0.67) Lie algebra [layer5.csv],layer_match
 Q1754327,preconditioner,https://ncatlab.org/nlab/show/preconditioner,preconditioner,layer1.csv,1.000,exact_letters,,layer_match
-Q35148,predicate logic,https://ncatlab.org/nlab/show/predicate+logic,predicate logic,layer2.csv,1.000,exact_letters,,layer_match
+Q4055684,predicate logic,https://ncatlab.org/nlab/show/predicate+logic,first-order logic,,,,,roundtrip_correction
 Q5637899,preimage,https://ncatlab.org/nlab/show/preimage,preimage,,,,,name_correction
 Q956059,Presburger arithmetic,https://ncatlab.org/nlab/show/Presburger+arithmetic,Presburger arithmetic,layer3.csv,1.000,exact_letters,,layer_match
 Q7241077,presheaf,https://ncatlab.org/nlab/show/presheaf,presheaf,layer3.csv,1.000,exact_letters,,layer_match
@@ -2069,7 +2067,7 @@ Q17105415,quantum inverse scattering method,https://ncatlab.org/nlab/show/quantu
 Q1206311,quantum logic,https://ncatlab.org/nlab/show/quantum+logic,quantum logic,layer4.csv,1.000,exact_letters,,layer_match
 Q830791,quantum superposition,https://ncatlab.org/nlab/show/quantum+superposition,quantum superposition,layer1.csv,1.000,exact_letters,,layer_match
 Q2081419,quantum technology,https://ncatlab.org/nlab/show/quantum+technology,quantum technology,layer4.csv,1.000,exact_letters,,layer_match
-Q30678451,quark,https://ncatlab.org/nlab/show/quark,Quark,layer4.csv,1.000,exact_letters,Q3927080 (1.000; exact_letters) Quark [layer5.csv],layer_match
+Q6718,quark,https://ncatlab.org/nlab/show/quark,quark,,,,,roundtrip_correction
 Q7269442,quasi-category,https://ncatlab.org/nlab/show/quasi-category,quasi-category,layer4.csv,1.000,exact_letters,,layer_match
 Q117375236,quasi-free algebra,https://ncatlab.org/nlab/show/quasi-free+algebra,Quasi-free algebra,layer3.csv,1.000,exact_letters,Q5500180 (0.867; token_jaccard=0.67) free algebra [layer4.csv],layer_match
 Q2835962,quasi-Hopf algebra,https://ncatlab.org/nlab/show/quasi-Hopf+algebra,quasi-Hopf algebra,layer1.csv,1.000,exact_letters,Q1627597 (0.867; token_jaccard=0.67) Hopf algebra [layer5.csv],layer_match
@@ -2138,7 +2136,7 @@ Q46996054,real vector space,https://ncatlab.org/nlab/show/real+vector+space,real
 Q3075242,reciprocal function,https://ncatlab.org/nlab/show/reciprocal+function,reciprocal function,layer2.csv,1.000,exact_letters,,layer_match
 Q4967193,rectification,https://ncatlab.org/nlab/show/rectification,rectification,layer5.csv,1.000,exact_letters,,layer_match
 Q179976,recursion,https://ncatlab.org/nlab/show/recursion,recursion,layer5.csv,1.000,exact_letters,,layer_match
-Q115471355,recursive function,https://ncatlab.org/nlab/show/recursive+function,recursive function,layer3.csv,1.000,exact_letters,Q284164 (1.000; token_jaccard=1.00) μ-recursive function [layer3.csv]; Q1570472 (0.867; token_jaccard=0.67) primitive recursive function [layer4.csv],layer_match
+Q284164,recursive function,https://ncatlab.org/nlab/show/recursive+function,μ-recursive function,,,,,roundtrip_correction
 Q877945,recursive set,https://ncatlab.org/nlab/show/recursive+set,recursive set,layer3.csv,1.000,exact_letters,,layer_match
 Q76250,redshift,https://ncatlab.org/nlab/show/redshift,redshift,layer5.csv,1.000,exact_letters,,layer_match
 Q7306331,reduced homology,https://ncatlab.org/nlab/show/reduced+homology,reduced homology,layer4.csv,1.000,exact_letters,,layer_match
@@ -2212,7 +2210,7 @@ Q1262627,rigged Hilbert space,https://ncatlab.org/nlab/show/rigged+Hilbert+space
 Q121546687,right adjoint,https://ncatlab.org/nlab/show/right+adjoint,right adjoint,layer3.csv,1.000,exact_letters,,layer_match
 Q158688,right triangle,https://ncatlab.org/nlab/show/right+triangle,right triangle,layer5.csv,1.000,exact_letters,,layer_match
 Q2037529,rigid body dynamics,https://ncatlab.org/nlab/show/rigid+body+dynamics,rigid body dynamics,,,,,shared_words_correction
-Q161172,Ring,https://ncatlab.org/nlab/show/Ring,ring,layer3.csv,1.000,exact_letters,Q25415527 (1.000; exact_letters) Ring [layer5.csv]; Q531328 (1.000; exact_letters) Ring [layer5.csv]; Q60837942 (1.000; exact_letters) Ring [layer5.csv]; Q111962410 (1.000; token_jaccard=1.00) Ring Ring [layer5.csv],layer_match
+Q5051859,Ring,https://ncatlab.org/nlab/show/Ring,category of rings,,,,,roundtrip_correction
 Q161172,ring,https://ncatlab.org/nlab/show/ring,ring,layer3.csv,1.000,exact_letters,Q25415527 (1.000; exact_letters) Ring [layer5.csv]; Q531328 (1.000; exact_letters) Ring [layer5.csv]; Q60837942 (1.000; exact_letters) Ring [layer5.csv]; Q111962410 (1.000; token_jaccard=1.00) Ring Ring [layer5.csv],layer_match
 Q7334821,ring spectrum,https://ncatlab.org/nlab/show/ring+spectrum,ring spectrum,layer2.csv,1.000,exact_letters,Q16950624 (0.867; token_jaccard=0.67) commutative ring spectrum [layer2.csv],layer_match
 Q1208658,ring theory,https://ncatlab.org/nlab/show/ring+theory,ring theory,layer2.csv,1.000,exact_letters,,layer_match
@@ -2292,7 +2290,7 @@ Q526205,separable closure,https://ncatlab.org/nlab/show/separable+closure,separa
 Q680081,separable space,https://ncatlab.org/nlab/show/separable+space,separable space,layer2.csv,1.000,exact_letters,,layer_match
 Q17131030,separated morphism,https://ncatlab.org/nlab/show/separated+morphism,separated morphism,,,,,shared_words_correction
 Q121142028,separating vector,https://ncatlab.org/nlab/show/separating+vector,separating vector,layer3.csv,1.000,exact_letters,,layer_match
-Q130565502,separator,https://ncatlab.org/nlab/show/separator,SEPARATOR,layer4.csv,1.000,exact_letters,,layer_match
+Q17000267,separator,https://ncatlab.org/nlab/show/separator,generator,,,,,roundtrip_correction
 Q133250,sequence,https://ncatlab.org/nlab/show/sequence,sequence,,,,,name_correction
 Q289411,sequence space,https://ncatlab.org/nlab/show/sequence+space,sequence space,,,,,name_correction
 Q1771121,sequent calculus,https://ncatlab.org/nlab/show/sequent+calculus,sequent calculus,layer1.csv,1.000,exact_letters,,layer_match
@@ -2301,7 +2299,7 @@ Q11095962,Serre duality,https://ncatlab.org/nlab/show/Serre+duality,Serre dualit
 Q7455410,Serre spectral sequence,https://ncatlab.org/nlab/show/Serre+spectral+sequence,Serre spectral sequence,layer1.csv,1.000,exact_letters,Q3503315 (0.867; token_jaccard=0.67) spectral sequence [layer2.csv]; Q6708764 (0.840; token_jaccard=0.60) Lyndon–Hochschild–Serre spectral sequence [layer3.csv],layer_match
 Q7455422,Serre-Swan theorem,https://ncatlab.org/nlab/show/Serre-Swan+theorem,Serre–Swan theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q1931224,sesquilinear form,https://ncatlab.org/nlab/show/sesquilinear+form,sesquilinear form,layer4.csv,1.000,exact_letters,,layer_match
-Q36161,Set,https://ncatlab.org/nlab/show/Set,set,,,,,name_correction
+Q2518298,Set,https://ncatlab.org/nlab/show/Set,category of sets,,,,,roundtrip_correction
 Q36161,set,https://ncatlab.org/nlab/show/set,set,,,,,name_correction
 Q12482,set theory,https://ncatlab.org/nlab/show/set+theory,set theory,layer2.csv,1.000,exact_letters,Q341810 (0.867; token_jaccard=0.67) Ackermann set theory [layer3.csv]; Q681771 (0.867; token_jaccard=0.67) alternative set theory [layer3.csv]; Q904423 (0.867; token_jaccard=0.67) axiomatic set theory [layer5.csv]; Q5051817 (0.867; token_jaccard=0.67) categorical set theory [layer3.csv],layer_match
 Q7456758,setoid,https://ncatlab.org/nlab/show/setoid,setoid,layer1.csv,1.000,exact_letters,,layer_match
@@ -2365,7 +2363,7 @@ Q669056,Slater determinant,https://ncatlab.org/nlab/show/Slater+determinant,Slat
 Q7540228,slice knot,https://ncatlab.org/nlab/show/slice+knot,slice knot,layer3.csv,1.000,exact_letters,,layer_match
 Q17093903,slice theorem,https://ncatlab.org/nlab/show/slice+theorem,slice theorem,layer3.csv,1.000,exact_letters,Q7249438 (0.867; token_jaccard=0.67) Projection-slice theorem [layer4.csv],layer_match
 Q10567583,small category,https://ncatlab.org/nlab/show/small+category,small category,layer2.csv,1.000,exact_letters,Q121771058 (0.867; token_jaccard=0.67) locally small category [layer3.csv],layer_match
-Q13581127,small set,https://ncatlab.org/nlab/show/small+set,small set,layer4.csv,1.000,exact_letters,,layer_match
+Q7543576,small set,https://ncatlab.org/nlab/show/small+set,small set,,,,,roundtrip_correction
 Q7544035,smart contract,https://ncatlab.org/nlab/show/smart+contract,smart contract,layer5.csv,1.000,exact_letters,Q85827478 (0.867; token_jaccard=0.67) smart contract platform [layer5.csv],layer_match
 Q2295009,smash product,https://ncatlab.org/nlab/show/smash+product,smash product,layer2.csv,1.000,exact_letters,,layer_match
 Q7545384,Smith normal form,https://ncatlab.org/nlab/show/Smith+normal+form,Smith normal form,layer2.csv,1.000,exact_letters,Q1999329 (0.867; token_jaccard=0.67) normal form [layer5.csv],layer_match
@@ -2406,13 +2404,13 @@ Q3503315,spectral sequence,https://ncatlab.org/nlab/show/spectral+sequence,spect
 Q1425077,spectral theorem,https://ncatlab.org/nlab/show/spectral+theorem,spectral theorem,layer3.csv,1.000,exact_letters,Q5503260 (0.867; token_jaccard=0.67) Freudenthal spectral theorem [layer5.csv],layer_match
 Q7575269,Spectrum,https://ncatlab.org/nlab/show/Spectrum,spectrum,,,,,name_correction
 Q7575269,spectrum,https://ncatlab.org/nlab/show/spectrum,spectrum,,,,,name_correction
-Q16950624,spectrum of a commutative ring,https://ncatlab.org/nlab/show/spectrum+of+a+commutative+ring,commutative ring spectrum,layer2.csv,0.940,of_swap:commutative ring spectrum,Q1154351 (0.920; token_jaccard=0.80) spectrum of a ring [layer2.csv]; Q91442652 (0.867; token_jaccard=0.67) maximal spectrum of a ring [layer2.csv],layer_match
+Q1154351,spectrum of a commutative ring,https://ncatlab.org/nlab/show/spectrum+of+a+commutative+ring,spectrum of a ring,,,,,roundtrip_correction
 Q130529047,spectrum of a graph,https://ncatlab.org/nlab/show/spectrum+of+a+graph,graph spectrum,layer3.csv,0.940,of_swap:graph spectrum,Q182598 (0.840; token_jaccard=0.60) graph of a function [layer2.csv]; Q3490774 (0.840; token_jaccard=0.60) spectrum of a matrix [layer2.csv]; Q1154351 (0.840; token_jaccard=0.60) spectrum of a ring [layer2.csv]; Q7623247 (0.840; token_jaccard=0.60) strength of a graph [layer3.csv],layer_match
 Q3711325,speed,https://ncatlab.org/nlab/show/speed,speed,,,,,film_correction
-Q7575582,speed of light,https://ncatlab.org/nlab/show/speed+of+light,speed of light,layer4.csv,1.000,exact_letters,Q247276 (0.900; token_jaccard=0.75) variable speed of light [layer4.csv]; Q1164669 (0.840; token_jaccard=0.60) one-way speed of light [layer4.csv]; Q2111 (0.840; token_jaccard=0.60) speed of light in vacuum [layer3.csv],layer_match
+Q2111,speed of light,https://ncatlab.org/nlab/show/speed+of+light,speed of light in vacuum,,,,,roundtrip_correction
 Q7576231,Spencer cohomology,https://ncatlab.org/nlab/show/Spencer+cohomology,Spencer cohomology,layer3.csv,1.000,exact_letters,,layer_match
 Q12507,SPHERE,https://ncatlab.org/nlab/show/SPHERE,sphere,layer2.csv,1.000,exact_letters,Q744500 (1.000; exact_letters) Sphere [layer5.csv],layer_match
-Q12507,sphere,https://ncatlab.org/nlab/show/sphere,sphere,layer2.csv,1.000,exact_letters,Q744500 (1.000; exact_letters) Sphere [layer5.csv],layer_match
+Q306610,sphere,https://ncatlab.org/nlab/show/sphere,n-sphere,,,,,roundtrip_correction
 Q565198,sphere eversion,https://ncatlab.org/nlab/show/sphere+eversion,sphere eversion,layer5.csv,1.000,exact_letters,,layer_match
 Q900117,sphere packing,https://ncatlab.org/nlab/show/sphere+packing,sphere packing,layer5.csv,1.000,exact_letters,Q3796746 (0.867; token_jaccard=0.67) Apollonian sphere packing [layer5.csv],layer_match
 Q123699868,spherical braid group,https://ncatlab.org/nlab/show/spherical+braid+group,Spherical braid group,,,,,shared_words_correction
@@ -2467,7 +2465,7 @@ Q7617407,Stinespring factorization theorem,https://ncatlab.org/nlab/show/Stinesp
 Q470877,Stirling's approximation,https://ncatlab.org/nlab/show/Stirling%27s+approximation,Stirling's approximation,layer3.csv,1.000,exact_letters,,layer_match
 Q176737,stochastic process,https://ncatlab.org/nlab/show/stochastic+process,stochastic process,layer1.csv,1.000,exact_letters,Q5165521 (0.867; token_jaccard=0.67) continuous stochastic process [layer4.csv],layer_match
 Q7618550,Stokes phenomenon,https://ncatlab.org/nlab/show/Stokes+phenomenon,Stokes phenomenon,layer1.csv,1.000,exact_letters,,layer_match
-Q467756,Stokes theorem,https://ncatlab.org/nlab/show/Stokes+theorem,Stokes' theorem,layer3.csv,1.000,exact_letters,Q10861254 (0.867; token_jaccard=0.67) generalized Stokes' theorem [layer3.csv],layer_match
+Q10861254,Stokes theorem,https://ncatlab.org/nlab/show/Stokes+theorem,generalized Stokes' theorem,,,,,roundtrip_correction
 Q7619060,Stone duality,https://ncatlab.org/nlab/show/Stone+duality,Stone duality,layer1.csv,1.000,exact_letters,,layer_match
 Q30587585,Stone space,https://ncatlab.org/nlab/show/Stone+space,Stone space,layer3.csv,1.000,exact_letters,,layer_match
 Q7619449,Stone-von Neumann theorem,https://ncatlab.org/nlab/show/Stone-von+Neumann+theorem,Stone–von Neumann theorem,layer3.csv,1.000,exact_letters,Q528987 (0.840; token_jaccard=0.60) von Neumann bicommutant theorem [layer4.csv]; Q7941491 (0.840; token_jaccard=0.60) Von Neumann's theorem [layer5.csv]; Q7990342 (0.840; token_jaccard=0.60) Weyl–von Neumann theorem [layer5.csv],layer_match
@@ -2489,7 +2487,7 @@ Q7623979,string group,https://ncatlab.org/nlab/show/string+group,string group,la
 Q33198,String Theory,https://ncatlab.org/nlab/show/String+Theory,string theory,,,,,shared_words_correction
 Q33198,string theory,https://ncatlab.org/nlab/show/string+theory,string theory,,,,,shared_words_correction
 Q131515501,structural set theory,https://ncatlab.org/nlab/show/structural+set+theory,Structural set theory,,,,,shared_words_correction
-Q1851710,structure,https://ncatlab.org/nlab/show/structure,structure,layer2.csv,1.000,exact_letters,,layer_match
+Q748349,structure,https://ncatlab.org/nlab/show/structure,mathematical structure,,,,,roundtrip_correction
 Q1851710,structure (model theory),https://ncatlab.org/nlab/show/structure+%28model+theory%29,structure (model theory),,,,,shared_words_correction
 Q91435750,structure sheaf,https://ncatlab.org/nlab/show/structure+sheaf,structure sheaf,layer3.csv,1.000,exact_letters,,layer_match
 Q7888360,structure theorem for finitely generated modules over a principal ideal domain,https://ncatlab.org/nlab/show/structure+theorem+for+finitely+generated+modules+over+a+principal+ideal+domain,structure theorem for finitely generated modules over a principal ideal domain,layer3.csv,1.000,exact_letters,,layer_match
@@ -2516,7 +2514,7 @@ Q929536,subring,https://ncatlab.org/nlab/show/subring,subring,layer4.csv,1.000,e
 Q177646,subset,https://ncatlab.org/nlab/show/subset,subset,layer2.csv,1.000,exact_letters,,layer_match
 Q91328142,subspace,https://ncatlab.org/nlab/show/subspace,subspace,layer2.csv,1.000,exact_letters,,layer_match
 Q660730,subspace topology,https://ncatlab.org/nlab/show/subspace+topology,subspace topology,layer5.csv,1.000,exact_letters,,layer_match
-Q28458126,substitution,https://ncatlab.org/nlab/show/substitution,substitution,layer4.csv,1.000,exact_letters,,layer_match
+Q1522579,substitution,https://ncatlab.org/nlab/show/substitution,substitution,,,,,roundtrip_correction
 Q40754,subtraction,https://ncatlab.org/nlab/show/subtraction,subtraction,,,,,film_correction
 Q17089125,Sullivan conjecture,https://ncatlab.org/nlab/show/Sullivan+conjecture,Sullivan conjecture,layer3.csv,1.000,exact_letters,,layer_match
 Q1133024,super Lie algebra,https://ncatlab.org/nlab/show/super+Lie+algebra,Lie superalgebra,,,,,shared_words_correction
@@ -2579,7 +2577,7 @@ Q7687976,Tate curve,https://ncatlab.org/nlab/show/Tate+curve,Tate curve,layer1.c
 Q7687981,Tate module,https://ncatlab.org/nlab/show/Tate+module,Tate module,layer1.csv,1.000,exact_letters,Q5876144 (0.867; token_jaccard=0.67) Hodge–Tate module [layer4.csv],layer_match
 Q30704533,Tate vector space,https://ncatlab.org/nlab/show/Tate+vector+space,Tate vector space,,,,,shared_words_correction
 Q7688027,Tate–Shafarevich group,https://ncatlab.org/nlab/show/Tate%E2%80%93Shafarevich+group,Tate–Shafarevich group,layer1.csv,1.000,exact_letters,,layer_match
-Q3535240,tau-function,https://ncatlab.org/nlab/show/tau-function,tau-function,layer5.csv,1.000,exact_letters,Q104869809 (1.000; exact_letters) Tau function [layer1.csv],layer_match
+Q104869809,tau-function,https://ncatlab.org/nlab/show/tau-function,Tau function,,,,,roundtrip_correction
 Q4016655,Taub-NUT space,https://ncatlab.org/nlab/show/Taub-NUT+space,Taub–NUT space,layer3.csv,1.000,exact_letters,,layer_match
 Q209555,tautology,https://ncatlab.org/nlab/show/tautology,tautology,layer2.csv,1.000,exact_letters,Q7688964 (1.000; exact_letters) tautology [layer3.csv],layer_match
 Q131187,Taylor series,https://ncatlab.org/nlab/show/Taylor+series,Taylor series,layer1.csv,1.000,exact_letters,,layer_match
@@ -2606,7 +2604,7 @@ Q114682681,theory of algebraically closed fields,https://ncatlab.org/nlab/show/t
 Q1103484,thermodynamic limit,https://ncatlab.org/nlab/show/thermodynamic+limit,thermodynamic limit,layer1.csv,1.000,exact_letters,,layer_match
 Q7783545,Theta characteristic,https://ncatlab.org/nlab/show/Theta+characteristic,theta characteristic,layer3.csv,1.000,exact_letters,,layer_match
 Q1154787,theta function,https://ncatlab.org/nlab/show/theta+function,theta function,layer3.csv,1.000,exact_letters,Q3848697 (0.867; token_jaccard=0.67) Q-theta function [layer2.csv]; Q2630765 (0.867; token_jaccard=0.67) Ramanujan theta function [layer1.csv]; Q120377815 (0.867; token_jaccard=0.67) Riemann theta function [layer1.csv],layer_match
-Q121224584,thin category,https://ncatlab.org/nlab/show/thin+category,thin category,layer3.csv,1.000,exact_letters,,layer_match
+Q7233031,thin category,https://ncatlab.org/nlab/show/thin+category,thin category,layer3.csv,1.000,exact_letters,,layer_match
 Q3527000,Thom isomorphism,https://ncatlab.org/nlab/show/Thom+isomorphism,Thom isomorphism,layer1.csv,1.000,exact_letters,,layer_match
 Q2421733,Thom space,https://ncatlab.org/nlab/show/Thom+space,Thom space,layer1.csv,1.000,exact_letters,,layer_match
 Q56632417,Thom spectrum,https://ncatlab.org/nlab/show/Thom+spectrum,Thom spectrum,layer2.csv,1.000,exact_letters,,layer_match
@@ -2647,7 +2645,7 @@ Q1892644,torsion of a curve,https://ncatlab.org/nlab/show/torsion+of+a+curve,tor
 Q7827207,torsion sheaf,https://ncatlab.org/nlab/show/torsion+sheaf,torsion sheaf,layer4.csv,1.000,exact_letters,,layer_match
 Q2293759,torsion subgroup,https://ncatlab.org/nlab/show/torsion+subgroup,torsion subgroup,layer4.csv,1.000,exact_letters,,layer_match
 Q7827200,torsion-free module,https://ncatlab.org/nlab/show/torsion-free+module,torsion-free module,layer3.csv,1.000,exact_letters,Q1292333 (0.867; token_jaccard=0.67) free module [layer4.csv],layer_match
-Q17104225,torsor,https://ncatlab.org/nlab/show/torsor,torsor,layer4.csv,1.000,exact_letters,,layer_match
+Q3755543,torsor,https://ncatlab.org/nlab/show/torsor,principal homogeneous space,,,,,roundtrip_correction
 Q12510,torus,https://ncatlab.org/nlab/show/torus,torus,layer4.csv,1.000,exact_letters,,layer_match
 Q1892897,torus knot,https://ncatlab.org/nlab/show/torus+knot,torus knot,layer4.csv,1.000,exact_letters,,layer_match
 Q636889,total derivative,https://ncatlab.org/nlab/show/total+derivative,total derivative,layer1.csv,1.000,exact_letters,,layer_match
@@ -2816,7 +2814,7 @@ Q7996766,Whitney extension theorem,https://ncatlab.org/nlab/show/Whitney+extensi
 Q3754618,Whittaker function,https://ncatlab.org/nlab/show/Whittaker+function,Whittaker function,layer3.csv,1.000,exact_letters,,layer_match
 Q1807879,Wick rotation,https://ncatlab.org/nlab/show/Wick+rotation,Wick rotation,layer4.csv,1.000,exact_letters,,layer_match
 Q206552,Wilson loop,https://ncatlab.org/nlab/show/Wilson+loop,Wilson loop,layer4.csv,1.000,exact_letters,,layer_match
-Q120755990,winding number,https://ncatlab.org/nlab/show/winding+number,winding number,layer4.csv,1.000,exact_letters,Q576728 (1.000; exact_letters) winding number [layer3.csv],layer_match
+Q576728,winding number,https://ncatlab.org/nlab/show/winding+number,winding number,,,,,roundtrip_correction
 Q8028565,Witten conjecture,https://ncatlab.org/nlab/show/Witten+conjecture,Witten conjecture,layer3.csv,1.000,exact_letters,,layer_match
 Q8028562,Witten index,https://ncatlab.org/nlab/show/Witten+index,Witten index,layer3.csv,1.000,exact_letters,,layer_match
 Q10944557,word,https://ncatlab.org/nlab/show/word,word,layer1.csv,1.000,exact_letters,Q2594083 (1.000; exact_letters) word [layer3.csv],layer_match
@@ -2834,7 +2832,7 @@ Q204,zero,https://ncatlab.org/nlab/show/zero,zero,,,,,film_correction
 Q682353,zero function,https://ncatlab.org/nlab/show/zero+function,zero function,layer2.csv,1.000,exact_letters,,layer_match
 Q124407607,zero ideal,https://ncatlab.org/nlab/show/zero+ideal,zero ideal,layer3.csv,1.000,exact_letters,,layer_match
 Q2905069,zero morphism,https://ncatlab.org/nlab/show/zero+morphism,zero morphism,layer5.csv,1.000,exact_letters,,layer_match
-Q16089841,zero object,https://ncatlab.org/nlab/show/zero+object,zero object,layer1.csv,1.000,exact_letters,Q91432807 (1.000; exact_letters) zero object [layer2.csv],layer_match
+Q91432807,zero object,https://ncatlab.org/nlab/show/zero+object,zero object,,,,,roundtrip_correction
 Q488630,zero vector,https://ncatlab.org/nlab/show/zero+vector,zero vector,layer3.csv,1.000,exact_letters,Q2004761 (0.867; token_jaccard=0.67) zero vector space [layer4.csv],layer_match
 Q828111,zero-divisor,https://ncatlab.org/nlab/show/zero-divisor,zero divisor,layer3.csv,1.000,exact_letters,Q55638229 (0.867; token_jaccard=0.67) zero-divisor graph [layer4.csv],layer_match
 Q196822,zeta function,https://ncatlab.org/nlab/show/zeta+function,zeta function,layer2.csv,1.000,exact_letters,Q4699088 (0.867; token_jaccard=0.67) Airy zeta function [layer2.csv]; Q4861566 (0.867; token_jaccard=0.67) Barnes zeta function [layer5.csv]; Q4899294 (0.867; token_jaccard=0.67) Beurling zeta function [layer1.csv]; Q1182160 (0.867; token_jaccard=0.67) Dedekind zeta function [layer5.csv],layer_match
@@ -2903,7 +2901,7 @@ Q4688931,affine Grassmannian,https://ncatlab.org/nlab/show/affine+Grassmannian,A
 Q4688943,affine logic,https://ncatlab.org/nlab/show/affine+logic,Affine logic,,,,,layer_miss_wikimapper
 Q91435997,affine scheme,https://ncatlab.org/nlab/show/affine+scheme,affine scheme,,,,,title_lookup_correction
 Q3554813,affine variety,https://ncatlab.org/nlab/show/affine+variety,Affine variety,,,,,layer_miss_wikimapper
-Q4691672,Agda,https://ncatlab.org/nlab/show/Agda,Agda,,,,,layer_miss_wikimapper
+Q20479,Agda,https://ncatlab.org/nlab/show/Agda,Agda,,,,,roundtrip_correction
 Q102409779,Agnès Beaudry,https://ncatlab.org/nlab/show/Agn%C3%A8s+Beaudry,Agnès Beaudry,,,,,layer_miss_wikimapper
 Q17338668,AGT correspondence,https://ncatlab.org/nlab/show/AGT+correspondence,AGT correspondence,,,,,layer_miss_wikimapper
 Q400083,Aharonov-Bohm effect,https://ncatlab.org/nlab/show/Aharonov-Bohm+effect,Aharonov–Bohm effect,,,,,layer_miss_wikimapper
@@ -3270,7 +3268,7 @@ Q3913,binary number,https://ncatlab.org/nlab/show/binary+number,Binary notation,
 Q3142966,binary pulsar,https://ncatlab.org/nlab/show/binary+pulsar,Binary pulsar,,,,,layer_miss_wikimapper
 Q420,biology,https://ncatlab.org/nlab/show/biology,BiologicalScience,,,,,layer_miss_wikimapper
 Q1879333,birational geometry,https://ncatlab.org/nlab/show/birational+geometry,Birational geometry,,,,,layer_miss_wikimapper
-Q98000240,Birkhoff decomposition,https://ncatlab.org/nlab/show/Birkhoff+decomposition,Birkhoff decomposition,,,,,layer_miss_wikimapper
+Q4916481,Birkhoff decomposition,https://ncatlab.org/nlab/show/Birkhoff+decomposition,Birkhoff factorization,,,,,roundtrip_correction
 Q7456758,Bishop set,https://ncatlab.org/nlab/show/Bishop+set,Setoid,,,,,layer_miss_wikimapper
 Q973690,bitopological space,https://ncatlab.org/nlab/show/bitopological+space,Bitopological space,,,,,layer_miss_wikimapper
 Q879454,Bjorn Poonen,https://ncatlab.org/nlab/show/Bjorn+Poonen,Bjorn Poonen,,,,,layer_miss_wikimapper
@@ -3307,7 +3305,7 @@ Q4947448,bosonization,https://ncatlab.org/nlab/show/bosonization,Bosonization,,,
 Q4948320,Bost-Connes system,https://ncatlab.org/nlab/show/Bost-Connes+system,Bost–Connes system,,,,,layer_miss_wikimapper
 Q6786,bottom quark,https://ncatlab.org/nlab/show/bottom+quark,Bottom quark,,,,,layer_miss_wikimapper
 Q908049,bound state,https://ncatlab.org/nlab/show/bound+state,Bound state,,,,,layer_miss_wikimapper
-Q1332643,boundary condition,https://ncatlab.org/nlab/show/boundary+condition,Boundary condition,,,,,layer_miss_wikimapper
+Q18382796,boundary condition,https://ncatlab.org/nlab/show/boundary+condition,boundary condition,,,,,roundtrip_correction
 Q4949964,boundary conformal field theory,https://ncatlab.org/nlab/show/boundary+conformal+field+theory,Boundary conformal field theory,,,,,layer_miss_wikimapper
 Q403056,Bourbaki,https://ncatlab.org/nlab/show/Bourbaki,Bourbaki,,,,,layer_miss_wikimapper
 Q17003697,Bousfield localization,https://ncatlab.org/nlab/show/Bousfield+localization,Bousfield localization,,,,,layer_miss_wikimapper
@@ -3317,7 +3315,6 @@ Q59090,bra-ket,https://ncatlab.org/nlab/show/bra-ket,Bra–ket notation,,,,,laye
 Q896541,brace,https://ncatlab.org/nlab/show/brace,Brace,,,,,layer_miss_wikimapper
 Q4956410,branched cover,https://ncatlab.org/nlab/show/branched+cover,Branched covering,,,,,layer_miss_wikimapper
 Q4956412,branched manifold,https://ncatlab.org/nlab/show/branched+manifold,Branched manifold,,,,,layer_miss_wikimapper
-Q116909111,branching,https://ncatlab.org/nlab/show/branching,Branching,,,,,layer_miss_wikimapper
 Q133500529,Brandenberger-Vafa mechanism,https://ncatlab.org/nlab/show/Brandenberger-Vafa+mechanism,Brandenberger–Vafa mechanism,,,,,layer_miss_wikimapper
 Q4957140,Brandon Williams,https://ncatlab.org/nlab/show/Brandon+Williams,Brandon Williams (American football),,,,,layer_miss_wikimapper
 Q1196038,Brandt groupoid,https://ncatlab.org/nlab/show/Brandt+groupoid,Groupoid,,,,,layer_miss_wikimapper
@@ -3335,7 +3332,7 @@ Q96373948,Bridgeland stability condition,https://ncatlab.org/nlab/show/Bridgelan
 Q917246,Brillouin zone,https://ncatlab.org/nlab/show/Brillouin+zone,Brillouin zone,,,,,layer_miss_wikimapper
 Q18719230,Brooke Shipley,https://ncatlab.org/nlab/show/Brooke+Shipley,Brooke Shipley,,,,,layer_miss_wikimapper
 Q1144897,Brouwer's fixed point theorem,https://ncatlab.org/nlab/show/Brouwer%27s+fixed+point+theorem,Brouwer fixed-point theorem,,,,,layer_miss_wikimapper
-Q15784981,BRST,https://ncatlab.org/nlab/show/BRST,BRST,,,,,layer_miss_wikimapper
+Q2752849,BRST,https://ncatlab.org/nlab/show/BRST,BRST quantization,,,,,roundtrip_correction
 Q4977117,Bruce Bartlett,https://ncatlab.org/nlab/show/Bruce+Bartlett,Bruce Bartlett,,,,,layer_miss_wikimapper
 Q381343,Bruce C. Berndt,https://ncatlab.org/nlab/show/Bruce+C.+Berndt,Bruce C. Berndt,,,,,layer_miss_wikimapper
 Q728322,Bruno de Finetti,https://ncatlab.org/nlab/show/Bruno+de+Finetti,Bruno de Finetti,,,,,layer_miss_wikimapper
@@ -3360,7 +3357,7 @@ Q4358527,C. S. Seshadri,https://ncatlab.org/nlab/show/C.+S.+Seshadri,C. S. Sesha
 Q5016223,Cadabra,https://ncatlab.org/nlab/show/Cadabra,Cadabra,,,,,layer_miss_wikimapper
 Q549959,Calabi-Yau variety,https://ncatlab.org/nlab/show/Calabi-Yau+variety,Calabi–Yau manifold,,,,,layer_miss_wikimapper
 Q858320,calculus of constructions,https://ncatlab.org/nlab/show/calculus+of+constructions,Calculus of constructions,,,,,layer_miss_wikimapper
-Q5018905,Calculus on Manifolds,https://ncatlab.org/nlab/show/Calculus+on+Manifolds,Calculus on manifolds,,,,,layer_miss_wikimapper
+Q5018904,Calculus on Manifolds,https://ncatlab.org/nlab/show/Calculus+on+Manifolds,Calculus on Manifolds,,,,,roundtrip_correction
 Q19596218,call-by-push-value,https://ncatlab.org/nlab/show/call-by-push-value,Call-by-push-value,,,,,layer_miss_wikimapper
 Q5023669,caloron,https://ncatlab.org/nlab/show/caloron,Caloron,,,,,layer_miss_wikimapper
 Q16768178,Cameron Smith,https://ncatlab.org/nlab/show/Cameron+Smith,Cameron Smith,,,,,layer_miss_wikimapper
@@ -3396,7 +3393,7 @@ Q5049507,Casson invariant,https://ncatlab.org/nlab/show/Casson+invariant,Casson 
 Q1022892,CAT,https://ncatlab.org/nlab/show/CAT,Cat (disambiguation),,,,,layer_miss_wikimapper
 Q5051852,Cat,https://ncatlab.org/nlab/show/Cat,Category of small categories,,,,,layer_miss_wikimapper
 Q1959790,catamorphism,https://ncatlab.org/nlab/show/catamorphism,Catamorphism,,,,,layer_miss_wikimapper
-Q17029637,categorical algebra,https://ncatlab.org/nlab/show/categorical+algebra,Higher-dimensional algebra,,,,,layer_miss_wikimapper
+Q39045406,categorical algebra,https://ncatlab.org/nlab/show/categorical+algebra,categorical algebra,,,,,roundtrip_correction
 Q5051813,categorical semantics,https://ncatlab.org/nlab/show/categorical+semantics,Categorical logic,,,,,layer_miss_wikimapper
 Q97359632,categorical trace,https://ncatlab.org/nlab/show/categorical+trace,Categorical trace,,,,,layer_miss_wikimapper
 Q15830473,categoricity,https://ncatlab.org/nlab/show/categoricity,Categorical theory,,,,,layer_miss_wikimapper
@@ -3618,7 +3615,7 @@ Q170058,continuous map,https://ncatlab.org/nlab/show/continuous+map,Continuity p
 Q5165503,continuous predicate,https://ncatlab.org/nlab/show/continuous+predicate,Continuous predicate,,,,,layer_miss_wikimapper
 Q193463,continuum mechanics,https://ncatlab.org/nlab/show/continuum+mechanics,Continuum mechanics,,,,,layer_miss_wikimapper
 Q363948,contradiction,https://ncatlab.org/nlab/show/contradiction,Contradiction,,,,,layer_miss_wikimapper
-Q1077442,contrapositive,https://ncatlab.org/nlab/show/contrapositive,Contrapositive,,,,,layer_miss_wikimapper
+Q7249998,contrapositive,https://ncatlab.org/nlab/show/contrapositive,contrapositive,,,,,roundtrip_correction
 Q50796002,Cooper H. Langford,https://ncatlab.org/nlab/show/Cooper+H.+Langford,Cooper H. Langford,,,,,layer_miss_wikimapper
 Q104752,coprime integers,https://ncatlab.org/nlab/show/coprime+integers,Coprime integers,,,,,layer_miss_wikimapper
 Q55368,copy,https://ncatlab.org/nlab/show/copy,Copy,,,,,layer_miss_wikimapper
@@ -3677,7 +3674,7 @@ Q25098845,cubical set,https://ncatlab.org/nlab/show/cubical+set,Cubical set,,,,,
 Q1143841,Cumrun Vafa,https://ncatlab.org/nlab/show/Cumrun+Vafa,Cumrun Vafa,,,,,layer_miss_wikimapper
 Q1454725,current algebra,https://ncatlab.org/nlab/show/current+algebra,Current algebra,,,,,layer_miss_wikimapper
 Q331623,Curtis Callan,https://ncatlab.org/nlab/show/Curtis+Callan,Curtis Callan,,,,,layer_miss_wikimapper
-Q130249272,curved spacetime,https://ncatlab.org/nlab/show/curved+spacetime,Curved spacetime,,,,,layer_miss_wikimapper
+Q4240689,curved spacetime,https://ncatlab.org/nlab/show/curved+spacetime,spacetime curvature,,,,,layer_miss_wikimapper
 Q2400580,cusp form,https://ncatlab.org/nlab/show/cusp+form,Cusp form,,,,,layer_miss_wikimapper
 Q18400501,cut rule,https://ncatlab.org/nlab/show/cut+rule,Cut rule,,,,,layer_miss_wikimapper
 Q939179,cyclic homology,https://ncatlab.org/nlab/show/cyclic+homology,Cyclic homology,,,,,layer_miss_wikimapper
@@ -3800,9 +3797,9 @@ Q5244288,de Bruijn indices,https://ncatlab.org/nlab/show/de+Bruijn+indices,De Br
 Q173300,De Morgan duality,https://ncatlab.org/nlab/show/De+Morgan+duality,De Morgan's laws,,,,,layer_miss_wikimapper
 Q287183,de re and de dicto,https://ncatlab.org/nlab/show/de+re+and+de+dicto,De dicto and de re,,,,,layer_miss_wikimapper
 Q1179446,de Rham complex,https://ncatlab.org/nlab/show/de+Rham+complex,De Rham cohomology,,,,,layer_miss_wikimapper
-Q104523466,Dean Rickles,https://ncatlab.org/nlab/show/Dean+Rickles,Dean Rickles,,,,,layer_miss_wikimapper
+Q57625608,Dean Rickles,https://ncatlab.org/nlab/show/Dean+Rickles,Dean Peter Rickles,,,,,layer_miss_wikimapper
 Q931348,Deane Montgomery,https://ncatlab.org/nlab/show/Deane+Montgomery,Deane Montgomery,,,,,layer_miss_wikimapper
-Q1173442,decidability,https://ncatlab.org/nlab/show/decidability,Decidability,,,,,layer_miss_wikimapper
+Q430001,decidability,https://ncatlab.org/nlab/show/decidability,decidability,,,,,roundtrip_correction
 Q5249756,Dedekind completion,https://ncatlab.org/nlab/show/Dedekind+completion,Dedekind completion,,,,,layer_miss_wikimapper
 Q1182161,Dedekind eta function,https://ncatlab.org/nlab/show/Dedekind+eta+function,Dedekind eta function,,,,,layer_miss_wikimapper
 Q254347,Dedekind ring,https://ncatlab.org/nlab/show/Dedekind+ring,Dedekind domain,,,,,layer_miss_wikimapper
@@ -3838,7 +3835,7 @@ Q5260614,dependence logic,https://ncatlab.org/nlab/show/dependence+logic,Depende
 Q674834,dependency grammar,https://ncatlab.org/nlab/show/dependency+grammar,Dependency grammar,,,,,layer_miss_wikimapper
 Q3303153,dependent choice,https://ncatlab.org/nlab/show/dependent+choice,Axiom of dependent choice,,,,,layer_miss_wikimapper
 Q997433,dependent type,https://ncatlab.org/nlab/show/dependent+type,Dependent type,,,,,layer_miss_wikimapper
-Q997433,dependent type theory,https://ncatlab.org/nlab/show/dependent+type+theory,Dependent type,,,,,layer_miss_wikimapper
+Q56232424,dependent type theory,https://ncatlab.org/nlab/show/dependent+type+theory,dependent typing,,,,,roundtrip_correction
 Q15453547,Derek W. Robinson,https://ncatlab.org/nlab/show/Derek+W.+Robinson,Derek W. Robinson,,,,,layer_miss_wikimapper
 Q30070325,Derek Wise,https://ncatlab.org/nlab/show/Derek+Wise,Derek Wise,,,,,layer_miss_wikimapper
 Q16959942,derived algebraic geometry,https://ncatlab.org/nlab/show/derived+algebraic+geometry,Derived algebraic geometry,,,,,layer_miss_wikimapper
@@ -3868,7 +3865,7 @@ Q1222649,Dieter Puppe,https://ncatlab.org/nlab/show/Dieter+Puppe,Dieter Puppe,,,
 Q1223324,Dietmar Salamon,https://ncatlab.org/nlab/show/Dietmar+Salamon,Dietmar Salamon,,,,,layer_miss_wikimapper
 Q5275263,diffeological space,https://ncatlab.org/nlab/show/diffeological+space,Diffeology,,,,,layer_miss_wikimapper
 Q1047080,differential form,https://ncatlab.org/nlab/show/differential+form,Differential form,,,,,layer_miss_wikimapper
-Q7756337,differential ring,https://ncatlab.org/nlab/show/differential+ring,Differential algebra,,,,,layer_miss_wikimapper
+Q2997772,differential ring,https://ncatlab.org/nlab/show/differential+ring,differential algebra,,,,,layer_miss_wikimapper
 Q5275393,diffiety,https://ncatlab.org/nlab/show/diffiety,Diffiety,,,,,layer_miss_wikimapper
 Q528053,digital identity,https://ncatlab.org/nlab/show/digital+identity,Digital Identity,,,,,layer_miss_wikimapper
 Q9213342,dihedron,https://ncatlab.org/nlab/show/dihedron,Dihedron,,,,,layer_miss_wikimapper
@@ -3884,7 +3881,7 @@ Q236796,dipole moment,https://ncatlab.org/nlab/show/dipole+moment,Dipole moments
 Q265326,diquark,https://ncatlab.org/nlab/show/diquark,Diquark,,,,,layer_miss_wikimapper
 Q209675,Dirac distribution,https://ncatlab.org/nlab/show/Dirac+distribution,Dirac delta function,,,,,layer_miss_wikimapper
 Q272621,Dirac equation,https://ncatlab.org/nlab/show/Dirac+equation,Dirac equation,,,,,layer_miss_wikimapper
-Q768979,Dirac field,https://ncatlab.org/nlab/show/Dirac+field,Dirac field,,,,,layer_miss_wikimapper
+Q18456248,Dirac field,https://ncatlab.org/nlab/show/Dirac+field,Dirac spinor field,,,,,roundtrip_correction
 Q219708,Dirac monopole,https://ncatlab.org/nlab/show/Dirac+monopole,Magnetic monopole,,,,,layer_miss_wikimapper
 Q124247536,direct sum of vector bundles,https://ncatlab.org/nlab/show/direct+sum+of+vector+bundles,Whitney sum,,,,,title_lookup_correction
 Q5280798,Dirk Bouwmeester,https://ncatlab.org/nlab/show/Dirk+Bouwmeester,Dirk Bouwmeeter,,,,,layer_miss_wikimapper
@@ -3899,7 +3896,7 @@ Q596577,dissipative system,https://ncatlab.org/nlab/show/dissipative+system,Diss
 Q180634,distributed computing,https://ncatlab.org/nlab/show/distributed+computing,Distributed programming,,,,,layer_miss_wikimapper
 Q5283209,distributional semantics,https://ncatlab.org/nlab/show/distributional+semantics,Distributional semantics,,,,,layer_miss_wikimapper
 Q5283210,distributive category,https://ncatlab.org/nlab/show/distributive+category,Distributive category,,,,,layer_miss_wikimapper
-Q187959,distributive law,https://ncatlab.org/nlab/show/distributive+law,Distributive property,,,,,layer_miss_wikimapper
+Q5283215,distributive law,https://ncatlab.org/nlab/show/distributive+law,distributive law between monads,,,,,roundtrip_correction
 Q909669,divisor (algebraic geometry),https://ncatlab.org/nlab/show/divisor+%28algebraic+geometry%29,Linear equivalence,,,,,layer_miss_wikimapper
 Q3700461,DLO,https://ncatlab.org/nlab/show/DLO,DLO,,,,,layer_miss_wikimapper
 Q2210595,Dmitri Bykov,https://ncatlab.org/nlab/show/Dmitri+Bykov,Dmitry Bykov,,,,,layer_miss_wikimapper
@@ -4013,7 +4010,7 @@ Q2225,electron,https://ncatlab.org/nlab/show/electron,Electron,,,,,layer_miss_wi
 Q877149,elementary equivalence,https://ncatlab.org/nlab/show/elementary+equivalence,Elementary embedding,,,,,layer_miss_wikimapper
 Q5358906,elementary function arithmetic,https://ncatlab.org/nlab/show/elementary+function+arithmetic,Elementary function arithmetic,,,,,layer_miss_wikimapper
 Q3284266,elementary mathematics,https://ncatlab.org/nlab/show/elementary+mathematics,Elementary mathematics,,,,,layer_miss_wikimapper
-Q180750,Elements,https://ncatlab.org/nlab/show/Elements,Element,,,,,layer_miss_wikimapper
+Q172891,Elements,https://ncatlab.org/nlab/show/Elements,Elements,,,,,roundtrip_correction
 Q3588113,Elements of Mathematics,https://ncatlab.org/nlab/show/Elements+of+Mathematics,Algèbre commutative,,,,,layer_miss_wikimapper
 Q951511,Elena Konstantinova,https://ncatlab.org/nlab/show/Elena+Konstantinova,Ielena Konstantinova,,,,,layer_miss_wikimapper
 Q66942146,Elham Kashefi,https://ncatlab.org/nlab/show/Elham+Kashefi,Elham Kashefi,,,,,layer_miss_wikimapper
@@ -4124,7 +4121,7 @@ Q931452,Evgeny Lifshitz,https://ncatlab.org/nlab/show/Evgeny+Lifshitz,E. M. Lifs
 Q60190,ex falso quodlibet,https://ncatlab.org/nlab/show/ex+falso+quodlibet,Principle of explosion,,,,,layer_miss_wikimapper
 Q5419218,exact category,https://ncatlab.org/nlab/show/exact+category,Exact category,,,,,layer_miss_wikimapper
 Q25098609,exact couple,https://ncatlab.org/nlab/show/exact+couple,Exact couple,,,,,layer_miss_wikimapper
-Q2100733,exact form,https://ncatlab.org/nlab/show/exact+form,Exact form,,,,,layer_miss_wikimapper
+Q10492887,exact form,https://ncatlab.org/nlab/show/exact+form,exact differential form,,,,,roundtrip_correction
 Q85800327,exceptional collection,https://ncatlab.org/nlab/show/exceptional+collection,Semiorthogonal decomposition,,,,,layer_miss_wikimapper
 Q5419509,exceptional isomorphism,https://ncatlab.org/nlab/show/exceptional+isomorphism,Accidental isomorphism,,,,,layer_miss_wikimapper
 Q4406885,exchangeability,https://ncatlab.org/nlab/show/exchangeability,Exchangeable random variables,,,,,layer_miss_wikimapper
@@ -4138,7 +4135,7 @@ Q2629256,exotic meson,https://ncatlab.org/nlab/show/exotic+meson,Exotic meson,,,
 Q923592,experimental mathematics,https://ncatlab.org/nlab/show/experimental+mathematics,Experimental mathematics,,,,,layer_miss_wikimapper
 Q5421272,explicit formulae (L-function),https://ncatlab.org/nlab/show/explicit+formulae+%28L-function%29,Explicit formulae for L-functions,,,,,layer_miss_wikimapper
 Q5421271,explicit substitution,https://ncatlab.org/nlab/show/explicit+substitution,Explicit substitution,,,,,layer_miss_wikimapper
-Q406145,Ext,https://ncatlab.org/nlab/show/Ext,Ext,,,,,layer_miss_wikimapper
+Q1384902,Ext,https://ncatlab.org/nlab/show/Ext,Ext functor,,,,,roundtrip_correction
 Q105759800,extended natural number,https://ncatlab.org/nlab/show/extended+natural+number,Extended natural numbers,,,,,layer_miss_wikimapper
 Q2039387,extended real number,https://ncatlab.org/nlab/show/extended+real+number,Extended real number line,,,,,layer_miss_wikimapper
 Q55643022,extended supersymmetry,https://ncatlab.org/nlab/show/extended+supersymmetry,Extended supersymmetry,,,,,layer_miss_wikimapper
@@ -4307,7 +4304,7 @@ Q25098891,Galois descent,https://ncatlab.org/nlab/show/Galois+descent,Descent al
 Q3427418,Galois representation,https://ncatlab.org/nlab/show/Galois+representation,Galois representation,,,,,layer_miss_wikimapper
 Q65122115,game semantics,https://ncatlab.org/nlab/show/game+semantics,Game semantics,,,,,layer_miss_wikimapper
 Q942908,Gang Tian,https://ncatlab.org/nlab/show/Gang+Tian,Tian Gang,,,,,layer_miss_wikimapper
-Q224083,GAP,https://ncatlab.org/nlab/show/GAP,GAP,,,,,layer_miss_wikimapper
+Q677161,GAP,https://ncatlab.org/nlab/show/GAP,GAP,,,,,roundtrip_correction
 Q65118817,gapped Hamiltonian,https://ncatlab.org/nlab/show/gapped+Hamiltonian,Gapped Hamiltonian,,,,,layer_miss_wikimapper
 Q414114,Gareth Jones,https://ncatlab.org/nlab/show/Gareth+Jones,Gareth Jones,,,,,layer_miss_wikimapper
 Q538846,Garrett Birkhoff,https://ncatlab.org/nlab/show/Garrett+Birkhoff,Garrett Birkhoff,,,,,layer_miss_wikimapper
@@ -4318,7 +4315,7 @@ Q105580,gauge boson,https://ncatlab.org/nlab/show/gauge+boson,Gauge boson,,,,,la
 Q214850,gauge field,https://ncatlab.org/nlab/show/gauge+field,Gauge field,,,,,layer_miss_wikimapper
 Q832289,gauge fixing,https://ncatlab.org/nlab/show/gauge+fixing,Gauge transformation,,,,,layer_miss_wikimapper
 Q3507960,gauge invariance,https://ncatlab.org/nlab/show/gauge+invariance,gauge symmetry,,,,,title_lookup_correction
-Q97356881,gauge theory,https://ncatlab.org/nlab/show/gauge+theory,Gauge theory (mathematics),,,,,layer_miss_wikimapper
+Q214850,gauge theory,https://ncatlab.org/nlab/show/gauge+theory,gauge theory,,,,,roundtrip_correction
 Q5527637,gauged supergravity,https://ncatlab.org/nlab/show/gauged+supergravity,Gauged supergravity,,,,,layer_miss_wikimapper
 Q1060144,gaugino,https://ncatlab.org/nlab/show/gaugino,Gaugino,,,,,layer_miss_wikimapper
 Q5527639,gaugino condensation,https://ncatlab.org/nlab/show/gaugino+condensation,Gaugino condensation,,,,,layer_miss_wikimapper
@@ -4393,7 +4390,7 @@ Q66105,Gerhard Frey,https://ncatlab.org/nlab/show/Gerhard+Frey,Gerhard Frey,,,,,
 Q60502,Gerhard Gentzen,https://ncatlab.org/nlab/show/Gerhard+Gentzen,Gerhard Gentzen,,,,,layer_miss_wikimapper
 Q371662,Gerhard Hochschild,https://ncatlab.org/nlab/show/Gerhard+Hochschild,Gerhard Hochschild,,,,,layer_miss_wikimapper
 Q1512947,Gerhart Lüders,https://ncatlab.org/nlab/show/Gerhart+L%C3%BCders,Gerhart Lüders,,,,,layer_miss_wikimapper
-Q121590751,Germán Sierra,https://ncatlab.org/nlab/show/Germ%C3%A1n+Sierra,Germán Sierra,,,,,layer_miss_wikimapper
+Q102354899,Germán Sierra,https://ncatlab.org/nlab/show/Germ%C3%A1n+Sierra,Germán Sierra,,,,,layer_miss_wikimapper
 Q203461,Gerson Goldhaber,https://ncatlab.org/nlab/show/Gerson+Goldhaber,Gerson Goldhaber,,,,,layer_miss_wikimapper
 Q3762636,Gian Giudice,https://ncatlab.org/nlab/show/Gian+Giudice,Gian Francesco Giudice,,,,,layer_miss_wikimapper
 Q1522271,Gian-Carlo Rota,https://ncatlab.org/nlab/show/Gian-Carlo+Rota,Gian-Carlo Rota,,,,,layer_miss_wikimapper
@@ -4458,7 +4455,7 @@ Q5446431,Grothendieck fibration,https://ncatlab.org/nlab/show/Grothendieck+fibra
 Q5610719,Grothendieck's Galois theory,https://ncatlab.org/nlab/show/Grothendieck%27s+Galois+theory,Grothendieck's Galois theory,,,,,layer_miss_wikimapper
 Q1899432,Grothendieck-Riemann-Roch theorem,https://ncatlab.org/nlab/show/Grothendieck-Riemann-Roch+theorem,Grothendieck–Riemann–Roch theorem,,,,,layer_miss_wikimapper
 Q4480008,ground state,https://ncatlab.org/nlab/show/ground+state,Ground state,,,,,layer_miss_wikimapper
-Q2989763,group commutator,https://ncatlab.org/nlab/show/group+commutator,Commutator,,,,,layer_miss_wikimapper
+Q94578760,group commutator,https://ncatlab.org/nlab/show/group+commutator,commutator,,,,,roundtrip_correction
 Q1128678,group completion,https://ncatlab.org/nlab/show/group+completion,Grothendieck group,,,,,layer_miss_wikimapper
 Q17019528,group field theory,https://ncatlab.org/nlab/show/group+field+theory,Group field theory,,,,,layer_miss_wikimapper
 Q56298292,group homology,https://ncatlab.org/nlab/show/group+homology,group homology,,,,,title_lookup_correction
@@ -4607,7 +4604,7 @@ Q11523125,Hitoshi Murayama,https://ncatlab.org/nlab/show/Hitoshi+Murayama,Hitosh
 Q1375924,Hoare logic,https://ncatlab.org/nlab/show/Hoare+logic,Hoare logic,,,,,layer_miss_wikimapper
 Q6708764,Hochschild-Serre spectral sequence,https://ncatlab.org/nlab/show/Hochschild-Serre+spectral+sequence,Lyndon–Hochschild–Serre spectral sequence,,,,,layer_miss_wikimapper
 Q5876056,Hodge cycle,https://ncatlab.org/nlab/show/Hodge+cycle,Hodge cycle,,,,,layer_miss_wikimapper
-Q355340,HOL,https://ncatlab.org/nlab/show/HOL,Hol,,,,,layer_miss_wikimapper
+Q17030435,HOL,https://ncatlab.org/nlab/show/HOL,HOL,,,,,roundtrip_correction
 Q5635438,HOL Light,https://ncatlab.org/nlab/show/HOL+Light,HOL Light,,,,,layer_miss_wikimapper
 Q13636406,hole argument,https://ncatlab.org/nlab/show/hole+argument,Hole argument,,,,,layer_miss_wikimapper
 Q916911,Holger Bech Nielsen,https://ncatlab.org/nlab/show/Holger+Bech+Nielsen,Holger Bech Nielsen,,,,,layer_miss_wikimapper
@@ -4674,7 +4671,7 @@ Q704493,Ib Madsen,https://ncatlab.org/nlab/show/Ib+Madsen,Ib Madsen,,,,,layer_mi
 Q30139391,Ibrahima Bah,https://ncatlab.org/nlab/show/Ibrahima+Bah,Ibrahima Bah,,,,,layer_miss_wikimapper
 Q1656389,Ichiro Satake,https://ncatlab.org/nlab/show/Ichiro+Satake,Ichirō Satake,,,,,layer_miss_wikimapper
 Q7496814,Ichiro Shimada,https://ncatlab.org/nlab/show/Ichiro+Shimada,Shimada Ichirō,,,,,layer_miss_wikimapper
-Q358643,ICM,https://ncatlab.org/nlab/show/ICM,ICM,,,,,layer_miss_wikimapper
+Q860611,ICM,https://ncatlab.org/nlab/show/ICM,International Congress of Mathematicians,,,,,roundtrip_correction
 Q33442,idealism,https://ncatlab.org/nlab/show/idealism,Idealism,,,,,layer_miss_wikimapper
 Q2243424,idempotent,https://ncatlab.org/nlab/show/idempotent,Idempotent (ring theory),,,,,layer_miss_wikimapper
 Q17028929,idempotent relation,https://ncatlab.org/nlab/show/idempotent+relation,Idempotent relation,,,,,layer_miss_wikimapper
@@ -5106,7 +5103,7 @@ Q25100325,kinetic theory,https://ncatlab.org/nlab/show/kinetic+theory,Kinetic th
 Q323320,Kip Thorne,https://ncatlab.org/nlab/show/Kip+Thorne,Kip Thorne,,,,,layer_miss_wikimapper
 Q1742415,Kiran Kedlaya,https://ncatlab.org/nlab/show/Kiran+Kedlaya,Kiran Kedlaya,,,,,layer_miss_wikimapper
 Q5956316,Kirby calculus,https://ncatlab.org/nlab/show/Kirby+calculus,Kirby calculus,,,,,layer_miss_wikimapper
-Q11046107,Kirchhoff's laws,https://ncatlab.org/nlab/show/Kirchhoff%27s+laws,Kirchhoff's laws,,,,,layer_miss_wikimapper
+Q187672,Kirchhoff's laws,https://ncatlab.org/nlab/show/Kirchhoff%27s+laws,Kirchhoff's circuit laws,,,,,roundtrip_correction
 Q3815589,Kiril Hristov,https://ncatlab.org/nlab/show/Kiril+Hristov,Kiril Hristov,,,,,layer_miss_wikimapper
 Q102359380,Kirsten Wickelgren,https://ncatlab.org/nlab/show/Kirsten+Wickelgren,Kirsten Wickelgren,,,,,layer_miss_wikimapper
 Q71192128,Kiyoshi Igusa,https://ncatlab.org/nlab/show/Kiyoshi+Igusa,Kiyoshi Igusa,,,,,layer_miss_wikimapper
@@ -5190,7 +5187,7 @@ Q1809260,Lawrence Sklar,https://ncatlab.org/nlab/show/Lawrence+Sklar,Lawrence Sk
 Q4115796,Lax equation,https://ncatlab.org/nlab/show/Lax+equation,Lax pair,,,,,layer_miss_wikimapper
 Q6505810,Lazard ring,https://ncatlab.org/nlab/show/Lazard+ring,Lazard ring,,,,,layer_miss_wikimapper
 Q61758,Lazarus Fuchs,https://ncatlab.org/nlab/show/Lazarus+Fuchs,Immanuel Lazarus Fuchs,,,,,layer_miss_wikimapper
-Q1218079,Lean,https://ncatlab.org/nlab/show/Lean,Lean,,,,,layer_miss_wikimapper
+Q6509476,Lean,https://ncatlab.org/nlab/show/Lean,Lean,,,,,roundtrip_correction
 Q6511321,Lebesgue space,https://ncatlab.org/nlab/show/Lebesgue+space,Lebesgue space,,,,,layer_miss_wikimapper
 Q6512440,Lectures on the History of Philosophy,https://ncatlab.org/nlab/show/Lectures+on+the+History+of+Philosophy,Lectures on the History of Philosophy,,,,,layer_miss_wikimapper
 Q1210941,Lectures on the Philosophy of History,https://ncatlab.org/nlab/show/Lectures+on+the+Philosophy+of+History,Lectures on the Philosophy of World History,,,,,layer_miss_wikimapper
@@ -5472,7 +5469,7 @@ Q6822975,Metamath,https://ncatlab.org/nlab/show/Metamath,Metamath,,,,,layer_miss
 Q35277,metaphysics,https://ncatlab.org/nlab/show/metaphysics,MetaPhysics,,,,,layer_miss_wikimapper
 Q661655,Metaphysics (Aristotle),https://ncatlab.org/nlab/show/Metaphysics+%28Aristotle%29,Metaphysics (Aristotle),,,,,layer_miss_wikimapper
 Q7106417,metaplectic representation,https://ncatlab.org/nlab/show/metaplectic+representation,Oscillator representation,,,,,layer_miss_wikimapper
-Q83327,MeV,https://ncatlab.org/nlab/show/MeV,Electronvolt,,,,,layer_miss_wikimapper
+Q72081071,MeV,https://ncatlab.org/nlab/show/MeV,megaelectronvolt,,,,,roundtrip_correction
 Q6826405,Meyer Bockstein,https://ncatlab.org/nlab/show/Meyer+Bockstein,Meyer Bockstein,,,,,layer_miss_wikimapper
 Q6833069,Michael A. Nielsen,https://ncatlab.org/nlab/show/Michael+A.+Nielsen,Michael Nielsen,,,,,layer_miss_wikimapper
 Q96392781,Michael Abbott,https://ncatlab.org/nlab/show/Michael+Abbott,Michael Abbott,,,,,layer_miss_wikimapper
@@ -5672,7 +5669,7 @@ Q3962243,natural units,https://ncatlab.org/nlab/show/natural+units,Natural unit,
 Q43389689,naturalness,https://ncatlab.org/nlab/show/naturalness,Naturalness,,,,,layer_miss_wikimapper
 Q201321,Navier-Stokes equation,https://ncatlab.org/nlab/show/Navier-Stokes+equation,Navier–Stokes equations,,,,,layer_miss_wikimapper
 Q302835,Naṣīr al-Dīn al-Ṭūsī,https://ncatlab.org/nlab/show/Na%E1%B9%A3%C4%ABr+al-D%C4%ABn+al-%E1%B9%AC%C5%ABs%C4%AB,Nasir Al-Din Al-Tusi,,,,,layer_miss_wikimapper
-Q3275652,neighborhood base,https://ncatlab.org/nlab/show/neighborhood+base,Local base,,,,,layer_miss_wikimapper
+Q96694917,neighborhood base,https://ncatlab.org/nlab/show/neighborhood+base,neighborhood basis,,,,,roundtrip_correction
 Q1396395,Neil Ashcroft,https://ncatlab.org/nlab/show/Neil+Ashcroft,Neil Ashcroft,,,,,layer_miss_wikimapper
 Q109984693,Neil Lambert,https://ncatlab.org/nlab/show/Neil+Lambert,Neil Lambert,,,,,layer_miss_wikimapper
 Q3053268,Neil Ross,https://ncatlab.org/nlab/show/Neil+Ross,Neil Ross,,,,,layer_miss_wikimapper
@@ -6003,7 +6000,7 @@ Q1760309,pitch-class,https://ncatlab.org/nlab/show/pitch-class,Pitch class,,,,,l
 Q7200954,planar algebra,https://ncatlab.org/nlab/show/planar+algebra,Planar algebra,,,,,layer_miss_wikimapper
 Q725309,Planck Collaboration,https://ncatlab.org/nlab/show/Planck+Collaboration,Planck (satellite),,,,,layer_miss_wikimapper
 Q122894,Planck's constant,https://ncatlab.org/nlab/show/Planck%27s+constant,Diracs constant,,,,,layer_miss_wikimapper
-Q162886,plane geometry,https://ncatlab.org/nlab/show/plane+geometry,Euclidean geometry,,,,,layer_miss_wikimapper
+Q3760348,plane geometry,https://ncatlab.org/nlab/show/plane+geometry,plane geometry,,,,,roundtrip_correction
 Q122518,plane wave,https://ncatlab.org/nlab/show/plane+wave,Plane wave,,,,,layer_miss_wikimapper
 Q1130535,Planet Math,https://ncatlab.org/nlab/show/Planet+Math,PlanetMath,,,,,layer_miss_wikimapper
 Q58392,plasmon,https://ncatlab.org/nlab/show/plasmon,Plasmon,,,,,layer_miss_wikimapper
@@ -6016,7 +6013,7 @@ Q1203075,point symmetry,https://ncatlab.org/nlab/show/point+symmetry,Point symme
 Q7208386,point-free topology,https://ncatlab.org/nlab/show/point-free+topology,Pointless topology,,,,,layer_miss_wikimapper
 Q1419329,pointed topological space,https://ncatlab.org/nlab/show/pointed+topological+space,Pointed space,,,,,layer_miss_wikimapper
 Q122390492,pointwise order,https://ncatlab.org/nlab/show/pointwise+order,pointwise order,,,,,title_lookup_correction
-Q1464936,Poisson geometry,https://ncatlab.org/nlab/show/Poisson+geometry,Poisson manifold,,,,,layer_miss_wikimapper
+Q126597694,Poisson geometry,https://ncatlab.org/nlab/show/Poisson+geometry,Poisson geometry,,,,,roundtrip_correction
 Q2101158,polar decomposition,https://ncatlab.org/nlab/show/polar+decomposition,Polar decomposition,,,,,layer_miss_wikimapper
 Q7209084,polar homology,https://ncatlab.org/nlab/show/polar+homology,Polar homology,,,,,layer_miss_wikimapper
 Q228558,polarization,https://ncatlab.org/nlab/show/polarization,Polarisation,,,,,layer_miss_wikimapper
@@ -6103,7 +6100,7 @@ Q3927329,quadruple,https://ncatlab.org/nlab/show/quadruple,4-tuple,,,,,title_loo
 Q7279807,quandle,https://ncatlab.org/nlab/show/quandle,Racks and quandles,,,,,layer_miss_wikimapper
 Q7268889,quantaloid,https://ncatlab.org/nlab/show/quantaloid,Quantaloid,,,,,layer_miss_wikimapper
 Q11751563,quantification,https://ncatlab.org/nlab/show/quantification,Quantification,,,,,layer_miss_wikimapper
-Q398075,quantization,https://ncatlab.org/nlab/show/quantization,Quantization,,,,,layer_miss_wikimapper
+Q636027,quantization,https://ncatlab.org/nlab/show/quantization,quantization,,,,,roundtrip_correction
 Q13164644,quantized enveloping algebra,https://ncatlab.org/nlab/show/quantized+enveloping+algebra,Quantized enveloping algebra,,,,,layer_miss_wikimapper
 Q39086255,quantum advantage,https://ncatlab.org/nlab/show/quantum+advantage,Quantum speedup,,,,,layer_miss_wikimapper
 Q2623817,quantum algorithm,https://ncatlab.org/nlab/show/quantum+algorithm,Quantum algorithm,,,,,layer_miss_wikimapper
@@ -6291,7 +6288,7 @@ Q16029365,Richard Pink,https://ncatlab.org/nlab/show/Richard+Pink,Richard Pink,,
 Q822832,Richard S. Varga,https://ncatlab.org/nlab/show/Richard+S.+Varga,Richard S. Varga,,,,,layer_miss_wikimapper
 Q455610,Richard Schoen,https://ncatlab.org/nlab/show/Richard+Schoen,Richard Schoen,,,,,layer_miss_wikimapper
 Q7328983,Richard Sharpe,https://ncatlab.org/nlab/show/Richard+Sharpe,Richard Sharpe,,,,,layer_miss_wikimapper
-Q1265759,Richard Stanley,https://ncatlab.org/nlab/show/Richard+Stanley,Richard Stanley,,,,,layer_miss_wikimapper
+Q936610,Richard Stanley,https://ncatlab.org/nlab/show/Richard+Stanley,Richard P. Stanley,,,,,roundtrip_correction
 Q7329230,Richard Statman,https://ncatlab.org/nlab/show/Richard+Statman,Richard statman,,,,,layer_miss_wikimapper
 Q56522714,Richard Steiner,https://ncatlab.org/nlab/show/Richard+Steiner,Richard Steiner,,,,,layer_miss_wikimapper
 Q371523,Richard Swan,https://ncatlab.org/nlab/show/Richard+Swan,Richard Swan,,,,,layer_miss_wikimapper
@@ -6300,7 +6297,7 @@ Q242323,Richard Thomas,https://ncatlab.org/nlab/show/Richard+Thomas,Richard Thom
 Q714440,Richard Tolman,https://ncatlab.org/nlab/show/Richard+Tolman,Richard C. Tolman,,,,,layer_miss_wikimapper
 Q2149922,Richard V. Kadison,https://ncatlab.org/nlab/show/Richard+V.+Kadison,Richard Kadison,,,,,layer_miss_wikimapper
 Q7330015,Richard Williamson,https://ncatlab.org/nlab/show/Richard+Williamson,Richard Williamson,,,,,layer_miss_wikimapper
-Q40139,Riemann curvature,https://ncatlab.org/nlab/show/Riemann+curvature,Curvature of Riemannian manifolds,,,,,layer_miss_wikimapper
+Q855112,Riemann curvature,https://ncatlab.org/nlab/show/Riemann+curvature,Riemann curvature tensor,,,,,roundtrip_correction
 Q697181,Riemann integration,https://ncatlab.org/nlab/show/Riemann+integration,Riemann integral,,,,,layer_miss_wikimapper
 Q5986522,Riemann-Hilbert correspondence,https://ncatlab.org/nlab/show/Riemann-Hilbert+correspondence,Riemann–Hilbert correspondence,,,,,layer_miss_wikimapper
 Q1333055,Rig,https://ncatlab.org/nlab/show/Rig,Rig (algebra),,,,,layer_miss_wikimapper
@@ -6476,8 +6473,8 @@ Q4164581,semicategory,https://ncatlab.org/nlab/show/semicategory,Semigroupoid,,,
 Q1130571,semiconductor doping,https://ncatlab.org/nlab/show/semiconductor+doping,Doping (semiconductor),,,,,layer_miss_wikimapper
 Q85800327,semiorthogonal decomposition,https://ncatlab.org/nlab/show/semiorthogonal+decomposition,Semiorthogonal decomposition,,,,,layer_miss_wikimapper
 Q60195,semiotics,https://ncatlab.org/nlab/show/semiotics,Semiotics,,,,,layer_miss_wikimapper
-Q106323967,semisimple category,https://ncatlab.org/nlab/show/semisimple+category,Semisimple,,,,,layer_miss_wikimapper
-Q106323967,semisimple object,https://ncatlab.org/nlab/show/semisimple+object,Semisimple,,,,,layer_miss_wikimapper
+Q3478415,semisimple category,https://ncatlab.org/nlab/show/semisimple+category,Semisimple,,,,,layer_miss_wikimapper
+Q3478415,semisimple object,https://ncatlab.org/nlab/show/semisimple+object,Semisimple,,,,,layer_miss_wikimapper
 Q2836018,separable algebra,https://ncatlab.org/nlab/show/separable+algebra,Separable algebra,,,,,layer_miss_wikimapper
 Q2264756,separable field extension,https://ncatlab.org/nlab/show/separable+field+extension,Separable extension,,,,,layer_miss_wikimapper
 Q1140985,separation axioms,https://ncatlab.org/nlab/show/separation+axioms,Tychonoff separation axioms,,,,,layer_miss_wikimapper
@@ -6596,7 +6593,6 @@ Q30769,Sophus Lie,https://ncatlab.org/nlab/show/Sophus+Lie,Sophus Lie,,,,,layer_
 Q7565096,Sourav Chatterjee,https://ncatlab.org/nlab/show/Sourav+Chatterjee,Sourav Chatterjee,,,,,layer_miss_wikimapper
 Q7565149,source field,https://ncatlab.org/nlab/show/source+field,Source field,,,,,layer_miss_wikimapper
 Q128751,source form,https://ncatlab.org/nlab/show/source+form,Source code,,,,,layer_miss_wikimapper
-Q17081188,special characters,https://ncatlab.org/nlab/show/special+characters,Special character,,,,,layer_miss_wikimapper
 Q11455,special relativity,https://ncatlab.org/nlab/show/special+relativity,Special relativity,,,,,layer_miss_wikimapper
 Q7574878,special values of L-functions,https://ncatlab.org/nlab/show/special+values+of+L-functions,Special values of L-functions,,,,,layer_miss_wikimapper
 Q5569420,specialization order,https://ncatlab.org/nlab/show/specialization+order,Specialization (pre)order,,,,,layer_miss_wikimapper
@@ -6739,7 +6735,7 @@ Q3977654,super algebra,https://ncatlab.org/nlab/show/super+algebra,Superalgebra,
 Q7643987,super module,https://ncatlab.org/nlab/show/super+module,Supermodule,,,,,layer_miss_wikimapper
 Q7642664,super QCD,https://ncatlab.org/nlab/show/super+QCD,Super QCD,,,,,layer_miss_wikimapper
 Q3977654,super ring,https://ncatlab.org/nlab/show/super+ring,Superalgebra,,,,,layer_miss_wikimapper
-Q117348004,super Yang-Mills theory,https://ncatlab.org/nlab/show/super+Yang-Mills+theory,Super Yang-Mills,,,,,layer_miss_wikimapper
+Q3526767,super Yang-Mills theory,https://ncatlab.org/nlab/show/super+Yang-Mills+theory,supersymmetric gauge theory,,,,,roundtrip_correction
 Q647227,Super-Kamiokande,https://ncatlab.org/nlab/show/Super-Kamiokande,Super-Kamiokande,,,,,layer_miss_wikimapper
 Q3611545,supercommutative algebra,https://ncatlab.org/nlab/show/supercommutative+algebra,Supercommutative algebra,,,,,layer_miss_wikimapper
 Q3611545,supercommutative ring,https://ncatlab.org/nlab/show/supercommutative+ring,Supercommutative algebra,,,,,layer_miss_wikimapper
@@ -6815,7 +6811,7 @@ Q53252126,Telegram Open Network,https://ncatlab.org/nlab/show/Telegram+Open+Netw
 Q4454070,teleparallel gravity,https://ncatlab.org/nlab/show/teleparallel+gravity,Teleparallelism,,,,,layer_miss_wikimapper
 Q7296445,telescope conjecture,https://ncatlab.org/nlab/show/telescope+conjecture,Ravenel's conjectures,,,,,layer_miss_wikimapper
 Q4060645,Temperley-Lieb algebra,https://ncatlab.org/nlab/show/Temperley-Lieb+algebra,Temperley–Lieb algebra,,,,,layer_miss_wikimapper
-Q7322955,tensor calculus,https://ncatlab.org/nlab/show/tensor+calculus,Tensor calculus,,,,,layer_miss_wikimapper
+Q4454681,tensor calculus,https://ncatlab.org/nlab/show/tensor+calculus,tensor calculus,,,,,roundtrip_correction
 Q123453318,tensor category,https://ncatlab.org/nlab/show/tensor+category,Tensor category,,,,,layer_miss_wikimapper
 Q105638008,tensor network,https://ncatlab.org/nlab/show/tensor+network,Tensor network,,,,,layer_miss_wikimapper
 Q140263279,tensor product of abelian groups,https://ncatlab.org/nlab/show/tensor+product+of+abelian+groups,tensor product of abelian groups,,,,,title_lookup_correction
@@ -6830,7 +6826,7 @@ Q214856,tesselation,https://ncatlab.org/nlab/show/tesselation,Tessellation,,,,,l
 Q606387,tetraquark,https://ncatlab.org/nlab/show/tetraquark,Tetraquark,,,,,layer_miss_wikimapper
 Q1520067,Tetsuji Miwa,https://ncatlab.org/nlab/show/Tetsuji+Miwa,Tetsuji Miwa,,,,,layer_miss_wikimapper
 Q3985319,Tetsuo Gotō,https://ncatlab.org/nlab/show/Tetsuo+Got%C5%8D,Tetsuo Gotō,,,,,layer_miss_wikimapper
-Q83327,TeV,https://ncatlab.org/nlab/show/TeV,Electronvolt,,,,,layer_miss_wikimapper
+Q3984193,TeV,https://ncatlab.org/nlab/show/TeV,teraelectronvolt,,,,,roundtrip_correction
 Q7707133,Tevian Dray,https://ncatlab.org/nlab/show/Tevian+Dray,Tevian Dray,,,,,layer_miss_wikimapper
 Q2409133,Thanu Padmanabhan,https://ncatlab.org/nlab/show/Thanu+Padmanabhan,Thanu Padmanabhan,,,,,layer_miss_wikimapper
 Q7245197,The Principles of Quantum Mechanics,https://ncatlab.org/nlab/show/The+Principles+of+Quantum+Mechanics,The Principles of Quantum Mechanics,,,,,layer_miss_wikimapper
@@ -6929,7 +6925,7 @@ Q721094,topological quantum field theory,https://ncatlab.org/nlab/show/topologic
 Q28456143,topological recursion,https://ncatlab.org/nlab/show/topological+recursion,Topological recursion,,,,,layer_miss_wikimapper
 Q117705912,topological Yang-Mills theory,https://ncatlab.org/nlab/show/topological+Yang-Mills+theory,Topological Yang–Mills theory,,,,,layer_miss_wikimapper
 Q5156532,topologically complete space,https://ncatlab.org/nlab/show/topologically+complete+space,Topologically complete,,,,,layer_miss_wikimapper
-Q224457,Tor,https://ncatlab.org/nlab/show/Tor,Tor,,,,,layer_miss_wikimapper
+Q988381,Tor,https://ncatlab.org/nlab/show/Tor,Tor functor,,,,,roundtrip_correction
 Q7825777,toric code,https://ncatlab.org/nlab/show/toric+code,Toric code,,,,,layer_miss_wikimapper
 Q1528306,toric variety,https://ncatlab.org/nlab/show/toric+variety,Toric variety,,,,,layer_miss_wikimapper
 Q202168,Toshihide Maskawa,https://ncatlab.org/nlab/show/Toshihide+Maskawa,Toshihide Maskawa,,,,,layer_miss_wikimapper

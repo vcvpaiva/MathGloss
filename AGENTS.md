@@ -16,6 +16,7 @@ MathGloss leans on a handful of single-purpose automation scripts. Treat each sc
 | Alignment merger | `scripts/building/build_database.py` | Merge per-source alignments and hydrate labels | Alignment CSV dir, optional index or online labels | `data/database.csv` | Optional (for online labels) |
 | Wikipedia linker | `scripts/building/add_enwiki_links.py` | Fetch English sitelinks to add `Wikipedia Link` column | `data/database*.csv` | Updated CSV with link column | Yes |
 | Pruner | `scripts/building/prune_database.py` | Drop humans/disambiguations (and optionally nLab-only rows) via P31 types | `data/database.csv` | `data/database_pruned.csv` | Yes |
+| Term lister | `scripts/building/build_terms.py` | List every term matched to a concept, not only the one per source in `database.csv` | `data/database.csv`, compiled alignments | `data/terms.csv` | No |
 | Layer builder | `experiments/labels.py` | Generate layered QID/label CSVs from seed concepts via SPARQL | Seed list or layer CSV | `experiments/layer*.csv` | Yes |
 | Layer catalog builder | `scripts/building/build_layer_catalog.py` | Pack layer CSVs into a reusable JSON catalog with normalized forms | `experiments/layer*.csv` | `experiments/layer_catalog.json` | No |
 

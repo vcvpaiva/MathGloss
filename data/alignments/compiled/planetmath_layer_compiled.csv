@@ -22,7 +22,7 @@ Q32043,addition,http://planetmath.org/addition,addition,layer4.csv,1.000,exact_l
 Q4681316,addition chain,http://planetmath.org/additionchain,addition chain,layer3.csv,1.000,exact_letters,,layer_match
 Q95744479,additive function,http://planetmath.org/additivefunction,additive function,layer3.csv,1.000,exact_letters,Q95745348 (1.000; exact_letters) additive function [layer4.csv]; Q4057455 (0.867; token_jaccard=0.67) additive set function [layer3.csv]; Q95361345 (0.867; token_jaccard=0.67) completely additive function [layer5.csv],layer_match
 Q95745348,additive function,http://planetmath.org/additivefunction1,additive function,,,,,name_correction
-Q15217424,adherent point,http://planetmath.org/adherentpoint,adherent point,layer3.csv,1.000,exact_letters,,layer_match
+Q10351535,adherent point,http://planetmath.org/adherentpoint,adherent point,layer3.csv,1.000,exact_letters,,layer_match
 Q727035,adjacency matrix,http://planetmath.org/adjacencymatrix,adjacency matrix,layer4.csv,1.000,exact_letters,Q7446630 (0.867; token_jaccard=0.67) Seidel adjacency matrix [layer3.csv],layer_match
 Q5403187,adjacent,http://planetmath.org/adjacent,adjacent,layer1.csv,1.000,exact_letters,,layer_match
 Q5403187,adjacent,http://planetmath.org/adjacent1,adjacent,layer1.csv,1.000,exact_letters,,layer_match
@@ -259,7 +259,7 @@ Q1220611,canonical basis,http://planetmath.org/canonicalbasis,canonical basis,la
 Q938883,Cantor function,http://planetmath.org/cantorfunction,Cantor function,layer3.csv,1.000,exact_letters,,layer_match
 Q729471,Cantor’s diagonal argument,http://planetmath.org/cantorsdiagonalargument,Cantor's diagonal argument,layer2.csv,1.000,exact_letters,,layer_match
 Q273188,Cantor set,http://planetmath.org/cantorset,Cantor set,layer4.csv,1.000,exact_letters,,layer_match
-Q1050203,Cantor’s Intersection Theorem,http://planetmath.org/cantorsintersectiontheorem,Cantor's intersection theorem,layer3.csv,1.000,exact_letters,Q474881 (0.900; token_jaccard=0.75) Cantor's theorem [layer3.csv]; Q107710112 (0.840; token_jaccard=0.60) Cantor's isomorphism theorem [layer3.csv]; Q15806879 (0.840; token_jaccard=0.60) Krull's intersection theorem [layer3.csv]; Q113659201 (0.840; token_jaccard=0.60) Kuratowski's intersection theorem [layer3.csv],layer_match
+Q858052,Cantor’s Intersection Theorem,http://planetmath.org/cantorsintersectiontheorem,Cantor's intersection theorem,layer3.csv,1.000,exact_letters,Q474881 (0.900; token_jaccard=0.75) Cantor's theorem [layer3.csv]; Q107710112 (0.840; token_jaccard=0.60) Cantor's isomorphism theorem [layer3.csv]; Q15806879 (0.840; token_jaccard=0.60) Krull's intersection theorem [layer3.csv]; Q113659201 (0.840; token_jaccard=0.60) Kuratowski's intersection theorem [layer3.csv],layer_match
 Q616653,Cantor space,http://planetmath.org/cantorspace,Cantor space,layer2.csv,1.000,exact_letters,,layer_match
 Q474881,Cantor’s theorem,http://planetmath.org/cantorstheorem,Cantor's theorem,layer3.csv,1.000,exact_letters,Q1050203 (0.900; token_jaccard=0.75) Cantor's intersection theorem [layer5.csv]; Q107710112 (0.900; token_jaccard=0.75) Cantor's isomorphism theorem [layer3.csv],layer_match
 Q5034459,cap product,http://planetmath.org/capproduct,cap product,layer4.csv,1.000,exact_letters,,layer_match
@@ -335,7 +335,7 @@ Q2513496,choice function,http://planetmath.org/choicefunction,choice function,la
 Q515375,Cholesky decomposition,http://planetmath.org/choleskydecomposition,Cholesky decomposition,layer3.csv,1.000,exact_letters,,layer_match
 Q190913,Chomsky hierarchy,http://planetmath.org/chomskyhierarchy,Chomsky hierarchy,layer5.csv,1.000,exact_letters,,layer_match
 Q1076039,Chomsky normal form,http://planetmath.org/chomskynormalform,Chomsky normal form,,,,,shared_words_correction
-Q729373,Chomsky-Schützenberger theorem,http://planetmath.org/chomskyschutzenbergertheorem,Chomsky–Schützenberger theorem,layer3.csv,1.000,exact_letters,Q19323571 (0.900; token_jaccard=0.75) Chomsky–Schützenberger enumeration theorem [layer4.csv]; Q3527040 (0.900; token_jaccard=0.75) Chomsky–Schützenberger representation theorem [layer3.csv],layer_match
+Q3527040,Chomsky-Schützenberger theorem,http://planetmath.org/chomskyschutzenbergertheorem,Chomsky–Schützenberger representation theorem,,,,,roundtrip_correction
 Q188191,chord,http://planetmath.org/chord,chord,,,,,name_correction
 Q3879388,chromatic number,http://planetmath.org/chromaticnumber,chromatic number,layer3.csv,1.000,exact_letters,Q130442572 (0.867; token_jaccard=0.67) acyclic chromatic number [layer5.csv]; Q131684764 (0.867; token_jaccard=0.67) b-chromatic number [layer3.csv]; Q130554155 (0.867; token_jaccard=0.67) c-chromatic number [layer5.csv]; Q130442275 (0.867; token_jaccard=0.67) circular chromatic number [layer5.csv],layer_match
 Q1087609,chromatic polynomial,http://planetmath.org/chromaticpolynomial,chromatic polynomial,layer3.csv,1.000,exact_letters,,layer_match
@@ -886,7 +886,7 @@ Q82029,generalized Riemann integral,http://planetmath.org/generalizedriemanninte
 Q524607,general linear group,http://planetmath.org/generallineargroup,general linear group,layer4.csv,1.000,exact_letters,Q99999421 (0.900; token_jaccard=0.75) complex general linear group [layer5.csv],layer_match
 Q1826488,general linear model,http://planetmath.org/generallinearmodel,general linear model,layer5.csv,1.000,exact_letters,Q3339222 (0.867; token_jaccard=0.67) linear model [layer5.csv],layer_match
 Q591310,general position,http://planetmath.org/generalposition,General position,layer1.csv,1.000,exact_letters,,layer_match
-Q467756,general Stokes theorem,http://planetmath.org/generalstokestheorem,Stokes' theorem,layer3.csv,0.867,token_jaccard=0.67,,layer_match
+Q10861254,general Stokes theorem,http://planetmath.org/generalstokestheorem,generalized Stokes' theorem,,,,,roundtrip_correction
 Q734209,generating set of a group,http://planetmath.org/generatingsetofagroup,generating set of a group,layer3.csv,1.000,exact_letters,Q25106477 (0.867; token_jaccard=0.67) generating set of a module [layer3.csv],layer_match
 Q643669,generator,http://planetmath.org/generator,generator,,,,,name_correction
 Q6629076,genus,http://planetmath.org/genus,genus,,,,,name_correction
@@ -941,7 +941,7 @@ Q1408937,group cohomology,http://planetmath.org/groupcohomology,group cohomology
 Q3041173,group extension,http://planetmath.org/groupextension,group extension,layer3.csv,1.000,exact_letters,,layer_match
 Q868169,group homomorphism,http://planetmath.org/grouphomomorphism,group homomorphism,layer2.csv,1.000,exact_letters,Q6543822 (0.867; token_jaccard=0.67) Lie group homomorphism [layer4.csv],layer_match
 Q91602659,group of units,http://planetmath.org/groupofunits,group of units,layer4.csv,1.000,exact_letters,,layer_match
-Q1196038,groupoid,http://planetmath.org/groupoid,groupoid,layer3.csv,1.000,exact_letters,,layer_match
+Q679903,groupoid,http://planetmath.org/groupoid,magma,,,,,roundtrip_correction
 Q1055807,group representation,http://planetmath.org/grouprepresentation,group representation,layer3.csv,1.000,exact_letters,Q7314219 (0.867; token_jaccard=0.67) representation-rigid group [layer5.csv],layer_match
 Q2602722,group ring,http://planetmath.org/groupring,group ring,layer4.csv,1.000,exact_letters,,layer_match
 Q5611270,group scheme,http://planetmath.org/groupscheme,group scheme,layer3.csv,1.000,exact_letters,Q5508957 (0.867; token_jaccard=0.67) fundamental group scheme [layer5.csv]; Q48975267 (0.867; token_jaccard=0.67) group-scheme action [layer5.csv]; Q8078425 (0.867; token_jaccard=0.67) Étale group scheme [layer4.csv],layer_match
@@ -1161,7 +1161,7 @@ Q740207,isometry,http://planetmath.org/isometry,isometry,layer2.csv,1.000,exact_
 Q617417,isoperimetric inequality,http://planetmath.org/isoperimetricinequality,isoperimetric inequality,layer2.csv,1.000,exact_letters,Q5527842 (0.867; token_jaccard=0.67) Gaussian isoperimetric inequality [layer5.csv],layer_match
 Q875937,isosceles triangle,http://planetmath.org/isoscelestriangle,isosceles triangle,layer4.csv,1.000,exact_letters,Q649616 (0.867; token_jaccard=0.67) isosceles triangle theorem [layer5.csv],layer_match
 Q649616,isosceles triangle theorem,http://planetmath.org/isoscelestriangletheorem,isosceles triangle theorem,layer3.csv,1.000,exact_letters,Q875937 (0.867; token_jaccard=0.67) isosceles triangle [layer4.csv],layer_match
-Q62561074,isotopy,http://planetmath.org/isotopy,isotopy,layer4.csv,1.000,exact_letters,,layer_match
+Q13424747,isotopy,http://planetmath.org/isotopy,isotopy,layer4.csv,1.000,exact_letters,,layer_match
 Q651022,iteration,http://planetmath.org/iteration,iteration,layer5.csv,1.000,exact_letters,,layer_match
 Q1151100,Ito’s lemma,http://planetmath.org/itoslemma,Itō's lemma,layer2.csv,1.000,exact_letters,,layer_match
 Q750099,Iwasawa decomposition,http://planetmath.org/iwasawadecomposition,Iwasawa decomposition,layer3.csv,1.000,exact_letters,,layer_match
@@ -1274,7 +1274,7 @@ Q2661866,Leyland number,http://planetmath.org/leylandnumber,Leyland number,layer
 Q190557,l’Hôpital’s rule,http://planetmath.org/lhopitalsrule,L'Hôpital's rule,layer3.csv,1.000,exact_letters,,layer_match
 Q664495,Lie algebra,http://planetmath.org/liealgebra,Lie algebra,layer2.csv,1.000,exact_letters,Q632521 (0.867; token_jaccard=0.67) affine Lie algebra [layer5.csv]; Q28852305 (0.867; token_jaccard=0.67) classical Lie algebra [layer5.csv]; Q5155287 (0.867; token_jaccard=0.67) compact Lie algebra [layer3.csv]; Q5499906 (0.867; token_jaccard=0.67) free Lie algebra [layer4.csv],layer_match
 Q1136782,Lie algebra representation,http://planetmath.org/liealgebrarepresentation,Lie algebra representation,layer3.csv,1.000,exact_letters,Q4723980 (0.867; token_jaccard=0.67) algebra representation [layer3.csv]; Q664495 (0.867; token_jaccard=0.67) Lie algebra [layer5.csv],layer_match
-Q91911596,Lie bracket,http://planetmath.org/liebracket,Lie bracket,layer4.csv,1.000,exact_letters,,layer_match
+Q5478310,Lie bracket,http://planetmath.org/liebracket,Lie bracket of vector fields,,,,,roundtrip_correction
 Q579267,Lie derivative,http://planetmath.org/liederivative,Lie derivative,layer4.csv,1.000,exact_letters,,layer_match
 Q622679,Lie group,http://planetmath.org/liegroup,Lie group,layer3.csv,1.000,exact_letters,Q85739412 (0.867; token_jaccard=0.67) Abelian Lie group [layer5.csv]; Q3117687 (0.867; token_jaccard=0.67) commutative Lie group [layer2.csv]; Q3117689 (0.867; token_jaccard=0.67) compact Lie group [layer5.csv]; Q5156554 (0.867; token_jaccard=0.67) complex Lie group [layer4.csv],layer_match
 Q6543824,Lie groupoid,http://planetmath.org/liegroupoid,Lie groupoid,layer3.csv,1.000,exact_letters,,layer_match
@@ -1294,7 +1294,7 @@ Q1572474,Lindemann-Weierstrass theorem,http://planetmath.org/lindemannweierstras
 Q2226746,Lindenbaum’s lemma,http://planetmath.org/lindenbaumslemma,Lindenbaum's lemma,layer2.csv,1.000,exact_letters,,layer_match
 Q841805,Lindenbaum-Tarski algebra,http://planetmath.org/lindenbaumtarskialgebra,Lindenbaum–Tarski algebra,layer1.csv,1.000,exact_letters,,layer_match
 Q2379128,Lindström’s theorem,http://planetmath.org/lindstromstheorem,Lindström's theorem,layer3.csv,1.000,exact_letters,,layer_match
-Q114728146,linear algebra,http://planetmath.org/linearalgebra,linear algebra,layer2.csv,1.000,exact_letters,Q16977077 (0.867; token_jaccard=0.67) linear Lie algebra [layer5.csv],layer_match
+Q82571,linear algebra,http://planetmath.org/linearalgebra,linear algebra,layer2.csv,1.000,exact_letters,Q16977077 (0.867; token_jaccard=0.67) linear Lie algebra [layer5.csv],layer_match
 Q1149323,linear bounded automaton,http://planetmath.org/linearboundedautomaton,linear bounded automaton,layer2.csv,1.000,exact_letters,,layer_match
 Q27628,linear combination,http://planetmath.org/linearcombination,linear combination,layer2.csv,1.000,exact_letters,,layer_match
 Q3688953,linear continuum,http://planetmath.org/linearcontinuum,linear continuum,layer2.csv,1.000,exact_letters,,layer_match
@@ -1470,7 +1470,7 @@ Q1130194,moving average,http://planetmath.org/movingaverage,moving average,layer
 Q6927157,moving frame,http://planetmath.org/movingframe,moving frame,layer2.csv,1.000,exact_letters,,layer_match
 Q5532461,multidimensional arithmetic progression,http://planetmath.org/multidimensionalarithmeticprogression,generalized arithmetic progression,,,,,shared_words_correction
 Q6934653,Multidimensional Chebyshev’s inequality,http://planetmath.org/multidimensionalchebyshevsinequality,multidimensional Chebyshev's inequality,layer2.csv,1.000,exact_letters,Q249514 (0.900; token_jaccard=0.75) Chebyshev's inequality [layer4.csv]; Q1428736 (0.840; token_jaccard=0.60) Chebyshev's sum inequality [layer2.csv],layer_match
-Q15139721,multigraph,http://planetmath.org/multigraph,multigraph,layer3.csv,1.000,exact_letters,,layer_match
+Q2642629,multigraph,http://planetmath.org/multigraph,loopless multigraph,,,,,roundtrip_correction
 Q780239,multi-index notation,http://planetmath.org/multiindexnotation,multi-index notation,layer3.csv,1.000,exact_letters,,layer_match
 Q1147928,multinomial distribution,http://planetmath.org/multinomialdistribution,multinomial distribution,layer4.csv,1.000,exact_letters,Q4704939 (0.867; token_jaccard=0.67) Dirichlet-multinomial distribution [layer5.csv],layer_match
 Q619985,multinomial theorem,http://planetmath.org/multinomialtheorem,multinomial theorem,layer3.csv,1.000,exact_letters,,layer_match
@@ -1699,7 +1699,7 @@ Q80131,poker,http://planetmath.org/poker,poker,,,,,film_correction
 Q62494,polar coordinates,http://planetmath.org/polarcoordinates,polar coordinate system,,,,,shared_words_correction
 Q7209073,polar curve,http://planetmath.org/polarcurve,polar curve,layer4.csv,1.000,exact_letters,,layer_match
 Q1817177,polarization identity,http://planetmath.org/polarizationidentity,polarization identity,layer3.csv,1.000,exact_letters,,layer_match
-Q2101025,polar set,http://planetmath.org/polarset,polar set,layer1.csv,1.000,exact_letters,Q7209102 (1.000; exact_letters) polar set [layer3.csv],layer_match
+Q7209102,polar set,http://planetmath.org/polarset,polar set,,,,,roundtrip_correction
 Q899731,pole,http://planetmath.org/pole,pole,layer4.csv,1.000,exact_letters,Q55831461 (1.000; token_jaccard=1.00) Pole pole [layer5.csv],layer_match
 Q1207972,Polish space,http://planetmath.org/polishspace,Polish space,layer3.csv,1.000,exact_letters,Q5347243 (0.867; token_jaccard=0.67) effective Polish space [layer5.csv],layer_match
 Q7210138,polite number,http://planetmath.org/politenumber,polite number,layer4.csv,1.000,exact_letters,,layer_match
@@ -1882,7 +1882,7 @@ Q1422356,reciprocal polynomial,http://planetmath.org/reciprocalpolynomial,recipr
 Q209,rectangle,http://planetmath.org/rectangle,rectangle,layer3.csv,1.000,exact_letters,,layer_match
 Q3038340,rectifiable set,http://planetmath.org/rectifiableset,rectifiable set,layer3.csv,1.000,exact_letters,,layer_match
 Q740970,recurrence relation,http://planetmath.org/recurrencerelation,recurrence relation,layer2.csv,1.000,exact_letters,,layer_match
-Q115471355,recursive function,http://planetmath.org/recursivefunction,recursive function,layer3.csv,1.000,exact_letters,Q284164 (1.000; token_jaccard=1.00) μ-recursive function [layer3.csv]; Q1570472 (0.867; token_jaccard=0.67) primitive recursive function [layer4.csv],layer_match
+Q284164,recursive function,http://planetmath.org/recursivefunction,μ-recursive function,,,,,roundtrip_correction
 Q676835,recursively enumerable,http://planetmath.org/recursivelyenumerable,recursively enumerable set,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q877945,recursive set,http://planetmath.org/recursiveset,recursive set,layer3.csv,1.000,exact_letters,,layer_match
 Q7306138,Redmond-Sun conjecture,http://planetmath.org/redmondsunconjecture,Redmond–Sun conjecture,layer3.csv,1.000,exact_letters,,layer_match
@@ -2169,7 +2169,6 @@ Q929536,subring,http://planetmath.org/subring,subring,layer4.csv,1.000,exact_let
 Q1332977,subsequence,http://planetmath.org/subsequence,subsequence,layer3.csv,1.000,exact_letters,,layer_match
 Q177646,subset,http://planetmath.org/subset,subset,layer2.csv,1.000,exact_letters,,layer_match
 Q660730,subspace topology,http://planetmath.org/subspacetopology,subspace topology,layer5.csv,1.000,exact_letters,,layer_match
-Q28458126,substitution,http://planetmath.org/substitution,substitution,layer4.csv,1.000,exact_letters,,layer_match
 Q859254,substructure,http://planetmath.org/substructure,Substructure,layer1.csv,1.000,exact_letters,,layer_match
 Q40754,subtraction,http://planetmath.org/subtraction,subtraction,,,,,film_correction
 Q7632662,successor cardinal,http://planetmath.org/successorcardinal,successor cardinal operation,layer5.csv,0.867,token_jaccard=0.67,,layer_match
@@ -2306,7 +2305,7 @@ Q163310,Turing machine,http://planetmath.org/turingmachine,Turing machine,layer3
 Q510197,Tutte theorem,http://planetmath.org/tuttetheorem,Tutte theorem,layer3.csv,1.000,exact_letters,Q17020604 (0.867; token_jaccard=0.67) Hanani–Tutte theorem [layer4.csv]; Q7856999 (0.867; token_jaccard=0.67) Tutte homotopy theorem [layer5.csv],layer_match
 Q949048,twin prime conjecture,http://planetmath.org/twinprimeconjecture,twin prime conjecture,layer3.csv,1.000,exact_letters,Q110863 (0.867; token_jaccard=0.67) twin prime [layer5.csv],layer_match
 Q1137014,Tychonoff’s theorem,http://planetmath.org/tychonoffstheorem,Tychonoff's theorem,layer3.csv,1.000,exact_letters,,layer_match
-Q124168363,type,http://planetmath.org/type,type,layer1.csv,1.000,exact_letters,Q834884 (1.000; exact_letters) type [layer1.csv],layer_match
+Q834884,type,http://planetmath.org/type,type,,,,,roundtrip_correction
 Q1784026,Ulam number,http://planetmath.org/ulamnumber,Ulam number,layer1.csv,1.000,exact_letters,,layer_match
 Q842172,Ulam spiral,http://planetmath.org/ulamspiral,Ulam spiral,layer1.csv,1.000,exact_letters,,layer_match
 Q1571831,ultrafilter,http://planetmath.org/ultrafilter,ultrafilter,,,,,name_correction
@@ -2416,7 +2415,7 @@ Q7999136,Wiener algebra,http://planetmath.org/wieneralgebra,Wiener algebra,layer
 Q1759811,Wilson prime,http://planetmath.org/wilsonprime,Wilson prime,layer4.csv,1.000,exact_letters,,layer_match
 Q3894437,Wilson quotient,http://planetmath.org/wilsonquotient,Wilson quotient,layer2.csv,1.000,exact_letters,,layer_match
 Q276082,Wilson’s theorem,http://planetmath.org/wilsonstheorem,Wilson's theorem,layer3.csv,1.000,exact_letters,,layer_match
-Q120755990,winding number,http://planetmath.org/windingnumber,winding number,layer4.csv,1.000,exact_letters,Q576728 (1.000; exact_letters) winding number [layer3.csv],layer_match
+Q576728,winding number,http://planetmath.org/windingnumber,winding number,,,,,roundtrip_correction
 Q1930697,Wishart distribution,http://planetmath.org/wishartdistribution,Wishart distribution,layer1.csv,1.000,exact_letters,Q48839687 (0.867; token_jaccard=0.67) complex Wishart distribution [layer5.csv]; Q3258368 (0.867; token_jaccard=0.67) Inverse-Wishart distribution [layer1.csv],layer_match
 Q1724049,Wolstenholme’s theorem,http://planetmath.org/wolstenholmestheorem,Wolstenholme's theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q951293,Woodall number,http://planetmath.org/woodallnumber,Woodall number,layer4.csv,1.000,exact_letters,,layer_match
@@ -2500,7 +2499,7 @@ Q1180238,analytic,http://planetmath.org/analytic,Analytic,,,,,wikimapper
 Q134787,analytic geometry,http://planetmath.org/analyticgeometry,Analytic geometry,,,,,wikimapper
 Q2878515,analytic hierarchy,http://planetmath.org/analytichierarchy,Analytical hierarchy,,,,,wikimapper
 Q4751135,analytic polyhedron,http://planetmath.org/analyticpolyhedron,Analytic polyhedron,,,,,wikimapper
-Q517141,André Bloch,http://planetmath.org/andrebloch,André Bloch,,,,,wikimapper
+Q517173,André Bloch,http://planetmath.org/andrebloch,André Bloch,,,,,roundtrip_correction
 Q506615,Andrew Odlyzko,http://planetmath.org/andrewodlyzko,Content is Not King,,,,,wikimapper
 Q184433,Andrew Wiles,http://planetmath.org/andrewwiles,Andrew Wiles,,,,,wikimapper
 Q11352,angle,http://planetmath.org/angle,Angle,,,,,wikimapper
@@ -2526,7 +2525,7 @@ Q4801177,artinian,http://planetmath.org/artinian,Artinian,,,,,wikimapper
 Q3229329,Artin-Rees theorem,http://planetmath.org/artinreestheorem,Krull's intersection theorem,,,,,wikimapper
 Q2528476,ascending chain condition,http://planetmath.org/ascendingchaincondition,Ascending chain condition,,,,,wikimapper
 Q4809264,associated prime,http://planetmath.org/associatedprime,Associated prime,,,,,wikimapper
-Q19671913,associates,http://planetmath.org/associates,Associate,,,,,wikimapper
+Q745116,associates,http://planetmath.org/associates,associated elements,,,,,roundtrip_correction
 Q177251,associative,http://planetmath.org/associative,Associative property,,,,,wikimapper
 Q752723,asymptotic density,http://planetmath.org/asymptoticdensity,Natural density,,,,,wikimapper
 Q786973,autocovariance function,http://planetmath.org/autocovariancefunction,Autocovariance,,,,,wikimapper
@@ -2548,7 +2547,7 @@ Q34969,Benjamin Franklin,http://planetmath.org/benjaminfranklin,Benjamin Frankli
 Q101740,Benoît Mandelbrot,http://planetmath.org/benoitmandelbrot,Benoit B. Mandelbrot,,,,,wikimapper
 Q821007,Berlekamp-Massey algorithm,http://planetmath.org/berlekampmasseyalgorithm,Berlekamp–Massey algorithm,,,,,wikimapper
 Q42299,Bernhard Riemann,http://planetmath.org/bernhardriemann,Bernhard Riemann,,,,,wikimapper
-Q3589398,Bernoulli equation,http://planetmath.org/bernoulliequation,Bernoulli equation,,,,,wikimapper
+Q793674,Bernoulli equation,http://planetmath.org/bernoulliequation,Bernoulli differential equation,,,,,roundtrip_correction
 Q2346201,Bernoulli polynomial,http://planetmath.org/bernoullipolynomial,Bernoulli polynomials,,,,,wikimapper
 Q831092,beth numbers,http://planetmath.org/bethnumbers,Beth two,,,,,wikimapper
 Q204355,biconditional,http://planetmath.org/biconditional,Biconditional,,,,,wikimapper
@@ -2588,7 +2587,7 @@ Q62912,Cartesian coordinates,http://planetmath.org/cartesiancoordinates,Cartesia
 Q1047475,Casimir operator,http://planetmath.org/casimiroperator,Casimir element,,,,,wikimapper
 Q5050952,casus irreducibilis,http://planetmath.org/casusirreducibilis,Irreducible Case,,,,,wikimapper
 Q270513,Catalan numbers,http://planetmath.org/catalannumbers,Catalan number,,,,,wikimapper
-Q17029637,categorical algebra,http://planetmath.org/categoricalalgebra,Higher-dimensional algebra,,,,,wikimapper
+Q39045406,categorical algebra,http://planetmath.org/categoricalalgebra,categorical algebra,,,,,roundtrip_correction
 Q1196038,category of groupoids,http://planetmath.org/categoryofgroupoids,Groupoid,,,,,wikimapper
 Q450331,Cathleen Morawetz,http://planetmath.org/cathleenmorawetz,Cathleen Synge Morawetz,,,,,wikimapper
 Q1614464,Cauchy-Kowalewski theorem,http://planetmath.org/cauchykowalewskitheorem,Cauchy-Kovalevsky theorem,,,,,wikimapper
@@ -2623,7 +2622,7 @@ Q2166240,circle of curvature,http://planetmath.org/circleofcurvature,Kissing cir
 Q245457,circulant matrix,http://planetmath.org/circulantmatrix,Circulant,,,,,wikimapper
 Q6011160,circular reasoning,http://planetmath.org/circularreasoning,Circular argument,,,,,wikimapper
 Q110176,circumcircle,http://planetmath.org/circumcircle,Circumcenter,,,,,wikimapper
-Q120096770,circumscribe,http://planetmath.org/circumscribe,Circumscribed circle,,,,,wikimapper
+Q110176,circumscribe,http://planetmath.org/circumscribe,circumscribed circle,,,,,wikimapper
 Q573509,city-block metric,http://planetmath.org/cityblockmetric,Manhattan distance,,,,,wikimapper
 Q5126927,Claribel Kendall,http://planetmath.org/claribelkendall,Claribel Kendall,,,,,wikimapper
 Q5127621,Clarkson inequality,http://planetmath.org/clarksoninequality,Clarkson's inequalities,,,,,wikimapper
@@ -2651,7 +2650,7 @@ Q5155306,compact element,http://planetmath.org/compactelement,Compact element,,,
 Q3492000,complementary subspace,http://planetmath.org/complementarysubspace,complementary subspace,,,,,title_lookup_correction
 Q5156529,complete distributivity,http://planetmath.org/completedistributivity,Completely distributive lattice,,,,,wikimapper
 Q574010,complete information,http://planetmath.org/completeinformation,Complete information,,,,,wikimapper
-Q106323967,completely reducible,http://planetmath.org/completelyreducible,Semisimple,,,,,wikimapper
+Q3478415,completely reducible,http://planetmath.org/completelyreducible,Semisimple,,,,,wikimapper
 Q50704,completing the square,http://planetmath.org/completingthesquare,Completing the square,,,,,wikimapper
 Q527101,completion of a measure space,http://planetmath.org/completionofameasurespace,Complete measure,,,,,wikimapper
 Q578874,complex analytic manifold,http://planetmath.org/complexanalyticmanifold,Complex manifold,,,,,wikimapper
@@ -2689,7 +2688,7 @@ Q5165503,continuous predicate,http://planetmath.org/continuouspredicate,Continuo
 Q230689,contractible,http://planetmath.org/contractible,Contractible,,,,,wikimapper
 Q363948,contradiction,http://planetmath.org/contradiction,Contradiction,,,,,wikimapper
 Q363948,contradictory statement,http://planetmath.org/contradictorystatement,Contradiction,,,,,wikimapper
-Q1077442,contrapositive,http://planetmath.org/contrapositive,Contrapositive,,,,,wikimapper
+Q7249998,contrapositive,http://planetmath.org/contrapositive,contrapositive,,,,,roundtrip_correction
 Q1331104,controllability,http://planetmath.org/controllability,Controllability,,,,,wikimapper
 Q959968,control system,http://planetmath.org/controlsystem,Control system,,,,,wikimapper
 Q1411887,converges uniformly,http://planetmath.org/convergesuniformly,Uniform convergence,,,,,wikimapper
@@ -2699,7 +2698,7 @@ Q104752,coprime,http://planetmath.org/coprime,Coprime integers,,,,,wikimapper
 Q3010804,core of a subgroup,http://planetmath.org/coreofasubgroup,Core (group theory),,,,,wikimapper
 Q66707394,countable,http://planetmath.org/countable,Countably infinite,,,,,wikimapper
 Q5139908,countable complement topology,http://planetmath.org/countablecomplementtopology,Cocountable topology,,,,,wikimapper
-Q5177152,counting problem,http://planetmath.org/countingproblem,Counting problem,,,,,wikimapper
+Q5177154,counting problem,http://planetmath.org/countingproblem,counting problem,,,,,roundtrip_correction
 Q5178160,course-of-values recursion,http://planetmath.org/courseofvaluesrecursion,Course-of-values recursion,,,,,wikimapper
 Q261527,covector,http://planetmath.org/covector,Linear form,,,,,wikimapper
 Q583069,Crafoord Prize,http://planetmath.org/crafoordprize,Crafoord Prize,,,,,wikimapper
@@ -2722,7 +2721,7 @@ Q211851,cylindrical coordinates,http://planetmath.org/cylindricalcoordinates,Cyl
 Q242949,Danica McKellar,http://planetmath.org/danicamckellar,Danica McKellar,,,,,wikimapper
 Q3017847,David Eppstein,http://planetmath.org/davideppstein,David Eppstein,,,,,wikimapper
 Q41585,David Hilbert,http://planetmath.org/davidhilbert,David Hilbert,,,,,wikimapper
-Q1174788,David Huffman,http://planetmath.org/davidhuffman,David Huffman,,,,,wikimapper
+Q92784,David Huffman,http://planetmath.org/davidhuffman,David A. Huffman,,,,,roundtrip_correction
 Q3066095,de Bruijn digraph,http://planetmath.org/debruijndigraph,De Bruijn graph,,,,,wikimapper
 Q1376876,decimal expansion,http://planetmath.org/decimalexpansion,Decimal expansion,,,,,wikimapper
 Q851333,Dedekind cuts,http://planetmath.org/dedekindcuts,Dedekind cut,,,,,wikimapper
@@ -2749,7 +2748,7 @@ Q1767080,diagonalizable,http://planetmath.org/diagonalizable,Diagonalizable matr
 Q1208191,diagonalization,http://planetmath.org/diagonalization,Diagonalization,,,,,wikimapper
 Q1208706,diamond lemma,http://planetmath.org/diamondlemma,Newman's lemma,,,,,wikimapper
 Q740970,difference equations,http://planetmath.org/differenceequations1,Recurrence relation,,,,,wikimapper
-Q7756337,differential field,http://planetmath.org/differentialfield,Differential algebra,,,,,wikimapper
+Q2997772,differential field,http://planetmath.org/differentialfield,differential algebra,,,,,wikimapper
 Q1047080,differential form,http://planetmath.org/differentialform,Differential form,,,,,wikimapper
 Q2996637,differentiation under the integral sign,http://planetmath.org/differentiationundertheintegralsign,Leibniz's rule (derivatives and integrals),,,,,wikimapper
 Q623447,Diffie-Hellman key exchange,http://planetmath.org/diffiehellmankeyexchange,Diffie–Hellman key exchange,,,,,wikimapper
@@ -2768,7 +2767,7 @@ Q338707,disjoint,http://planetmath.org/disjoint,Disjoint,,,,,wikimapper
 Q1651704,disjunction,http://planetmath.org/disjunction,Logical disjunction,,,,,wikimapper
 Q5282264,disjunction property,http://planetmath.org/disjunctionproperty,Disjunction property,,,,,wikimapper
 Q5282266,disjunction property of Wallman,http://planetmath.org/disjunctionpropertyofwallman,Disjunction property of Wallman,,,,,wikimapper
-Q1195511,distributed computing project,http://planetmath.org/distributedcomputingproject,List of volunteer computing projects,,,,,wikimapper
+Q2367171,distributed computing project,http://planetmath.org/distributedcomputingproject,volunteer computing,,,,,roundtrip_correction
 Q5283194,distribution ensemble,http://planetmath.org/distributionensemble,Distribution ensemble,,,,,wikimapper
 Q2993265,divided difference,http://planetmath.org/divideddifference,Divided differences,,,,,wikimapper
 Q5284415,divisibility,http://planetmath.org/divisibility,Divisibility (ring theory),,,,,wikimapper
@@ -2831,7 +2830,7 @@ Q624580,Euler path,http://planetmath.org/eulerpath,Eulerian path,,,,,wikimapper
 Q356653,Euler pseudoprime,http://planetmath.org/eulerpseudoprime,Euler pseudoprime,,,,,wikimapper
 Q273023,Euler’s constant,http://planetmath.org/eulersconstant,Euler's constant,,,,,wikimapper
 Q3061381,Evelyn Boyd Granville,http://planetmath.org/evelynboydgranville,Evelyn Boyd Granville,,,,,wikimapper
-Q5416397,Evelyn Nelson,http://planetmath.org/evelynnelson,Evelyn Nelson,,,,,wikimapper
+Q3740765,Evelyn Nelson,http://planetmath.org/evelynnelson,Evelyn Nelson,,,,,roundtrip_correction
 Q5416566,even code,http://planetmath.org/evencode,Even code,,,,,wikimapper
 Q4406885,exchangeable random variables,http://planetmath.org/exchangeablerandomvariables,Exchangeable random variables,,,,,wikimapper
 Q5420187,exhaustion by compact sets,http://planetmath.org/exhaustionbycompactsets,Exhaustion by compact sets,,,,,wikimapper
@@ -2856,9 +2855,9 @@ Q1317359,Feynman-Kac formula,http://planetmath.org/feynmankacformula,Feynman–K
 Q898323,Feynman path integral,http://planetmath.org/feynmanpathintegral,Path integral formulation of quantum mechanics,,,,,wikimapper
 Q3520860,Fibonacci Association,http://planetmath.org/fibonacciassociation,The Fibonacci association,,,,,wikimapper
 Q14240380,fibre,http://planetmath.org/fibre,Fiber (disambiguation),,,,,wikimapper
-Q1397439,fibre product,http://planetmath.org/fibreproduct,Fiber product,,,,,wikimapper
+Q49001120,fibre product,http://planetmath.org/fibreproduct,fiber product of schemes,,,,,roundtrip_correction
 Q28835,Fields medal,http://planetmath.org/fieldsmedal,FieldsMedal,,,,,wikimapper
-Q11516722,finite,http://planetmath.org/finite,Finitely,,,,,wikimapper
+Q272404,finite,http://planetmath.org/finite,finite set,,,,,roundtrip_correction
 Q281212,finite complement topology,http://planetmath.org/finitecomplementtopology,cofinite topology,,,,,title_lookup_correction
 Q2915225,finite intersection property,http://planetmath.org/finiteintersectionproperty,Finite intersection property,,,,,wikimapper
 Q2370289,finite morphism,http://planetmath.org/finitemorphism,Finite morphism,,,,,wikimapper
@@ -2881,7 +2880,7 @@ Q4168282,fractional integration,http://planetmath.org/fractionalintegration,Diff
 Q774579,fraction field,http://planetmath.org/fractionfield,Field of fractions,,,,,wikimapper
 Q604679,Francesco Faà di Bruno,http://planetmath.org/francescofaadibruno,Francesco Faa di Bruno,,,,,wikimapper
 Q541018,Frances Kirwan,http://planetmath.org/franceskirwan,Frances Kirwan,,,,,wikimapper
-Q1180618,Frank Ramsey,http://planetmath.org/frankramsey,Frank Ramsey,,,,,wikimapper
+Q315387,Frank Ramsey,http://planetmath.org/frankramsey,Frank P. Ramsey,,,,,roundtrip_correction
 Q176244,Frattini subgroup,http://planetmath.org/frattinisubgroup,Frattini subgroup,,,,,wikimapper
 Q5500180,free associative algebra,http://planetmath.org/freeassociativealgebra,Free ring,,,,,wikimapper
 Q5500266,free semigroup,http://planetmath.org/freesemigroup,Free monoid,,,,,wikimapper
@@ -2940,7 +2939,7 @@ Q954454,handshake lemma,http://planetmath.org/handshakelemma,Handshaking Lemma,,
 Q3075250,Hardy-Littlewood maximal operator,http://planetmath.org/hardylittlewoodmaximaloperator,Hardy–Littlewood maximal function,,,,,wikimapper
 Q190070,harmonic oscillator,http://planetmath.org/harmonicoscillator,Harmonic oscillator,,,,,wikimapper
 Q1135706,Harnack theorem,http://planetmath.org/harnacktheorem,Harnack's principle,,,,,wikimapper
-Q299807,hashing,http://planetmath.org/hashing,Hash,,,,,wikimapper
+Q11079271,hashing,http://planetmath.org/hashing,hashing,,,,,roundtrip_correction
 Q34010,Haskell,http://planetmath.org/haskell,Haskell language,,,,,wikimapper
 Q1501997,Hausdorff metric,http://planetmath.org/hausdorffmetric,Hausdorff distance,,,,,wikimapper
 Q2737027,hazard function,http://planetmath.org/hazardfunction,Failure rate,,,,,wikimapper
@@ -2948,7 +2947,7 @@ Q5695308,Heawood number,http://planetmath.org/heawoodnumber,Heawood number,,,,,w
 Q48970267,Hecke algebra,http://planetmath.org/heckealgebra,Hecke algebra,,,,,wikimapper
 Q4053718,hedgehog space,http://planetmath.org/hedgehogspace,Hedgehog space,,,,,wikimapper
 Q65088643,height function,http://planetmath.org/heightfunction,Height function,,,,,wikimapper
-Q436867,Helen Merrill,http://planetmath.org/helenmerrill,Helen Merrill,,,,,wikimapper
+Q5701781,Helen Merrill,http://planetmath.org/helenmerrill,Helen Abbot Merrill,,,,,roundtrip_correction
 Q206005,Henri Lebesgue,http://planetmath.org/henrilebesgue,Henri Lebesgue,,,,,wikimapper
 Q81082,Henri Poincaré,http://planetmath.org/henripoincare,Henri Poincaré,,,,,wikimapper
 Q11100458,Herta Freitag,http://planetmath.org/hertafreitag,Herta Freitag,,,,,wikimapper
@@ -3026,7 +3025,6 @@ Q6046889,interleave sequence,http://planetmath.org/interleavesequence,Interleavi
 Q4724006,internal point,http://planetmath.org/internalpoint,Algebraic interior,,,,,wikimapper
 Q860611,International Congress of Mathematicians,http://planetmath.org/internationalcongressofmathematicians,International Congress of Mathematicians,,,,,wikimapper
 Q3141064,Internationalization,http://planetmath.org/internationalization1,Internationalization,,,,,wikimapper
-Q404,404 Not Found,http://planetmath.org/internet,HTTP 404,,,,,wikimapper
 Q187631,interpolation,http://planetmath.org/interpolation,Interpolation,,,,,wikimapper
 Q866300,interval halving,http://planetmath.org/intervalhalving,Bisection method,,,,,wikimapper
 Q176786,intuitionistic logic,http://planetmath.org/intuitionisticlogic,Intuitionistic logic,,,,,wikimapper
@@ -3064,7 +3062,7 @@ Q450308,Joan Birman,http://planetmath.org/joanbirman,Joan Birman,,,,,wikimapper
 Q315431,John Charles Fields,http://planetmath.org/johncharlesfields,John Charles Fields,,,,,wikimapper
 Q128736,John Forbes Nash,http://planetmath.org/johnforbesnash,John Forbes Nash Jr.,,,,,wikimapper
 Q268961,John Horton Conway,http://planetmath.org/johnhortonconway,John Horton Conway,,,,,wikimapper
-Q6253100,John Pollard,http://planetmath.org/johnpollard,John Pollard,,,,,wikimapper
+Q122150,John Pollard,http://planetmath.org/johnpollard,John M. Pollard,,,,,roundtrip_correction
 Q17455,John von Neumann,http://planetmath.org/johnvonneumann,John von Neumann,,,,,wikimapper
 Q17101965,joint embedding property,http://planetmath.org/jointembeddingproperty,Joint embedding property,,,,,wikimapper
 Q838495,Jordan canonical form theorem,http://planetmath.org/jordancanonicalformtheorem,Jordan normal form,,,,,wikimapper
@@ -3150,7 +3148,7 @@ Q594135,Lissajous curves,http://planetmath.org/lissajouscurves,Lissajous curve,,
 Q28835,list of Fields medalists,http://planetmath.org/listoffieldsmedalists,FieldsMedal,,,,,wikimapper
 Q851682,list of probability distributions,http://planetmath.org/listofprobabilitydistributions,List of probability distributions,,,,,wikimapper
 Q932615,LL(k),http://planetmath.org/llk,LL parser,,,,,wikimapper
-Q3275652,local base,http://planetmath.org/localbase,Local base,,,,,wikimapper
+Q96694917,local base,http://planetmath.org/localbase,neighborhood basis,,,,,roundtrip_correction
 Q5156470,locale,http://planetmath.org/locale,Complete Heyting algebra,,,,,wikimapper
 Q251307,localization,http://planetmath.org/localization,Localization,,,,,wikimapper
 Q1572357,locally convex topological vector space,http://planetmath.org/locallyconvextopologicalvectorspace,Locally convex,,,,,wikimapper
@@ -3302,7 +3300,7 @@ Q1825444,omega limit set,http://planetmath.org/omegalimitset1,Limit set,,,,,wiki
 Q7072039,o-minimality,http://planetmath.org/ominimality,O-minimal,,,,,wikimapper
 Q721026,one hundred sixty-three,http://planetmath.org/onehundredsixtythree,163 (number),,,,,wikimapper
 Q1308481,one-parameter subgroup,http://planetmath.org/oneparametersubgroup,One-parameter group,,,,,wikimapper
-Q4370927,one-sided derivatives,http://planetmath.org/onesidedderivatives,Semidifferentiability,,,,,wikimapper
+Q142007166,one-sided derivatives,http://planetmath.org/onesidedderivatives,one-sided derivative,,,,,roundtrip_correction
 Q728415,On-Line Encyclopedia of Integer Sequences,http://planetmath.org/onlineencyclopediaofintegersequences,On-Line Encyclopedia of Integer Sequences,,,,,wikimapper
 Q2632649,open mapping,http://planetmath.org/openmapping,Open and closed maps,,,,,wikimapper
 Q1321906,Open problems,http://planetmath.org/openproblems,Open problems,,,,,wikimapper
@@ -3325,7 +3323,7 @@ Q121504301,orthomodular lattice,http://planetmath.org/orthomodularlattice,orthom
 Q60895,Otto Hölder,http://planetmath.org/ottoholder,Otto Hölder,,,,,wikimapper
 Q7113618,overdetermined,http://planetmath.org/overdetermined,Overdetermined,,,,,wikimapper
 Q7113620,overdispersion,http://planetmath.org/overdispersion,Overdispersion,,,,,wikimapper
-Q845036,overload,http://planetmath.org/overload,Overload,,,,,wikimapper
+Q1091461,overload,http://planetmath.org/overload,function overloading,,,,,roundtrip_correction
 Q16897827,overring,http://planetmath.org/overring,Overring,,,,,wikimapper
 Q329846,Øystein Ore,http://planetmath.org/oysteinore,Øystein Ore,,,,,wikimapper
 Q208029,PA,http://planetmath.org/pa,Pa,,,,,wikimapper
@@ -3408,7 +3406,7 @@ Q2873,principal components analysis,http://planetmath.org/principalcomponentsana
 Q1757451,prismatoid,http://planetmath.org/prismatoid,Prismatoid,,,,,wikimapper
 Q3333679,probabilistic method,http://planetmath.org/probabilisticmethod,Probabilistic method,,,,,wikimapper
 Q3333679,probabilistic proof,http://planetmath.org/probabilisticproof,Probabilistic method,,,,,wikimapper
-Q20736000,probability distribution function,http://planetmath.org/probabilitydistributionfunction,Probability distribution function,,,,,wikimapper
+Q9264619,probability distribution function,http://planetmath.org/probabilitydistributionfunction,Probability distribution function,,,,,wikimapper
 Q7248844,progressive function,http://planetmath.org/progressivefunction,Regressive function,,,,,wikimapper
 Q7248882,progressively measurable process,http://planetmath.org/progressivelymeasurableprocess,Progressively measurable process,,,,,wikimapper
 Q7249465,projective cover,http://planetmath.org/projectivecover,Projective cover,,,,,wikimapper
@@ -3418,7 +3416,7 @@ Q2112539,projectivity,http://planetmath.org/projectivity,Projective transformati
 Q3407588,property B,http://planetmath.org/propertyb,Property B,,,,,wikimapper
 Q200694,propositional calculus,http://planetmath.org/propositionalcalculus,Propositional calculus,,,,,wikimapper
 Q200694,propositional logic,http://planetmath.org/propositionallogic,Propositional calculus,,,,,wikimapper
-Q2257608,Prosthaphaeresis formulas,http://planetmath.org/prosthaphaeresisformulas,Prosthaphaeresis,,,,,wikimapper
+Q15140913,Prosthaphaeresis formulas,http://planetmath.org/prosthaphaeresisformulas,prosthaphaeresis formula,,,,,roundtrip_correction
 Q1477120,Prouhet-Thue-Morse sequence,http://planetmath.org/prouhetthuemorsesequence,Thue–Morse sequence,,,,,wikimapper
 Q2894873,Prüfer ring,http://planetmath.org/pruferring,Prüfer ring,,,,,wikimapper
 Q18345290,pseudocomplement,http://planetmath.org/pseudocomplement,Pseudocomplement,,,,,wikimapper
@@ -3433,7 +3431,7 @@ Q1151850,quadratic sieve,http://planetmath.org/quadraticsieve,Quadratic sieve,,,
 Q7268374,quadratic variation,http://planetmath.org/quadraticvariation,Quadratic variation,,,,,wikimapper
 Q576422,quadrature,http://planetmath.org/quadrature,Quadrature (geometry),,,,,wikimapper
 Q7279807,quandles,http://planetmath.org/quandles,Racks and quandles,,,,,wikimapper
-Q398075,quantization,http://planetmath.org/quantization,Quantization,,,,,wikimapper
+Q636027,quantization,http://planetmath.org/quantization,quantization,,,,,roundtrip_correction
 Q234881,quantum electrodynamics,http://planetmath.org/quantumelectrodynamics,Quantum electrodynamics,,,,,wikimapper
 Q2122223,quantum groups,http://planetmath.org/quantumgroups,Quantum group,,,,,wikimapper
 Q11420049,quartic formula,http://planetmath.org/quarticformula,Quartic function,,,,,wikimapper
@@ -3484,7 +3482,7 @@ Q10364247,rhomboid,http://planetmath.org/rhomboid,Rhomboid,,,,,wikimapper
 Q41159,rhombus,http://planetmath.org/rhombus,Rhombus,,,,,wikimapper
 Q1195879,Ricci tensor,http://planetmath.org/riccitensor,Ricci-curvature,,,,,wikimapper
 Q39246,Richard Feynman,http://planetmath.org/richardfeynman,Richard Feynman,,,,,wikimapper
-Q1265759,Richard Stanley,http://planetmath.org/richardstanley,Richard Stanley,,,,,wikimapper
+Q936610,Richard Stanley,http://planetmath.org/richardstanley,Richard P. Stanley,,,,,roundtrip_correction
 Q855112,Riemann curvature tensor,http://planetmath.org/riemanncurvaturetensor,Riemann curvature tensor,,,,,wikimapper
 Q844937,Riemann multiple integral,http://planetmath.org/riemannmultipleintegral,Double integral,,,,,wikimapper
 Q4075274,Riesz sequence,http://planetmath.org/rieszsequence,Riesz sequence,,,,,wikimapper
@@ -3587,7 +3585,7 @@ Q7581979,squarefree factorization,http://planetmath.org/squarefreefactorization,
 Q1065257,squeeze rule,http://planetmath.org/squeezerule,Squeeze theorem,,,,,wikimapper
 Q83163,Srinivasa Ramanujan,http://planetmath.org/srinivasaramanujan,Srinivasa Ramanujan,,,,,wikimapper
 Q296510,SSA,http://planetmath.org/ssa,SSA,,,,,wikimapper
-Q344864,stabilizer,http://planetmath.org/stabilizer,Stabilization,,,,,wikimapper
+Q10452359,stabilizer,http://planetmath.org/stabilizer,stabilizer subgroup,,,,,roundtrip_correction
 Q131293245,stable matrix,http://planetmath.org/stablematrix,Stability matrix,,,,,wikimapper
 Q2706744,stable subspace,http://planetmath.org/stablesubspace,Invariant subspace,,,,,wikimapper
 Q7595790,stably finite,http://planetmath.org/stablyfinite,Stably finite ring,,,,,wikimapper
@@ -3632,7 +3630,7 @@ Q7645953,surface bundle over the circle,http://planetmath.org/surfacebundleovert
 Q273176,surface normal,http://planetmath.org/surfacenormal,Normal vector,,,,,wikimapper
 Q229102,surjective,http://planetmath.org/surjective,Surjective function,,,,,wikimapper
 Q2915096,survivor function,http://planetmath.org/survivorfunction,Reliability function,,,,,wikimapper
-Q92781912,Susan Howson,http://planetmath.org/susanhowson,Susan Howson,,,,,wikimapper
+Q930603,Susan Howson,http://planetmath.org/susanhowson,Susan Howson,,,,,roundtrip_correction
 Q2670846,symbolic computation,http://planetmath.org/symboliccomputation,Symbolic computation,,,,,wikimapper
 Q1350838,symbolic dynamics,http://planetmath.org/symbolicdynamics,Symbolic dynamics,,,,,wikimapper
 Q3321297,syntactic congruence,http://planetmath.org/syntacticcongruence,Syntactic monoid,,,,,wikimapper

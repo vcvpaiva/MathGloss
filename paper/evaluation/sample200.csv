@@ -44,7 +44,7 @@ number,source,term,link,wikidata_item,item_label,match_rule
 43,nLab,Hasse-Schmidt derivation,https://ncatlab.org/nlab/show/Hasse-Schmidt+derivation,Q65042670,Hasse–Schmidt derivation,title lookup
 44,Context,abstract nonsense,https://emilyriehl.github.io/files/context.pdf#page=54,Q1084766,abstract nonsense,equal names
 45,PlanetMath,conformally equivalent,http://planetmath.org/conformallyequivalent,Q513175,conformal geometry,title lookup
-46,PlanetMath,adherent point,http://planetmath.org/adherentpoint,Q15217424,adherent point,equal names
+46,PlanetMath,adherent point,http://planetmath.org/adherentpoint,Q10351535,adherent point,equal names
 47,nLab,link,https://ncatlab.org/nlab/show/link,Q1760728,link,corrected
 48,nLab,propagation of singularities theorem,https://ncatlab.org/nlab/show/propagation+of+singularities+theorem,Q112571087,propagation of singularities theorem,equal names
 49,nLab,Gauss-Bonnet theorem,https://ncatlab.org/nlab/show/Gauss-Bonnet+theorem,Q742833,Gauss–Bonnet theorem,equal names

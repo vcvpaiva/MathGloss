@@ -46,6 +46,7 @@ Q1033772,Happy ending problem,yes
 Q10338613,Mixed number,yes
 Q1033906,Pairing function,yes
 Q1033910,Schroeder-Bernstein theorem,yes
+Q10351535,Adherent point,yes
 Q103517,Alpha particle,yes
 Q1035624,Hermite–Hadamard inequality,yes
 Q103585,Graviton,yes
@@ -61,6 +62,7 @@ Q1041630,Skyrmion,yes
 Q10417492,Argand diagram,yes
 Q1043778,Carmichael function,yes
 Q1045168,discrete random variable,no
+Q10452359,Stabilizer subgroup,yes
 Q1045966,Central binomial coefficient,yes
 Q1046232,Szemerédi's theorem,yes
 Q1046291,topological group,yes
@@ -88,6 +90,7 @@ Q1048447,Multiplicative function,yes
 Q104845546,Closed graph theorem,no
 Q1048589,Density functional theory,yes
 Q104864167,Slice category,yes
+Q104869809,Tau function (integrable systems),yes
 Q1048763,Polyakov action,yes
 Q1048768,Nambu–Goto action,yes
 Q104881170,Corestriction,yes
@@ -95,12 +98,12 @@ Q1048911,Elliptic-curve cryptography,yes
 Q1048949,Cofibration,yes
 Q1049064,symplectomorphism,yes
 Q1049280,Normal family,yes
+Q10492887,Exact differential form,yes
 Q104962,Hypotenuse,yes
 Q1049869,Lebesgue number,yes
 Q1049914,matrix multiplication,yes
 Q1049915,spinor bundle,yes
 Q1050120,matrix group,yes
-Q1050203,Cantor's intersection theorem,yes
 Q1050206,Direct comparison test,yes
 Q1050230,maximum modulus principle,yes
 Q105063196,Adams resolution,yes
@@ -167,7 +170,6 @@ Q10621500,Orthocenter,yes
 Q1062242,Grothendieck topology,yes
 Q1062934,Character (mathematics),yes
 Q1062978,characteristic class,yes
-Q106323967,Semisimple,yes
 Q1063579,Dirichlet character,yes
 Q1064218,Schur decomposition,yes
 Q1064276,full and faithful functor,yes
@@ -230,7 +232,7 @@ Q1076039,Chomsky normal form,yes
 Q1076349,Ising model,yes
 Q1076611,Limit inferior and limit superior,yes
 Q1076995,RHIC,yes
-Q1077442,Contrapositive,yes
+Q1077442,contraposition,no
 Q1077462,König's theorem,yes
 Q1077717,Ishango bone,no
 Q1077741,Hairy ball theorem,yes
@@ -251,9 +253,11 @@ Q10851797,strict n-category,yes
 Q10855396,common multiple,no
 Q10858537,scale,no
 Q10859910,First-order theory,yes
+Q10861254,Generalized Stokes theorem,yes
 Q1086961,bilinear map,yes
 Q1087609,Chromatic polynomial,yes
 Q10879018,MathematicalIntuitionism,yes
+Q10886678,Perturbation theory,yes
 Q10894825,Interior algebra,yes
 Q1089708,Church numeral,yes
 Q1090009,proper map,yes
@@ -269,6 +273,7 @@ Q1091024,Continuous linear operator,yes
 Q10911238,atomic spectrum,yes
 Q1091176,Smarandache–Wellin number,yes
 Q10912775,evolution equation,yes
+Q1091461,Function overloading,yes
 Q109298492,Chord diagram,yes
 Q109314515,lower central series,yes
 Q10942247,Resolution of singularities,yes
@@ -315,6 +320,7 @@ Q110720714,Identity type,yes
 Q110745661,Regular open set,yes
 Q110765110,first-order formula,yes
 Q11077412,strict order,yes
+Q11079271,hashing,yes
 Q110832802,sequence,no
 Q110854274,functional relation,yes
 Q11085785,infinite sequence,no
@@ -367,7 +373,6 @@ Q112898115,representation,no
 Q1129196,Tangent (trigonometry),yes
 Q1129252,Weakly interacting massive particle,yes
 Q112927,rank of a group,no
-Q112943973,combinatorial geometry,yes
 Q1129511,Look-and-say sequence,yes
 Q1129636,Lehmann–Scheffé theorem,yes
 Q112968598,Stability of matter,yes
@@ -488,7 +493,7 @@ Q11452,General relativity,yes
 Q1145377,Compton wavelength,yes
 Q11455,Special relativity,yes
 Q11456,Semiconductor,yes
-Q114585938,Gaudin model,yes
+Q114585938,Gaudin model,no
 Q11465,velocity,yes
 Q11466,temperature,yes
 Q114682681,theory of algebraically closed fields,yes
@@ -498,12 +503,11 @@ Q11471,Time,yes
 Q1147161,scalar curvature,yes
 Q114716117,theory of tensor product of vector spaces,no
 Q114721956,integral theory,no
-Q114722758,multilinear algebra (field),yes
+Q114722758,multilinear algebra (field),no
 Q1147242,symmetric difference,yes
 Q114727911,Fundamental theorem of calculus,no
 Q114727939,mean value theorem of integral calculus,no
 Q114728138,Complex analysis in several variables,yes
-Q114728146,linear algebra,yes
 Q11473,Thermodynamics,yes
 Q11475,Vacuum,yes
 Q1147832,Ray (geometry),yes
@@ -546,7 +550,6 @@ Q11538,Mathematical proof,yes
 Q1154082,Sturm–Liouville theory,yes
 Q1154351,Spectrum of a ring,yes
 Q1154357,bifurcation theory,no
-Q115471355,recursive function,yes
 Q115471588,electronic band,no
 Q1154787,theta function,yes
 Q1154996,fiber bundle,yes
@@ -597,6 +600,7 @@ Q11679929,arc-connected space,no
 Q11681459,pairing,yes
 Q1168321,resultant,yes
 Q116838634,von Neumann algebra factor,yes
+Q116881111,Garnier integrable system,yes
 Q116907694,Contour integral,yes
 Q1169249,multiplicative group of integers modulo n,yes
 Q117009001,base,no
@@ -710,7 +714,6 @@ Q1200244,E8 (mathematics),yes
 Q1200279,Killing vector field,yes
 Q1200532,Repdigit,yes
 Q1200755,descriptive complexity theory,no
-Q120096770,Circumscribed circle,yes
 Q1201087,Detailed balance,yes
 Q12012849,Hopf theorem,yes
 Q12013681,valuation ring,yes
@@ -731,7 +734,6 @@ Q120610351,Satisfaction relation,yes
 Q1206311,quantum logic,yes
 Q1206853,Lagrange's identity,yes
 Q120721906,fully faithful functor,yes
-Q120755990,winding number,yes
 Q1207920,Derangement,yes
 Q1207972,Polish space,yes
 Q120812,absolute value,yes
@@ -740,6 +742,7 @@ Q1208658,ring theory,no
 Q120868055,cofiltered category,yes
 Q120868099,lower set,yes
 Q1208706,Newman's lemma,yes
+Q1209467,Density on a manifold,yes
 Q120976,factorial,yes
 Q1210082,Tree traversal,yes
 Q121069543,free group action,yes
@@ -756,7 +759,6 @@ Q121120180,Seiberg–Witten equations,yes
 Q121142028,separating vector,yes
 Q121144431,Shape operator,yes
 Q121145075,Short exact sequence,yes
-Q121224584,thin category,yes
 Q121231201,star semiring,no
 Q121311950,simple root,yes
 Q12134,celestial sphere,yes
@@ -943,7 +945,6 @@ Q1300013,Ehrenfeucht–Fraïssé game,yes
 Q130203,Promise problem,yes
 Q130240262,Erdős-Heilbronn conjecture,yes
 Q130243373,Directed line segment,yes
-Q130249272,Curved spacetime,yes
 Q130267218,weight,no
 Q1303223,eigenspace,yes
 Q1303310,Atlas (topology),yes
@@ -955,7 +956,6 @@ Q130529047,graph spectrum,yes
 Q1305350,Fréchet derivative,yes
 Q130565474,DATATYPE,yes
 Q130565480,FLOOR,yes
-Q130565502,SEPARATOR,yes
 Q1305766,Poincaré–Hopf theorem,yes
 Q130580931,Warsaw circle,yes
 Q1306092,Nash embedding theorem,yes
@@ -1053,7 +1053,7 @@ Q133155047,Modular tensor category,yes
 Q1331774,fundamental frequency,yes
 Q1332450,elliptic geometry,no
 Q133250,Sequence,yes
-Q1332643,Boundary condition,yes
+Q1332643,boundary value problem,no
 Q133270306,Interchange law,yes
 Q1332977,Subsequence,yes
 Q1333055,semiring,yes
@@ -1096,6 +1096,7 @@ Q1341651,Lyapunov stability,yes
 Q1341771,Schwarz lemma,yes
 Q134210,Egyptian Mathematical Leather Roll,no
 Q134237,Square root,yes
+Q13424747,Isotopy (topology),yes
 Q134376491,Action groupoid,yes
 Q134386031,Bott–Chern cohomology,yes
 Q1343972,divergence of the sum of the reciprocals of the primes,no
@@ -1138,7 +1139,7 @@ Q135648941,Determinant line bundle,yes
 Q135752622,Singly even number,yes
 Q135752634,Doubly even number,yes
 Q1357684,Riesz representation theorem,yes
-Q13581127,small set,yes
+Q13581127,small set,no
 Q13582243,direct sum,yes
 Q135826439,dot product dimension,no
 Q1358313,Ring of integers,yes
@@ -1206,6 +1207,7 @@ Q138276884,Quasicomponent,yes
 Q138391849,Simplicial object,yes
 Q13846433,Riffle shuffle permutation,yes
 Q1384674,exponential map,yes
+Q1384902,Ext functor,yes
 Q1384998,Extension (semantics),yes
 Q1385462,extremally disconnected space,yes
 Q1385465,extreme point,yes
@@ -1280,6 +1282,7 @@ Q1419761,Collinearity,yes
 Q141990653,graded tensor product,yes
 Q1419948,Exponential integral,yes
 Q1420023,submersion,yes
+Q142007166,one-sided derivative,yes
 Q1420204,Perpendicular bisector,yes
 Q142026977,quasimetric space,yes
 Q1420905,Hilbert's Theorem 90,yes
@@ -1418,8 +1421,9 @@ Q1509647,Adjoint operator,yes
 Q1509762,line bundle,yes
 Q1510587,pseudo-Riemannian manifold,yes
 Q1513048,Directed set,yes
-Q15139721,multigraph,yes
+Q15139721,multigraph,no
 Q15140858,endofunction,yes
+Q15140913,Prosthaphaeresis formulas,yes
 Q1514741,set,no
 Q15148889,nilpotent Lie algebra,yes
 Q15176852,intersection theory,no
@@ -1427,7 +1431,7 @@ Q1517914,closed manifold,yes
 Q1518047,Hilbert–Schmidt operator,yes
 Q1518855,Conway's law,yes
 Q1520713,Linearization,yes
-Q15217424,Adherent point,yes
+Q1522579,Substitution (logic),yes
 Q15241040,differential graded Lie algebra,yes
 Q152415,sine,yes
 Q1526045,Almost perfect number,yes
@@ -1557,7 +1561,7 @@ Q16001071,3D mirror symmetry,yes
 Q1601337,Heisenberg group,yes
 Q16064162,ellipse,no
 Q1607573,Henselian ring,yes
-Q16089841,zero object,yes
+Q16089841,zero object,no
 Q1609475,Herbrand universe,yes
 Q1609490,Kähler differential,yes
 Q161172,ring,yes
@@ -1701,7 +1705,7 @@ Q16941317,En-ring,yes
 Q16944786,Descent algebra,yes
 Q169478,MATLAB,no
 Q16949216,Clifford module bundle,yes
-Q16950624,commutative ring spectrum,yes
+Q16950624,commutative ring spectrum,no
 Q16950707,Complex-oriented cohomology theory,yes
 Q16951980,Cosheaf,yes
 Q1695400,algebraic group,yes
@@ -1722,7 +1726,7 @@ Q1697948,Smarandache constant,yes
 Q16979721,James reduced product,yes
 Q16981474,Koszul duality,yes
 Q169917,Graphene,yes
-Q17000267,generator,no
+Q17000267,Generator (category theory),yes
 Q170008,Arithmetic progression,yes
 Q17001823,Adhesive category,yes
 Q17003059,Bernstein–Sato polynomial,yes
@@ -1758,6 +1762,7 @@ Q17027556,Hopkins–Levitzki theorem,no
 Q17027607,Hosoya's triangle,yes
 Q17028929,Idempotent relation,yes
 Q17029787,Higman's embedding theorem,yes
+Q17030435,HOL (proof assistant),yes
 Q17030678,Homotopy colimit and limit,yes
 Q1703592,Jordan's inequality,yes
 Q1703597,Peano–Jordan measure,yes
@@ -1839,7 +1844,7 @@ Q17103874,min entropy,yes
 Q17104025,Theta divisor,yes
 Q17104164,Tonelli–Shanks algorithm,yes
 Q17104208,topology of uniform convergence,yes
-Q17104225,torsor,yes
+Q17104225,torsor,no
 Q17104253,traced monoidal category,yes
 Q17104294,Triality,yes
 Q17104332,Tube domain,yes
@@ -1880,6 +1885,7 @@ Q1725874,cartesian closed category,yes
 Q1727461,Intersecting secants theorem,yes
 Q17278,Circle,yes
 Q17285,Euclidean plane,yes
+Q172891,Euclid's Elements,yes
 Q1729107,cardinal arithmetic,yes
 Q172937,Polyhedron,yes
 Q17295,Euclidean space,yes
@@ -2111,6 +2117,7 @@ Q18354167,noncommutative projective geometry,no
 Q18354546,normal plane,no
 Q18359,Theory of everything,yes
 Q18373,gravitational constant,yes
+Q18382796,Boundary condition,yes
 Q18386809,partial algebra,no
 Q18388824,Dyadic space,yes
 Q18389222,Polish group,yes
@@ -2123,6 +2130,7 @@ Q18411691,monotone class,yes
 Q1841499,Categorial grammar,yes
 Q184410,four color theorem,yes
 Q184511,idiom,yes
+Q18456248,Plane-wave solutions to the Dirac equation,yes
 Q184567,Minor scale,yes
 Q184743,periodic function,yes
 Q184754,string,yes
@@ -2175,11 +2183,12 @@ Q1872826,LYM inequality,yes
 Q187420,Absorbing element,yes
 Q187631,Interpolation,yes
 Q1876526,Essential singularity,yes
+Q187672,Kirchhoff's circuit laws,yes
 Q1876815,closed timelike curve,yes
 Q1878538,hyperbolic space,no
 Q18786106,topology,no
 Q1879333,birational geometry,no
-Q187959,Distributive property,yes
+Q187959,distributive property,no
 Q1879813,solution,yes
 Q188191,Chord (geometry),yes
 Q188211,invariant,yes
@@ -2437,6 +2446,7 @@ Q2043496,p-norm,yes
 Q204355,Biconditional,yes
 Q2044612,Laplace expansion,yes
 Q2045894,Cesàro mean,yes
+Q20479,Agda (programming language),yes
 Q2048257,Nontotient,yes
 Q204884,Löb's theorem,yes
 Q205,Infinity,yes
@@ -2532,7 +2542,7 @@ Q2099981,preadditive category,yes
 Q2100018,symmetric bilinear form,yes
 Q210028,Radiation scattering,yes
 Q2100733,Exact form,yes
-Q2101025,Polar set,yes
+Q2101025,polar set,no
 Q2101158,Polar decomposition,yes
 Q21011981,normal line,yes
 Q21018636,Fixed field,yes
@@ -2554,6 +2564,7 @@ Q21086747,Borel set,yes
 Q21086905,Majorana spinor,yes
 Q2109761,uniformization theorem,yes
 Q2110857,Principle of bivalence,yes
+Q2111,Speed of light,yes
 Q2111307,topological K-theory,no
 Q211172,Mathematical Reviews,yes
 Q2112483,Injective resolution,yes
@@ -2590,7 +2601,7 @@ Q2122243,quantum information,yes
 Q2126,Neutrino,yes
 Q21263958,S-duality,yes
 Q2126650,Radon measure,yes
-Q212803,algebraic topology,no
+Q212803,Algebraic topology,yes
 Q21281369,complex surface,yes
 Q2128223,rank,no
 Q21285678,Index set,yes
@@ -2723,7 +2734,7 @@ Q2256541,convex cone,yes
 Q2256693,Hamiltonian vector field,yes
 Q2256719,Exact differential,yes
 Q2257242,Arctangent,yes
-Q2257608,Prosthaphaeresis,yes
+Q2257608,prosthaphaeresis,no
 Q2259070,Lazy caterer's sequence,yes
 Q225973,Ore's theorem,yes
 Q226014,Poincaré recurrence theorem,yes
@@ -2846,6 +2857,7 @@ Q2365325,Orthonormal basis,yes
 Q2366896,semisimple Lie algebra,yes
 Q23669691,interpolation formula,no
 Q2366982,Fractional part,yes
+Q2367171,Volunteer computing,yes
 Q236813,sign function,yes
 Q2369721,cubic plane curve,yes
 Q236975,Classical logic,yes
@@ -3072,7 +3084,7 @@ Q2563809,Essential extension,yes
 Q2566544,4-manifold,yes
 Q2567243,Mordell curve,yes
 Q257,Mandelbrot set,yes
-Q2570803,pair,yes
+Q2570803,pair,no
 Q257414,atomic domain,yes
 Q258374,outer measure,yes
 Q2584477,Construction of the real numbers,yes
@@ -3137,6 +3149,7 @@ Q26401,vertex,yes
 Q2641368,Landau–Ramanujan constant,yes
 Q2641564,Tangent half-angle formula,yes
 Q264224,complex dynamics,no
+Q2642629,Multigraph,yes
 Q2646117,forgetful functor,yes
 Q2647,Huffman coding,yes
 Q2651,Arithmetic coding,yes
@@ -3216,6 +3229,7 @@ Q2745944,regular polytope,yes
 Q2746792,noncommutative geometry,no
 Q2748415,Orientability,yes
 Q2748910,Vector meson,yes
+Q2752849,BRST quantization,yes
 Q275393,Casimir effect,yes
 Q275447,Slope,yes
 Q2755127,wedge,yes
@@ -3277,7 +3291,6 @@ Q28456143,Topological recursion,yes
 Q28456166,Asymptotic dimension,yes
 Q28456647,Bondi–Metzner–Sachs group,yes
 Q28457369,Outer space,yes
-Q28458126,substitution,yes
 Q28458660,Geometric class field theory,yes
 Q28469712,second,no
 Q284960,Mordell–Weil theorem,yes
@@ -3362,7 +3375,7 @@ Q29167,Matrix calculus,yes
 Q2917249,State (functional analysis),yes
 Q29175,derivative,yes
 Q2917823,Multiplicative set,yes
-Q2918589,expectation value,yes
+Q2918589,expectation value,no
 Q2919059,Exponential factorial,yes
 Q2919100,Artinian module,no
 Q2919401,Ostrowski's theorem,yes
@@ -3415,6 +3428,7 @@ Q2996919,Split-quaternion,yes
 Q2996956,Daniell integral,yes
 Q2997419,Projective linear group,yes
 Q2997763,Rupture field,yes
+Q2997772,Differential algebra,yes
 Q2997817,perfect field,yes
 Q2997914,Robinson–Schensted–Knuth correspondence,yes
 Q3001145,Current (mathematics),yes
@@ -3443,7 +3457,7 @@ Q303100,Graph isomorphism,yes
 Q3032223,infrared divergence,yes
 Q3032228,ultraviolet divergence,yes
 Q3032319,proper divisor,yes
-Q3033506,Edgeless graph,yes
+Q3033506,edgeless graph,no
 Q303402,rank–nullity theorem,yes
 Q3038340,Rectifiable set,yes
 Q3041173,group extension,yes
@@ -3498,7 +3512,6 @@ Q30672672,XYZ particle,yes
 Q30673259,Quantum material,yes
 Q30674136,Hypercover,yes
 Q30676598,Banach lattice,yes
-Q30678451,Quark,yes
 Q306786,Beta decay,yes
 Q30688620,Local Hole,yes
 Q30701875,Supersingular variety,yes
@@ -3747,6 +3760,7 @@ Q3457924,Null result,yes
 Q3459695,Banach–Mazur game,yes
 Q3475665,integral scheme,yes
 Q3475675,noetherian scheme,yes
+Q3478415,Semi-simplicity,yes
 Q3481047,ratio,yes
 Q3487687,path-connected space,yes
 Q3489713,Solenoid (mathematics),yes
@@ -3768,13 +3782,14 @@ Q3507960,gauge symmetry,yes
 Q3508260,Maximal consistent set,yes
 Q3510733,Séminaire Nicolas Bourbaki,yes
 Q3510766,Séminaire de Géométrie Algébrique du Bois Marie,yes
-Q35148,predicate logic,yes
+Q35148,predicate logic,no
 Q3518150,tensor,no
 Q3518151,Killing–Yano tensor,yes
 Q3518153,Levi-Civita tensor,yes
 Q3520860,The Fibonacci Association,no
 Q3526736,combinatorial group theory,no
 Q3526765,Seiberg–Witten theory,yes
+Q3526767,Supersymmetric gauge theory,yes
 Q3526918,Geometric measure theory,yes
 Q3526980,Erdős–Fuchs theorem,yes
 Q3526982,Erdős–Anning theorem,yes
@@ -3783,6 +3798,7 @@ Q3526996,Kolmogorov extension theorem,yes
 Q3527000,Thom isomorphism,yes
 Q3527008,Balian–Low theorem,yes
 Q3527028,Cantor's isomorphism theorem,yes
+Q3527040,Chomsky–Schützenberger representation theorem,yes
 Q3527054,De Bruijn–Erdős theorem (graph theory),yes
 Q3527059,Diaconescu's theorem,yes
 Q3527062,Dold–Thom theorem,yes
@@ -3819,6 +3835,7 @@ Q3535240,tau-function,yes
 Q3538331,lattice of subgroups,yes
 Q3538826,Product σ-algebra,yes
 Q354337,Inscribed circle,yes
+Q354685,Monopole (mathematics),yes
 Q355020,probability measure,yes
 Q3550844,derived unit,no
 Q3552958,differentiable manifold,yes
@@ -3910,9 +3927,12 @@ Q3754567,complex function,yes
 Q3754618,Whittaker function,yes
 Q375489,Chern–Simons form,yes
 Q37555,Polygon,yes
+Q3755543,Principal homogeneous space,yes
 Q3756532,ternary relation,yes
 Q3757563,Intercept theorem,yes
 Q3758937,Wess–Zumino gauge,yes
+Q3760341,Combinatorial geometry,yes
+Q3760348,plane geometry,yes
 Q3760350,Whitehead's point-free geometry,yes
 Q3760902,Von Neumann ordinal,yes
 Q377047,Butterfly theorem,yes
@@ -4052,6 +4072,7 @@ Q3984053,Fourier inversion theorem,yes
 Q3984063,Mostow rigidity theorem,yes
 Q3984085,Tarski–Grothendieck set theory,yes
 Q3984130,Chiral perturbation theory,yes
+Q3984193,Teraelectronvolt,yes
 Q3998560,acute triangle,yes
 Q3998567,Bell triangle,yes
 Q3998573,obtuse triangle,yes
@@ -4063,7 +4084,7 @@ Q4008396,P-adic valuation,yes
 Q4008398,Partial evaluation,yes
 Q40112,Ellipse,yes
 Q401319,Puiseux series,yes
-Q40139,Curvature of Riemannian manifolds,yes
+Q40139,curvature of Riemannian manifolds,no
 Q4016655,Taub–NUT space,yes
 Q402,Higgs Boson,yes
 Q4024260,zero set,no
@@ -4143,6 +4164,7 @@ Q42344,cone,no
 Q423986,Sunflower (mathematics),yes
 Q42400416,perfect obstruction theory,yes
 Q424019,Lambda baryon,yes
+Q4240689,Curved spacetime,yes
 Q425265,statistical significance,yes
 Q4253887,string theory landscape,no
 Q425432,Laurent series,yes
@@ -4168,6 +4190,7 @@ Q429593,Betti number,yes
 Q4298935,Schur polynomial,yes
 Q4299340,Vector Meson Dominance,yes
 Q4299465,Regular ideal,yes
+Q430001,Decidability (logic),yes
 Q430033,Størmer number,yes
 Q430271,fundamental theorem,no
 Q430450,microlocal analysis,no
@@ -4197,7 +4220,7 @@ Q4365897,Pluriharmonic function,yes
 Q4367122,Movable singularity,yes
 Q4369853,N-ary group,yes
 Q4370335,complete category,yes
-Q4370927,Semi-differentiability,yes
+Q4370927,Semi-differentiability,no
 Q4371287,Landau pole,yes
 Q4378868,Phragmén–Lindelöf principle,yes
 Q4378892,Schwarz reflection principle,yes
@@ -4236,6 +4259,7 @@ Q4446297,Superoperator,yes
 Q44528,Euclidean vector,yes
 Q44535,Happy number,yes
 Q4454070,Teleparallelism,yes
+Q4454681,Tensor calculus,yes
 Q4454918,Bendixson theorem,no
 Q4454933,Weierstrass theorem,no
 Q4454973,Lindelöf's theorem,yes
@@ -4329,7 +4353,7 @@ Q467602,proofs of Fermat's little theorem,no
 Q467606,model theory,yes
 Q467699,line integral,yes
 Q467736,Friedmann equations,no
-Q467756,Stokes' theorem,yes
+Q467756,Stokes' theorem,no
 Q4677987,acyclic object,yes
 Q4677988,Acyclic space,no
 Q467980,Geometric optics,yes
@@ -4375,7 +4399,7 @@ Q4724006,Algebraic interior,yes
 Q4724008,Algebraic manifold,yes
 Q4724016,algebraic space,yes
 Q4724020,Algebraic theory,yes
-Q4724021,algebraic topology,yes
+Q4724021,algebraic topology,no
 Q4724022,Algebraic torus,yes
 Q472883,quadratic reciprocity,yes
 Q472971,Space (mathematics),yes
@@ -4505,12 +4529,14 @@ Q48999713,Ribbon graph,yes
 Q48999814,Solovay–Kitaev theorem,yes
 Q49000009,Complex random vector,no
 Q49000648,Strong epimorphism,yes
+Q49001120,Fiber product of schemes,yes
 Q49008,Prime number,yes
 Q4903541,Bicategory,yes
 Q4913904,binary octahedral group,no
 Q4914496,binomial type,yes
 Q4915506,biproduct,yes
 Q4915520,Biquadratic field,yes
+Q4916481,Birkhoff factorization,yes
 Q4922429,Reflection formula,yes
 Q4924632,Blakers–Massey theorem,yes
 Q4927103,Bloch group,yes
@@ -4567,6 +4593,8 @@ Q5013617,CPCTC,yes
 Q5014001,CR manifold,yes
 Q501747,Naming and Necessity,yes
 Q5018894,Calculus of functors,yes
+Q5018904,Calculus on Manifolds (book),yes
+Q5019833,Calibrated geometry,yes
 Q5023669,Caloron,yes
 Q502563,FitzHugh–Nagumo model,yes
 Q5026435,Cameron–Martin theorem,no
@@ -4736,6 +4764,7 @@ Q5174667,Cosocle,yes
 Q5175289,Cotangent complex,yes
 Q5176824,Countable chain condition,yes
 Q5176952,Counterexamples in Topology,yes
+Q5177154,Counting problem (complexity),yes
 Q5177156,Counting quantification,yes
 Q5178094,Courant algebroid,yes
 Q5178160,Course-of-values recursion,yes
@@ -4780,7 +4809,6 @@ Q5254536,Delta-functor,yes
 Q525506,identity of indiscernibles,yes
 Q5256755,Dendroidal set,yes
 Q5259314,Densely defined operator,yes
-Q5259331,density,yes
 Q525964,Adelic algebraic group,yes
 Q5260613,Dependence relation,yes
 Q5260614,Dependence logic,yes
@@ -4820,6 +4848,7 @@ Q5282266,Disjunction property of Wallman,yes
 Q5283194,Distribution ensemble,yes
 Q5283209,Distributional semantics,yes
 Q5283210,Distributive category,yes
+Q5283215,Distributive law between monads,yes
 Q5283219,Distributivity (order theory),yes
 Q5284415,Divisibility (ring theory),yes
 Q528955,Kochen–Specker theorem,yes
@@ -5065,6 +5094,7 @@ Q5587463,Goss zeta function,yes
 Q5591875,graded manifold,yes
 Q5591878,Graded poset,yes
 Q5597093,graph labeling,no
+Q5597987,Gravitation (book),yes
 Q5597999,gravitational instanton,yes
 Q5605123,Green–Schwarz mechanism,yes
 Q5606780,Arctangent series,yes
@@ -5080,6 +5110,7 @@ Q5610729,Grothendieck spectral sequence,yes
 Q5610731,Grothendieck inequality,yes
 Q5610732,Grothendieck trace formula,yes
 Q5611270,group scheme,yes
+Q56232424,dependent typing,yes
 Q5626454,Gödel's β function,yes
 Q56292378,Transseries,yes
 Q56296592,Coulomb gauge,yes
@@ -5164,6 +5195,7 @@ Q5761249,Hilbert–Schmidt integral operator,no
 Q576422,Quadrature (geometry),yes
 Q576478,Liouville's theorem (complex analysis),yes
 Q57660431,Virasoro conformal block,yes
+Q576728,Winding number,yes
 Q577,Year,yes
 Q577211,Practical number,yes
 Q577705,Critical point (mathematics),yes
@@ -5318,7 +5350,7 @@ Q6056535,Interprime,yes
 Q6056721,Intersection homology,yes
 Q6059147,intuitionistic type theory,no
 Q6059532,Invariant subspace problem,yes
-Q6060386,inverse image functor,no
+Q6060386,Inverse image functor,yes
 Q6060434,Pro-object,yes
 Q606254,Farkas' lemma,yes
 Q606387,Tetraquark,yes
@@ -5411,7 +5443,6 @@ Q624990,Positronium,yes
 Q625303,independent events,yes
 Q62542,phase space,yes
 Q625519,quadratic field,no
-Q62561074,isotopy,yes
 Q62577207,7-sphere,yes
 Q625948,topological property,yes
 Q6265342,Plus sign,yes
@@ -5445,6 +5476,7 @@ Q634557,Killing form,yes
 Q6345653,Kadomtsev–Petviashvili equation,yes
 Q634579,Archimedean property,yes
 Q634732,G3,yes
+Q636027,Quantization (physics),yes
 Q636210,Type variable,yes
 Q63627294,twisted de Rham cohomology,yes
 Q6365576,Kantor–Koecher–Tits construction,yes
@@ -5527,6 +5559,7 @@ Q650741,division ring,yes
 Q65088643,Height function,yes
 Q65089963,Bredon cohomology,yes
 Q65090869,Compact object (mathematics),yes
+Q6509476,Lean (proof assistant),yes
 Q651022,Iteration,yes
 Q6510488,heat equation,yes
 Q65118817,Gapped Hamiltonian,yes
@@ -5642,6 +5675,7 @@ Q670653,Marginal distribution,yes
 Q6708764,Lyndon–Hochschild–Serre spectral sequence,yes
 Q6711217,Lévy hierarchy,yes
 Q671663,Coleman–Mandula theorem,yes
+Q6718,Quark,yes
 Q671836,Arrow,yes
 Q6719122,MV-algebra,yes
 Q671944,Transitive set,yes
@@ -5665,6 +5699,7 @@ Q676835,Computably enumerable set,yes
 Q677051,B-tree,yes
 Q6771323,Markov kernel,yes
 Q6771347,Markov–Kakutani fixed-point theorem,yes
+Q677161,GAP (computer algebra system),yes
 Q6772390,Marot ring,yes
 Q677568,Mercator series,yes
 Q6778,Top quark,yes
@@ -5714,7 +5749,6 @@ Q6901641,Monoidal adjunction,yes
 Q6901642,monoidal functor,yes
 Q6901644,Monoidal natural transformation,yes
 Q6901645,Monoidal monad,yes
-Q6901866,monopole,yes
 Q6902008,Monothetic group,yes
 Q6902035,Non-negative responsiveness,yes
 Q6902593,Monsky–Washnitzer cohomology,yes
@@ -5840,6 +5874,7 @@ Q7205923,Plücker's conoid,yes
 Q7207863,Poincaré complex,yes
 Q7207869,Poincaré space,no
 Q7207903,Point-finite collection,yes
+Q72081071,Megaelectronvolt,yes
 Q7208287,point process,no
 Q7208386,pointless topology,no
 Q7208500,Poisson limit theorem,yes
@@ -5847,6 +5882,7 @@ Q7208504,Poisson ring,yes
 Q7208511,Poisson–Lie group,yes
 Q7209073,Polar curve,yes
 Q7209084,Polar homology,yes
+Q7209102,Polar set (potential theory),yes
 Q720931,One-way function,yes
 Q7210138,Polite number,yes
 Q721026,163 (number),yes
@@ -5898,6 +5934,7 @@ Q7249476,projective representation,yes
 Q7249519,Prokhorov's theorem,yes
 Q724975,Gaussian integer,yes
 Q7249944,Pronormal subgroup,yes
+Q7249998,contrapositive,yes
 Q7250171,Proper base change theorem,yes
 Q7250176,proper morphism,yes
 Q7250192,properly discontinuous action,yes
@@ -5970,7 +6007,7 @@ Q728662,Bernoulli's inequality,yes
 Q729271,Context-free language,yes
 Q7293308,Rankin–Selberg method,yes
 Q729359,Hadamard three-circle theorem,yes
-Q729373,Chomsky–Schützenberger theorem,yes
+Q729373,Chomsky–Schützenberger theorem,no
 Q729471,Cantor's diagonal argument,yes
 Q729523,Geometric distribution,yes
 Q7295782,Rational set,yes
@@ -6009,7 +6046,6 @@ Q7316307,Restricted representation,yes
 Q7317264,rate of return,no
 Q731894,Hölder's inequality,yes
 Q7322366,Ribet's theorem,yes
-Q7322955,Tensor calculus,yes
 Q7323144,Rice–Shapiro theorem,yes
 Q732722,Vortex,yes
 Q733004,Kneser graph,yes
@@ -6032,7 +6068,6 @@ Q735660,Systems of equations,yes
 Q736191,120-cell,yes
 Q736716,Spontaneous symmetry breaking,yes
 Q736753,quadratic form,yes
-Q736777,calibration,yes
 Q737004,chemical potential,yes
 Q7370348,Rota–Baxter algebra,yes
 Q7370585,rotor,yes
@@ -6099,6 +6134,7 @@ Q7449422,Semigroup with involution,yes
 Q7449423,Semigroup with two elements,yes
 Q744960,associative algebra,yes
 Q7449622,Semiprimitive ring,yes
+Q745116,associated elements,yes
 Q7455410,Serre spectral sequence,yes
 Q7455422,Serre–Swan theorem,yes
 Q7456758,setoid,yes
@@ -6113,6 +6149,7 @@ Q747534,Economical mathematics,yes
 Q747702,Higgs mechanism,no
 Q747980,polytope,yes
 Q748339,Legendre symbol,yes
+Q748349,Mathematical structure,yes
 Q7489245,shape theory,no
 Q748968,Sidon sequence,yes
 Q7490358,Sharp map,yes
@@ -6155,6 +6192,7 @@ Q7534724,Sketch (mathematics),yes
 Q7534803,Skew lattice,yes
 Q753658,Subharmonic function,yes
 Q7540228,slice knot,yes
+Q7543576,Small set (category theory),yes
 Q7544,Wormhole,yes
 Q7544035,smart contract,yes
 Q7545384,Smith normal form,yes
@@ -6179,7 +6217,7 @@ Q7574878,Special values of L-functions,yes
 Q7575173,Spectral network,yes
 Q7575210,Spectral space,yes
 Q7575269,Spectrum (topology),yes
-Q7575582,speed of light,yes
+Q7575582,speed of light,no
 Q7576231,Spencer cohomology,yes
 Q7576683,Sphere spectrum,yes
 Q7576684,Sphere theorem (3-manifolds),yes
@@ -6293,7 +6331,7 @@ Q7687976,Tate curve,yes
 Q7687981,Tate module,yes
 Q7687984,Tate twist,yes
 Q7688027,Tate–Shafarevich group,yes
-Q768979,Dirac field,yes
+Q768979,fermionic field,no
 Q768993,Wasserstein metric,yes
 Q769124,Frobenius endomorphism,yes
 Q769374,Cauchy principal value,yes
@@ -6312,7 +6350,6 @@ Q773483,existential quantification,yes
 Q77359186,type of natural numbers,yes
 Q774579,Field of fractions,yes
 Q7754,Mathematical analysis,yes
-Q7756337,differential algebra,yes
 Q77583424,Hermitian inner product,yes
 Q77584712,Skew-symmetric bilinear form,yes
 Q77601480,negative-semidefinite matrix,yes
@@ -6444,6 +6481,7 @@ Q792548,Axion,yes
 Q7928689,Vietoris–Rips complex,yes
 Q7935160,Virtual representation,yes
 Q7935204,virtually fibered conjecture,yes
+Q793674,Bernoulli differential equation,yes
 Q7939859,Vojta's conjecture,yes
 Q794042,Bessel's inequality,yes
 Q7940887,Volume conjecture,yes
@@ -6554,6 +6592,7 @@ Q823982,MathML,no
 Q8242389,binomial equation,yes
 Q824282,elementary function,yes
 Q82435,E (mathematical constant),yes
+Q82571,linear algebra,no
 Q82580,Friction,yes
 Q825857,Riemann sphere,yes
 Q82586,Lepton,yes
@@ -6592,6 +6631,7 @@ Q834585,semilattice,yes
 Q8346687,isomorphism class,yes
 Q83478,group,yes
 Q8348314,polyhedral combinatorics,no
+Q834884,Type (model theory),yes
 Q8349849,Congruence relation,yes
 Q835041,Nous,yes
 Q835614,Petersen graph,yes
@@ -6710,7 +6750,6 @@ Q856103,contour integration,no
 Q856666,Kac–Moody algebra,yes
 Q856741,Random walk,yes
 Q857089,de Branges's theorem,no
-Q85747361,Birkhoff's theorem,yes
 Q85748295,Borel subalgebra,yes
 Q85753695,Complex Lie algebra,yes
 Q85754410,Covariant,yes
@@ -6741,7 +6780,7 @@ Q859254,Substructure,yes
 Q859275,countably compact space,yes
 Q859808,biharmonic function,no
 Q860609,Generating function,yes
-Q860611,International Congress of Mathematicians,no
+Q860611,International Congress of Mathematicians,yes
 Q860615,Helmholtz equation,yes
 Q860623,Image (mathematics),yes
 Q860929,pushforward measure,yes
@@ -6894,7 +6933,7 @@ Q911141,Kronecker's lemma,yes
 Q91124530,Universal relation,yes
 Q91134123,sum of a series,yes
 Q91134419,conditionally convergent series,no
-Q911364,perturbation theory,yes
+Q911364,perturbation theory,no
 Q911473,holographic principle,yes
 Q911528,Lindelöf hypothesis,yes
 Q911907,Dihedral angle,yes
@@ -6927,6 +6966,7 @@ Q914299,Spinfoam,yes
 Q9143,ProgrammingLanguages,yes
 Q91431286,pointed object,yes
 Q91432273,terminal object,yes
+Q91432807,Zero object,yes
 Q91435439,constant morphism,yes
 Q91435750,structure sheaf,yes
 Q91435997,Affine scheme,yes
@@ -6960,7 +7000,7 @@ Q91783823,global section,yes
 Q91791780,reduced suspension,yes
 Q918099,Ramsey's theorem,yes
 Q919107,Product (category theory),yes
-Q91911596,Lie bracket,yes
+Q91911596,Lie bracket,no
 Q919125,Parallelogram law,yes
 Q919699,Encyclopaedia of the Philosophical Sciences in Basic Outline,yes
 Q920450,axiom of infinity,yes
@@ -7028,6 +7068,7 @@ Q944238,Parseval's identity,yes
 Q944241,Newton–Cotes formulas,yes
 Q944297,Open mapping theorem (functional analysis),yes
 Q944658,Horner's method,yes
+Q94578760,Commutator (group theory),yes
 Q945953,Gaussian curvature,yes
 Q9462417,residuated lattice,yes
 Q947015,Euler number,yes
@@ -7085,6 +7126,7 @@ Q966582,Common logarithm,yes
 Q966601,Wieferich prime,yes
 Q966837,Cramér–Wold theorem,yes
 Q966873,Kepler conjecture,yes
+Q96694917,Neighborhood basis,yes
 Q967960,Mathematics Subject Classification,no
 Q967972,Open mapping theorem (complex analysis),yes
 Q968548,Hilbert's program,yes
@@ -7127,6 +7169,7 @@ Q986694,discrete valuation ring,yes
 Q986909,class function,yes
 Q987226,Rational map,yes
 Q987652,Hamiltonian path problem,no
+Q988381,Tor functor,yes
 Q98929437,space of linear maps,no
 Q98931512,bimonoidal category,yes
 Q990533,Erdős–Woods number,yes

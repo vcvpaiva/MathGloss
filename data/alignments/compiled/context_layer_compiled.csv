@@ -85,7 +85,7 @@ Q161172,ring,https://emilyriehl.github.io/files/context.pdf#page=55,ring,layer3.
 Q3968,algebra,https://emilyriehl.github.io/files/context.pdf#page=55,algebra,layer2.csv,1.000,exact_letters,Q2836000 (1.000; exact_letters) *-algebra [layer3.csv],layer_match
 Q10535634,initial object,https://emilyriehl.github.io/files/context.pdf#page=59,initial object,layer2.csv,1.000,exact_letters,Q25098887 (0.867; token_jaccard=0.67) strict initial object [layer5.csv],layer_match
 Q91432273,terminal object,https://emilyriehl.github.io/files/context.pdf#page=59,terminal object,layer2.csv,1.000,exact_letters,,layer_match
-Q16089841,zero object,https://emilyriehl.github.io/files/context.pdf#page=61,zero object,layer1.csv,1.000,exact_letters,Q91432807 (1.000; exact_letters) zero object [layer2.csv],layer_match
+Q91432807,zero object,https://emilyriehl.github.io/files/context.pdf#page=61,zero object,,,,,roundtrip_correction
 Q6034125,initial algebra,https://emilyriehl.github.io/files/context.pdf#page=62,initial algebra,layer3.csv,1.000,exact_letters,Q19286128 (1.000; token_jaccard=1.00) initial σ-algebra [layer4.csv],layer_match
 Q2007878,functor category,https://emilyriehl.github.io/files/context.pdf#page=62,functor category,layer3.csv,1.000,exact_letters,,layer_match
 Q4596935,2 category,https://emilyriehl.github.io/files/context.pdf#page=64,strict 2-category,layer3.csv,0.867,token_jaccard=0.67,,layer_match
@@ -103,7 +103,7 @@ Q121069543,free action,https://emilyriehl.github.io/files/context.pdf#page=74,fr
 Q320577,Yoneda lemma,https://emilyriehl.github.io/files/context.pdf#page=75,Yoneda lemma,layer3.csv,1.000,exact_letters,,layer_match
 Q179208,Cayley's theorem,https://emilyriehl.github.io/files/context.pdf#page=79,Cayley's theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q121074938,transitive group action,https://emilyriehl.github.io/files/context.pdf#page=81,transitive group action,layer3.csv,1.000,exact_letters,Q288465 (0.867; token_jaccard=0.67) group action [layer2.csv],layer_match
-Q17104225,torsor,https://emilyriehl.github.io/files/context.pdf#page=81,torsor,layer4.csv,1.000,exact_letters,,layer_match
+Q3755543,torsor,https://emilyriehl.github.io/files/context.pdf#page=81,principal homogeneous space,,,,,roundtrip_correction
 Q382698,affine space,https://emilyriehl.github.io/files/context.pdf#page=81,affine space,layer2.csv,1.000,exact_letters,Q3058163 (0.867; token_jaccard=0.67) eucidean affine space [layer3.csv],layer_match
 Q1163016,tensor product,https://emilyriehl.github.io/files/context.pdf#page=81,tensor product,layer4.csv,1.000,exact_letters,Q39046230 (0.867; token_jaccard=0.67) derived tensor product [layer4.csv]; Q96382131 (0.867; token_jaccard=0.67) inductive tensor product [layer5.csv]; Q1663619 (0.867; token_jaccard=0.67) injective tensor product [layer4.csv]; Q89672221 (0.867; token_jaccard=0.67) projective tensor product [layer4.csv],layer_match
 Q2602722,group ring,https://emilyriehl.github.io/files/context.pdf#page=83,group ring,layer4.csv,1.000,exact_letters,,layer_match
@@ -239,7 +239,7 @@ Q237107,full,https://emilyriehl.github.io/files/context.pdf#page=48,Full,,,,,wik
 Q438562,global,https://emilyriehl.github.io/files/context.pdf#page=49,Global,,,,,wikimapper
 Q5161408,connected category,https://emilyriehl.github.io/files/context.pdf#page=51,Connected category,,,,,wikimapper
 Q2291918,skeletal category,https://emilyriehl.github.io/files/context.pdf#page=52,Skeleton (category theory),,,,,wikimapper
-Q344864,stabilizer,https://emilyriehl.github.io/files/context.pdf#page=52,Stabilization,,,,,wikimapper
+Q10452359,stabilizer,https://emilyriehl.github.io/files/context.pdf#page=52,stabilizer subgroup,,,,,roundtrip_correction
 Q1386213,algebra for an endofunctor,https://emilyriehl.github.io/files/context.pdf#page=62,F-algebra,,,,,wikimapper
 Q21199,natural numbers,https://emilyriehl.github.io/files/context.pdf#page=68,Natural numbers,,,,,wikimapper
 Q1417809,universal property,https://emilyriehl.github.io/files/context.pdf#page=69,Universal property,,,,,wikimapper

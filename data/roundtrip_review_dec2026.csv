@@ -1,0 +1,126 @@
+Source,Page,Link,MathGloss item,MathGloss label,Item linked on Wikidata,Label of that item,Decision,Item now,Reason
+nlab,character,https://ncatlab.org/nlab/show/character,Q1062934,character,Q600043,character of a group representation,"both acceptable, unchanged",Q1062934,the page covers several notions of character
+nlab,cone,https://ncatlab.org/nlab/show/cone,Q1635267,cone,Q1850712,cone,"both acceptable, unchanged",Q1635267,the page covers cones in homotopy theory and in category theory
+nlab,hypergeometric function,https://ncatlab.org/nlab/show/hypergeometric+function,Q21028472,hypergeometric function,Q109744257,generalized hypergeometric function,"both acceptable, unchanged",Q21028472,the page covers the general series and the classical case
+nlab,magnetic dipole moment,https://ncatlab.org/nlab/show/magnetic+dipole+moment,Q71008556,magnetic dipole moment,Q97143703,magnetic dipole moment,"both acceptable, unchanged",Q71008556,Wikidata has two items for it
+nlab,order of a group,https://ncatlab.org/nlab/show/order+of+a+group,Q18408315,group order,Q589491,order,"both acceptable, unchanged",Q18408315,the page covers the order of a group and of an element
+nlab,probability distribution,https://ncatlab.org/nlab/show/probability+distribution,Q200726,probability distribution,Q355020,probability measure,"both acceptable, unchanged",Q200726,the page defines a distribution as a probability measure
+nlab,sign function,https://ncatlab.org/nlab/show/sign+function,Q236813,sign function,Q105356166,real sign function,"both acceptable, unchanged",Q236813,one item is for real numbers only
+nlab,structuralism,https://ncatlab.org/nlab/show/structuralism,Q7625074,structuralism,Q179168,structuralism,"both acceptable, unchanged",Q7625074,the page covers the general notion and the one in mathematics
+nlab,Agda,https://ncatlab.org/nlab/show/Agda,Q4691672,Agda,Q20479,Agda,corrected to the item with the link,Q20479,
+nlab,algebraic topology,https://ncatlab.org/nlab/show/algebraic+topology,Q4724021,algebraic topology,Q212803,algebraic topology,corrected to the item with the link,Q212803,
+nlab,Birkhoff decomposition,https://ncatlab.org/nlab/show/Birkhoff+decomposition,Q98000240,Birkhoff decomposition,Q4916481,Birkhoff factorization,corrected to the item with the link,Q4916481,
+nlab,boundary condition,https://ncatlab.org/nlab/show/boundary+condition,Q1332643,boundary value problem,Q18382796,boundary condition,corrected to the item with the link,Q18382796,
+nlab,BRST,https://ncatlab.org/nlab/show/BRST,Q15784981,BRST,Q2752849,BRST quantization,corrected to the item with the link,Q2752849,
+nlab,Calculus on Manifolds,https://ncatlab.org/nlab/show/Calculus+on+Manifolds,Q5018905,Calculus on manifolds,Q5018904,Calculus on Manifolds,corrected to the item with the link,Q5018904,
+nlab,calibration,https://ncatlab.org/nlab/show/calibration,Q736777,calibration,Q5019833,calibrated geometry,corrected to the item with the link,Q5019833,
+nlab,categorical algebra,https://ncatlab.org/nlab/show/categorical+algebra,Q17029637,higher-dimensional algebra,Q39045406,categorical algebra,corrected to the item with the link,Q39045406,
+nlab,coherent space,https://ncatlab.org/nlab/show/coherent+space,Q5141363,coherent space,Q7575210,spectral space,corrected to the item with the link,Q7575210,
+nlab,contrapositive,https://ncatlab.org/nlab/show/contrapositive,Q1077442,contraposition,Q7249998,contrapositive,corrected to the item with the link,Q7249998,
+nlab,decidability,https://ncatlab.org/nlab/show/decidability,Q1173442,Decidable,Q430001,decidability,corrected to the item with the link,Q430001,
+nlab,density,https://ncatlab.org/nlab/show/density,Q5259331,density,Q1209467,density,corrected to the item with the link,Q1209467,
+nlab,dependent type theory,https://ncatlab.org/nlab/show/dependent+type+theory,Q997433,dependent type,Q56232424,dependent typing,corrected to the item with the link,Q56232424,
+nlab,Dirac field,https://ncatlab.org/nlab/show/Dirac+field,Q768979,fermionic field,Q18456248,Dirac spinor field,corrected to the item with the link,Q18456248,
+nlab,distributive law,https://ncatlab.org/nlab/show/distributive+law,Q187959,distributive property,Q5283215,distributive law between monads,corrected to the item with the link,Q5283215,
+nlab,Elements,https://ncatlab.org/nlab/show/Elements,Q180750,Element,Q172891,Elements,corrected to the item with the link,Q172891,
+nlab,empty graph,https://ncatlab.org/nlab/show/empty+graph,Q3033506,edgeless graph,Q15838314,order-zero graph,corrected to the item with the link,Q15838314,
+nlab,exact form,https://ncatlab.org/nlab/show/exact+form,Q2100733,closed and exact differential forms,Q10492887,exact differential form,corrected to the item with the link,Q10492887,
+nlab,expectation value,https://ncatlab.org/nlab/show/expectation+value,Q2918589,expectation value,Q200125,expectation,corrected to the item with the link,Q200125,
+nlab,Ext,https://ncatlab.org/nlab/show/Ext,Q406145,Ext,Q1384902,Ext functor,corrected to the item with the link,Q1384902,
+nlab,GAP,https://ncatlab.org/nlab/show/GAP,Q224083,Gap,Q677161,GAP,corrected to the item with the link,Q677161,
+nlab,Gaudin integrable model,https://ncatlab.org/nlab/show/Gaudin+integrable+model,Q114585938,Gaudin model,Q116881111,classical Gaudin model,corrected to the item with the link,Q116881111,
+nlab,gauge theory,https://ncatlab.org/nlab/show/gauge+theory,Q97356881,gauge theory,Q214850,gauge theory,corrected to the item with the link,Q214850,
+nlab,Gravitation,https://ncatlab.org/nlab/show/Gravitation,Q11412,gravity,Q5597987,Gravitation,corrected to the item with the link,Q5597987,
+nlab,group commutator,https://ncatlab.org/nlab/show/group+commutator,Q2989763,commutator,Q94578760,commutator,corrected to the item with the link,Q94578760,
+nlab,HOL,https://ncatlab.org/nlab/show/HOL,Q355340,HOL,Q17030435,HOL,corrected to the item with the link,Q17030435,
+nlab,ICM,https://ncatlab.org/nlab/show/ICM,Q358643,ICM,Q860611,International Congress of Mathematicians,corrected to the item with the link,Q860611,
+nlab,inverse image,https://ncatlab.org/nlab/show/inverse+image,Q5637899,preimage,Q6060386,inverse image functor,corrected to the item with the link,Q6060386,
+nlab,Kirchhoff's laws,https://ncatlab.org/nlab/show/Kirchhoff%27s+laws,Q11046107,Kirchhoff's laws,Q187672,Kirchhoff's circuit laws,corrected to the item with the link,Q187672,
+nlab,Lean,https://ncatlab.org/nlab/show/Lean,Q1218079,Lean,Q6509476,Lean,corrected to the item with the link,Q6509476,
+nlab,MeV,https://ncatlab.org/nlab/show/MeV,Q83327,electronvolt,Q72081071,megaelectronvolt,corrected to the item with the link,Q72081071,
+nlab,multigraph,https://ncatlab.org/nlab/show/multigraph,Q15139721,multigraph,Q2642629,loopless multigraph,corrected to the item with the link,Q2642629,
+nlab,multilinear algebra,https://ncatlab.org/nlab/show/multilinear+algebra,Q114722758,multilinear algebra (field),Q1197190,multilinear algebra,corrected to the item with the link,Q1197190,
+nlab,perturbation theory,https://ncatlab.org/nlab/show/perturbation+theory,Q911364,perturbation theory,Q10886678,perturbation theory,corrected to the item with the link,Q10886678,
+nlab,plane geometry,https://ncatlab.org/nlab/show/plane+geometry,Q162886,Euclidean geometry,Q3760348,plane geometry,corrected to the item with the link,Q3760348,
+nlab,Poisson geometry,https://ncatlab.org/nlab/show/Poisson+geometry,Q1464936,Poisson manifold,Q126597694,Poisson geometry,corrected to the item with the link,Q126597694,
+nlab,predicate logic,https://ncatlab.org/nlab/show/predicate+logic,Q35148,predicate logic,Q4055684,first-order logic,corrected to the item with the link,Q4055684,
+nlab,quantization,https://ncatlab.org/nlab/show/quantization,Q398075,Quantization,Q636027,quantization,corrected to the item with the link,Q636027,
+nlab,quark,https://ncatlab.org/nlab/show/quark,Q30678451,Quark,Q6718,quark,corrected to the item with the link,Q6718,
+nlab,recursive function,https://ncatlab.org/nlab/show/recursive+function,Q115471355,recursive function,Q284164,μ-recursive function,corrected to the item with the link,Q284164,
+nlab,Riemann curvature,https://ncatlab.org/nlab/show/Riemann+curvature,Q40139,curvature of Riemannian manifolds,Q855112,Riemann curvature tensor,corrected to the item with the link,Q855112,
+nlab,Ring,https://ncatlab.org/nlab/show/Ring,Q161172,ring,Q5051859,category of rings,corrected to the item with the link,Q5051859,
+nlab,separator,https://ncatlab.org/nlab/show/separator,Q130565502,SEPARATOR,Q17000267,generator,corrected to the item with the link,Q17000267,
+nlab,Set,https://ncatlab.org/nlab/show/Set,Q36161,set,Q2518298,category of sets,corrected to the item with the link,Q2518298,
+nlab,small set,https://ncatlab.org/nlab/show/small+set,Q13581127,small set,Q7543576,small set,corrected to the item with the link,Q7543576,
+nlab,spectrum of a commutative ring,https://ncatlab.org/nlab/show/spectrum+of+a+commutative+ring,Q16950624,commutative ring spectrum,Q1154351,spectrum of a ring,corrected to the item with the link,Q1154351,
+nlab,speed of light,https://ncatlab.org/nlab/show/speed+of+light,Q7575582,speed of light,Q2111,speed of light in vacuum,corrected to the item with the link,Q2111,
+nlab,sphere,https://ncatlab.org/nlab/show/sphere,Q12507,sphere,Q306610,n-sphere,corrected to the item with the link,Q306610,
+nlab,structure,https://ncatlab.org/nlab/show/structure,Q1851710,structure (model theory),Q748349,mathematical structure,corrected to the item with the link,Q748349,
+nlab,substitution,https://ncatlab.org/nlab/show/substitution,Q28458126,substitution,Q1522579,substitution,corrected to the item with the link,Q1522579,
+nlab,super Yang-Mills theory,https://ncatlab.org/nlab/show/super+Yang-Mills+theory,Q117348004,Supersymmetric Yang–Mills theory,Q3526767,supersymmetric gauge theory,corrected to the item with the link,Q3526767,
+nlab,tau-function,https://ncatlab.org/nlab/show/tau-function,Q3535240,tau-function,Q104869809,Tau function,corrected to the item with the link,Q104869809,
+nlab,tensor calculus,https://ncatlab.org/nlab/show/tensor+calculus,Q7322955,Ricci calculus,Q4454681,tensor calculus,corrected to the item with the link,Q4454681,
+nlab,TeV,https://ncatlab.org/nlab/show/TeV,Q83327,electronvolt,Q3984193,teraelectronvolt,corrected to the item with the link,Q3984193,
+nlab,Tor,https://ncatlab.org/nlab/show/Tor,Q224457,Tor,Q988381,Tor functor,corrected to the item with the link,Q988381,
+nlab,torsor,https://ncatlab.org/nlab/show/torsor,Q17104225,torsor,Q3755543,principal homogeneous space,corrected to the item with the link,Q3755543,
+nlab,winding number,https://ncatlab.org/nlab/show/winding+number,Q120755990,winding number,Q576728,winding number,corrected to the item with the link,Q576728,
+nlab,zero object,https://ncatlab.org/nlab/show/zero+object,Q16089841,zero object,Q91432807,zero object,corrected to the item with the link,Q91432807,
+planetmath,André Bloch,http://planetmath.org/andrebloch,Q517141,André Bloch,Q517173,André Bloch,corrected to the item with the link,Q517173,
+planetmath,associates,http://planetmath.org/associates,Q19671913,Associate,Q745116,associated elements,corrected to the item with the link,Q745116,
+planetmath,Bernoulli equation,http://planetmath.org/bernoulliequation,Q3589398,Bernoulli equation,Q793674,Bernoulli differential equation,corrected to the item with the link,Q793674,
+planetmath,Chomsky-Schützenberger theorem,http://planetmath.org/chomskyschutzenbergertheorem,Q729373,Chomsky–Schützenberger theorem,Q3527040,Chomsky–Schützenberger representation theorem,corrected to the item with the link,Q3527040,
+planetmath,counting problem,http://planetmath.org/countingproblem,Q5177152,Counting problem,Q5177154,counting problem,corrected to the item with the link,Q5177154,
+planetmath,David Huffman,http://planetmath.org/davidhuffman,Q1174788,David Huffman,Q92784,David A. Huffman,corrected to the item with the link,Q92784,
+planetmath,distributed computing project,http://planetmath.org/distributedcomputingproject,Q1195511,list of volunteer computing projects,Q2367171,volunteer computing,corrected to the item with the link,Q2367171,
+planetmath,Evelyn Nelson,http://planetmath.org/evelynnelson,Q5416397,Evelyn Nelson,Q3740765,Evelyn Nelson,corrected to the item with the link,Q3740765,
+planetmath,fibre product,http://planetmath.org/fibreproduct,Q1397439,pullback,Q49001120,fiber product of schemes,corrected to the item with the link,Q49001120,
+planetmath,finite,http://planetmath.org/finite,Q11516722,Finite,Q272404,finite set,corrected to the item with the link,Q272404,
+planetmath,Frank Ramsey,http://planetmath.org/frankramsey,Q1180618,Frank Ramsey,Q315387,Frank P. Ramsey,corrected to the item with the link,Q315387,
+planetmath,general Stokes theorem,http://planetmath.org/generalstokestheorem,Q467756,Stokes' theorem,Q10861254,generalized Stokes' theorem,corrected to the item with the link,Q10861254,
+planetmath,groupoid,http://planetmath.org/groupoid,Q1196038,groupoid,Q679903,magma,corrected to the item with the link,Q679903,
+planetmath,hashing,http://planetmath.org/hashing,Q299807,Hash,Q11079271,hashing,corrected to the item with the link,Q11079271,
+planetmath,Helen Merrill,http://planetmath.org/helenmerrill,Q436867,Helen Merrill,Q5701781,Helen Abbot Merrill,corrected to the item with the link,Q5701781,
+planetmath,John Pollard,http://planetmath.org/johnpollard,Q6253100,John Pollard,Q122150,John M. Pollard,corrected to the item with the link,Q122150,
+planetmath,Lie bracket,http://planetmath.org/liebracket,Q91911596,Lie bracket,Q5478310,Lie bracket of vector fields,corrected to the item with the link,Q5478310,
+planetmath,local base,http://planetmath.org/localbase,Q3275652,neighborhood system,Q96694917,neighborhood basis,corrected to the item with the link,Q96694917,
+planetmath,one-sided derivatives,http://planetmath.org/onesidedderivatives,Q4370927,Semi-differentiability,Q142007166,one-sided derivative,corrected to the item with the link,Q142007166,
+planetmath,overload,http://planetmath.org/overload,Q845036,Overload,Q1091461,function overloading,corrected to the item with the link,Q1091461,
+planetmath,polar set,http://planetmath.org/polarset,Q2101025,polar set,Q7209102,polar set,corrected to the item with the link,Q7209102,
+planetmath,Prosthaphaeresis formulas,http://planetmath.org/prosthaphaeresisformulas,Q2257608,prosthaphaeresis,Q15140913,prosthaphaeresis formula,corrected to the item with the link,Q15140913,
+planetmath,quantization,http://planetmath.org/quantization,Q398075,Quantization,Q636027,quantization,corrected to the item with the link,Q636027,
+planetmath,Richard Stanley,http://planetmath.org/richardstanley,Q1265759,Richard Stanley,Q936610,Richard P. Stanley,corrected to the item with the link,Q936610,
+planetmath,stabilizer,http://planetmath.org/stabilizer,Q344864,Stabilizer,Q10452359,stabilizer subgroup,corrected to the item with the link,Q10452359,
+planetmath,Susan Howson,http://planetmath.org/susanhowson,Q92781912,Susan Howson,Q930603,Susan Howson,corrected to the item with the link,Q930603,
+planetmath,type,http://planetmath.org/type,Q124168363,type,Q834884,type,corrected to the item with the link,Q834884,
+nlab,algebraic vector bundle,https://ncatlab.org/nlab/show/algebraic+vector+bundle,Q23807936,algebraic vector bundle,Q6664699,locally free sheaf,link on Wikidata to correct,Q23807936,"the page is on algebraic vector bundles, which have an item of their own"
+nlab,Baire space,https://ncatlab.org/nlab/show/Baire+space,Q1150180,Baire space,Q803936,Baire space,link on Wikidata to correct,Q1150180,the page is on spaces satisfying the Baire category theorem
+nlab,compositionality,https://ncatlab.org/nlab/show/compositionality,Q936559,principle of compositionality,Q96702378,Compositionality,link on Wikidata to correct,Q936559,"the page is on the principle, and the item with the link is a journal"
+nlab,ergodic theory,https://ncatlab.org/nlab/show/ergodic+theory,Q5498822,ergodic theory,Q174196,ergodic hypothesis,link on Wikidata to correct,Q5498822,"the page is on the theory, not on the hypothesis"
+nlab,lattice,https://ncatlab.org/nlab/show/lattice,Q595364,lattice,Q1096885,lattice,link on Wikidata to correct,Q595364,the page says that it is on lattices in order theory
+nlab,Painleve transcendent,https://ncatlab.org/nlab/show/Painleve+transcendent,Q907724,Painlevé transcendents,Q315434,Paul Painlevé,link on Wikidata to correct,Q907724,the item with the link is the person
+nlab,valuation,https://ncatlab.org/nlab/show/valuation,Q852757,valuation,Q4008379,valuation,link on Wikidata to correct,Q852757,"the page is on valuations of rings and fields, not on finance"
+planetmath,Post system,http://planetmath.org/postsystem,Q7233738,Post canonical system,Q3267583,tag system,link on Wikidata to correct,Q7233738,the page defines Post canonical systems and does not mention tag systems
+planetmath,pseudorandom generator,http://planetmath.org/pseudorandomgenerator,Q7255474,pseudorandom generator,Q1623338,pseudorandom number generator,link on Wikidata to correct,Q7255474,the page gives the definition of complexity theory
+nlab,Birkhoff's theorem,https://ncatlab.org/nlab/show/Birkhoff%27s+theorem,Q85747361,Birkhoff's theorem,Q865665,Birkhoff's theorem,match removed,,the page lists several theorems
+nlab,branching,https://ncatlab.org/nlab/show/branching,Q116909111,Branching,Q5876926,Branch,match removed,,the page only lists other pages
+nlab,pair,https://ncatlab.org/nlab/show/pair,Q2570803,pair,Q29431432,dyad,match removed,,neither item is the mathematical notion
+nlab,special characters,https://ncatlab.org/nlab/show/special+characters,Q17081188,list of Unicode characters,Q2301218,special character,match removed,,the page is help for editors
+planetmath,404 Not Found,http://planetmath.org/internet,Q404,HTTP 404,Q75,Internet,match removed,,the title was read from an error page
+nlab,isotopy,https://ncatlab.org/nlab/show/isotopy,Q62561074,isotopy,Q13424747,isotopy,"same item, since merged on Wikidata",Q13424747,our item now redirects to the other
+nlab,linear algebra,https://ncatlab.org/nlab/show/linear+algebra,Q114728146,linear algebra,Q82571,linear algebra,"same item, since merged on Wikidata",Q82571,our item now redirects to the other
+nlab,thin category,https://ncatlab.org/nlab/show/thin+category,Q121224584,thin category,Q7233031,thin category,"same item, since merged on Wikidata",Q7233031,our item now redirects to the other
+bct,algebraic topology,https://arxiv.org/pdf/1612.09375#page=28,Q4724021,algebraic topology,,,"same mistake in another source, corrected",Q212803,algebraic topology
+chicago,winding number,https://mathgloss.github.io/MathGloss/chicago/winding_number,Q120755990,winding number,,,"same mistake in another source, corrected",Q576728,winding number
+context,stabilizer,https://emilyriehl.github.io/files/context.pdf#page=52,Q344864,Stabilizer,,,"same mistake in another source, corrected",Q10452359,stabilizer subgroup
+context,torsor,https://emilyriehl.github.io/files/context.pdf#page=81,Q17104225,torsor,,,"same mistake in another source, corrected",Q3755543,principal homogeneous space
+context,zero object,https://emilyriehl.github.io/files/context.pdf#page=61,Q16089841,zero object,,,"same mistake in another source, corrected",Q91432807,zero object
+nlab,neighborhood base,https://ncatlab.org/nlab/show/neighborhood+base,Q3275652,neighborhood system,,,"same mistake in another source, corrected",Q96694917,neighborhood basis
+nlab,Richard Stanley,https://ncatlab.org/nlab/show/Richard+Stanley,Q1265759,Richard Stanley,,,"same mistake in another source, corrected",Q936610,Richard P. Stanley
+nlab,Stokes theorem,https://ncatlab.org/nlab/show/Stokes+theorem,Q467756,Stokes' theorem,,,"same mistake in another source, corrected",Q10861254,generalized Stokes' theorem
+planetmath,categorical algebra,http://planetmath.org/categoricalalgebra,Q17029637,higher-dimensional algebra,,,"same mistake in another source, corrected",Q39045406,categorical algebra
+planetmath,contrapositive,http://planetmath.org/contrapositive,Q1077442,contraposition,,,"same mistake in another source, corrected",Q7249998,contrapositive
+planetmath,multigraph,http://planetmath.org/multigraph,Q15139721,multigraph,,,"same mistake in another source, corrected",Q2642629,loopless multigraph
+planetmath,recursive function,http://planetmath.org/recursivefunction,Q115471355,recursive function,,,"same mistake in another source, corrected",Q284164,μ-recursive function
+planetmath,winding number,http://planetmath.org/windingnumber,Q120755990,winding number,,,"same mistake in another source, corrected",Q576728,winding number
+bct,density,https://arxiv.org/pdf/1612.09375#page=162,Q5259331,density,,,"same mistake in another source, match removed",,density in category theory
+planetmath,substitution,http://planetmath.org/substitution,Q28458126,substitution,,,"same mistake in another source, match removed",,substitution of words by formal languages

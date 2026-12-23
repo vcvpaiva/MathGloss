@@ -3,7 +3,7 @@ Q318598,abelianization,https://arxiv.org/pdf/1612.09375#page=53,abelianization,l
 Q3968,algebra,https://arxiv.org/pdf/1612.09375#page=100,algebra,layer2.csv,1.000,exact_letters,Q2836000 (1.000; exact_letters) *-algebra [layer3.csv],layer_match
 Q744960,associative algebra,https://arxiv.org/pdf/1612.09375#page=50,associative algebra,layer2.csv,1.000,exact_letters,Q97165845 (0.867; token_jaccard=0.67) homotopy associative algebra [layer3.csv]; Q4391941 (0.867; token_jaccard=0.67) non-associative algebra [layer5.csv],layer_match
 Q4724020,algebraic theory,https://arxiv.org/pdf/1612.09375#page=54,algebraic theory,,,,,shared_words_correction
-Q4724021,algebraic topology,https://arxiv.org/pdf/1612.09375#page=28,algebraic topology,layer5.csv,1.000,exact_letters,,layer_match
+Q212803,algebraic topology,https://arxiv.org/pdf/1612.09375#page=28,algebraic topology,,,,,roundtrip_correction
 Q1315869,arity,https://arxiv.org/pdf/1612.09375#page=54,arity,layer2.csv,1.000,exact_letters,,layer_match
 Q671836,arrow,https://arxiv.org/pdf/1612.09375#page=18,Arrow,layer5.csv,1.000,exact_letters,,layer_match
 Q177251,associativity,https://arxiv.org/pdf/1612.09375#page=18,associativity,layer2.csv,1.000,exact_letters,,layer_match
@@ -34,7 +34,6 @@ Q2532728,complete,https://arxiv.org/pdf/1612.09375#page=167,complete,layer2.csv,
 Q1850712,cone,https://arxiv.org/pdf/1612.09375#page=126,Cone (category theory),,,,,name_correction
 Q692689,coproduct,https://arxiv.org/pdf/1612.09375#page=135,coproduct,layer2.csv,1.000,exact_letters,,layer_match
 Q85754410,covariant,https://arxiv.org/pdf/1612.09375#page=30,Covariant,layer5.csv,1.000,exact_letters,,layer_match
-Q5259331,density,https://arxiv.org/pdf/1612.09375#page=162,density,layer1.csv,1.000,exact_letters,,layer_match
 Q178546,determinant,https://arxiv.org/pdf/1612.09375#page=37,determinant,layer4.csv,1.000,exact_letters,,layer_match
 Q843237,diagram,https://arxiv.org/pdf/1612.09375#page=126,diagram,,,,,name_correction
 Q621542,commutative diagram,https://arxiv.org/pdf/1612.09375#page=19,commutative diagram,layer2.csv,1.000,exact_letters,,layer_match
