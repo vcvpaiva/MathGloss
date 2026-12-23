@@ -47,9 +47,20 @@ The developers of Mathlib give Wikidata items for its declarations in two places
 - `already linked` (115 items): the concept already had a link to Mathlib
 - `added` (243 items): 105 concepts of the database now have a link to Mathlib, and 138 concepts are new
 - `object of the theorem` (17 items), not used: the item is for the object which a theorem is about, as *friendship graph* for the friendship theorem
-- `another theorem` (2 items), not used: Fatou's lemma has the item for the Fatou–Lebesgue theorem, and the third isomorphism theorem the item for the correspondence theorem
+- `another theorem` (2 items), not used: Fatou's lemma has the item for the Fatou–Lebesgue theorem (on purpose, as a comment in the list says), and the third isomorphism theorem the item for the correspondence theorem
 
 Two of the items added have since been merged with others in Wikidata, and the database has the new identifiers. The added matches have the provenance `mathlib_developers` in `data/alignments/compiled/mathlib_layer_compiled.csv`. The statements of Wikidata about the new concepts were collected on 23 December 2026, and the relations from the class hierarchy of Mathlib were extended with the version of the same day.
+
+### Items which could be given in Mathlib
+
+`data/mathlib_tags_proposed.csv` has 218 pairs of a declaration of Mathlib and a Wikidata item, for 216 items which the developers do not give yet with a declaration. The names were checked against Mathlib commit `123bb3a` of 23 December 2026, and no pair has been checked by a person. The source is MathGloss for 180 of them. Another 36 come from the `@[pibase]` tags of Mathlib, followed to the items which we matched to the properties of the π-Base (branch `pi-base`), and 2 come from both. The groups are:
+
+- `to check` (173): the declaration and the item have the same meaning, as far as the names show
+- `declaration to choose` (34): the declaration is only close to the concept, and the note says why
+- `item to change` (3): our item does not fit the declaration
+- `declared outside Mathlib` (8): the declaration belongs to Lean or Batteries
+
+`data/mathlib_items_compared.csv` has the eight declarations for which MathGloss and the developers have different items, with our view of which one is closer.
 
 ## Sample for checking by hand
 

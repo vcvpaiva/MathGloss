@@ -1,0 +1,9 @@
+Declaration,MathGloss item,MathGloss label,Mathlib item,Mathlib label,Closer,Note
+Submodule.IsPrincipal,Q1143969,principal ideal domain,Q44382,principal ideal,theirs,The term and its link come from Mathlib's own list of undergraduate topics
+Irreducible,Q1476663,irreducible polynomial,Q2989575,irreducible element,theirs,The declaration is for any monoid
+MeasureTheory.ae,Q2899409,almost sure convergence,Q1139334,almost everywhere,theirs,The declaration is the filter
+BorelSpace,Q1080067,Borel algebra,Q91578938,Borel space,theirs,The class says that the sigma-algebra of a space is the Borel one
+MeasurableSpace,Q217357,sigma-algebra,Q3058218,measurable space,either,The structure is a sigma-algebra on a type
+TopologicalSpace.induced,Q17130880,induced topology,Q660730,subspace topology,ours,"The declaration is for any map, and not only for inclusions"
+SimpleGraph,Q15838309,simple graph,Q141488,graph,ours,The item for simple graphs is more exact
+MeasureTheory.lintegral_liminf_le,Q1068118,Fatou's lemma,Q5437947,Fatou–Lebesgue theorem,ours,"A comment in 1000.yaml says that the lemma is counted for the theorem on purpose; the lemma has an item of its own, which could be a tag"
