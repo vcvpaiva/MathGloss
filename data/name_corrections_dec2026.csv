@@ -1,0 +1,359 @@
+Term,Source,Link,Old item,Old label,New item,New label
+additive function,planetmath,http://planetmath.org/additivefunction1,Q95744479,additive function,Q95745348,additive function
+algebraic integer,chicago,https://mathgloss.github.io/MathGloss/chicago/algebraic_integer,Q121554727,algebraic integer,Q646245,algebraic integer
+algebraic integer,nlab,https://ncatlab.org/nlab/show/algebraic+integer,Q121554727,algebraic integer,Q646245,algebraic integer
+algebraic integer,planetmath,http://planetmath.org/algebraicinteger,Q121554727,algebraic integer,Q646245,algebraic integer
+allegory,nlab,https://ncatlab.org/nlab/show/allegory,Q18535,allegory,Q4731385,allegory
+alternating bilinear form,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/BilinearForm/Properties.html#LinearMap.BilinForm.IsAlt,Q837924,bilinear form,,
+approximation,nlab,https://ncatlab.org/nlab/show/approximation,Q124302134,approximation,Q27058,approximation
+approximation,planetmath,http://planetmath.org/approximation,Q124302134,approximation,Q27058,approximation
+area,nlab,https://ncatlab.org/nlab/show/area,Q111811675,area,Q11500,area
+area,planetmath,http://planetmath.org/area,Q111811675,area,Q11500,area
+array,mathlib,https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#Array,Q44337,Matrix (Mathematics),Q186152,array data structure
+assembly,nlab,https://ncatlab.org/nlab/show/assembly,Q13563219,assembly,,
+associative algebra over a commutative ring,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Algebra/Defs.html#Algebra,Q2030545,algebra over a ring,Q744960,associative algebra
+autonomous system,planetmath,http://planetmath.org/autonomoussystem,Q749245,autonomous system,Q788009,autonomous system
+balance,planetmath,http://planetmath.org/balance,Q127387010,balance,,
+ball,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/Pseudo/Defs.html#Metric.ball,Q12533281,ball,Q838611,ball
+ball,nlab,https://ncatlab.org/nlab/show/ball,Q12533281,ball,Q838611,ball
+Banach-Steinhaus theorem,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Operator/BanachSteinhaus.html#banach_steinhaus,Q3527166,Steinhaus theorem,Q1426292,uniform boundedness principle
+Banach-Steinhaus theorem,nlab,https://ncatlab.org/nlab/show/Banach-Steinhaus+theorem,Q3527166,Steinhaus theorem,Q1426292,uniform boundedness principle
+Banach-Steinhaus theorem,planetmath,http://planetmath.org/banachsteinhaustheorem,Q3527166,Steinhaus theorem,Q1426292,uniform boundedness principle
+base,nlab,https://ncatlab.org/nlab/show/base,Q117009001,base,Q810214,base
+Bessel function,nlab,https://ncatlab.org/nlab/show/Bessel+function,Q109546200,Bessel function,Q219637,Bessel function
+beta function,nlab,https://ncatlab.org/nlab/show/beta+function,Q1750507,beta function,Q468881,beta function
+beta function,planetmath,http://planetmath.org/betafunction,Q1750507,beta function,Q468881,beta function
+binomial theorem,nlab,https://ncatlab.org/nlab/show/binomial+theorem,Q114727876,binomial theorem,Q26708,binomial theorem
+binomial theorem,planetmath,http://planetmath.org/binomialtheorem,Q114727876,binomial theorem,Q26708,binomial theorem
+block,planetmath,http://planetmath.org/block,Q1146944,block,Q25439959,biconnected component
+Boolean algebra,bct,https://arxiv.org/pdf/1612.09375#page=44,Q173183,boolean algebra,Q4973304,Boolean algebra
+Boolean algebra,nlab,https://ncatlab.org/nlab/show/Boolean+algebra,Q173183,boolean algebra,Q4973304,Boolean algebra
+boundary,chicago,https://mathgloss.github.io/MathGloss/chicago/boundary,Q106371443,boundary,Q875399,boundary
+boundary,nlab,https://ncatlab.org/nlab/show/boundary,Q106371443,boundary,Q875399,boundary
+bounded set,nlab,https://ncatlab.org/nlab/show/bounded+set,Q17003677,bounded set,Q726212,bounded set
+bounded set,planetmath,http://planetmath.org/boundedset,Q17003677,bounded set,Q726212,bounded set
+C,planetmath,http://planetmath.org/c1,Q843813,C,Q15777,C
+C++,planetmath,http://planetmath.org/c,Q843813,C,Q2407,C++
+cardinal,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/Defs.html#Cardinal,Q45722,cardinal,Q163875,Cardinal numbers
+cardinality,bct,https://arxiv.org/pdf/1612.09375#page=82,Q28727773,cardinality,Q4049983,cardinality
+cardinality,planetmath,http://planetmath.org/cardinality,Q28727773,cardinality,Q4049983,cardinality
+Cauchy filter,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Cauchy.html#Cauchy,Q652446,Uniform space,,
+Cauchy matrix,planetmath,http://planetmath.org/cauchymatrix,Q16674797,Cauchy matrix,Q2915997,Cauchy matrix
+Cauchy principal value,nlab,https://ncatlab.org/nlab/show/Cauchy+principal+value,Q109778931,Cauchy principal value,Q769374,Cauchy principal value
+Cauchy-Davenport theorem,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/CauchyDavenport.html#ZMod.cauchy_davenport,Q136089055,Cauchy–Davenport theorem,Q53067086,Cauchy–Davenport theorem
+Cauchy-Davenport theorem,planetmath,http://planetmath.org/cauchydavenporttheorem,Q136089055,Cauchy–Davenport theorem,Q53067086,Cauchy–Davenport theorem
+center,nlab,https://ncatlab.org/nlab/show/center,Q1195852,center,Q191166,center
+chain,nlab,https://ncatlab.org/nlab/show/chain,Q123461615,Chain,,
+chain,planetmath,http://planetmath.org/chain,Q123461615,Chain,Q53710222,chain
+chain rule,context,https://emilyriehl.github.io/files/context.pdf#page=32,Q17004731,chain rule,Q207455,chain rule
+chain rule,nlab,https://ncatlab.org/nlab/show/chain+rule,Q17004731,chain rule,Q207455,chain rule
+chain rule,planetmath,http://planetmath.org/chainrule,Q17004731,chain rule,Q207455,chain rule
+characteristic function,bct,https://arxiv.org/pdf/1612.09375#page=77,Q5073765,characteristic function,Q371983,indicator function
+characteristic function,nlab,https://ncatlab.org/nlab/show/characteristic+function,Q5073765,characteristic function,Q371983,indicator function
+characteristic function,planetmath,http://planetmath.org/characteristicfunction,Q5073765,characteristic function,Q371983,indicator function
+characteristic function,planetmath,http://planetmath.org/characteristicfunction1,Q5073765,characteristic function,Q822139,characteristic function
+charge,nlab,https://ncatlab.org/nlab/show/charge,Q12716393,charge,,
+chord,planetmath,http://planetmath.org/chord,Q135974090,chord,Q188191,chord
+class formula,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/GroupAction/Quotient.html#MulAction.selfEquivSigmaOrbitsQuotientStabilizer,Q3291120,class number formula,,
+classifying space,nlab,https://ncatlab.org/nlab/show/classifying+space,Q124846096,classifying space,Q5128445,classifying space
+clique,nlab,https://ncatlab.org/nlab/show/clique,Q761631,clique,,
+closed graph theorem,nlab,https://ncatlab.org/nlab/show/closed+graph+theorem,Q104845546,Closed graph theorem,Q1068085,closed graph theorem
+closed graph theorem,planetmath,http://planetmath.org/closedgraphtheorem,Q104845546,Closed graph theorem,Q1068085,closed graph theorem
+complement,nlab,https://ncatlab.org/nlab/show/complement,Q125874105,Complement,Q242767,complement
+complement,planetmath,http://planetmath.org/complement,Q125874105,Complement,Q242767,complement
+completeness,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Cauchy.html#CompleteSpace,Q15846555,completeness,Q848569,complete metric space
+completion,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Completion.html#UniformSpace.Completion,Q3685258,completion,Q91198359,completion
+completion,nlab,https://ncatlab.org/nlab/show/completion,Q3685258,completion,,
+cone,bct,https://arxiv.org/pdf/1612.09375#page=126,Q1635267,cone,Q1850712,Cone (category theory)
+cone,context,https://emilyriehl.github.io/files/context.pdf#page=92,Q1635267,cone,Q1850712,Cone (category theory)
+cone,planetmath,http://planetmath.org/cone1,Q1635267,cone,Q493171,cone
+configuration space,context,https://emilyriehl.github.io/files/context.pdf#page=119,Q1156912,configuration space,Q41636387,configuration space
+configuration space,nlab,https://ncatlab.org/nlab/show/configuration+space,Q1156912,configuration space,Q41636387,configuration space
+congruence,planetmath,http://planetmath.org/congruence1,Q154210,congruence,Q8349849,congruence relation
+congruence,planetmath,http://planetmath.org/congruence12,Q154210,congruence,Q8349849,congruence relation
+connection,nlab,https://ncatlab.org/nlab/show/connection,Q16251435,connection,Q31924,connection
+connection,planetmath,http://planetmath.org/connection,Q16251435,connection,Q31924,connection
+consistency,nlab,https://ncatlab.org/nlab/show/consistency,Q109563653,consistency,Q1319773,consistency
+continuous linear map,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/Module/LinearMap.html#ContinuousLinearMap,Q207643,linear map,Q1091024,continuous linear operator
+contraction mapping theorem,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/Contracting.html#ContractingWith.exists_fixedPoint,Q515173,contraction mapping,Q220680,Banach fixed-point theorem
+crossing number,planetmath,http://planetmath.org/crossingnumber,Q2548661,crossing number,Q266775,crossing number
+cylinder,planetmath,http://planetmath.org/cylinder,Q3008657,cylinder,Q34132,cylinder
+degree of freedom,nlab,https://ncatlab.org/nlab/show/degree+of+freedom,Q12714799,degree of freedom,Q274502,degree of freedom
+DFA,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/DFA.html#DFA,Q400625,DFA,Q837528,deterministic finite automata
+diagonal,planetmath,http://planetmath.org/diagonal,Q15695796,Diagonal,Q189791,diagonal
+diagonalization of self-adjoint endomorphisms,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/Spectrum.html#LinearMap.IsSymmetric.eigenvectorBasis_apply_self_apply,Q114715764,theory of self-adjoint endomorphisms,Q1425077,spectral theorem
+diagram,bct,https://arxiv.org/pdf/1612.09375#page=126,Q15805655,diagram,Q843237,diagram
+diagram,context,https://emilyriehl.github.io/files/context.pdf#page=54,Q15805655,diagram,Q843237,diagram
+diagram,nlab,https://ncatlab.org/nlab/show/diagram,Q15805655,diagram,Q843237,diagram
+differential algebra,nlab,https://ncatlab.org/nlab/show/differential+algebra,Q7756337,differential algebra,Q91915305,differential algebra
+digraph,nlab,https://ncatlab.org/nlab/show/digraph,Q191494,digraph,Q1137726,directed graph
+direction,nlab,https://ncatlab.org/nlab/show/direction,Q12374963,direction,,
+discrete Fourier transform,nlab,https://ncatlab.org/nlab/show/discrete+Fourier+transform,Q1006032,discrete Fourier transform,Q2878,discrete Fourier transform
+discrete Fourier transform,planetmath,http://planetmath.org/discretefouriertransform,Q1006032,discrete Fourier transform,Q2878,discrete Fourier transform
+distribution,nlab,https://ncatlab.org/nlab/show/distribution,Q111709169,Distribution,Q865811,distribution
+distribution,planetmath,http://planetmath.org/distribution,Q111709169,Distribution,Q865811,distribution
+distribution,planetmath,http://planetmath.org/distribution1,Q111709169,Distribution,Q564835,distribution
+distribution function,planetmath,http://planetmath.org/distributionfunction,Q20850796,distribution function,Q386228,distribution function
+divergence,nlab,https://ncatlab.org/nlab/show/divergence,Q1230529,divergence,Q189000,divergence
+divergence,planetmath,http://planetmath.org/divergence,Q1230529,divergence,Q189000,divergence
+divisor,nlab,https://ncatlab.org/nlab/show/divisor,Q16698747,divisor,Q50708,divisor
+divisor,planetmath,http://planetmath.org/divisor,Q16698747,divisor,Q909669,divisor
+domain,bct,https://arxiv.org/pdf/1612.09375#page=19,Q11235244,domain,Q192439,domain of a function
+domain,context,https://emilyriehl.github.io/files/context.pdf#page=21,Q11235244,domain,Q192439,domain of a function
+domain,nlab,https://ncatlab.org/nlab/show/domain,Q11235244,domain,,
+domain,planetmath,http://planetmath.org/domain1,Q11235244,domain,Q192439,domain of a function
+domain,planetmath,http://planetmath.org/domain12,Q11235244,domain,,
+dominance,nlab,https://ncatlab.org/nlab/show/dominance,Q2589498,dominance,,
+duality,bct,https://arxiv.org/pdf/1612.09375#page=24,Q13118105,duality,Q1755512,duality
+duality,nlab,https://ncatlab.org/nlab/show/duality,Q13118105,duality,Q1755512,duality
+e,nlab,https://ncatlab.org/nlab/show/e,Q1276623,E,Q82435,Euler's number
+edge,nlab,https://ncatlab.org/nlab/show/edge,Q10480244,edge,Q3297804,edge
+elasticity,nlab,https://ncatlab.org/nlab/show/elasticity,Q10651358,elasticity,Q62932,elasticity
+ellipse,nlab,https://ncatlab.org/nlab/show/ellipse,Q16064162,ellipse,Q40112,ellipse
+ellipse,planetmath,http://planetmath.org/ellipse,Q16064162,ellipse,Q40112,ellipse
+exponential,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Exponential.html#Real.exp,Q4391173,Exponential (category theory),Q168698,Exponential function
+exponential,planetmath,http://planetmath.org/exponential,Q4391173,Exponential (category theory),Q168698,Exponential function
+expression,planetmath,http://planetmath.org/expression,Q778333,expression,Q778379,expression
+extension,nlab,https://ncatlab.org/nlab/show/extension,Q1439037,extension,,
+extension by continuity,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/DenseEmbedding.html#IsDenseInducing.extend,Q1193403,Regular space,,
+field,bct,https://arxiv.org/pdf/1612.09375#page=54,Q1172412,field,Q190109,field
+field,chicago,https://mathgloss.github.io/MathGloss/chicago/field,Q1172412,field,Q190109,field
+field,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Field/Defs.html#Field,Q1172412,field,Q190109,field
+Field,nlab,https://ncatlab.org/nlab/show/Field,Q1172412,field,Q190109,field
+field,nlab,https://ncatlab.org/nlab/show/field,Q1172412,field,Q190109,field
+field,planetmath,http://planetmath.org/field,Q1172412,field,Q190109,field
+finite,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Fintype/Pigeonhole.html#Fintype.exists_ne_map_eq_of_card_lt,Q11516722,Finitely,,
+finite map,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Finmap.html#Finmap,Q2370289,Finite morphism,,
+fixed points,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Dynamics/FixedPoints/Basic.html#Function.fixedPoints,Q5456381,Fixed Point,Q217608,fixed point
+flow,planetmath,http://planetmath.org/flow,Q1434290,flow,Q26720127,flow
+fork,bct,https://arxiv.org/pdf/1612.09375#page=120,Q48893562,fork,,
+fork,context,https://emilyriehl.github.io/files/context.pdf#page=99,Q48893562,fork,,
+fork,nlab,https://ncatlab.org/nlab/show/fork,Q48893562,fork,,
+form factor,nlab,https://ncatlab.org/nlab/show/form+factor,Q1437700,form factor,Q4491955,form factor
+fractal,nlab,https://ncatlab.org/nlab/show/fractal,Q11333508,fractal,Q81392,fractal
+fractal,planetmath,http://planetmath.org/fractal,Q11333508,fractal,Q81392,fractal
+fraction,nlab,https://ncatlab.org/nlab/show/fraction,Q13637507,fraction,Q66055,fraction
+fraction,planetmath,http://planetmath.org/fraction,Q13637507,fraction,Q66055,fraction
+free,context,https://emilyriehl.github.io/files/context.pdf#page=71,Q4038982,free,,
+Frobenius theorem,nlab,https://ncatlab.org/nlab/show/Frobenius+theorem,Q1361031,Frobenius theorem,Q837551,Frobenius theorem
+Frobenius’ theorem,planetmath,http://planetmath.org/frobeniustheorem,Q1361031,Frobenius theorem,Q837551,Frobenius theorem
+functional analysis,nlab,https://ncatlab.org/nlab/show/functional+analysis,Q116985262,functional analysis,Q190549,functional analysis
+functional analysis,planetmath,http://planetmath.org/functionalanalysis,Q116985262,functional analysis,Q190549,functional analysis
+fundamental lemma of calculus of variations,planetmath,http://planetmath.org/fundamentallemmaofcalculusofvariations,Q21045278,fundamental lemma of calculus of variations,Q2474925,fundamental lemma of calculus of variations
+fundamental theorem of calculus,nlab,https://ncatlab.org/nlab/show/fundamental+theorem+of+calculus,Q114727911,Fundamental theorem of calculus,Q1217677,fundamental theorem of calculus
+fundamental theorem of calculus,planetmath,http://planetmath.org/fundamentaltheoremofcalculus,Q114727911,Fundamental theorem of calculus,Q1217677,fundamental theorem of calculus
+generating function,nlab,https://ncatlab.org/nlab/show/generating+function,Q845581,generating function,Q860609,generating function
+generator,nlab,https://ncatlab.org/nlab/show/generator,Q2565187,generator,Q643669,generator
+generator,planetmath,http://planetmath.org/generator,Q2565187,generator,Q643669,generator
+genus,nlab,https://ncatlab.org/nlab/show/genus,Q130419912,genus,,
+genus,planetmath,http://planetmath.org/genus,Q130419912,genus,Q6629076,genus
+Gromov-Hausdorff space,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/GromovHausdorff.html#GromovHausdorff.GHSpace,Q326908,Hausdorff space,,
+Hadamard product,nlab,https://ncatlab.org/nlab/show/Hadamard+product,Q117184309,Hadamard product,Q3406746,Hadamard product
+Hadamard product,planetmath,http://planetmath.org/hadamardproduct,Q117184309,Hadamard product,Q3406746,Hadamard product
+harmonic series,nlab,https://ncatlab.org/nlab/show/harmonic+series,Q263961,harmonic series,Q464100,harmonic series
+harmonic series,planetmath,http://planetmath.org/harmonicseries,Q263961,harmonic series,Q464100,harmonic series
+heap,nlab,https://ncatlab.org/nlab/show/heap,Q274089,heap,Q5691503,heap
+heap,planetmath,http://planetmath.org/heap1,Q274089,heap,Q5691503,heap
+Hermitian function,planetmath,http://planetmath.org/hermitianfunction,Q1613626,Hermitian function,Q3236862,Hermitian function
+homogeneous equation,planetmath,http://planetmath.org/homogeneousequation,Q12715504,homogeneous equation,Q4331722,homogeneous equation
+Hurwitz’s theorem,planetmath,http://planetmath.org/hurwitzstheorem,Q110874847,Hurwitz's theorem,Q1136043,Hurwitz's theorem
+hypothesis,nlab,https://ncatlab.org/nlab/show/hypothesis,Q19979500,hypothesis,Q41719,hypothesis
+hypothesis,planetmath,http://planetmath.org/hypothesis,Q19979500,hypothesis,Q41719,hypothesis
+ideal,nlab,https://ncatlab.org/nlab/show/ideal,Q1656686,ideal,Q44649,ideal
+ideal,planetmath,http://planetmath.org/ideal,Q1656686,ideal,Q44649,ideal
+ideal,planetmath,http://planetmath.org/ideal1,Q1656686,ideal,Q44649,ideal
+identity,bct,https://arxiv.org/pdf/1612.09375#page=18,Q11282261,Identity,,
+identity,nlab,https://ncatlab.org/nlab/show/identity,Q11282261,Identity,,
+intersection number,nlab,https://ncatlab.org/nlab/show/intersection+number,Q17101799,intersection number,Q638846,intersection number
+inversion formula,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/Inversion.html#Continuous.fourier_inversion,Q1072771,Möbius inversion formula,Q3984053,Fourier inversion theorem
+join,planetmath,http://planetmath.org/join1,Q11061460,join,Q3183033,join
+kernel,bct,https://arxiv.org/pdf/1612.09375#page=14,Q2914509,kernel,Q574844,kernel
+kernel,context,https://emilyriehl.github.io/files/context.pdf#page=159,Q2914509,kernel,Q2920416,kernel
+kernel,nlab,https://ncatlab.org/nlab/show/kernel,Q2914509,kernel,Q2920416,kernel
+kernel,planetmath,http://planetmath.org/kernel,Q2914509,kernel,Q574844,kernel
+kernel,planetmath,http://planetmath.org/kernel1,Q2914509,kernel,Q574844,kernel
+large set,nlab,https://ncatlab.org/nlab/show/large+set,Q129176006,large set,,
+lattice,chicago,https://mathgloss.github.io/MathGloss/chicago/lattice,Q1096885,lattice,Q595364,lattice
+lattice,context,https://emilyriehl.github.io/files/context.pdf#page=194,Q1096885,lattice,Q595364,lattice
+lattice,nlab,https://ncatlab.org/nlab/show/lattice,Q1096885,lattice,Q595364,lattice
+lattice,planetmath,http://planetmath.org/lattice,Q1096885,lattice,Q595364,lattice
+Leibniz formula,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/FDeriv/Mul.html#fderiv_mul,Q97226587,Leibniz formula for π,Q466720,product rule
+length,nlab,https://ncatlab.org/nlab/show/length,Q1761084,length,Q36253,length
+length,planetmath,http://planetmath.org/length,Q1761084,length,Q36253,length
+limit,bct,https://arxiv.org/pdf/1612.09375#page=126,Q106517809,limit,Q1322614,limit
+limit,context,https://emilyriehl.github.io/files/context.pdf#page=91,Q106517809,limit,Q1322614,limit
+limit,nlab,https://ncatlab.org/nlab/show/limit,Q106517809,limit,Q1322614,limit
+limit,planetmath,http://planetmath.org/limit,Q106517809,limit,Q177239,limit
+limit infimum and supremum,mathlib,https://leanprover-community.github.io/mathlib4_docs/order/liminf_limsup.html,Q17502105,infimum and supremum,Q1076611,Limit inferior and limit superior
+limit point,chicago,https://mathgloss.github.io/MathGloss/chicago/limit_point,Q49095111,Limit point,Q858223,limit point
+limit point,nlab,https://ncatlab.org/nlab/show/limit+point,Q49095111,Limit point,Q858223,limit point
+limit point,planetmath,http://planetmath.org/limitpoint,Q49095111,Limit point,Q858223,limit point
+limits,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Limits/IsLimit.html#CategoryTheory.Limits.IsLimit,Q246639,Limit,Q1322614,limit
+linear equation,nlab,https://ncatlab.org/nlab/show/linear+equation,Q177555,linear equation,Q484637,linear equation
+linear equation,planetmath,http://planetmath.org/linearequation,Q177555,linear equation,Q484637,linear equation
+Liouville theorem,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Liouville.html#Differentiable.apply_eq_apply_of_bounded,Q530730,Liouville's theorem,Q576478,Liouville's theorem
+Liouville’s theorem,planetmath,http://planetmath.org/liouvillestheorem,Q2404702,Liouville's theorem,Q766722,Liouville's theorem
+Liouville’s theorem,planetmath,http://planetmath.org/liouvillestheorem1,Q2404702,Liouville's theorem,,
+localization,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/MonoidLocalization/Basic.html#Localization,Q251307,Localization,Q289093,localization of a ring
+locus,nlab,https://ncatlab.org/nlab/show/locus,Q12885571,locus,Q211548,locus
+locus,planetmath,http://planetmath.org/locus,Q12885571,locus,Q211548,locus
+matrix representation,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/BilinearForm.html#BilinForm.toMatrix,Q6787889,Matrix representation,,
+median,planetmath,http://planetmath.org/median,Q112384677,median,Q226995,median
+minimal polynomial,planetmath,http://planetmath.org/minimalpolynomial,Q1163608,minimal polynomial,Q2242730,minimal polynomial
+minor scale,nlab,https://ncatlab.org/nlab/show/minor+scale,Q1517653,Minor Scale,Q184567,minor scale
+mode,nlab,https://ncatlab.org/nlab/show/mode,Q188224,mode,,
+modulus,planetmath,http://planetmath.org/modulus,Q1178282,modulus,,
+moment,nlab,https://ncatlab.org/nlab/show/moment,Q11784897,moment,Q638982,moment
+moment,planetmath,http://planetmath.org/moment,Q11784897,moment,Q638982,moment
+momentum,nlab,https://ncatlab.org/nlab/show/momentum,Q1414747,momentum,Q41273,momentum
+monad,context,https://emilyriehl.github.io/files/context.pdf#page=174,Q1579914,monad,Q1630568,monad
+monad,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Monad/Basic.html#CategoryTheory.Monad,Q1579914,monad,Q1630568,monad
+monad,nlab,https://ncatlab.org/nlab/show/monad,Q1579914,monad,Q1630568,monad
+monad,planetmath,http://planetmath.org/monad,Q1579914,monad,Q1630568,monad
+multiplicity,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Polynomial/Div.html#Polynomial.rootMultiplicity,Q125582573,Multiplicity,Q2228257,multiplicity
+multiplicity,planetmath,http://planetmath.org/multiplicity,Q125582573,Multiplicity,Q2228257,multiplicity
+multiset,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Multiset/Defs.html#Multiset,Q29684847,multiset,Q864377,multiset
+MultiSet,nlab,https://ncatlab.org/nlab/show/MultiSet,Q29684847,multiset,Q864377,multiset
+multiset,nlab,https://ncatlab.org/nlab/show/multiset,Q29684847,multiset,Q864377,multiset
+multiset,planetmath,http://planetmath.org/multiset,Q29684847,multiset,Q864377,multiset
+NFA,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/NFA.html#NFA,Q340313,NFA,Q617295,nondeterministic finite automaton
+Noether's theorem,nlab,https://ncatlab.org/nlab/show/Noether%27s+theorem,Q25397941,Noether's theorem,Q578555,Noether's theorem
+norm,chicago,https://mathgloss.github.io/MathGloss/chicago/norm,Q7051414,norm,Q956437,norm
+norm,nlab,https://ncatlab.org/nlab/show/norm,Q7051414,norm,Q956437,norm
+norm,planetmath,http://planetmath.org/norm,Q7051414,norm,Q956437,norm
+octant,planetmath,http://planetmath.org/octant,Q121086704,octant,Q1975864,octant
+operator,nlab,https://ncatlab.org/nlab/show/operator,Q125179285,Operator,Q131030,operator
+operator,planetmath,http://planetmath.org/barpartialoperator,Q125179285,Operator,Q131030,operator
+operator,planetmath,http://planetmath.org/operator,Q125179285,Operator,Q131030,operator
+orbit,chicago,https://mathgloss.github.io/MathGloss/chicago/orbit,Q3884964,orbit,Q17859776,orbit of a group action
+orbit,context,https://emilyriehl.github.io/files/context.pdf#page=52,Q3884964,orbit,Q17859776,orbit of a group action
+orbit,nlab,https://ncatlab.org/nlab/show/orbit,Q3884964,orbit,Q17859776,orbit of a group action
+orbit,planetmath,http://planetmath.org/orbit,Q3884964,orbit,Q17859776,orbit of a group action
+parity,nlab,https://ncatlab.org/nlab/show/parity,Q141160,parity,,
+partition function,nlab,https://ncatlab.org/nlab/show/partition+function,Q15846551,partition function,Q230963,partition function
+path,chicago,https://mathgloss.github.io/MathGloss/chicago/path,Q127162195,path,Q1366002,path
+path,context,https://emilyriehl.github.io/files/context.pdf#page=71,Q127162195,path,Q1366002,path
+path,nlab,https://ncatlab.org/nlab/show/path,Q127162195,path,Q1366002,path
+path,planetmath,http://planetmath.org/path,Q127162195,path,Q1366002,path
+path,planetmath,http://planetmath.org/path1,Q127162195,path,Q1415372,path
+pencil,nlab,https://ncatlab.org/nlab/show/pencil,Q10321907,pencil,Q15736718,pencil
+pencil,planetmath,http://planetmath.org/pencil,Q10321907,pencil,Q15736718,pencil
+period,nlab,https://ncatlab.org/nlab/show/period,Q2642727,period,,
+period,planetmath,http://planetmath.org/period,Q2642727,period,,
+pi,nlab,https://ncatlab.org/nlab/show/pi,Q11239558,Pi,Q167,pi
+pi,planetmath,http://planetmath.org/pi,Q11239558,Pi,Q167,pi
+point,nlab,https://ncatlab.org/nlab/show/point,Q156389,point,Q44946,point
+point,planetmath,http://planetmath.org/point,Q156389,point,Q44946,point
+polar form of a quadratic,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/QuadraticForm/Basic.html#QuadraticMap.polar,Q5533834,genus of a quadratic form,,
+polygon,nlab,https://ncatlab.org/nlab/show/polygon,Q111446062,Polygon,Q37555,polygon
+polygon,planetmath,http://planetmath.org/polygon,Q111446062,Polygon,Q37555,polygon
+polygon,planetmath,http://planetmath.org/polygon1,Q111446062,Polygon,Q37555,polygon
+polyhedron,nlab,https://ncatlab.org/nlab/show/polyhedron,Q115693864,polyhedron,Q172937,polyhedron
+polyhedron,planetmath,http://planetmath.org/polyhedron,Q115693864,polyhedron,Q172937,polyhedron
+power series,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/PowerSeries/Basic.html#PowerSeries,Q206925,power series,Q1003025,formal power series
+preimage,nlab,https://ncatlab.org/nlab/show/preimage,Q24839937,preimage,Q5637899,preimage
+presented group,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/PresentedGroup.html#PresentedGroup,Q124579556,finitely presented group,Q915906,Presentation of a group
+prime,planetmath,http://planetmath.org/prime,Q1070216,prime,Q49008,Prime number
+prime ideal,chicago,https://mathgloss.github.io/MathGloss/chicago/prime_ideal,Q11710992,prime ideal,Q863912,prime ideal
+prime ideal,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Prime.html#Ideal.IsPrime,Q11710992,prime ideal,Q863912,prime ideal
+prime ideal,nlab,https://ncatlab.org/nlab/show/prime+ideal,Q11710992,prime ideal,Q863912,prime ideal
+prime ideal,planetmath,http://planetmath.org/primeideal,Q11710992,prime ideal,Q863912,prime ideal
+product,bct,https://arxiv.org/pdf/1612.09375#page=116,Q901718,product,Q919107,product
+product,context,https://emilyriehl.github.io/files/context.pdf#page=91,Q901718,product,Q919107,product
+projection,bct,https://arxiv.org/pdf/1612.09375#page=116,Q13415428,projection,,
+projection,chicago,https://mathgloss.github.io/MathGloss/chicago/projection,Q13415428,projection,Q519967,projection
+projection,nlab,https://ncatlab.org/nlab/show/projection,Q13415428,projection,,
+projection,planetmath,http://planetmath.org/projection,Q13415428,projection,Q519967,projection
+Pythagorean theorem,nlab,https://ncatlab.org/nlab/show/Pythagorean+theorem,Q114727945,Pythagorean theorem,Q11518,Pythagorean theorem
+Pythagorean theorem,planetmath,http://planetmath.org/pythagoreantheorem,Q114727945,Pythagorean theorem,Q11518,Pythagorean theorem
+quadrant,planetmath,http://planetmath.org/quadrant,Q121086691,quadrant,Q3926560,quadrant
+queue,planetmath,http://planetmath.org/queue,Q1783115,queue,Q220543,queue
+quotient rule,planetmath,http://planetmath.org/quotientrule,Q23400563,quotient rule,Q531392,quotient rule
+Rado’s theorem,planetmath,http://planetmath.org/radostheorem,Q3527146,Rado's theorem,Q973359,Radó's theorem
+rank,chicago,https://mathgloss.github.io/MathGloss/chicago/rank,Q2128223,rank,Q656784,rank
+rank,nlab,https://ncatlab.org/nlab/show/rank,Q2128223,rank,Q656784,rank
+representation,context,https://emilyriehl.github.io/files/context.pdf#page=69,Q112898115,representation,,
+representation,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RepresentationTheory/Basic.html#Representation,Q112898115,representation,Q1055807,group representation
+representation,nlab,https://ncatlab.org/nlab/show/representation,Q112898115,representation,Q2905654,representation
+resolution,nlab,https://ncatlab.org/nlab/show/resolution,Q1051925,resolution,Q2112483,resolution
+ring-valued matrix,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/Defs.html#Matrix,Q2915729,matrix ring,Q44337,matrix
+rng,chicago,https://mathgloss.github.io/MathGloss/chicago/rng,Q114358367,RnG,Q17102802,rng
+Rng,nlab,https://ncatlab.org/nlab/show/Rng,Q114358367,RnG,Q17102802,rng
+Ruzsa covering lemma,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/RuzsaCovering.html#Set.ruzsa_covering_add,Q5179256,Covering lemma,,
+scale,nlab,https://ncatlab.org/nlab/show/scale,Q10858537,scale,,
+schedule,nlab,https://ncatlab.org/nlab/show/schedule,Q1751609,schedule,,
+second,nlab,https://ncatlab.org/nlab/show/second,Q28469712,second,Q11574,second
+section,bct,https://arxiv.org/pdf/1612.09375#page=79,Q11703678,section,Q17103180,section
+section,context,https://emilyriehl.github.io/files/context.pdf#page=30,Q11703678,section,Q17103180,section
+section,nlab,https://ncatlab.org/nlab/show/section,Q11703678,section,Q17103180,section
+sequence,bct,https://arxiv.org/pdf/1612.09375#page=79,Q110832802,sequence,Q133250,sequence
+sequence,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Seq/Defs.html#Stream'.Seq,Q110832802,sequence,Q133250,sequence
+sequence,nlab,https://ncatlab.org/nlab/show/sequence,Q110832802,sequence,Q133250,sequence
+sequence,planetmath,http://planetmath.org/sequence,Q110832802,sequence,Q133250,sequence
+sequence space,nlab,https://ncatlab.org/nlab/show/sequence+space,Q17080087,sequence space,Q289411,sequence space
+set,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Set/Defs.html#Set,Q1514741,set,Q36161,set
+Set,nlab,https://ncatlab.org/nlab/show/Set,Q1514741,set,Q36161,set
+set,nlab,https://ncatlab.org/nlab/show/set,Q1514741,set,Q36161,set
+set,planetmath,http://planetmath.org/set,Q1514741,set,Q36161,set
+shift,nlab,https://ncatlab.org/nlab/show/shift,Q3959444,Shift,,
+signature,context,https://emilyriehl.github.io/files/context.pdf#page=22,Q1142562,signature,,
+signature,nlab,https://ncatlab.org/nlab/show/signature,Q1142562,signature,,
+signature,planetmath,http://planetmath.org/signature,Q1142562,signature,,
+simulation,nlab,https://ncatlab.org/nlab/show/simulation,Q3484810,Simulation,Q45045,simulation
+slice,nlab,https://ncatlab.org/nlab/show/slice,Q104439342,slice,,
+span,chicago,https://mathgloss.github.io/MathGloss/chicago/span,Q1960395,span,Q209812,linear span
+Span,nlab,https://ncatlab.org/nlab/show/Span,Q1960395,span,Q7573053,span
+span,nlab,https://ncatlab.org/nlab/show/span,Q1960395,span,Q7573053,span
+span,planetmath,http://planetmath.org/span,Q1960395,span,Q209812,linear span
+spectrum,chicago,https://mathgloss.github.io/MathGloss/chicago/spectrum,Q10807178,spectrum,Q1365748,spectrum
+Spectrum,nlab,https://ncatlab.org/nlab/show/Spectrum,Q10807178,spectrum,Q7575269,spectrum
+spectrum,nlab,https://ncatlab.org/nlab/show/spectrum,Q10807178,spectrum,Q7575269,spectrum
+sphere theorem,planetmath,http://planetmath.org/spheretheorem,Q2309682,sphere theorem,Q7576684,sphere theorem
+square,nlab,https://ncatlab.org/nlab/show/square,Q110699729,square,Q164,square
+square,planetmath,http://planetmath.org/square,Q110699729,square,Q164,square
+square,planetmath,http://planetmath.org/square1,Q110699729,square,Q111124,square
+stabilization,nlab,https://ncatlab.org/nlab/show/stabilization,Q7595734,stabilization,,
+stack,nlab,https://ncatlab.org/nlab/show/stack,Q177929,stack,Q7595945,stack
+structure theorem,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/PID.html#Module.equiv_free_prod_directSum,Q7625162,Structure theorem,Q7888360,structure theorem for finitely generated modules over a principal ideal domain
+sum,bct,https://arxiv.org/pdf/1612.09375#page=135,Q130565512,SUM,,
+sum,nlab,https://ncatlab.org/nlab/show/sum,Q130565512,SUM,,
+sum of two squares,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/SumTwoSquares.html#Nat.Prime.sq_add_sq,Q25303848,Sum of two squares,Q914517,Fermat's theorem on sums of two squares
+superposition,nlab,https://ncatlab.org/nlab/show/superposition,Q10728655,superposition,Q14551697,Superposition
+symmetry,planetmath,http://planetmath.org/symmetry,Q1455736,symmetry,Q21030012,symmetry
+syntax,nlab,https://ncatlab.org/nlab/show/syntax,Q1152399,syntax,Q2395230,syntax
+syzygy,nlab,https://ncatlab.org/nlab/show/syzygy,Q13567909,syzygy,Q2377256,syzygy
+tangent,nlab,https://ncatlab.org/nlab/show/tangent,Q1129196,tangent,Q131251,tangent
+Top,nlab,https://ncatlab.org/nlab/show/Top,Q30504649,top,,
+top,nlab,https://ncatlab.org/nlab/show/top,Q30504649,top,,
+topology,nlab,https://ncatlab.org/nlab/show/topology,Q18786106,topology,Q42989,topology
+transposition,chicago,https://mathgloss.github.io/MathGloss/chicago/transposition,Q13168732,transposition,Q2666112,transposition
+transposition,planetmath,http://planetmath.org/transposition,Q13168732,transposition,Q2666112,transposition
+trapezoidal rule,planetmath,http://planetmath.org/trapezoidalrule,Q7835583,trapezoidal rule,Q833293,trapezoidal rule
+triangulation,nlab,https://ncatlab.org/nlab/show/triangulation,Q1257492,triangulation,Q7840154,triangulation
+trigonometric functions,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Trigonometric.html#Real.sin,Q125684975,generalized trigonometric functions,Q93344,trigonometric function
+triple,context,https://emilyriehl.github.io/files/context.pdf#page=197,Q20088882,triple,,
+truncation,nlab,https://ncatlab.org/nlab/show/truncation,Q1080547,truncation,,
+twist,nlab,https://ncatlab.org/nlab/show/twist,Q17138781,twist,,
+ultrafilter,context,https://emilyriehl.github.io/files/context.pdf#page=176,Q106671513,Ultrafilter,Q1571831,ultrafilter
+ultrafilter,nlab,https://ncatlab.org/nlab/show/ultrafilter,Q106671513,Ultrafilter,Q1571831,ultrafilter
+ultrafilter,planetmath,http://planetmath.org/ultrafilter,Q106671513,Ultrafilter,Q1571831,ultrafilter
+unit vector,nlab,https://ncatlab.org/nlab/show/unit+vector,Q110914431,unit vector,Q36255,unit vector
+unit vector,planetmath,http://planetmath.org/unitvector,Q110914431,unit vector,Q36255,unit vector
+valuation,nlab,https://ncatlab.org/nlab/show/valuation,Q7912695,valuation,Q852757,valuation
+valuation,planetmath,http://planetmath.org/valuation,Q7912695,valuation,Q852757,valuation
+value,nlab,https://ncatlab.org/nlab/show/value,Q1196827,value,Q2912517,value
+variance,planetmath,http://planetmath.org/variance,Q120504804,Variance,Q175199,variance
+variance of a real-valued random variable,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Moments/Variance.html#ProbabilityTheory.variance,Q3075263,real-valued function of a real variable,Q175199,variance
+variation,planetmath,http://planetmath.org/variation,Q106645015,variation,,
+vector,nlab,https://ncatlab.org/nlab/show/vector,Q115557945,vector,Q13471665,vector
+vector,planetmath,http://planetmath.org/vector,Q115557945,vector,Q13471665,vector
+voltage,nlab,https://ncatlab.org/nlab/show/voltage,Q118309876,voltage,Q25428,voltage
+volume,chicago,https://mathgloss.github.io/MathGloss/chicago/volume,Q1238720,volume,Q39297,volume
+volume,nlab,https://ncatlab.org/nlab/show/volume,Q1238720,volume,Q39297,volume
+volume,planetmath,http://planetmath.org/volume,Q1238720,volume,Q39297,volume
+wave vector,nlab,https://ncatlab.org/nlab/show/wave+vector,Q108441000,wave vector,Q657009,wave vector
+weak sequence,mathlib,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/WSeq/Basic.html#Stream'.WSeq,Q4982735,Buchsbaum ring,,
+weight,nlab,https://ncatlab.org/nlab/show/weight,Q130267218,weight,Q7979858,weight
+Weyl’s inequality,planetmath,http://planetmath.org/weylsinequality,Q110692590,Weyl's inequality,Q1566872,Weyl's inequality
+zigzag,nlab,https://ncatlab.org/nlab/show/zigzag,Q198438,zigzag,,
+℘-function,planetmath,http://planetmath.org/wpfunction,Q11348,function,Q2343600,Weierstrass elliptic function

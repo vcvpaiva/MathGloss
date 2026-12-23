@@ -8,8 +8,8 @@ Wikidata records the nLab page of an item in property P4215, and the PlanetMath 
 
 | Source | Pages compared | Same item | Same item, single match |
 |---|---|---|---|
-| nLab | 2,809 | 2,537 (90%) | 1,979 of 2,131 (93%) |
-| PlanetMath | 805 | 713 (89%) | 622 of 690 (90%) |
+| nLab | 2,806 | 2,586 (92%) | 2,020 of 2,127 (95%) |
+| PlanetMath | 805 | 732 (91%) | 638 of 690 (92%) |
 
 `roundtrip/nlab_roundtrip.csv` and `roundtrip/planetmath_roundtrip.csv` have one row for each page with a link in Wikidata:
 
@@ -31,9 +31,9 @@ Pages of the nLab about people are left out, using their `category: people` tag 
 
 `graph/` holds the graph made by the two Neo4j loading programs of MathGloss, as tables that can be read without Neo4j. The programs were run unchanged, with a small in-memory store in place of the Neo4j server.
 
-- `concepts.csv`: 6,546 concepts, 4,897 of them in the present database
-- `mentions.csv`: 7,363 mentions of a concept in a source
-- `assertions.csv`: 10,184 relations, with their origin (9,590 from Wikidata, 23 from Mathlib, 571 from the language model)
+- `concepts.csv`: 6,566 concepts, 4,853 of them in the present database
+- `mentions.csv`: 7,307 mentions of a concept in a source
+- `assertions.csv`: 10,448 relations, with their origin (9,854 from Wikidata, 23 from Mathlib, 571 from the language model)
 - `build_graph.py`: the program which does this; run it with the path to a copy of MathGloss
 
 ## Corrections of December 2026
@@ -46,3 +46,11 @@ Wikidata used to place films below *mathematical concept*, so 409 terms were mat
 One more match was corrected on 23 December: the measures of Mathlib (`MeasureTheory.Measure`) now have the item for *measure*, Q192276, and not the one for *strictly positive measure*, Q4025690. No other source used that item, so it is no longer in the database.
 
 Wikidata's own links to the nLab and PlanetMath were not used for this, so the round trips are still a test. `scripts/building/mapper_new.py` now leaves out films and television programmes. The relations of the 84 new concepts were collected from Wikidata on 22 December 2026.
+
+### Equal names
+
+Several items of Wikidata can have the same name, and the matching program took the first in the order of their identifiers. This decided 564 matches. They were compared with the labels and descriptions of all the items concerned and, where these left a doubt, with the text of the source. For 319 the item was wrong: *field* was a part of a database record and *monad* a pattern in programming. 274 of them have another item now and 45 have none.
+
+Another 39 matches were corrected at the same time, 36 of them from Mathlib. For Mathlib the items were compared with the ones given by its developers, in `@[wikidata]` tags and in `docs/1000.yaml` (Mathlib commit `c4c5745`, 23 December 2026). Before the corrections MathGloss agreed with the developers on 93 of 115 terms, and now it agrees on 107.
+
+`data/name_corrections_dec2026.csv` lists all 358 changes. `scripts/building/mapper_new.py` no longer accepts a match when two items have the same name, and passes the term to the lookup of titles. The list has not yet had a full check by hand.

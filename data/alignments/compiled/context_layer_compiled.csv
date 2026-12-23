@@ -7,11 +7,10 @@ Q1326955,exact sequence,https://emilyriehl.github.io/files/context.pdf#page=19,e
 Q719395,category,https://emilyriehl.github.io/files/context.pdf#page=21,category,layer2.csv,1.000,exact_letters,,layer_match
 Q671836,arrow,https://emilyriehl.github.io/files/context.pdf#page=21,Arrow,layer5.csv,1.000,exact_letters,,layer_match
 Q1053064,map,https://emilyriehl.github.io/files/context.pdf#page=21,map,layer5.csv,1.000,exact_letters,,layer_match
-Q11235244,domain,https://emilyriehl.github.io/files/context.pdf#page=21,domain,layer3.csv,1.000,exact_letters,Q2851442 (1.000; exact_letters) domain [layer3.csv]; Q3034360 (1.000; exact_letters) Domain [layer5.csv]; Q97798750 (1.000; exact_letters) Domain [layer5.csv],layer_match
+Q192439,domain,https://emilyriehl.github.io/files/context.pdf#page=21,domain of a function,,,,,name_correction
 Q199006,codomain,https://emilyriehl.github.io/files/context.pdf#page=21,codomain,layer1.csv,1.000,exact_letters,,layer_match
 Q131580191,identity morphism,https://emilyriehl.github.io/files/context.pdf#page=21,identity morphism,layer4.csv,1.000,exact_letters,,layer_match
 Q179899,topological space,https://emilyriehl.github.io/files/context.pdf#page=22,topological space,layer1.csv,1.000,exact_letters,Q4352436 (0.867; token_jaccard=0.67) finite topological space [layer4.csv]; Q590554 (0.867; token_jaccard=0.67) noetherian topological space [layer5.csv]; Q1139111 (0.867; token_jaccard=0.67) quotient topological space [layer4.csv]; Q114716129 (0.867; token_jaccard=0.67) topological space theory [layer2.csv],layer_match
-Q1142562,signature,https://emilyriehl.github.io/files/context.pdf#page=22,signature,layer1.csv,1.000,exact_letters,Q3483643 (1.000; exact_letters) Signature [layer3.csv]; Q7512811 (1.000; exact_letters) signature [layer2.csv]; Q890478 (1.000; exact_letters) signature [layer5.csv],layer_match
 Q1575634,concrete category,https://emilyriehl.github.io/files/context.pdf#page=22,concrete category,layer1.csv,1.000,exact_letters,Q131071939 (0.867; token_jaccard=0.67) topological concrete category [layer2.csv],layer_match
 Q121088275,basepoint,https://emilyriehl.github.io/files/context.pdf#page=22,basepoint,layer4.csv,1.000,exact_letters,,layer_match
 Q1143328,chain complex,https://emilyriehl.github.io/files/context.pdf#page=22,chain complex,layer2.csv,1.000,exact_letters,,layer_match
@@ -32,7 +31,7 @@ Q7098616,opposite category,https://emilyriehl.github.io/files/context.pdf#page=2
 Q3117899,opposite group,https://emilyriehl.github.io/files/context.pdf#page=28,Opposite group,layer3.csv,1.000,exact_letters,,layer_match
 Q1945067,monomorphism,https://emilyriehl.github.io/files/context.pdf#page=29,monomorphism,layer4.csv,1.000,exact_letters,,layer_match
 Q1347208,epimorphism,https://emilyriehl.github.io/files/context.pdf#page=29,epimorphism,layer4.csv,1.000,exact_letters,,layer_match
-Q11703678,section,https://emilyriehl.github.io/files/context.pdf#page=30,section,layer5.csv,1.000,exact_letters,Q17103180 (1.000; exact_letters) section [layer4.csv],layer_match
+Q17103180,section,https://emilyriehl.github.io/files/context.pdf#page=30,section,,,,,name_correction
 Q57605839,retraction,https://emilyriehl.github.io/files/context.pdf#page=30,retraction,layer4.csv,1.000,exact_letters,,layer_match
 Q2141963,retract,https://emilyriehl.github.io/files/context.pdf#page=30,retract,layer1.csv,1.000,exact_letters,Q7316893 (1.000; exact_letters) retract [layer1.csv],layer_match
 Q121773562,split monomorphism,https://emilyriehl.github.io/files/context.pdf#page=30,split monomorphism,layer5.csv,1.000,exact_letters,,layer_match
@@ -44,7 +43,7 @@ Q2646117,forgetful functor,https://emilyriehl.github.io/files/context.pdf#page=3
 Q662830,fundamental group,https://emilyriehl.github.io/files/context.pdf#page=32,fundamental group,layer4.csv,1.000,exact_letters,Q5508957 (0.867; token_jaccard=0.67) fundamental group scheme [layer5.csv]; Q114703944 (0.867; token_jaccard=0.67) fundamental group theory [layer2.csv]; Q288764 (0.867; token_jaccard=0.67) étale fundamental group [layer4.csv],layer_match
 Q1143328,chain complex cycle,https://emilyriehl.github.io/files/context.pdf#page=32,chain complex,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q431078,free group,https://emilyriehl.github.io/files/context.pdf#page=32,free group,layer2.csv,1.000,exact_letters,Q1454111 (0.867; token_jaccard=0.67) free abelian group [layer3.csv]; Q121069543 (0.867; token_jaccard=0.67) free group action [layer5.csv]; Q122364643 (0.867; token_jaccard=0.67) torsion-free group [layer4.csv],layer_match
-Q17004731,chain rule,https://emilyriehl.github.io/files/context.pdf#page=32,chain rule,layer3.csv,1.000,exact_letters,Q207455 (1.000; exact_letters) chain rule [layer3.csv]; Q2513399 (0.867; token_jaccard=0.67) generalized chain rule [layer3.csv],layer_match
+Q207455,chain rule,https://emilyriehl.github.io/files/context.pdf#page=32,chain rule,,,,,name_correction
 Q636889,total derivative,https://emilyriehl.github.io/files/context.pdf#page=32,total derivative,layer1.csv,1.000,exact_letters,,layer_match
 Q506041,Jacobian matrix,https://emilyriehl.github.io/files/context.pdf#page=32,Jacobian matrix,layer1.csv,1.000,exact_letters,,layer_match
 Q1144897,Brouwer fixed point theorem,https://emilyriehl.github.io/files/context.pdf#page=33,Brouwer fixed-point theorem,layer3.csv,1.000,exact_letters,Q1422068 (0.900; token_jaccard=0.75) fixed-point theorem [layer4.csv]; Q220680 (0.840; token_jaccard=0.60) Banach fixed-point theorem [layer4.csv]; Q4944908 (0.840; token_jaccard=0.60) Borel fixed-point theorem [layer4.csv]; Q2687556 (0.840; token_jaccard=0.60) Browder fixed point theorem [layer3.csv],layer_match
@@ -78,11 +77,11 @@ Q12175350,faithful functor,https://emilyriehl.github.io/files/context.pdf#page=4
 Q140283,essentially surjective functor,https://emilyriehl.github.io/files/context.pdf#page=48,essentially surjective functor,layer3.csv,1.000,exact_letters,,layer_match
 Q980509,embedding,https://emilyriehl.github.io/files/context.pdf#page=49,embedding,layer2.csv,1.000,exact_letters,,layer_match
 Q103927515,full subcategory,https://emilyriehl.github.io/files/context.pdf#page=49,full subcategory,layer2.csv,1.000,exact_letters,,layer_match
-Q3884964,orbit,https://emilyriehl.github.io/files/context.pdf#page=52,orbit,layer4.csv,1.000,exact_letters,Q4130 (1.000; exact_letters) orbit [layer4.csv],layer_match
+Q17859776,orbit,https://emilyriehl.github.io/files/context.pdf#page=52,orbit of a group action,,,,,name_correction
 Q800350,orbit-stabilizer theorem,https://emilyriehl.github.io/files/context.pdf#page=53,orbit–stabilizer theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q10567583,essentially small category,https://emilyriehl.github.io/files/context.pdf#page=53,small category,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q1084766,abstract nonsense,https://emilyriehl.github.io/files/context.pdf#page=54,abstract nonsense,layer1.csv,1.000,exact_letters,,layer_match
-Q15805655,diagram,https://emilyriehl.github.io/files/context.pdf#page=54,diagram,layer2.csv,1.000,exact_letters,Q843237 (1.000; exact_letters) diagram [layer1.csv],layer_match
+Q843237,diagram,https://emilyriehl.github.io/files/context.pdf#page=54,diagram,,,,,name_correction
 Q621542,commutative diagram,https://emilyriehl.github.io/files/context.pdf#page=54,commutative diagram,layer2.csv,1.000,exact_letters,,layer_match
 Q165474,commute,https://emilyriehl.github.io/files/context.pdf#page=54,commutative property,,,,,film_correction
 Q25098802,topological monoid,https://emilyriehl.github.io/files/context.pdf#page=55,topological monoid,layer2.csv,1.000,exact_letters,,layer_match
@@ -101,10 +100,8 @@ Q184410,four color theorem,https://emilyriehl.github.io/files/context.pdf#page=6
 Q638328,discrete dynamical system,https://emilyriehl.github.io/files/context.pdf#page=68,dynamical system,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q179976,recursion,https://emilyriehl.github.io/files/context.pdf#page=68,recursion,layer5.csv,1.000,exact_letters,,layer_match
 Q386320,representable functor,https://emilyriehl.github.io/files/context.pdf#page=69,representable functor,layer3.csv,1.000,exact_letters,,layer_match
-Q112898115,representation,https://emilyriehl.github.io/files/context.pdf#page=69,representation,layer4.csv,1.000,exact_letters,Q2905654 (1.000; exact_letters) representation [layer1.csv],layer_match
 Q1454111,free abelian group,https://emilyriehl.github.io/files/context.pdf#page=70,free abelian group,layer2.csv,1.000,exact_letters,Q7827198 (0.900; token_jaccard=0.75) torsion-free abelian group [layer4.csv]; Q181296 (0.867; token_jaccard=0.67) abelian group [layer1.csv]; Q431078 (0.867; token_jaccard=0.67) free group [layer5.csv],layer_match
-Q127162195,path,https://emilyriehl.github.io/files/context.pdf#page=71,path,layer4.csv,1.000,exact_letters,Q133540897 (1.000; exact_letters) Path [layer5.csv]; Q1366002 (1.000; exact_letters) path [layer3.csv]; Q1415372 (1.000; exact_letters) path [layer5.csv]; Q21408175 (1.000; exact_letters) Path [layer5.csv],layer_match
-Q4038982,free,https://emilyriehl.github.io/files/context.pdf#page=71,free,layer4.csv,1.000,exact_letters,Q5499718 (1.000; exact_letters) Free [layer5.csv],layer_match
+Q1366002,path,https://emilyriehl.github.io/files/context.pdf#page=71,path,,,,,name_correction
 Q2119470,Sierpinski space,https://emilyriehl.github.io/files/context.pdf#page=72,Sierpiński space,layer4.csv,1.000,exact_letters,,layer_match
 Q1144925,currying,https://emilyriehl.github.io/files/context.pdf#page=72,currying,layer1.csv,1.000,exact_letters,,layer_match
 Q5349490,Eilenberg--MacLane space,https://emilyriehl.github.io/files/context.pdf#page=72,Eilenberg–MacLane space,layer1.csv,1.000,exact_letters,,layer_match
@@ -121,18 +118,17 @@ Q2602722,group ring,https://emilyriehl.github.io/files/context.pdf#page=83,group
 Q1163016,tensor product associativity,https://emilyriehl.github.io/files/context.pdf#page=83,tensor product,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q5051844,category of elements,https://emilyriehl.github.io/files/context.pdf#page=84,category of elements,layer3.csv,1.000,exact_letters,,layer_match
 Q7631737,subobject classifier,https://emilyriehl.github.io/files/context.pdf#page=88,subobject classifier,layer4.csv,1.000,exact_letters,,layer_match
-Q901718,product,https://emilyriehl.github.io/files/context.pdf#page=91,product,layer2.csv,1.000,exact_letters,Q919107 (1.000; exact_letters) product [layer4.csv],layer_match
+Q919107,product,https://emilyriehl.github.io/files/context.pdf#page=91,product,,,,,name_correction
 Q2547089,subobject,https://emilyriehl.github.io/files/context.pdf#page=91,subobject,layer4.csv,1.000,exact_letters,,layer_match
-Q106517809,limit,https://emilyriehl.github.io/files/context.pdf#page=91,limit,layer3.csv,1.000,exact_letters,Q112609197 (1.000; exact_letters) Limit [layer5.csv]; Q123514528 (1.000; exact_letters) limit [layer4.csv]; Q1322614 (1.000; exact_letters) limit [layer1.csv]; Q136036266 (1.000; exact_letters) limit [layer2.csv],layer_match
+Q1322614,limit,https://emilyriehl.github.io/files/context.pdf#page=91,limit,,,,,name_correction
 Q111204834,colimit,https://emilyriehl.github.io/files/context.pdf#page=91,colimit,layer1.csv,1.000,exact_letters,,layer_match
 Q1442189,constant natural transformation,https://emilyriehl.github.io/files/context.pdf#page=92,natural transformation,layer4.csv,0.867,token_jaccard=0.67,,layer_match
-Q1635267,cone,https://emilyriehl.github.io/files/context.pdf#page=92,cone,layer2.csv,1.000,exact_letters,Q42344 (1.000; exact_letters) cone [layer4.csv]; Q493171 (1.000; exact_letters) cone [layer3.csv]; Q66563361 (1.000; exact_letters) cone [layer4.csv],layer_match
+Q1850712,cone,https://emilyriehl.github.io/files/context.pdf#page=92,Cone (category theory),,,,,name_correction
 Q1397439,pullback,https://emilyriehl.github.io/files/context.pdf#page=96,pullback,layer2.csv,1.000,exact_letters,Q25345330 (1.000; exact_letters) pullback [layer3.csv]; Q978505 (1.000; exact_letters) pullback [layer3.csv],layer_match
 Q1640811,fiber,https://emilyriehl.github.io/files/context.pdf#page=97,fiber,layer3.csv,1.000,exact_letters,,layer_match
 Q2634828,inverse limit,https://emilyriehl.github.io/files/context.pdf#page=98,inverse limit,layer2.csv,1.000,exact_letters,,layer_match
 Q692689,coproduct,https://emilyriehl.github.io/files/context.pdf#page=99,coproduct,layer2.csv,1.000,exact_letters,,layer_match
 Q5140810,coequalizer,https://emilyriehl.github.io/files/context.pdf#page=99,coequalizer,layer2.csv,1.000,exact_letters,,layer_match
-Q48893562,fork,https://emilyriehl.github.io/files/context.pdf#page=99,fork,layer5.csv,1.000,exact_letters,Q784753 (1.000; exact_letters) fork [layer4.csv],layer_match
 Q1633079,pushout,https://emilyriehl.github.io/files/context.pdf#page=99,pushout,layer2.csv,1.000,exact_letters,,layer_match
 Q906015,direct limit,https://emilyriehl.github.io/files/context.pdf#page=99,direct limit,layer2.csv,1.000,exact_letters,,layer_match
 Q12510,torus,https://emilyriehl.github.io/files/context.pdf#page=99,torus,layer4.csv,1.000,exact_letters,,layer_match
@@ -147,7 +143,7 @@ Q6047782,internal category,https://emilyriehl.github.io/files/context.pdf#page=1
 Q38034847,create,https://emilyriehl.github.io/files/context.pdf#page=108,create,layer4.csv,1.000,exact_letters,,layer_match
 Q41509136,open cover,https://emilyriehl.github.io/files/context.pdf#page=109,open cover,layer5.csv,1.000,exact_letters,,layer_match
 Q188524,tensor,https://emilyriehl.github.io/files/context.pdf#page=114,tensor,layer1.csv,1.000,exact_letters,Q3518150 (1.000; exact_letters) tensor [layer2.csv],layer_match
-Q1156912,configuration space,https://emilyriehl.github.io/files/context.pdf#page=119,configuration space,layer2.csv,1.000,exact_letters,Q41636387 (1.000; exact_letters) configuration space [layer2.csv],layer_match
+Q41636387,configuration space,https://emilyriehl.github.io/files/context.pdf#page=119,configuration space,,,,,name_correction
 Q2362924,complete lattice,https://emilyriehl.github.io/files/context.pdf#page=121,complete lattice,layer3.csv,1.000,exact_letters,,layer_match
 Q203066,relation,https://emilyriehl.github.io/files/context.pdf#page=121,relation,layer2.csv,1.000,exact_letters,,layer_match
 Q1935541,fiber space,https://emilyriehl.github.io/files/context.pdf#page=123,Seifert fiber space,layer1.csv,0.867,token_jaccard=0.67,,layer_match
@@ -178,7 +174,7 @@ Q357858,multivariable adjoint functor,https://emilyriehl.github.io/files/context
 Q25304059,2 functor,https://emilyriehl.github.io/files/context.pdf#page=155,2-functor,layer4.csv,1.000,exact_letters,,layer_match
 Q318737,abelian category,https://emilyriehl.github.io/files/context.pdf#page=159,abelian category,layer1.csv,1.000,exact_letters,Q7239192 (0.867; token_jaccard=0.67) pre-abelian category [layer5.csv]; Q7254426 (0.867; token_jaccard=0.67) pseudo-abelian category [layer4.csv]; Q30715304 (0.867; token_jaccard=0.67) semi-abelian category [layer5.csv],layer_match
 Q381725,left exact functor,https://emilyriehl.github.io/files/context.pdf#page=159,exact functor,layer3.csv,0.867,token_jaccard=0.67,,layer_match
-Q2914509,kernel,https://emilyriehl.github.io/files/context.pdf#page=159,kernel,layer3.csv,1.000,exact_letters,Q2920416 (1.000; exact_letters) kernel [layer2.csv]; Q3345662 (1.000; exact_letters) kernel [layer3.csv]; Q574844 (1.000; exact_letters) kernel [layer3.csv]; Q687704 (1.000; exact_letters) kernel [layer1.csv],layer_match
+Q2920416,kernel,https://emilyriehl.github.io/files/context.pdf#page=159,kernel,,,,,name_correction
 Q6101219,reflective sub category,https://emilyriehl.github.io/files/context.pdf#page=160,reflective subcategory,layer3.csv,1.000,exact_letters,,layer_match
 Q2033899,Stone--Cech compactification,https://emilyriehl.github.io/files/context.pdf#page=160,Stone–Čech compactification,layer2.csv,1.000,exact_letters,,layer_match
 Q353285,additive functor,https://emilyriehl.github.io/files/context.pdf#page=160,additive functor,layer1.csv,1.000,exact_letters,,layer_match
@@ -192,9 +188,9 @@ Q185837,intersection,https://emilyriehl.github.io/files/context.pdf#page=168,int
 Q123015498,locally presentable category,https://emilyriehl.github.io/files/context.pdf#page=170,locally presentable category,layer4.csv,1.000,exact_letters,,layer_match
 Q1193137,regular cardinal,https://emilyriehl.github.io/files/context.pdf#page=170,regular cardinal,layer3.csv,1.000,exact_letters,,layer_match
 Q1780664,comonad,https://emilyriehl.github.io/files/context.pdf#page=173,co-monad,layer2.csv,1.000,exact_letters,,layer_match
-Q1579914,monad,https://emilyriehl.github.io/files/context.pdf#page=174,monad,layer3.csv,1.000,exact_letters,Q1630568 (1.000; exact_letters) monad [layer2.csv],layer_match
+Q1630568,monad,https://emilyriehl.github.io/files/context.pdf#page=174,monad,,,,,name_correction
 Q1945014,monoidal category,https://emilyriehl.github.io/files/context.pdf#page=174,monoidal category,layer2.csv,1.000,exact_letters,Q2943034 (0.867; token_jaccard=0.67) braided monoidal category [layer2.csv]; Q18205845 (0.867; token_jaccard=0.67) cartesian monoidal category [layer4.csv]; Q5135347 (0.867; token_jaccard=0.67) closed monoidal category [layer5.csv]; Q20809078 (0.867; token_jaccard=0.67) monoidal category action [layer3.csv],layer_match
-Q106671513,ultrafilter,https://emilyriehl.github.io/files/context.pdf#page=176,Ultrafilter,layer2.csv,1.000,exact_letters,Q1571831 (1.000; exact_letters) ultrafilter [layer1.csv],layer_match
+Q1571831,ultrafilter,https://emilyriehl.github.io/files/context.pdf#page=176,ultrafilter,,,,,name_correction
 Q355020,probability measure,https://emilyriehl.github.io/files/context.pdf#page=177,probability measure,layer5.csv,1.000,exact_letters,Q25377717 (0.867; token_jaccard=0.67) Sub-probability measure [layer4.csv],layer_match
 Q127915480,Giry monad,https://emilyriehl.github.io/files/context.pdf#page=177,Giry monad,layer3.csv,1.000,exact_letters,,layer_match
 Q3058218,measurable space,https://emilyriehl.github.io/files/context.pdf#page=177,measurable space,layer2.csv,1.000,exact_letters,,layer_match
@@ -209,9 +205,8 @@ Q1777803,coalgebra,https://emilyriehl.github.io/files/context.pdf#page=182,coalg
 Q1773982,Kleisli category,https://emilyriehl.github.io/files/context.pdf#page=183,Kleisli category,layer3.csv,1.000,exact_letters,,layer_match
 Q6771323,Markov kernel,https://emilyriehl.github.io/files/context.pdf#page=183,Markov kernel,layer2.csv,1.000,exact_letters,,layer_match
 Q176645,Markov chain,https://emilyriehl.github.io/files/context.pdf#page=183,Markov chain,layer2.csv,1.000,exact_letters,Q4669888 (0.867; token_jaccard=0.67) absorbing Markov chain [layer4.csv],layer_match
-Q1096885,lattice,https://emilyriehl.github.io/files/context.pdf#page=194,lattice,layer3.csv,1.000,exact_letters,Q595364 (1.000; exact_letters) lattice [layer2.csv]; Q6497088 (1.000; exact_letters) lattice [layer4.csv],layer_match
+Q595364,lattice,https://emilyriehl.github.io/files/context.pdf#page=194,lattice,,,,,name_correction
 Q834585,semi lattice,https://emilyriehl.github.io/files/context.pdf#page=194,semilattice,layer3.csv,1.000,exact_letters,,layer_match
-Q20088882,triple,https://emilyriehl.github.io/files/context.pdf#page=197,triple,layer3.csv,1.000,exact_letters,Q581390 (1.000; exact_letters) triple [layer5.csv],layer_match
 Q6505076,Lawvere theory,https://emilyriehl.github.io/files/context.pdf#page=200,Lawvere theory,layer3.csv,1.000,exact_letters,,layer_match
 Q23808682,conservative functor,https://emilyriehl.github.io/files/context.pdf#page=200,conservative functor,layer3.csv,1.000,exact_letters,,layer_match
 Q1454165,free product,https://emilyriehl.github.io/files/context.pdf#page=203,free product,layer3.csv,1.000,exact_letters,Q123736846 (0.867; token_jaccard=0.67) amalgamated free product [layer5.csv],layer_match

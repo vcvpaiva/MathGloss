@@ -125,7 +125,10 @@ def decide_accept(top: MatchCandidate | None, others: Sequence[MatchCandidate], 
     if top is None:
         return False
     if top.reason.startswith("exact_"):
-        return True
+        # Several items can have the same name (monad, field, sequence). Their
+        # order says nothing, so the term goes on to the lookup of titles, which
+        # tries "Monad (category theory)" before "Monad".
+        return not any(c.item.qid != top.item.qid and c.reason.startswith("exact_") for c in others)
     if top.reason.startswith("of_swap"):
         return True
     if top.score < args.accept_threshold:

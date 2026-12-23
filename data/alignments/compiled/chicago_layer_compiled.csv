@@ -50,7 +50,7 @@ Q3882299,algebra homomorphism,https://mathgloss.github.io/MathGloss/chicago/alge
 Q25488798,algebra ideal,https://mathgloss.github.io/MathGloss/chicago/algebra_ideal,Lie algebra ideal,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q1000660,algebra over a field,https://mathgloss.github.io/MathGloss/chicago/algebra_over_a_field,algebra over a field,layer3.csv,1.000,exact_letters,Q44176931 (0.920; token_jaccard=0.80) trivial algebra over a field [layer2.csv]; Q2030545 (0.840; token_jaccard=0.60) algebra over a ring [layer4.csv],layer_match
 Q550791,algebraic extension,https://mathgloss.github.io/MathGloss/chicago/algebraic_extension,algebraic extension,layer4.csv,1.000,exact_letters,,layer_match
-Q121554727,algebraic integer,https://mathgloss.github.io/MathGloss/chicago/algebraic_integer,algebraic integer,layer3.csv,1.000,exact_letters,Q646245 (1.000; exact_letters) algebraic integer [layer4.csv],layer_match
+Q646245,algebraic integer,https://mathgloss.github.io/MathGloss/chicago/algebraic_integer,algebraic integer,,,,,name_correction
 Q168817,algebraic number,https://mathgloss.github.io/MathGloss/chicago/algebraic_number,algebraic number,layer3.csv,1.000,exact_letters,Q616608 (0.867; token_jaccard=0.67) algebraic number field [layer4.csv]; Q613048 (0.867; token_jaccard=0.67) algebraic number theory [layer2.csv],layer_match
 Q1047547,algebraically closed,https://mathgloss.github.io/MathGloss/chicago/algebraically_closed,algebraically closed field,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q1139334,almost everywhere,https://mathgloss.github.io/MathGloss/chicago/almost_everywhere,almost everywhere,layer3.csv,1.000,exact_letters,,layer_match
@@ -67,7 +67,7 @@ Q179899,based topological space,https://mathgloss.github.io/MathGloss/chicago/ba
 Q189569,basis,https://mathgloss.github.io/MathGloss/chicago/basis,basis,layer3.csv,1.000,exact_letters,Q810193 (1.000; exact_letters) basis [layer3.csv],layer_match
 Q164307,binary operation,https://mathgloss.github.io/MathGloss/chicago/binary_operation,binary operation,layer3.csv,1.000,exact_letters,Q47407349 (0.867; token_jaccard=0.67) external binary operation [layer4.csv]; Q3354893 (0.867; token_jaccard=0.67) internal binary operation [layer4.csv]; Q6094393 (0.867; token_jaccard=0.67) iterated binary operation [layer4.csv]; Q97152408 (0.867; token_jaccard=0.67) partial binary operation [layer3.csv],layer_match
 Q130901,binary relation,https://mathgloss.github.io/MathGloss/chicago/binary_relation,binary relation,layer3.csv,1.000,exact_letters,,layer_match
-Q106371443,boundary,https://mathgloss.github.io/MathGloss/chicago/boundary,boundary,layer2.csv,1.000,exact_letters,Q78323465 (1.000; exact_letters) boundary [layer2.csv]; Q875399 (1.000; exact_letters) boundary [layer3.csv],layer_match
+Q875399,boundary,https://mathgloss.github.io/MathGloss/chicago/boundary,boundary,,,,,name_correction
 Q3058212,bounded measure space,https://mathgloss.github.io/MathGloss/chicago/bounded_measure_space,measure space,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q163875,cardinal number,https://mathgloss.github.io/MathGloss/chicago/cardinal_number,cardinal number,layer2.csv,1.000,exact_letters,,layer_match
 Q719395,category,https://mathgloss.github.io/MathGloss/chicago/category,category,layer2.csv,1.000,exact_letters,,layer_match
@@ -132,7 +132,7 @@ Q91316547,essentially bounded,https://mathgloss.github.io/MathGloss/chicago/esse
 Q32998717,exponent of a finite group,https://mathgloss.github.io/MathGloss/chicago/exponent_of_a_finite_group,exponent of a group,layer3.csv,0.920,token_jaccard=0.80,,layer_match
 Q1322786,exterior,https://mathgloss.github.io/MathGloss/chicago/exterior,exterior,layer3.csv,1.000,exact_letters,,layer_match
 Q121074575,faithful group action,https://mathgloss.github.io/MathGloss/chicago/faithful_group_action,faithful group action,layer3.csv,1.000,exact_letters,Q288465 (0.867; token_jaccard=0.67) group action [layer2.csv],layer_match
-Q1172412,field,https://mathgloss.github.io/MathGloss/chicago/field,field,layer5.csv,1.000,exact_letters,Q190109 (1.000; exact_letters) field [layer2.csv],layer_match
+Q190109,field,https://mathgloss.github.io/MathGloss/chicago/field,field,,,,,name_correction
 Q577835,field extension,https://mathgloss.github.io/MathGloss/chicago/field_extension,field extension,layer3.csv,1.000,exact_letters,,layer_match
 Q1340572,finitely generated R module,https://mathgloss.github.io/MathGloss/chicago/finitely_generated_R-module,finitely generated module,layer3.csv,0.900,token_jaccard=0.75,,layer_match
 Q431078,free group,https://mathgloss.github.io/MathGloss/chicago/free_group,free group,layer2.csv,1.000,exact_letters,Q1454111 (0.867; token_jaccard=0.67) free abelian group [layer3.csv]; Q121069543 (0.867; token_jaccard=0.67) free group action [layer5.csv]; Q122364643 (0.867; token_jaccard=0.67) torsion-free group [layer4.csv],layer_match
@@ -174,10 +174,10 @@ Q13690522,irreducible representation,https://mathgloss.github.io/MathGloss/chica
 Q1142889,isolated point,https://mathgloss.github.io/MathGloss/chicago/isolated_point,isolated point,layer3.csv,1.000,exact_letters,,layer_match
 Q2297037,isolated singularity,https://mathgloss.github.io/MathGloss/chicago/isolated_singularity,isolated singularity,layer3.csv,1.000,exact_letters,,layer_match
 Q740207,isometry,https://mathgloss.github.io/MathGloss/chicago/isometry,isometry,layer2.csv,1.000,exact_letters,,layer_match
-Q1096885,lattice,https://mathgloss.github.io/MathGloss/chicago/lattice,lattice,layer3.csv,1.000,exact_letters,Q595364 (1.000; exact_letters) lattice [layer2.csv]; Q6497088 (1.000; exact_letters) lattice [layer4.csv],layer_match
+Q595364,lattice,https://mathgloss.github.io/MathGloss/chicago/lattice,lattice,,,,,name_correction
 Q185813,left identity element,https://mathgloss.github.io/MathGloss/chicago/left_identity_element,identity element,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q338057,left inverse element,https://mathgloss.github.io/MathGloss/chicago/left_inverse_element,inverse element,layer4.csv,0.867,token_jaccard=0.67,,layer_match
-Q49095111,limit point,https://mathgloss.github.io/MathGloss/chicago/limit_point,Limit point,layer3.csv,1.000,exact_letters,Q858223 (1.000; exact_letters) limit point [layer4.csv]; Q6549451 (0.867; token_jaccard=0.67) Limit point compact [layer3.csv],layer_match
+Q858223,limit point,https://mathgloss.github.io/MathGloss/chicago/limit_point,limit point,,,,,name_correction
 Q16977077,linear Lie algebra,https://mathgloss.github.io/MathGloss/chicago/linear_Lie_algebra,linear Lie algebra,layer3.csv,1.000,exact_letters,Q17521172 (0.900; token_jaccard=0.75) general linear Lie algebra [layer3.csv]; Q7574831 (0.900; token_jaccard=0.75) special linear Lie algebra [layer4.csv]; Q664495 (0.867; token_jaccard=0.67) Lie algebra [layer5.csv]; Q114728146 (0.867; token_jaccard=0.67) linear algebra [layer2.csv],layer_match
 Q110679812,locally finite graph,https://mathgloss.github.io/MathGloss/chicago/locally_finite_graph,finite graph,layer1.csv,0.867,token_jaccard=0.67,,layer_match
 Q2136937,locally finite measure,https://mathgloss.github.io/MathGloss/chicago/locally_finite_measure,locally finite measure,layer3.csv,1.000,exact_letters,Q3307145 (0.867; token_jaccard=0.67) finite measure [layer5.csv]; Q291430 (0.867; token_jaccard=0.67) σ-finite measure [layer4.csv],layer_match
@@ -203,7 +203,7 @@ Q17099189,multiplicative character,https://mathgloss.github.io/MathGloss/chicago
 Q2478475,neighborhood,https://mathgloss.github.io/MathGloss/chicago/neighborhood,neighborhood,layer3.csv,1.000,exact_letters,,layer_match
 Q15148889,nilpotent Lie algebra,https://mathgloss.github.io/MathGloss/chicago/nilpotent_Lie_algebra,nilpotent Lie algebra,layer4.csv,1.000,exact_letters,Q664495 (0.867; token_jaccard=0.67) Lie algebra [layer5.csv]; Q16155107 (0.867; token_jaccard=0.67) nilpotent algebra [layer4.csv],layer_match
 Q1755242,nilpotent group,https://mathgloss.github.io/MathGloss/chicago/nilpotent_group,nilpotent group,layer4.csv,1.000,exact_letters,Q4369993 (0.867; token_jaccard=0.67) poly-nilpotent group [layer4.csv],layer_match
-Q7051414,norm,https://mathgloss.github.io/MathGloss/chicago/norm,norm,layer4.csv,1.000,exact_letters,Q7051416 (1.000; exact_letters) norm [layer3.csv]; Q956437 (1.000; exact_letters) norm [layer2.csv],layer_match
+Q956437,norm,https://mathgloss.github.io/MathGloss/chicago/norm,norm,,,,,name_correction
 Q1069099,normal form game,https://mathgloss.github.io/MathGloss/chicago/normal-form_game,normal-form game,layer3.csv,1.000,exact_letters,Q1999329 (0.867; token_jaccard=0.67) normal form [layer5.csv],layer_match
 Q2331395,normal extension,https://mathgloss.github.io/MathGloss/chicago/normal_extension,normal extension,layer4.csv,1.000,exact_letters,,layer_match
 Q743179,normal subgroup,https://mathgloss.github.io/MathGloss/chicago/normal_subgroup,normal subgroup,layer5.csv,1.000,exact_letters,Q5015134 (0.867; token_jaccard=0.67) c-normal subgroup [layer5.csv]; Q3492013 (0.867; token_jaccard=0.67) minimal normal subgroup [layer5.csv]; Q7977983 (0.867; token_jaccard=0.67) weakly normal subgroup [layer4.csv],layer_match
@@ -213,7 +213,7 @@ Q130369375,nullity,https://mathgloss.github.io/MathGloss/chicago/nullity,nullity
 Q213363,open,https://mathgloss.github.io/MathGloss/chicago/open,open set,,,,,film_correction
 Q41509136,open cover,https://mathgloss.github.io/MathGloss/chicago/open_cover,open cover,layer5.csv,1.000,exact_letters,,layer_match
 Q7098616,opposite category,https://mathgloss.github.io/MathGloss/chicago/opposite_category,opposite category,layer3.csv,1.000,exact_letters,,layer_match
-Q3884964,orbit,https://mathgloss.github.io/MathGloss/chicago/orbit,orbit,layer4.csv,1.000,exact_letters,Q4130 (1.000; exact_letters) orbit [layer4.csv],layer_match
+Q17859776,orbit,https://mathgloss.github.io/MathGloss/chicago/orbit,orbit of a group action,,,,,name_correction
 Q18408315,order of a group,https://mathgloss.github.io/MathGloss/chicago/order_of_a_group,group order,layer4.csv,0.940,of_swap:group order,Q54555759 (0.920; token_jaccard=0.80) order of a group element [layer5.csv]; Q32998717 (0.840; token_jaccard=0.60) exponent of a group [layer3.csv]; Q3139500 (0.840; token_jaccard=0.60) holomorph of a group [layer3.csv]; Q915906 (0.840; token_jaccard=0.60) presentation of a group [layer1.csv],layer_match
 Q54555759,order of a group element,https://mathgloss.github.io/MathGloss/chicago/order_of_a_group_element,order of a group element,layer3.csv,1.000,exact_letters,,layer_match
 Q1052451,orientation,https://mathgloss.github.io/MathGloss/chicago/orientation,orientation,layer1.csv,1.000,exact_letters,Q2235286 (1.000; exact_letters) orientation [layer2.csv]; Q7102401 (1.000; exact_letters) orientation [layer2.csv]; Q7102403 (1.000; exact_letters) orientation [layer3.csv],layer_match
@@ -230,7 +230,7 @@ Q474715,partially ordered set,https://mathgloss.github.io/MathGloss/chicago/part
 Q381060,partition of a set,https://mathgloss.github.io/MathGloss/chicago/partition_of_a_set,partition of a set,layer2.csv,1.000,exact_letters,Q5034494 (0.840; token_jaccard=0.60) capacity of a set [layer1.csv]; Q3148876 (0.840; token_jaccard=0.60) image of a set [layer1.csv],layer_match
 Q191690,partition of unity,https://mathgloss.github.io/MathGloss/chicago/partition_of_unity,partition of unity,layer2.csv,1.000,exact_letters,Q9363325 (1.000; exact_letters) partition of unity [layer3.csv]; Q114706258 (0.900; token_jaccard=0.75) theory of partition of unity [layer2.csv],layer_match
 Q3487687,path connected,https://mathgloss.github.io/MathGloss/chicago/path-connected,path-connected space,layer4.csv,0.867,token_jaccard=0.67,,layer_match
-Q127162195,path,https://mathgloss.github.io/MathGloss/chicago/path,path,layer4.csv,1.000,exact_letters,Q133540897 (1.000; exact_letters) Path [layer5.csv]; Q1366002 (1.000; exact_letters) path [layer3.csv]; Q1415372 (1.000; exact_letters) path [layer5.csv]; Q21408175 (1.000; exact_letters) Path [layer5.csv],layer_match
+Q1366002,path,https://mathgloss.github.io/MathGloss/chicago/path,path,,,,,name_correction
 Q2997817,perfect field,https://mathgloss.github.io/MathGloss/chicago/perfect_field,perfect field,layer3.csv,1.000,exact_letters,,layer_match
 Q7168101,perfect set,https://mathgloss.github.io/MathGloss/chicago/perfect_set,perfect set,layer5.csv,1.000,exact_letters,,layer_match
 Q161519,permutation,https://mathgloss.github.io/MathGloss/chicago/permutation,permutation,layer1.csv,1.000,exact_letters,,layer_match
@@ -238,20 +238,20 @@ Q1455652,polynomial ring,https://mathgloss.github.io/MathGloss/chicago/polynomia
 Q206925,power series,https://mathgloss.github.io/MathGloss/chicago/power_series,power series,layer3.csv,1.000,exact_letters,Q1003025 (0.867; token_jaccard=0.67) formal power series [layer5.csv]; Q3045470 (0.867; token_jaccard=0.67) power series expansion [layer2.csv],layer_match
 Q205170,power set,https://mathgloss.github.io/MathGloss/chicago/power_set,power set,layer4.csv,1.000,exact_letters,Q116269680 (0.867; token_jaccard=0.67) power set functor [layer3.csv],layer_match
 Q1393014,pre measure,https://mathgloss.github.io/MathGloss/chicago/pre-measure,pre-measure,layer3.csv,1.000,exact_letters,,layer_match
-Q11710992,prime ideal,https://mathgloss.github.io/MathGloss/chicago/prime_ideal,prime ideal,layer5.csv,1.000,exact_letters,Q863912 (1.000; exact_letters) prime ideal [layer5.csv],layer_match
+Q863912,prime ideal,https://mathgloss.github.io/MathGloss/chicago/prime_ideal,prime ideal,,,,,name_correction
 Q49008,prime number,https://mathgloss.github.io/MathGloss/chicago/prime_number,prime number,layer3.csv,1.000,exact_letters,Q12894812 (0.867; token_jaccard=0.67) Jacob prime number [layer5.csv]; Q386292 (0.867; token_jaccard=0.67) prime number theorem [layer4.csv],layer_match
 Q44382,principal ideal,https://mathgloss.github.io/MathGloss/chicago/principal_ideal,principal ideal,layer3.csv,1.000,exact_letters,Q1143969 (0.867; token_jaccard=0.67) principal ideal domain [layer4.csv]; Q2905043 (0.867; token_jaccard=0.67) principal ideal ring [layer4.csv]; Q3527196 (0.867; token_jaccard=0.67) principal ideal theorem [layer5.csv],layer_match
 Q1143969,principal ideal domain,https://mathgloss.github.io/MathGloss/chicago/principal_ideal_domain,principal ideal domain,layer3.csv,1.000,exact_letters,Q24769475 (0.867; token_jaccard=0.67) IDEAL domain [layer5.csv]; Q44382 (0.867; token_jaccard=0.67) principal ideal [layer5.csv],layer_match
 Q7245087,principal part,https://mathgloss.github.io/MathGloss/chicago/principal_part,principal part,layer1.csv,1.000,exact_letters,,layer_match
 Q1572094,product measure,https://mathgloss.github.io/MathGloss/chicago/product_measure,product measure,layer3.csv,1.000,exact_letters,,layer_match
 Q1070472,product topology,https://mathgloss.github.io/MathGloss/chicago/product_topology,product topology,layer5.csv,1.000,exact_letters,,layer_match
-Q13415428,projection,https://mathgloss.github.io/MathGloss/chicago/projection,projection,layer2.csv,1.000,exact_letters,Q3134666 (1.000; exact_letters) projection [layer4.csv]; Q519967 (1.000; exact_letters) projection [layer3.csv]; Q7249440 (1.000; exact_letters) projection [layer2.csv],layer_match
+Q519967,projection,https://mathgloss.github.io/MathGloss/chicago/projection,projection,,,,,name_correction
 Q132227547,proper ring ideal,https://mathgloss.github.io/MathGloss/chicago/proper_ring_ideal,proper ideal,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q2835967,quaternion algebra,https://mathgloss.github.io/MathGloss/chicago/quaternion_algebra,quaternion algebra,layer3.csv,1.000,exact_letters,,layer_match
 Q619436,quotient ring,https://mathgloss.github.io/MathGloss/chicago/quotient_ring,quotient ring,layer3.csv,1.000,exact_letters,Q5695923 (0.867; token_jaccard=0.67) total quotient ring [layer4.csv],layer_match
 Q17046402,radical of a Lie algebra,https://mathgloss.github.io/MathGloss/chicago/radical_of_a_Lie_algebra,radical of a Lie algebra,layer4.csv,1.000,exact_letters,Q7037183 (0.867; token_jaccard=0.67) nilradical of a Lie algebra [layer5.csv]; Q3930077 (0.867; token_jaccard=0.67) rank of a Lie algebra [layer3.csv],layer_match
 Q1428097,radius of convergence,https://mathgloss.github.io/MathGloss/chicago/radius_of_convergence,radius of convergence,layer1.csv,1.000,exact_letters,,layer_match
-Q2128223,rank,https://mathgloss.github.io/MathGloss/chicago/rank,rank,layer4.csv,1.000,exact_letters,Q240268 (1.000; exact_letters) Rank [layer5.csv]; Q656784 (1.000; exact_letters) rank [layer3.csv],layer_match
+Q656784,rank,https://mathgloss.github.io/MathGloss/chicago/rank,rank,,,,,name_correction
 Q135615838,rank of a module,https://mathgloss.github.io/MathGloss/chicago/rank_of_a_module,rank of a module,layer3.csv,1.000,exact_letters,Q6664609 (0.840; token_jaccard=0.60) localization of a module [layer3.csv]; Q7280485 (0.840; token_jaccard=0.60) radical of a module [layer3.csv]; Q112927 (0.840; token_jaccard=0.60) rank of a group [layer2.csv],layer_match
 Q2597317,real projective space,https://mathgloss.github.io/MathGloss/chicago/real_projective_space,real projective space,layer3.csv,1.000,exact_letters,Q877775 (0.867; token_jaccard=0.67) projective space [layer3.csv],layer_match
 Q936434,real symplectic group,https://mathgloss.github.io/MathGloss/chicago/real_symplectic_group,symplectic group,layer5.csv,0.867,token_jaccard=0.67,,layer_match
@@ -262,7 +262,7 @@ Q338057,right inverse element,https://mathgloss.github.io/MathGloss/chicago/righ
 Q161172,ring,https://mathgloss.github.io/MathGloss/chicago/ring,ring,layer3.csv,1.000,exact_letters,Q25415527 (1.000; exact_letters) Ring [layer5.csv]; Q531328 (1.000; exact_letters) Ring [layer5.csv]; Q60837942 (1.000; exact_letters) Ring [layer5.csv]; Q111962410 (1.000; token_jaccard=1.00) Ring Ring [layer5.csv],layer_match
 Q1194212,ring homomorphism,https://mathgloss.github.io/MathGloss/chicago/ring_homomorphism,ring homomorphism,layer2.csv,1.000,exact_letters,,layer_match
 Q2905043,ring ideal,https://mathgloss.github.io/MathGloss/chicago/ring_ideal,principal ideal ring,layer5.csv,0.867,token_jaccard=0.67,,layer_match
-Q114358367,rng,https://mathgloss.github.io/MathGloss/chicago/rng,RnG,layer3.csv,1.000,exact_letters,Q17102802 (1.000; exact_letters) rng [layer3.csv]; Q7273238 (1.000; exact_letters) R'n'G [layer3.csv],layer_match
+Q17102802,rng,https://mathgloss.github.io/MathGloss/chicago/rng,rng,,,,,name_correction
 Q557624,rule of product,https://mathgloss.github.io/MathGloss/chicago/rule_of_product,rule of product,layer3.csv,1.000,exact_letters,Q466720 (0.940; of_swap:product rule) product rule [layer4.csv],layer_match
 Q2360148,rule of sum,https://mathgloss.github.io/MathGloss/chicago/rule_of_sum,rule of sum,layer3.csv,1.000,exact_letters,,layer_match
 Q1363919,second countable,https://mathgloss.github.io/MathGloss/chicago/second-countable,second-countable space,layer3.csv,0.867,token_jaccard=0.67,,layer_match
@@ -284,11 +284,11 @@ Q1824450,singular measure,https://mathgloss.github.io/MathGloss/chicago/singular
 Q10567583,small category,https://mathgloss.github.io/MathGloss/chicago/small_category,small category,layer2.csv,1.000,exact_letters,Q121771058 (0.867; token_jaccard=0.67) locally small category [layer3.csv],layer_match
 Q7558992,solvable Lie algebra,https://mathgloss.github.io/MathGloss/chicago/solvable_Lie_algebra,solvable Lie algebra,layer3.csv,1.000,exact_letters,Q664495 (0.867; token_jaccard=0.67) Lie algebra [layer5.csv],layer_match
 Q759832,solvable group,https://mathgloss.github.io/MathGloss/chicago/solvable_group,solvable group,layer4.csv,1.000,exact_letters,Q121356961 (0.867; token_jaccard=0.67) solvable Lie group [layer5.csv],layer_match
-Q1960395,span,https://mathgloss.github.io/MathGloss/chicago/span,span,layer5.csv,1.000,exact_letters,Q7573053 (1.000; exact_letters) span [layer2.csv],layer_match
+Q209812,span,https://mathgloss.github.io/MathGloss/chicago/span,linear span,,,,,name_correction
 Q2140900,special linear group,https://mathgloss.github.io/MathGloss/chicago/special_linear_group,special linear group,layer4.csv,1.000,exact_letters,Q78498942 (0.900; token_jaccard=0.75) projective special linear group [layer4.csv]; Q7574821 (0.900; token_jaccard=0.75) special linear algebraic group [layer5.csv]; Q7574823 (0.867; token_jaccard=0.67) special group [layer5.csv],layer_match
 Q3117934,special orthogonal group,https://mathgloss.github.io/MathGloss/chicago/special_orthogonal_group,special orthogonal group,layer3.csv,1.000,exact_letters,Q1783179 (0.867; token_jaccard=0.67) orthogonal group [layer5.csv]; Q7574823 (0.867; token_jaccard=0.67) special group [layer5.csv],layer_match
 Q684363,special unitary group,https://mathgloss.github.io/MathGloss/chicago/special_unitary_group,special unitary group,layer4.csv,1.000,exact_letters,Q7574823 (0.867; token_jaccard=0.67) special group [layer5.csv]; Q1500617 (0.867; token_jaccard=0.67) unitary group [layer3.csv],layer_match
-Q10807178,spectrum,https://mathgloss.github.io/MathGloss/chicago/spectrum,spectrum,layer5.csv,1.000,exact_letters,Q1365748 (1.000; exact_letters) spectrum [layer2.csv]; Q62531 (1.000; exact_letters) spectrum [layer2.csv]; Q7575263 (1.000; exact_letters) Spectrum [layer5.csv]; Q7575269 (1.000; exact_letters) spectrum [layer1.csv],layer_match
+Q1365748,spectrum,https://mathgloss.github.io/MathGloss/chicago/spectrum,spectrum,,,,,name_correction
 Q1996100,splitting field,https://mathgloss.github.io/MathGloss/chicago/splitting_field,splitting field,layer3.csv,1.000,exact_letters,,layer_match
 Q7625098,structure constants,https://mathgloss.github.io/MathGloss/chicago/structure_constants,structure constants,layer2.csv,1.000,exact_letters,,layer_match
 Q629933,subalgebra,https://mathgloss.github.io/MathGloss/chicago/subalgebra,subalgebra,layer3.csv,1.000,exact_letters,,layer_match
@@ -320,7 +320,7 @@ Q1362228,totally bounded,https://mathgloss.github.io/MathGloss/chicago/totally_b
 Q1544261,totally disconnected,https://mathgloss.github.io/MathGloss/chicago/totally_disconnected,totally disconnected space,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q321102,trace,https://mathgloss.github.io/MathGloss/chicago/trace,trace,,,,,film_correction
 Q121074938,transitive group action,https://mathgloss.github.io/MathGloss/chicago/transitive_group_action,transitive group action,layer3.csv,1.000,exact_letters,Q288465 (0.867; token_jaccard=0.67) group action [layer2.csv],layer_match
-Q13168732,transposition,https://mathgloss.github.io/MathGloss/chicago/transposition,transposition,layer4.csv,1.000,exact_letters,Q228539 (1.000; exact_letters) transposition [layer4.csv]; Q2514597 (1.000; exact_letters) transposition [layer4.csv]; Q2666112 (1.000; exact_letters) transposition [layer3.csv]; Q78082099 (1.000; exact_letters) transposition [layer3.csv],layer_match
+Q2666112,transposition,https://mathgloss.github.io/MathGloss/chicago/transposition,transposition,,,,,name_correction
 Q272735,tree,https://mathgloss.github.io/MathGloss/chicago/tree,tree,,,,,film_correction
 Q91256217,uniformly continuous,https://mathgloss.github.io/MathGloss/chicago/uniformly_continuous,uniformly continuous function,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q1500617,unitary group,https://mathgloss.github.io/MathGloss/chicago/unitary_group,unitary group,layer3.csv,1.000,exact_letters,Q7249475 (0.867; token_jaccard=0.67) projective unitary group [layer4.csv]; Q684363 (0.867; token_jaccard=0.67) special unitary group [layer5.csv],layer_match
@@ -328,7 +328,7 @@ Q727103,unitary matrix,https://mathgloss.github.io/MathGloss/chicago/unitary_mat
 Q2495534,unitary transformation,https://mathgloss.github.io/MathGloss/chicago/unitary_transformation,unitary transformation,layer3.csv,1.000,exact_letters,,layer_match
 Q5062152,upper central series,https://mathgloss.github.io/MathGloss/chicago/upper_central_series,central series,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q125977,vector space,https://mathgloss.github.io/MathGloss/chicago/vector_space,vector space,layer2.csv,1.000,exact_letters,Q5156614 (0.867; token_jaccard=0.67) complex vector space [layer4.csv]; Q3058338 (0.867; token_jaccard=0.67) finite vector space [layer4.csv]; Q42797338 (0.867; token_jaccard=0.67) function vector space [layer5.csv]; Q3058206 (0.867; token_jaccard=0.67) graded vector space [layer3.csv],layer_match
-Q1238720,volume,https://mathgloss.github.io/MathGloss/chicago/volume,volume,layer4.csv,1.000,exact_letters,Q25136239 (1.000; exact_letters) Volume [layer5.csv]; Q39297 (1.000; exact_letters) volume [layer4.csv]; Q4330556 (1.000; exact_letters) volume [layer3.csv]; Q66539727 (1.000; exact_letters) volume [layer2.csv],layer_match
+Q39297,volume,https://mathgloss.github.io/MathGloss/chicago/volume,volume,,,,,name_correction
 Q7977932,weak Hausdorff,https://mathgloss.github.io/MathGloss/chicago/weak_Hausdorff,weak Hausdorff space,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q11861938,weak convergence,https://mathgloss.github.io/MathGloss/chicago/weak_convergence,weak convergence,layer3.csv,1.000,exact_letters,Q7977941 (1.000; exact_letters) weak convergence [layer3.csv],layer_match
 Q1781358,wedge sum,https://mathgloss.github.io/MathGloss/chicago/wedge_sum,wedge sum,layer2.csv,1.000,exact_letters,,layer_match
