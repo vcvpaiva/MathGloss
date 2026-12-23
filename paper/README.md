@@ -31,10 +31,21 @@ Pages of the nLab about people are left out, using their `category: people` tag 
 
 `graph/` holds the graph made by the two Neo4j loading programs of MathGloss, as tables that can be read without Neo4j. The programs were run unchanged, with a small in-memory store in place of the Neo4j server.
 
-- `concepts.csv`: 6,566 concepts, 4,853 of them in the present database
-- `mentions.csv`: 7,307 mentions of a concept in a source
-- `assertions.csv`: 10,448 relations, with their origin (9,854 from Wikidata, 23 from Mathlib, 571 from the language model)
+- `concepts.csv`: 6,646 concepts, 4,991 of them in the present database
+- `mentions.csv`: 7,609 mentions of a concept in a source
+- `assertions.csv`: 10,595 relations, with their origin (9,976 from Wikidata, 48 from Mathlib, 571 from the language model)
 - `build_graph.py`: the program which does this; run it with the path to a copy of MathGloss
+
+## Items from the developers of Mathlib
+
+The developers of Mathlib give Wikidata items for its declarations in two places: the `@[wikidata]` tags in the library and the list of theorems `docs/1000.yaml`. Both were read at Mathlib commit `c4c5745` of 23 December 2026. Together they give 377 items, all listed in `data/mathlib_developers.csv`, with the declaration, its address, where the item was found, and how it was used:
+
+- `already linked` (115 items): the concept already had a link to Mathlib
+- `added` (243 items): 105 concepts of the database now have a link to Mathlib, and 138 concepts are new
+- `object of the theorem` (17 items), not used: the item is for the object which a theorem is about, as *friendship graph* for the friendship theorem
+- `another theorem` (2 items), not used: Fatou's lemma has the item for the Fatou–Lebesgue theorem, and the third isomorphism theorem the item for the correspondence theorem
+
+Two of the items added have since been merged with others in Wikidata, and the database has the new identifiers. The added matches have the provenance `mathlib_developers` in `data/alignments/compiled/mathlib_layer_compiled.csv`. The statements of Wikidata about the new concepts were collected on 23 December 2026, and the relations from the class hierarchy of Mathlib were extended with the version of the same day.
 
 ## Corrections of December 2026
 

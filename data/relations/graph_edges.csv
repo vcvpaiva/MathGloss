@@ -9853,3 +9853,125 @@ Q3054922,totally ordered set,P12322,underlying structure(s),Q36161,set
 Q3058218,measurable space,P527,has part(s),Q36161,set
 Q3142966,Binary pulsar,P1542,has effect,Q41273,momentum
 Q3258885,upper half-plane,P31,instance of,Q36161,set
+Q127244,Gδ set,P279,subclass of,Q177646,subset
+Q132427,Rademacher's theorem,P2384,statement describes,Q652707,Lipschitz continuity
+Q1187646,fundamental theorem on homomorphisms,P1269,facet of,Q215111,homomorphism
+Q1187646,fundamental theorem on homomorphisms,P31,instance of,Q65943,theorem
+Q137164,Besicovitch covering theorem,P31,instance of,Q65943,theorem
+Q1397059,pseudometric space,P7719,generalization of,Q180953,metric space
+Q1471282,Radon's theorem,P31,instance of,Q65943,theorem
+Q1472120,Hellinger–Toeplitz theorem,P31,instance of,Q65943,theorem
+Q1506253,Euclid's theorem,P31,instance of,Q65943,theorem
+Q203425,unit circle,P279,subclass of,Q17278,Circle
+Q203425,unit circle,P1552,has characteristic,Q173817,radius
+Q1727461,intersecting secants theorem,P31,instance of,Q65943,theorem
+Q1752621,Sylvester's law of inertia,P31,instance of,Q65943,theorem
+Q1766814,sₘₙ theorem,P31,instance of,Q65943,theorem
+Q17005116,Birkhoff's representation theorem,P31,instance of,Q65943,theorem
+Q1766814,sₘₙ theorem,P2579,studied by,Q818930,computability theory
+Q1896455,Varignon's theorem,P31,instance of,Q65943,theorem
+Q1933521,Kleene's recursion theorem,P31,instance of,Q65943,theorem
+Q1966978,Lévy's continuity theorem,P31,instance of,Q65943,theorem
+Q17098298,Jacobson density theorem,P31,instance of,Q65943,theorem
+Q18206266,Euclid–Euler theorem,P31,instance of,Q65943,theorem
+Q18630480,Euler's quadrilateral theorem,P31,instance of,Q65943,theorem
+Q18630480,Euler's quadrilateral theorem,P7719,generalization of,Q919125,Parallelogram law
+Q25378690,Ionescu-Tulcea theorem,P31,instance of,Q65943,theorem
+Q318767,Abel's theorem,P31,instance of,Q65943,theorem
+Q213603,Ceva's theorem,P2384,statement describes,Q19821,Triangle
+Q2379132,Going up and going down,P31,instance of,Q65943,theorem
+Q2584477,construction of the real numbers,P279,subclass of,Q3044470,Nonconstructive proof
+Q3054889,measurable set,P361,part of,Q3058218,measurable space
+Q3054889,measurable set,P1889,different from,Q3058218,measurable space
+Q3054889,measurable set,P279,subclass of,Q36161,Set (mathematics)
+Q2253746,Bertrand's ballot theorem,P31,instance of,Q65943,theorem
+Q2266397,intersecting chords theorem,P31,instance of,Q65943,theorem
+Q2267175,tangent-secant theorem,P31,instance of,Q65943,theorem
+Q2226868,geometric mean theorem,P2384,statement describes,Q158688,right triangle
+Q2226625,Commandino's theorem,P31,instance of,Q65943,theorem
+Q2226800,Schur–Zassenhaus theorem,P31,instance of,Q65943,theorem
+Q2226868,geometric mean theorem,P31,instance of,Q65943,theorem
+Q420714,Akra–Bazzi method,P2579,studied by,Q7754,Mathematical analysis
+Q364089,linear difference equation,P279,subclass of,Q484637,Linear equation
+Q364089,linear difference equation,P1889,different from,Q1129902,linear differential equation
+Q420714,Akra–Bazzi method,P31,instance of,Q65943,theorem
+Q468391,Bolzano–Weierstrass theorem,P101,field of work,Q7754,Mathematical analysis
+Q3229335,Borel–Carathéodory theorem,P31,instance of,Q65943,theorem
+Q3527118,Mahler's theorem,P31,instance of,Q65943,theorem
+Q3527241,Krull's principal ideal theorem,P921,main subject,Q582271,noetherian ring
+Q3527215,Hilbert projection theorem,P31,instance of,Q65943,theorem
+Q3527217,M. Riesz extension theorem,P31,instance of,Q65943,theorem
+Q3527250,Hadamard three-line theorem,P31,instance of,Q65943,theorem
+Q4971339,British flag theorem,P2384,statement describes,Q209,rectangle
+Q4950096,Bourbaki–Witt theorem,P1269,facet of,Q474715,partially ordered set
+Q4971339,British flag theorem,P31,instance of,Q65943,theorem
+Q3773677,congruence of integers,P279,subclass of,Q130901,binary relation
+Q4116459,Niven's theorem,P31,instance of,Q65943,theorem
+Q4115724,generalized continued fraction,P31,instance of,Q976981,formula
+Q4830725,Ax–Grothendieck theorem,P31,instance of,Q65943,theorem
+Q4878586,Beck's monadicity theorem,P31,instance of,Q65943,theorem
+Q53875,parallelism,P13044,characteristic of,Q17285,Euclidean plane
+Q513028,Bézout's identity,P31,instance of,Q65943,theorem
+Q530152,Picard–Lindelöf theorem,P31,instance of,Q65943,theorem
+Q570779,Vieta's formulas,P31,instance of,Q976981,formula
+Q643826,Slutsky's theorem,P31,instance of,Q65943,theorem
+Q657482,Abel–Ruffini theorem,P2579,studied by,Q92552,Galois theory
+Q657482,Abel–Ruffini theorem,P31,instance of,Q65943,theorem
+Q660799,Darboux's theorem,P31,instance of,Q65943,theorem
+Q660799,Darboux's theorem,P1889,different from,Q1058662,Darboux's theorem
+Q5165492,Continuous Mapping Theorem,P31,instance of,Q65943,theorem
+Q718875,Erdős–Ko–Rado theorem,P31,instance of,Q65943,theorem
+Q6813106,Mellin inversion theorem,P31,instance of,Q65943,theorem
+Q5421989,exterior angle theorem,P2384,statement describes,Q19821,Triangle
+Q5361532,Euler's continued fraction formula,P31,instance of,Q976981,formula
+Q5421989,exterior angle theorem,P31,instance of,Q65943,theorem
+Q5445112,Fernique's theorem,P31,instance of,Q65943,theorem
+Q5463860,Focal subgroup theorem,P31,instance of,Q65943,theorem
+Q5566491,Glaisher's theorem,P31,instance of,Q65943,theorem
+Q5638886,Hahn embedding theorem,P31,instance of,Q65943,theorem
+Q739403,Stewart's theorem,P2384,statement describes,Q19821,Triangle
+Q810431,Basel problem,P101,field of work,Q7754,Mathematical analysis
+Q727102,Fermat's stationary point theorem,P31,instance of,Q65943,theorem
+Q826467,regular graph,P279,subclass of,Q141488,graph
+Q859122,Cauchy–Hadamard theorem,P31,instance of,Q65943,theorem
+Q869647,Szpilrajn extension theorem,P31,instance of,Q65943,theorem
+Q7249519,Prokhorov's theorem,P31,instance of,Q65943,theorem
+Q877489,Apollonius' theorem,P2384,statement describes,Q19821,Triangle
+Q967972,open mapping theorem,P31,instance of,Q65943,theorem
+Q976607,Erdős–Szekeres theorem,P31,instance of,Q65943,theorem
+Q847073,Euclidean distance,P279,subclass of,Q36253,Length
+Q842953,Lebesgue's density theorem,P14039,logical consequence of,Q2275191,Lebesgue differentiation theorem
+Q7432915,Schröder–Bernstein theorem for measurable spaces,P31,instance of,Q65943,theorem
+Q7660749,Weinstein–Aronszajn identity,P31,instance of,Q65943,theorem
+Q97623888,comeagre set,P461,opposite of,Q1747745,Second category
+Q77613467,topological subspace,P279,subclass of,Q179899,topological space
+Q77613467,topological subspace,P361,part of,Q179899,topological space
+Q77613467,topological subspace,P1889,different from,Q660730,subspace topology
+Q77613467,topological subspace,P279,subclass of,Q91328142,subspace
+Q105356493,Circle group,P279,subclass of,Q203425,unit circle
+Q1058662,Darboux's theorem,P1889,different from,Q660799,Darboux's theorem
+Q1129902,linear differential equation,P1889,different from,Q364089,linear difference equation
+Q10290214,event,P279,subclass of,Q3054889,measurable set
+Q11471,Time,P1557,manifestation of,Q3054889,measurable set
+Q1322786,exterior,P279,subclass of,Q77613467,topological subspace
+Q15809744,Lawvere's fixed-point theorem,P7719,generalization of,Q1933521,Kleene's recursion theorem
+Q1747745,Second category,P461,opposite of,Q97623888,comeagre set
+Q17295,Euclidean space,P527,has part(s),Q847073,Euclidean distance
+Q190109,Field (mathematics),P279,subclass of,Q858656,commutative ring
+Q206816,continued fraction,P279,subclass of,Q4115724,generalized continued fraction
+Q193657,convex set,P279,subclass of,Q77613467,topological subspace
+Q1991405,nowhere dense set,P279,subclass of,Q77613467,topological subspace
+Q213363,Open set,P279,subclass of,Q127244,Gδ set
+Q217357,sigma-algebra,P2670,has part(s) of the class,Q3054889,measurable set
+Q3058218,measurable space,P1889,different from,Q3054889,measurable set
+Q320346,Closure (topology),P279,subclass of,Q77613467,topological subspace
+Q4391253,semi-symmetric graph,P279,subclass of,Q826467,regular graph
+Q692823,Strongly regular graph,P279,subclass of,Q826467,regular graph
+Q660730,subspace topology,P1889,different from,Q77613467,topological subspace
+Q673444,Dense subspace,P279,subclass of,Q77613467,topological subspace
+Q851333,Dedekind cut,P4428,implementation of,Q2584477,construction of the real numbers
+Q862761,Interior (topology),P279,subclass of,Q77613467,topological subspace
+Q91050456,connected component,P279,subclass of,Q77613467,topological subspace
+Q919125,Parallelogram law,P144,based on,Q877489,Apollonius' theorem
+Q3527028,Cantor's isomorphism theorem,P31,instance of,Q65943,theorem
+Q858052,Cantor's intersection theorem,P31,instance of,Q65943,theorem

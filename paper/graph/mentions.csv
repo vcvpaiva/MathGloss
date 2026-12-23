@@ -943,108 +943,183 @@ mathlib:0011e0c481747975e3e2,Q809690,mathlib,barycenter,https://leanprover-commu
 mathlib:004119c406b5b13184eb,Q1945014,mathlib,monoidal category,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Monoidal/Category.html#CategoryTheory.MonoidalCategory
 mathlib:00ba14feb1319906ed36,Q1755242,mathlib,nilpotent group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Nilpotent.html#Group.IsNilpotent
 mathlib:00f03b251f02eeff80a6,Q140744,mathlib,arithmetic functions,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/ArithmeticFunction.html#ArithmeticFunction
+mathlib:0136ae04c4011dd87b62,Q2267175,mathlib,Tangent-secant theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Sphere/Power.html#EuclideanGeometry.Sphere.dist_sq_eq_mul_dist_of_tangent_and_secant
 mathlib:02c0d7364c68f392b269,Q12507,mathlib,sphere,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/Instances/Sphere.html#EuclideanSpace.instIsManifoldSphere
 mathlib:02c85495cfef4dabedd1,Q536640,mathlib,Hall's marriage theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Hall/Basic.html#Finset.all_card_le_biUnion_card_iff_exists_injective
 mathlib:03f16ee3ab8ab1f4a84e,Q868473,mathlib,$C^k$ function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/ContDiff/Defs.html#ContDiff
 mathlib:04386a1d0e05fd43fbb4,Q837528,mathlib,DFA,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/DFA.html#DFA
+mathlib:04875757be4cca5b5359,Q2266397,mathlib,Intersecting chords theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Sphere/Power.html#EuclideanGeometry.mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_pi
+mathlib:063fdad8e40899cbf540,Q1991405,mathlib,nowhere dense set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/GDelta/Basic.html#IsNowhereDense
 mathlib:070518ca23f66f276951,Q36161,mathlib,set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Set/Defs.html#Set
+mathlib:0790c84f5d2d7a2b59da,Q7249519,mathlib,Prokhorov's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Prokhorov.html#isCompact_closure_of_isTightMeasureSet
+mathlib:07b2c0e98521efa7d4d4,Q3275652,mathlib,Local base,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Filter.html#nhds
+mathlib:080f91d08c560f656e45,Q3527205,mathlib,Dimension theorem for vector spaces,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Dimension/StrongRankCondition.html#mk_eq_mk_of_basis
 mathlib:0853d14a1c2deec9e9dd,Q168698,mathlib,exponential,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Exponential.html#Real.exp
 mathlib:087a728197e0a6e34f2b,Q980329,mathlib,orthogonal projection,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/Projection/Basic.html#Submodule.orthogonalProjection
 mathlib:0904fcc35a3e64c92c29,Q913764,mathlib,Cauchy integral formula,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/CauchyIntegral.html#DiffContOnCl.circleIntegral_sub_inv_smul
 mathlib:098414e99d69bdfe41fb,Q848569,mathlib,completeness,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Cauchy.html#CompleteSpace
+mathlib:0a0e71ebe679010a60be,Q743179,mathlib,normal subgroup,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Subgroup/Defs.html#Subgroup.Normal
 mathlib:0a438d50d27bdf85a045,Q1497184,mathlib,fractional ideal,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/FractionalIdeal/Basic.html#FractionalIdeal
 mathlib:0b83a0cb48e3ba1c9bd4,Q2228257,mathlib,multiplicity,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Polynomial/Div.html#Polynomial.rootMultiplicity
+mathlib:0c742f790f1c36810d39,Q5165492,mathlib,Continuous mapping theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/ConvergenceInDistribution.html#MeasureTheory.TendstoInDistribution.continuous_comp
+mathlib:0e306bc57ce86f43c96a,Q619985,mathlib,Multinomial theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Choose/Multinomial.html#Finset.sum_pow_eq_sum_piAntidiag_of_commute
 mathlib:0ea8e978a08da8611b42,Q694114,mathlib,Bernoulli numbers,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Bernoulli.html#bernoulli
 mathlib:104683aa398259f17329,Q17130880,mathlib,induced topology,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Induced.html#TopologicalSpace.induced
+mathlib:1047064aba9de0287bcb,Q4971339,mathlib,British flag theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/BritishFlag.html#EuclideanGeometry.dist_sq_add_dist_sq_eq_dist_sq_add_dist_sq_of_angle_eq_pi_div_two
+mathlib:12b2c7f62f205ae24adf,Q550402,mathlib,Dirichlet's theorem on arithmetic progressions,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LSeries/PrimesInAP.html#Nat.infinite_setOfPred_prime_and_eq_mod
+mathlib:133ce8c0f1ef1b8d8b49,Q438814,mathlib,alternating group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/SpecificGroups/Alternating.html#alternatingGroup
 mathlib:14f7eddf472597f1a9a9,Q1224342,mathlib,difference list,https://leanprover-community.github.io/mathlib4_docs/Batteries/Data/DList/Basic.html#Batteries.DList
+mathlib:15702de7fb148df7a951,Q877489,mathlib,Apollonius's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Triangle.html#EuclideanGeometry.dist_sq_add_dist_sq_eq_two_mul_dist_midpoint_sq_add_half_dist_sq
 mathlib:15cc56799ede9830a236,Q1137206,mathlib,Taylor's theorem,https://leanprover-community.github.io/mathlib4_docs/analysis/calculus/taylor.html
 mathlib:17311d03ef202c06d63a,Q939927,mathlib,Stone-Weierstrass theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/ContinuousMap/StoneWeierstrass.html#ContinuousMap.subalgebra_topologicalClosure_eq_top_of_separatesPoints
+mathlib:1801a1c2dc1be6becfba,Q1188392,mathlib,Zeckendorf's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Fib/Zeckendorf.html#Nat.zeckendorfEquiv
 mathlib:18764c8c0da0385e10f8,Q838611,mathlib,ball,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/Pseudo/Defs.html#Metric.ball
 mathlib:1907875842d1d937ec86,Q1163016,mathlib,tensor product,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/TensorProduct/Basic.html#TensorProduct
+mathlib:199fdb85b6fe46c596ac,Q967972,mathlib,Open mapping theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/OpenMapping.html#AnalyticOnNhd.is_constant_or_isOpen
+mathlib:1b0bce64115bbde2dff3,Q20971632,mathlib,Lie's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Lie/LieTheorem.html#LieModule.exists_nontrivial_weightSpace_of_isSolvable
+mathlib:1b323d9b217474c9ac10,Q1457052,mathlib,Well-ordering theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/Order.html#exists_wellFoundedLT
+mathlib:1b8091ad7fc048ebe10e,Q6520159,mathlib,Fourier transform,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/LpSpace.html#MeasureTheory.Lp.fourierTransformₗᵢ
 mathlib:1bf740bb59a30035a57d,Q692823,mathlib,Strongly regular graphs,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/StronglyRegular.html#SimpleGraph.IsSRGWith
+mathlib:1c1cf6ab6afe119dec96,Q1397059,mathlib,pseudometric space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/Pseudo/Defs.html#PseudoMetricSpace
 mathlib:1cbaf62dad765cd7a625,Q185612,mathlib,regular expression,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/RegularExpressions.html#RegularExpression
 mathlib:1cc5e18cb65f0ee5c1a6,Q78240777,mathlib,closed interval,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/Instances/Real.html#instIsManifoldIcc
 mathlib:1d3f2853ea02c6a4ebdf,Q7700713,mathlib,tensor product of algebras,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/TensorProduct/Basic.html#Algebra.TensorProduct.instAlgebra
 mathlib:1e2b9a707de7c342b6d5,Q190109,mathlib,field,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Field/Defs.html#Field
+mathlib:1e814bafb14d42cb2475,Q285719,mathlib,Thales's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Angle/Sphere.html#EuclideanGeometry.Sphere.thales_theorem
 mathlib:1ecb63779763ae29b636,Q17092426,mathlib,W type,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/W/Basic.html#WType
 mathlib:200ee446eb862a2040fd,Q217608,mathlib,fixed points,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Dynamics/FixedPoints/Basic.html#Function.fixedPoints
+mathlib:212296ab2a35a3c4a716,Q420714,mathlib,Akra–Bazzi theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/AkraBazzi/AkraBazzi.html#AkraBazziRecurrence.isBigO_asympBound
 mathlib:2139e4af3af7708c9d8e,Q180953,mathlib,metric space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/Defs.html#MetricSpace
 mathlib:21eec7ae88f2c1c4eca1,Q674689,mathlib,Clifford algebra,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/CliffordAlgebra/Basic.html#CliffordAlgebra
 mathlib:22455818d314c2da00c7,Q1527413,mathlib,Turing degrees,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/TuringDegree.html#TuringDegree
 mathlib:2246fe482d0a5cbfbd7d,Q622849,mathlib,halting problem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/Halting.html#ComputablePred.halting_problem
 mathlib:22bb4df9303f34bf9591,Q1816967,mathlib,Urysohn's lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UrysohnsLemma.html#exists_continuous_zero_one_of_isClosed
+mathlib:22e5cb79cb11539e8836,Q759832,mathlib,solvable group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Solvable.html#Group.IsSolvable
 mathlib:2327f0c601cfe9dfd403,Q192161,mathlib,language,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/Language.html#Language
 mathlib:23385a27b5a6b1d8b6ab,Q382497,mathlib,affine function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/AffineSpace/AffineMap.html#AffineMap
 mathlib:239b9539a12ecb0465e3,Q193878,mathlib,Chinese remainder theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Quotient/Operations.html#Ideal.quotientInfRingEquivPiQuotient
 mathlib:2548f45ae0202a9ae8bf,Q192276,mathlib,positive measure,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/MeasureSpaceDef.html#MeasureTheory.Measure
+mathlib:254d5eeb46c040bbc00b,Q202906,mathlib,homeomorphism,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Homeomorph/Defs.html#IsHomeomorph
 mathlib:26aafb2132e58b3ae34c,Q534112,mathlib,martingale,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Martingale/Basic.html#MeasureTheory.Martingale
 mathlib:271750e0d213e9a85e55,Q190546,mathlib,Cauchy-Schwarz inequality,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/Basic.html#inner_mul_inner_self_le
+mathlib:273287e2c3371966f1c0,Q936434,mathlib,symplectic group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/SymplecticGroup.html#Matrix.symplecticGroup
 mathlib:27581be0c7b205af8d88,Q1227702,mathlib,Dirichlet unit theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/NumberField/Units/DirichletTheorem.html#NumberField.Units.exist_unique_eq_mul_prod
 mathlib:277042f85eea8aa090dc,Q3799278,mathlib,Stieltjes measure,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Stieltjes.html#StieltjesFunction.measure
 mathlib:284b11e6fa048457aa26,Q652446,mathlib,uniform space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Defs.html#UniformSpace
+mathlib:285ee73090dd20f3a221,Q1283623,mathlib,cofinality,https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/Cofinality/Basic.html#Order.cof
+mathlib:28730eb16215d22c4590,Q1667469,mathlib,prime power,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/IsPrimePow.html#IsPrimePow
 mathlib:28777627141a24f9789c,Q1320931,mathlib,combinatorial game,https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Game/Basic.html#SetTheory.Game
+mathlib:287cc4b40ed5c016927c,Q1551745,mathlib,Binomial inverse theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/Invertible.html#Matrix.invOf_add_mul_mul'
+mathlib:288f4ff9d6b1c5ac3435,Q1119050,mathlib,Fodor's lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/Cofinality/Club.html#exists_isStationary_preimage_singleton
 mathlib:291d58cfeb818fb5fab9,Q2662236,mathlib,VC dimension,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SetFamily/Shatter.html#Finset.vcDim
 mathlib:2a4bd98b7d297659e1f4,Q9993851,mathlib,Lax-Milgram theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/LaxMilgram.html#IsCoercive.continuousLinearEquivOfBilin
+mathlib:2a8e7a8d1f81b524fbfd,Q727102,mathlib,Fermat's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/LocalExtr/Basic.html#IsLocalExtr.fderiv_eq_zero
+mathlib:2acaab4b21bdb7f53289,Q190391,mathlib,Central limit theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/CentralLimitTheorem.html#ProbabilityTheory.tendstoInDistribution_inv_sqrt_mul_sum_sub
+mathlib:2adc65e9f1c0f1c141fd,Q173740,mathlib,Cartesian product,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Set/Operations.html#Set.prod
 mathlib:2b4828ba48bedcf1ba6c,Q1057416,mathlib,Eisenstein's criterion,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Polynomial/Eisenstein/Criterion.html#Polynomial.irreducible_of_eisenstein_criterion
 mathlib:2b5919b4bdd193fb8160,Q914517,mathlib,sum of two squares,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/SumTwoSquares.html#Nat.Prime.sq_add_sq
+mathlib:2b968d68ae8cd0d59007,Q1062242,mathlib,Grothendieck topology,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Sites/Grothendieck.html#CategoryTheory.GrothendieckTopology
+mathlib:2bfa9b54bea5a4a79d74,Q7432915,mathlib,Schroeder–Bernstein theorem for measurable spaces,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/MeasurableSpace/Embedding.html#MeasurableEmbedding.schroederBernstein
 mathlib:2c64e7745bac67d20743,Q1952404,mathlib,multilinear map,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Multilinear/Basic.html#MultilinearMap
+mathlib:2c66b78616af06ee0745,Q1217677,mathlib,Fundamental theorem of calculus,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.html#intervalIntegral.integral_eq_sub_of_hasDeriv_right_of_le
 mathlib:2d018cfe7d0d45d4cd8e,Q1530275,mathlib,uniform integrability,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/UniformIntegrable.html#MeasureTheory.UniformIntegrable
 mathlib:2d1c9b5225ebca379307,Q25377495,mathlib,strong law of large numbers,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/StrongLaw.html#ProbabilityTheory.strong_law_ae
+mathlib:2d589213bb86bc045913,Q858656,mathlib,commutative ring,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#CommRing
 mathlib:2d5c13995deaa5a825ca,Q1142704,mathlib,local ring,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/LocalRing/Defs.html#IsLocalRing
+mathlib:2db2b449b7007018fb8a,Q1038716,mathlib,Identity theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Analytic/IsolatedZeros.html#AnalyticOnNhd.eqOn_of_preconnected_of_frequently_eq
+mathlib:2f172f28d568fcea76ac,Q66707394,mathlib,Countably infinite,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Basic/Countable/Defs.html#Countable
+mathlib:2fd6a880942cfa30932d,Q5566491,mathlib,Glaisher's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Enumerative/Partition/Glaisher.html#Nat.Partition.card_restricted_eq_card_countRestricted
 mathlib:3074f6344eee560cca8a,Q1032886,mathlib,Hales-Jewett theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/HalesJewett.html#Combinatorics.Line.exists_mono_in_high_dimension
 mathlib:30878611ad11a08ec93c,Q716171,mathlib,Erdős–Ginzburg–Ziv theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/ErdosGinzburgZiv.html#ZMod.erdos_ginzburg_ziv
+mathlib:30eadd19bca58c553381,Q193910,mathlib,Euler's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/Finite/Basic.html#Nat.ModEq.pow_totient
 mathlib:30ed5a8abd01b810ef7a,Q426221,mathlib,reflection,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/Projection/Reflection.html#Submodule.reflection
+mathlib:314d92f84a16db6d2610,Q7315530,mathlib,residue field,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/LocalRing/ResidueField/Defs.html#IsLocalRing.ResidueField
 mathlib:3161534e9918962f2919,Q1589600,mathlib,structure of finitely generated abelian groups,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/FiniteAbelian/Basic.html#AddCommGroup.equiv_free_prod_directSum_zmod
 mathlib:3199f5e50624000839a0,Q188276,mathlib,strong pigeonhole principle,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Pigeonhole.html#Fintype.exists_lt_card_fiber_of_mul_lt_card
 mathlib:31ba784ecab3a1300310,Q203920,mathlib,boundary of a manifold,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/IsManifold/InteriorBoundary.html#ModelWithCorners.boundary
 mathlib:31e036b00c1e08e1e855,Q121499459,mathlib,Submonoid,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Submonoid/Defs.html#Submonoid
 mathlib:328d9db2045e8f883841,Q744960,mathlib,associative algebra over a commutative ring,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Algebra/Defs.html#Algebra
+mathlib:332d8a2a4ffbb0318834,Q1471282,mathlib,Radon's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Convex/Radon.html#Convex.radon_partition
 mathlib:333f3f370a25a02ba73d,Q133250,mathlib,sequence,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Seq/Defs.html#Stream'.Seq
 mathlib:344f327b8114e94e3177,Q357858,mathlib,adjunction,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Adjunction/Basic.html#CategoryTheory.Adjunction
+mathlib:350c2dc3900b090cd7bd,Q203425,mathlib,unit circle,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Circle.html#Circle
 mathlib:3529af09e8b2b32fc663,Q764287,mathlib,van der Waerden theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/HalesJewett.html#Combinatorics.exists_mono_homothetic_copy
+mathlib:361edc48c63a7666923e,Q1896455,mathlib,Varignon's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/AffineSpace/Midpoint.html#midpoint_midpoint_midpoint_rotate
+mathlib:362d952c22bde73fc65b,Q609612,mathlib,Knaster–Tarski theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/FixedPoints.html#fixedPoints.completeLattice
 mathlib:365235977a954cec6690,Q3782642,mathlib,ordered ring,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Order/Ring/Defs.html#OrderedRing
 mathlib:366f090f01b524fc507d,Q837924,mathlib,bilinear form,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/BilinearMap.html#LinearMap.BilinForm
+mathlib:373324610b4dc3b8ca65,Q25378679,mathlib,Euler's theorem on homogeneous functions,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/LineDeriv/Basic.html#HasFDerivAt.apply_self_eq_nsmul_of_homogeneous
 mathlib:37347188bead5b5d28e1,Q305936,mathlib,$L^p$ space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/LpSpace/Basic.html#MeasureTheory.Lp
+mathlib:375ba7984d2dd4b1f121,Q1065257,mathlib,Squeeze theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Order/Basic.html#tendsto_of_tendsto_of_tendsto_of_le_of_le'
+mathlib:375fd337cfdacbcaa169,Q381892,mathlib,Compact space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Filter.html#CompactSpace
 mathlib:37969bf328ae29dc7ce2,Q127915480,mathlib,Giry monad,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/GiryMonad.html#MeasureTheory.Measure.instMeasurableSpace
+mathlib:379f9ac6757fe89328fd,Q6813106,mathlib,Mellin inversion theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/MellinInversion.html#mellinInv_mellin_eq
+mathlib:37a2f572fadd32952bb2,Q3527217,mathlib,M. Riesz extension theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Convex/Cone/Extension.html#riesz_extension
 mathlib:37cabdb9bbc43d46be62,Q2444982,mathlib,Noetherian module,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Noetherian/Defs.html#IsNoetherian
+mathlib:38707e11ebd625652a24,Q842953,mathlib,Lebesgue's density theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Covering/Besicovitch.html#Besicovitch.ae_tendsto_measure_inter_div
+mathlib:39ad4e2c9107b91aad04,Q386292,mathlib,Prime number theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LSeries/WeakPNT.html#Chebyshev.isEquivalent_theta_id
+mathlib:3a2034973d24c44c7835,Q810431,mathlib,Basel problem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/ZetaValues.html#hasSum_zeta_two
 mathlib:3a6c6a7c42960c1e228b,Q1155772,mathlib,scheme,https://leanprover-community.github.io/mathlib4_docs/Mathlib/AlgebraicGeometry/Scheme.html#AlgebraicGeometry.Scheme
 mathlib:3b5151b2eb54ab252964,Q206816,mathlib,continued fraction,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/ContinuedFractions/Basic.html#ContFract
 mathlib:3cd279da31fc73ce7ff3,Q186152,mathlib,array,https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#Array
+mathlib:3d2ddb886fec891469aa,Q1097021,mathlib,Minkowski's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Group/GeometryOfNumbers.html#MeasureTheory.exists_ne_zero_mem_lattice_of_measure_mul_two_pow_lt_measure
 mathlib:3d2f262f3fdf53caec5f,Q1068976,mathlib,Nullstellensatz,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Nullstellensatz.html#MvPolynomial.vanishingIdeal_zeroLocus_eq_radical
 mathlib:3f23742e4fbcc99e153f,Q319913,mathlib,convex function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Convex/Function.html#ConvexOn
 mathlib:3fa106a4abe1417e5327,Q7888360,mathlib,structure theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/PID.html#Module.equiv_free_prod_directSum
 mathlib:409835260aba65a604b5,Q270513,mathlib,Catalan numbers,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Enumerative/Catalan.html#catalan
+mathlib:417ecd055b866a20ecd1,Q4115724,mathlib,generalized continued fraction,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/ContinuedFractions/Basic.html#GenContFract
 mathlib:42964037f96c4b851e9c,Q2027347,mathlib,optional stopping theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Martingale/OptionalStopping.html#MeasureTheory.submartingale_iff_expected_stoppedValue_mono
 mathlib:42bc79e472df2fabb40f,Q3754530,mathlib,closed map,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#IsClosedMap
 mathlib:43186c2deffd7a437778,Q9363284,mathlib,Riemann-Lebesgue lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/RiemannLebesgueLemma.html#tendsto_integral_exp_inner_smul_cocompact
+mathlib:444e26b191e583fc16a9,Q7660749,mathlib,Sylvester's determinant theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/SchurComplement.html#Matrix.det_one_add_mul_comm
 mathlib:45cefd539252ad029cbf,Q2004664,mathlib,Kolmogorov's $0$-$1$ law,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Independence/ZeroOne.html#ProbabilityTheory.measure_zero_or_one_of_measurableSet_limsup_atTop
 mathlib:466aa03e3fdac454fd5a,Q1003025,mathlib,power series,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/PowerSeries/Basic.html#PowerSeries
+mathlib:468a9471bba3cd912627,Q869647,mathlib,Szpilrajn extension theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/Extension/Linear.html#extend_partialOrder
+mathlib:469597cac4ff4d4fd7b8,Q660730,mathlib,subspace topology,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Induced.html#TopologicalSpace.induced
 mathlib:470e269daef1d4fe372f,Q1341771,mathlib,Schwarz lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Schwarz.html#Complex.abs_le_abs_of_mapsTo_ball_self
 mathlib:47a9b5e028c704280bcf,Q5637553,mathlib,convergence in probability,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/ConvergenceInMeasure.html#MeasureTheory.TendstoInMeasure
 mathlib:47ca82e80e4426788aad,Q1369621,mathlib,Schwartz space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Distribution/SchwartzSpace.html#SchwartzMap
 mathlib:490433e2fbe16f05d1a5,Q1138961,mathlib,quotient group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/QuotientGroup/Defs.html#QuotientGroup.Quotient.group
+mathlib:492c5dc432e0d28cd1a9,Q1747745,mathlib,Second category,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/GDelta/Basic.html#IsMeagre
+mathlib:49ded48ec157bce05362,Q320369,mathlib,Clopen set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#IsClopen
+mathlib:49ff31884fcd6b896b0c,Q859122,mathlib,Cauchy–Hadamard theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Analytic/RadiusLiminf.html#FormalMultilinearSeries.radius_inv_eq_limsup
 mathlib:4b7f6d1c1f0dfa47ca84,Q170198,mathlib,infinite sum,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/InfiniteSum/Defs.html#HasSum
 mathlib:4b9d37b90532effd1f65,Q320346,mathlib,closure,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#closure
+mathlib:4bc479372ff48c7a8f43,Q2631152,mathlib,Carathéodory's extension theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/OuterMeasure/OfAddContent.html#MeasureTheory.AddContent.measure_eq
+mathlib:4c6966fd6461fef36d33,Q253214,mathlib,Heine–Borel theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Module/FiniteDimension.html#FiniteDimensional.proper
 mathlib:4d44d1424b7a802505eb,Q355020,mathlib,probability measure,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Typeclasses/Probability.html#MeasureTheory.IsProbabilityMeasure
 mathlib:4d5aa8d65018e26b7fd0,Q2530089,mathlib,separable polynomial,https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/Separable.html#Polynomial.Separable
 mathlib:4e28496d4a20e32c31c8,Q7825039,mathlib,topological module,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/MulAction.html#ContinuousSMul
 mathlib:4e6e8be7a5c3cbdd589d,Q189569,mathlib,basis,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Basis/Defs.html#Module.Basis
+mathlib:4f7a7bf74ff95ed10224,Q4878586,mathlib,Beck's monadicity theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Monad/Monadicity.html#CategoryTheory.Monad.monadicOfCreatesGSplitCoequalizers
+mathlib:4fdc78e8c1fff382650f,Q862761,mathlib,Interior (topology),https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#interior
+mathlib:4fe9cec2c5470431cd46,Q1346677,mathlib,Tietze extension theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/TietzeExtension.html#BoundedContinuousFunction.exists_extension_norm_eq_of_isClosedEmbedding
 mathlib:50d4919a0f71e4353fed,Q658429,mathlib,(smooth) vector bundle,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/VectorBundle/Basic.html#ContMDiffVectorBundle
 mathlib:5152ad1e6567a7263b80,Q1052579,mathlib,unique factorisation domain,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/UniqueFactorizationDomain/Defs.html#UniqueFactorizationMonoid
+mathlib:516ca0fa309564c5f843,Q943246,mathlib,Wedderburn's little theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/LittleWedderburn.html#littleWedderburn
+mathlib:51815af87cc02c169dcf,Q657482,mathlib,Abel–Ruffini theorem,https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/AbelRuffini.html#AbelRuffini.exists_not_solvable_by_rad
 mathlib:5184984a75101471a1c5,Q1065144,mathlib,matching,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Matching.html#SimpleGraph.Subgraph.IsMatching
+mathlib:51a73a1fc36094bc16a6,Q181296,mathlib,abelian group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Defs.html#CommGroup
+mathlib:52ccd25df85c85fd1cd4,Q179208,mathlib,Cayley's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Subgroup.html#Equiv.Perm.subgroupOfMulAction
+mathlib:52f6f7b65c2c3a49bfd4,Q1572357,mathlib,Locally convex,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/Module/LocallyConvex.html#LocallyConvexSpace
+mathlib:535905ee038044d4d91f,Q976607,mathlib,Erdős–Szekeres theorem,https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/AscendingDescendingSequences.html#Theorems100.erdos_szekeres
 mathlib:5584967f7a5b85d82ef2,Q4736615,mathlib,alternating map,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Alternating/Basic.html#AlternatingMap
 mathlib:56187c73d7f4b93d6e2e,Q619436,mathlib,quotient ring,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Quotient/Defs.html#Ideal.Quotient.ring
 mathlib:572f7f4a304e11ae070a,Q1393796,mathlib,quotient space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Quotient/Defs.html#Submodule.hasQuotient
 mathlib:5869aee70ab286768b3e,Q17156650,mathlib,Sauer-Shelah lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SetFamily/Shatter.html#Finset.card_shatterer_le_sum_vcDim
+mathlib:58b756ed64d24439ba62,Q2226868,mathlib,Geometric mean theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.html#EuclideanGeometry.dist_sq_eq_dist_mul_dist_of_angle_eq_pi_div_two
 mathlib:594eaf483f9adf6bb21a,Q765987,mathlib,Heine-Cantor theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/HeineCantor.html#CompactSpace.uniformContinuous_of_continuous
 mathlib:59c71b89d7847b8b893d,Q524607,mathlib,general linear group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/GeneralLinearGroup.html#LinearMap.GeneralLinearGroup
+mathlib:59de3d3e914ffd60a8a7,Q3054889,mathlib,measurable set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/MeasurableSpace/Defs.html#MeasurableSet
 mathlib:5b208eb587c020f26707,Q1055807,mathlib,representation,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RepresentationTheory/Basic.html#Representation
 mathlib:5b25337533493cf950b0,Q836088,mathlib,characteristic p,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/CharP/Defs.html#CharP
 mathlib:5b4af6d8e6eae1cbe5a3,Q2471737,mathlib,Carathéodory's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Convex/Caratheodory.html#convexHull_eq_union
 mathlib:5b5776441570ba6b07c9,Q11352,mathlib,angle,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.html#InnerProductGeometry.angle
 mathlib:5c70f4cf9b9e0c8b7e43,Q1065966,mathlib,third isomorphism theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/QuotientGroup/Basic.html#QuotientGroup.quotientQuotientEquivQuotient
 mathlib:5c729a394f651a01f08f,Q1052678,mathlib,Baire theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Baire/Lemmas.html#dense_iInter_of_isOpen
+mathlib:5c80f2bac61b220a4f88,Q133871,mathlib,normal distribution,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Distributions/Gaussian/Real.html#ProbabilityTheory.gaussianReal
 mathlib:5cfc5d7a33d9bb903427,Q816063,mathlib,Bell numbers,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Enumerative/Bell.html#Multiset.bell
+mathlib:5d61975dd85208d509f9,Q571124,mathlib,simple group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Subgroup/Simple.html#IsSimpleGroup
 mathlib:5dd8c9f3ff47c42d2983,Q727035,mathlib,adjacency matrix,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/AdjMatrix.html#SimpleGraph.adjMatrix
 mathlib:5e16b82c44a05267936a,Q62931187,mathlib,Triangle removal lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Triangle/Removal.html#SimpleGraph.triangle_removal
 mathlib:5e5beb9381bd02c8e31b,Q1244890,mathlib,rational number,https://leanprover-community.github.io/mathlib4_docs/Batteries/Data/Rat/Basic.html#Rat
@@ -1053,36 +1128,66 @@ mathlib:5ea78b6dc23745ca5b6d,Q858223,mathlib,cluster point,https://leanprover-co
 mathlib:5f5c957b6f1cbe0bd62a,Q1046291,mathlib,topological group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/Group/Defs.html#IsTopologicalGroup
 mathlib:60bee7e8316bb6233839,Q1893717,mathlib,Rice theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/Halting.html#ComputablePred.rice
 mathlib:628d5dedad5d6ac688c0,Q93344,mathlib,trigonometric functions,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Trigonometric.html#Real.sin
+mathlib:630c44332aa34d8554e6,Q188295,mathlib,Fermat's little theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/Finite/Basic.html#ZMod.pow_card_sub_one_eq_one
 mathlib:6332d30daedfd30034ac,Q5872687,mathlib,hitting time,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Process/HittingTime.html#MeasureTheory.hitting
+mathlib:63543930b3e01411dcb8,Q77613467,mathlib,topological subspace,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Induced.html#instTopologicalSpaceSubtype
+mathlib:63fa53c367f01b55c2ed,Q909601,mathlib,tangent space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/IsManifold/Basic.html#TangentSpace
+mathlib:643957c24af06f00acd1,Q2253746,mathlib,Bertrand's ballot theorem,https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/BallotProblem.html#Ballot.ballot_problem
 mathlib:644bf377cecebb5b62a7,Q220680,mathlib,contraction mapping theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/Contracting.html#ContractingWith.exists_fixedPoint
+mathlib:65766b7202b931812bfb,Q187235,mathlib,Riemann zeta function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LSeries/RiemannZeta.html#riemannZeta
 mathlib:658d6bb2e51136d29505,Q21086747,mathlib,Borel sigma-algebra,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.html#BorelSpace
+mathlib:6613dc28a58cd7bb85a1,Q660799,mathlib,Darboux's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/Darboux.html#exists_hasDerivWithinAt_eq_of_le_of_ge
+mathlib:662f043351840e427d6d,Q320357,mathlib,Closed set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#IsClosed
 mathlib:66bde6c2ae7e056f92df,Q326908,mathlib,Hausdorff space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Separation/Hausdorff.html#T2Space
 mathlib:66ef6a9a17e5413b0053,Q1321469,mathlib,order topology,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Order/Basic.html#OrderTopology
+mathlib:67b67518aa5208ade007,Q49008,mathlib,Prime number,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Prime/Defs.html#Nat.Prime
 mathlib:68fdc755841dab81dc31,Q1203540,mathlib,maximal ideal,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Maximal.html#Ideal.IsMaximal
+mathlib:69a37d64bb9337915853,Q209675,mathlib,Dirac delta function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Distribution/Distribution.html#Distribution.delta
 mathlib:6b298c5aac6366943e9b,Q136089025,mathlib,Hindman's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Hindman.html#Hindman.FS_partition_regular
+mathlib:6b809e44fad64de1dad4,Q1568811,mathlib,Hahn decomposition theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/VectorMeasure/Decomposition/Hahn.html#MeasureTheory.SignedMeasure.exists_isCompl_positive_negative
+mathlib:6ba00cb1b080e410366c,Q1077462,mathlib,König's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/Order.html#Cardinal.sum_lt_prod
 mathlib:6ba16b7b59976d2e9331,Q207440,mathlib,hash map,https://leanprover-community.github.io/mathlib4_docs/Std/Data/HashMap/Basic.html#Std.HashMap
+mathlib:6d2f4898a464e9292456,Q1766814,mathlib,Smn theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/PartrecCode.html#Nat.Partrec.Code.smn
+mathlib:6d2fd951ed1accc9ccee,Q2226800,mathlib,Schur–Zassenhaus theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/SchurZassenhaus.html#Subgroup.exists_left_complement'_of_coprime
 mathlib:6df947dc4d675c863752,Q1996100,mathlib,splitting field,https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/SplittingField/Construction.html#Polynomial.SplittingField
 mathlib:6e0849a57438a3d0593f,Q746550,mathlib,tangent bundle,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/IsManifold/Basic.html#TangentBundle
 mathlib:6e3c7d85f5f0d413e6fa,Q4378868,mathlib,Phragmen-Lindelöf principle,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/PhragmenLindelof.html#PhragmenLindelof.horizontal_strip
+mathlib:6e71eff50da8cf58cb89,Q25378690,mathlib,Ionescu-Tulcea theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Kernel/IonescuTulcea/Traj.html#ProbabilityTheory.Kernel.traj
+mathlib:6f4093e2c0ab4b5cc177,Q643826,mathlib,Slutsky's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/ConvergenceInDistribution.html#MeasureTheory.TendstoInDistribution.continuous_comp_prodMk_of_tendstoInMeasure_const
 mathlib:6f8ea2c261663c93b9e0,Q175199,mathlib,variance of a real-valued random variable,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Moments/Variance.html#ProbabilityTheory.variance
 mathlib:70284f3a58e465da53bb,Q170058,mathlib,continuous function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#Continuous
+mathlib:7031c8c729abd87959d0,Q3527215,mathlib,Hilbert projection theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/Projection/Minimal.html#exists_norm_eq_iInf_of_complete_convex
 mathlib:71ee83eef76dc8ee9334,Q1163608,mathlib,minimal polynomial,https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/Minpoly/Basic.html#minpoly
 mathlib:72463ef559e7054517f2,Q720469,mathlib,Chevalley-Warning theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/ChevalleyWarning.html#char_dvd_card_solutions
 mathlib:7254490f3f4ff4f9846f,Q1411887,mathlib,uniform convergence,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/UniformConvergence.html#TendstoUniformly
 mathlib:72bf4b8ffb45a439273d,Q1071270,mathlib,change of variables formula,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/Jacobian.html#MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul
+mathlib:72ce89024082dcfa53d0,Q11352023,mathlib,Vitali convergence theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/UnifTight.html#MeasureTheory.tendstoInMeasure_iff_tendsto_Lp
+mathlib:72d1e37d054021122dda,Q912083,mathlib,ideal class group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/ClassGroup/Basic.html#ClassGroup
 mathlib:732db37e7b10bcbb754d,Q217847,mathlib,Cauchy sequence,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Cauchy.html#CauchySeq
+mathlib:735aebc9e29252283e5d,Q670235,mathlib,Fundamental theorem of arithmetic,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/UniqueFactorizationDomain/Basic.html#UniqueFactorizationMonoid.factors_unique
 mathlib:739dc41ab79aee0319ee,Q190026,mathlib,Euler's totient function ($\varphi$),https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Totient.html#Nat.totient
 mathlib:74c681bb7c77a419d6c9,Q1570472,mathlib,primitive recursive function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/Primrec.html#Primrec
+mathlib:750ddf33340859278e6a,Q203484,mathlib,Laplacian,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/Laplacian.html#InnerProductSpace.laplacianWithin
 mathlib:75e485d1acd8d58367b3,Q5319493,mathlib,Dyson transform,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/ETransform.html#Finset.addDysonETransform
+mathlib:761f47bd1e6f0647c9d4,Q3527230,mathlib,Von Staudt–Clausen theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Bernoulli.html#Bernoulli.vonStaudt_clausen
+mathlib:76b5ffd7a0fce72a87e7,Q2379132,mathlib,Going-up and going-down theorems,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/GoingDown.html#Algebra.HasGoingDown.of_comap_localRingHom_surjective
+mathlib:772f2e8a48d2f32b84e3,Q205692,mathlib,Poisson distribution,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Distributions/Poisson/Basic.html#ProbabilityTheory.poissonMeasure
 mathlib:77b065fbddaa0c526f73,Q1780005,mathlib,comma category,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Comma/Basic.html#CategoryTheory.Comma
+mathlib:78638f16e9c9cee514aa,Q1752621,mathlib,Sylvester's law of inertia,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/QuadraticForm/Real.html#QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared
+mathlib:790061035d4aabfa9486,Q673444,mathlib,Dense subspace,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#Dense
 mathlib:7953c8c96f9a80484229,Q1052692,mathlib,filter,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/Filter/Defs.html#Filter
 mathlib:797ab95bf24b099eda59,Q1138992,mathlib,Lucas-Lehmer primality test,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LucasLehmer.html#lucas_lehmer_sufficiency
+mathlib:79ac7de3c818bd6ac500,Q43260,mathlib,polynomial,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Polynomial/Basic.html#Polynomial
+mathlib:79cec8fcf1b856686b92,Q2584477,mathlib,construction of the real numbers,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Basic/Real/Basic.html#Real
 mathlib:7ab58f3433efa6043e79,Q1322614,mathlib,limits,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Limits/IsLimit.html#CategoryTheory.Limits.IsLimit
 mathlib:7aba76fc3070a9311de7,Q622679,mathlib,Lie group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/Algebra/LieGroup.html#LieGroup
 mathlib:7ad2bd8327b77c7f7040,Q472883,mathlib,quadratic reciprocity,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.html#legendreSym.quadratic_reciprocity
 mathlib:7ba43f86af46ac5078da,Q91256217,mathlib,uniformly continuous function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/Pseudo/Defs.html#Metric.uniformContinuous_iff
 mathlib:7c0ac8f416b323b0fe82,Q931001,mathlib,inverse function theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/InverseFunctionTheorem/FDeriv.html#HasStrictFDerivAt.to_localInverse
+mathlib:7c4a1c6ec29ded2878de,Q510197,mathlib,Tutte theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Tutte.html#SimpleGraph.tutte
+mathlib:7c5fb5237a416f888b59,Q1057919,mathlib,Sylow theorems,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Sylow.html#card_sylow_modEq_one
 mathlib:7cfa23d241e4e823406c,Q204034,mathlib,hyperbolic trigonometric functions,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Trigonometric.html#Real.sinh
+mathlib:7d17f80f588a385b8fc1,Q339011,mathlib,symmetric matrix,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/Symmetric.html#Matrix.IsSymm
 mathlib:7d191dfb2caa691e214a,Q318598,mathlib,abelianization,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Abelianization/Defs.html#Abelianization
 mathlib:7d84f4f8159ba7519e73,Q2226786,mathlib,Sperner's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SetFamily/LYM.html#IsAntichain.sperner
 mathlib:7db7e5c1c1c8d953c030,Q320577,mathlib,Yoneda embedding,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Yoneda.html#CategoryTheory.yoneda
@@ -1091,26 +1196,48 @@ mathlib:7e829a48f6f543d98e7a,Q272404,mathlib,finite set,https://leanprover-commu
 mathlib:7f88a697283ab58357f4,Q192760,mathlib,fundamental theorem of algebra,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Polynomial/Basic.html#Complex.isAlgClosed
 mathlib:7fd684afcec96f861f68,Q2039387,mathlib,extended real number,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/EReal/Basic.html#EReal
 mathlib:7fe968553085550481bb,Q3291120,mathlib,Dirichlet class number formula,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/NumberField/DedekindZeta.html#NumberField.tendsto_sub_one_mul_dedekindZeta_nhdsGT
+mathlib:8027fa39c102d0617cae,Q3773677,mathlib,congruence of integers,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Int/ModEq.html#Int.ModEq
+mathlib:803afcab4662a2b47728,Q505798,mathlib,Lagrange's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Coset/Card.html#Subgroup.card_subgroup_dvd_card
 mathlib:804ed9771528f2fb6b7c,Q1076611,mathlib,limit infimum and supremum,https://leanprover-community.github.io/mathlib4_docs/order/liminf_limsup.html
 mathlib:80543533e091f8a45405,Q664495,mathlib,Lie algebra,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Lie/Basic.html#LieAlgebra
 mathlib:80703bac2e40fb47ff6e,Q868169,mathlib,group morphism,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Hom/Defs.html#MonoidHom
 mathlib:809ee2ff784a436aab02,Q2740469,mathlib,sequential space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Sequences.html#SequentialSpace
+mathlib:814b22a3e40d80556bde,Q3527241,mathlib,Krull's principal ideal theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/KrullsHeightTheorem.html#Ideal.height_le_one_of_isPrincipal_of_mem_minimalPrimes
 mathlib:82ee21754c30f41cede1,Q576478,mathlib,Liouville theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Liouville.html#Differentiable.apply_eq_apply_of_bounded
+mathlib:831757f9a73aa2de5d6f,Q5445112,mathlib,Fernique's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Distributions/Gaussian/Fernique.html#ProbabilityTheory.IsGaussian.exists_integrable_exp_sq
 mathlib:835e212a1787c5ee6b79,Q161172,mathlib,ring,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#Ring
 mathlib:8363af320698e4be621a,Q91259930,mathlib,Hölder continuity,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/Holder.html#HolderWith
+mathlib:841d2230cb61a4434353,Q1148456,mathlib,computable function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/Partrec.html#Computable
 mathlib:8440ad6e0996f34ae6d1,Q210857,mathlib,convolution,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Convolution.html#MeasureTheory.convolution
+mathlib:847a323a39dd75179290,Q3527118,mathlib,Mahler's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Padics/MahlerBasis.html#PadicInt.hasSum_mahler
 mathlib:851507502dbf3cd927e0,Q1268618,mathlib,Dyck words,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Enumerative/DyckWord.html#DyckWord
 mathlib:857bb270eb4370ca205e,Q867345,mathlib,Euclidean domain,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/EuclideanDomain/Defs.html#EuclideanDomain
+mathlib:8636dd97af4756f6cd2b,Q537618,mathlib,Banach–Alaoglu theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Module/WeakDual.html#WeakDual.isCompact_polar
+mathlib:865db713bd31519df8c6,Q1139334,mathlib,almost everywhere,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/OuterMeasure/AE.html#MeasureTheory.ae
 mathlib:869b4913331e7f182239,Q1477053,mathlib,Arzela-Ascoli theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/ContinuousMap/Bounded/ArzelaAscoli.html#BoundedContinuousFunction.arzela_ascoli
 mathlib:86fa96cb46cbb6c43728,Q12916,mathlib,real number,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Real/Basic.html#Real
 mathlib:8734550c7dc1e0890f52,Q249514,mathlib,Chebyshev inequality,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Moments/Variance.html#ProbabilityTheory.meas_ge_le_variance_div_sq
+mathlib:877670c5d425a49d6082,Q847073,mathlib,Euclidean distance,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/PiL2.html#EuclideanSpace.dist_eq
 mathlib:87a61f5dbaf42a6da9e0,Q751120,mathlib,Roth's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/Corner/Roth.html#roth_3ap_theorem_nat
 mathlib:88347d1b718ee812ff35,Q466109,mathlib,subgroup,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Subgroup/Defs.html#Subgroup
+mathlib:886e68fe8ed3b4d08c2c,Q2919401,mathlib,Ostrowski's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/RatFunc/Ostrowski.html#RatFunc.valuation_isEquiv_infty_or_adic
 mathlib:8892aab3b7edee603e44,Q772232,mathlib,conditional expectation,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.html#MeasureTheory.condExp
+mathlib:894baa704eea907927eb,Q4950096,mathlib,Bourbaki–Witt theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/BourbakiWitt.html#ChainCompletePartialOrder.nonempty_fixedPoints_of_inflationary
+mathlib:89ee89069a8d1a7e5a2f,Q1816952,mathlib,Schur's lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Preadditive/Schur.html#CategoryTheory.finrank_endomorphism_simple_eq_one
+mathlib:8a04ff752edcdf01b07c,Q167,mathlib,Pi,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.html#Real.pi
+mathlib:8abf56a247ee4126b0e0,Q3527250,mathlib,Hadamard three-lines theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Hadamard.html#Complex.HadamardThreeLines.norm_le_interpStrip_of_mem_verticalClosedStrip
+mathlib:8ae59c3462e8ab352299,Q5463860,mathlib,Focal subgroup theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Focal.html#Subgroup.commutator_inf_eq_focalSubgroup
+mathlib:8b478a5d0626ffb6e74d,Q746083,mathlib,homotopy,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Homotopy/Basic.html#ContinuousMap.Homotopy
 mathlib:8b63fe17513bf314c0c0,Q178546,mathlib,determinant,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/Determinant/Basic.html#Matrix.det
+mathlib:8b73e91efe48aa59ac69,Q1780743,mathlib,compact operator,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Operator/Compact/Basic.html#IsCompactOperator
+mathlib:8bfa4db967bbde2c13b5,Q875399,mathlib,Boundary (topology),https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#frontier
 mathlib:8d03e26222c08cd9b7fa,Q288465,mathlib,group action,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Action/Defs.html#MulAction
+mathlib:8dd097f74e73e15e2d1d,Q17005116,mathlib,Birkhoff's representation theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/Birkhoff.html#LatticeHom.birkhoffSet
 mathlib:8df14bf46858bdbbc339,Q10567583,mathlib,small category,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Category/Basic.html#CategoryTheory.SmallCategory
 mathlib:8e1af425c7d17f2d629c,Q625303,mathlib,independent events,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Independence/Basic.html#ProbabilityTheory.iIndepSet
+mathlib:8eba089c8c2257036377,Q468391,mathlib,Bolzano–Weierstrass theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/Sequences.html#tendsto_subseq_of_bounded
+mathlib:8ecbbd948b199deee4ac,Q104752,mathlib,Coprime integers,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Coprime/Basic.html#IsCoprime
+mathlib:8fa98f0a718281ea0fad,Q2256541,mathlib,convex cone,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Convex/Cone/Basic.html#ConvexCone
 mathlib:8fb15dc4d13e585b61a4,Q1426292,mathlib,Banach-Steinhaus theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Operator/BanachSteinhaus.html#banach_steinhaus
 mathlib:8ff835ad3d5341c3ee56,Q1194212,mathlib,ring morphism,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Hom/Defs.html#RingHom
 mathlib:903b16a73e5723886c86,Q656645,mathlib,Hilbert basis theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Polynomial/Basic.html#Polynomial.isNoetherianRing
@@ -1118,12 +1245,17 @@ mathlib:905d1d1ecc9216445fad,Q674533,mathlib,inverse trigonometric functions,htt
 mathlib:90c1758fac6c39eef3c7,Q15912343,mathlib,convergence in distribution,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/ProbabilityMeasure.html#MeasureTheory.ProbabilityMeasure.tendsto_iff_forall_integral_tendsto
 mathlib:9144359189c8073300a8,Q2997817,mathlib,perfect closure,https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/PerfectClosure.html#PerfectClosure
 mathlib:914a2ade2cd095c66f80,Q147978,mathlib,Zariski topology,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Spectrum/Prime/Topology.html#PrimeSpectrum.zariskiTopology
+mathlib:9179210d45f4040ec479,Q184743,mathlib,periodic function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Periodic.html#Function.Periodic
 mathlib:91c2e70337d0744e54f2,Q729271,mathlib,context-free language,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/ContextFreeGrammar.html#Language.IsContextFree
+mathlib:92e65b5c03a3e3f00250,Q4830725,mathlib,Ax–Grothendieck theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/AxGrothendieck.html#ax_grothendieck_zeroLocus
 mathlib:93574a60f1d309e1bfd5,Q1050230,mathlib,maximum modulus principle,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/AbsMax.html#Complex.eventually_eq_of_isLocalMax_norm
 mathlib:939394e2dc86a1e7996d,Q191780,mathlib,ordinal,https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Ordinal/Basic.html#Ordinal
 mathlib:93ba67140d4e89f5c313,Q83478,mathlib,group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Defs.html#Group
+mathlib:94b93fa8a28328d1f267,Q776578,mathlib,Wedderburn–Artin theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/SimpleModule/WedderburnArtin.html#IsSemisimpleRing.exists_algEquiv_pi_matrix_divisionRing
 mathlib:94e102b4b7267a55acf2,Q889019,mathlib,Bochner integral,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/Bochner/Basic.html#MeasureTheory.integral
 mathlib:971fde44cfebd122aee3,Q110765110,mathlib,first-order formula,https://leanprover-community.github.io/mathlib4_docs/Mathlib/ModelTheory/Syntax.html#FirstOrder.Language.Formula
+mathlib:97d9c68cafc92eb14800,Q237193,mathlib,exponential distribution,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Distributions/Exponential.html#ProbabilityTheory.expMeasure
+mathlib:98436d820b6e2adde271,Q26708,mathlib,Binomial theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Choose/Sum.html#add_pow
 mathlib:9863da230daa9fe4d87b,Q656772,mathlib,Cayley-Hamilton theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.html#Matrix.aeval_self_charpoly
 mathlib:987e9d7e1eddfded4d53,Q565186,mathlib,Hausdorff dimension,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/HausdorffDimension.html#dimH
 mathlib:98c87ccfe83cb2fbd24c,Q1068118,mathlib,Fatou's lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/Lebesgue/Add.html#MeasureTheory.lintegral_liminf_le
@@ -1131,54 +1263,102 @@ mathlib:98e0cee1ad0bf5ea5086,Q1509647,mathlib,adjoint operator,https://leanprove
 mathlib:9921ac16a62c96183821,Q289093,mathlib,localization,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/MonoidLocalization/Basic.html#Localization
 mathlib:997329f34d8751496cda,Q1333055,mathlib,Semiring,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#Semiring
 mathlib:9a36feee3513fb9b6c67,Q193286,mathlib,Rolle's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/LocalExtr/Rolle.html#exists_deriv_eq_zero
+mathlib:9a6e85dbb945e59e4423,Q1063579,mathlib,Dirichlet character,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/DirichletCharacter/Basic.html#DirichletCharacter
+mathlib:9b7ced6be87f145bcdc5,Q1306095,mathlib,Whitney embedding theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/WhitneyEmbedding.html#exists_embedding_euclidean_of_compact
+mathlib:9be8bf3d6a5b72baf256,Q1727461,mathlib,Intersecting secants theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Sphere/Power.html#EuclideanGeometry.mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_zero
 mathlib:9bf3df608379e51114b4,Q207348,mathlib,Semigroup,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Defs.html#Semigroup
+mathlib:9cb07de9b82c725c7905,Q858052,mathlib,Cantor's intersection theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Compactness/Compact.html#IsCompact.nonempty_sInter_of_directed_nonempty_isCompact_isClosed
+mathlib:9dcd7091baa874c977c7,Q132427,mathlib,Rademacher's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/Rademacher.html#LipschitzOnWith.ae_differentiableWithinAt
 mathlib:9de260c6519a82dba4d9,Q1974087,mathlib,removable singularity,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/RemovableSingularity.html#Complex.differentiableOn_update_limUnder_insert_of_isLittleO
+mathlib:9e1bbaa07dedc5de422a,Q570779,mathlib,Vieta's formulas,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Polynomial/Vieta.html#Multiset.prod_X_add_C_eq_sum_esymm
+mathlib:9e4d5d59c7441a949db5,Q872088,mathlib,Boolean prime ideal theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/PrimeSeparator.html#DistribLattice.prime_ideal_of_disjoint_filter_ideal
+mathlib:9ecfe7d018e2c0d741fa,Q127244,mathlib,Gδ set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/GDelta/Basic.html#IsGδ
+mathlib:9fa3886d2466f25210b6,Q1472120,mathlib,Hellinger–Toeplitz theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/Symmetric.html#LinearMap.IsSymmetric.continuous
+mathlib:9fb4f479beb411e35507,Q1933521,mathlib,Kleene's recursion theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/PartrecCode.html#Nat.Partrec.Code.fixed_point₂
+mathlib:9fce385d973626aaec68,Q1357684,mathlib,Riesz representation theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/Dual.html#InnerProductSpace.toDual
+mathlib:a03273de37bb41e3740d,Q1227387,mathlib,Dirac measure,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Dirac/Def.html#MeasureTheory.Measure.dirac
 mathlib:a1d046a3894f2b0256c6,Q2899409,mathlib,almost sure convergence,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/OuterMeasure/AE.html#MeasureTheory.ae
 mathlib:a297d5cb412a2d9b1461,Q848375,mathlib,implicit function theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/Implicit.html#ImplicitFunctionData.implicitFunction
+mathlib:a2e11d27fcf46a519b82,Q459547,mathlib,Ptolemy's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Sphere/Ptolemy.html#EuclideanGeometry.mul_dist_add_mul_dist_eq_mul_dist_of_cospherical
+mathlib:a367a0d78cba12d0e275,Q6783821,mathlib,Mason–Stothers theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/FLT/MasonStothers.html#Polynomial.abc
+mathlib:a434eda0455aa0857df9,Q656198,mathlib,Maschke's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RepresentationTheory/Maschke.html#MonoidAlgebra.Submodule.exists_isCompl
+mathlib:a4891d02b3fde9216f02,Q1464168,mathlib,index of a subgroup,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Index.html#Subgroup.index
+mathlib:a5b104caa079b7f30957,Q190556,mathlib,De Moivre's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Trigonometric.html#Complex.cos_add_sin_mul_I_pow
+mathlib:a687a6376030c05d1191,Q530152,mathlib,Picard–Lindelöf theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/ODE/ExistUnique.html#IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt
 mathlib:a8b5077d0c72ab61664c,Q2989575,mathlib,irreducible element,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Irreducible/Defs.html#Irreducible
 mathlib:a8b9e8fd135a2cdbf274,Q849705,mathlib,characteristic polynomial,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.html#Matrix.charpoly
+mathlib:a8efca08303e5ff2dff7,Q282649,mathlib,Pentagonal number theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Enumerative/Pentagonal/EulerFunction.html#hasProd_eulerFunction
+mathlib:a98c24a14893af5c6c18,Q513028,mathlib,Bézout's identity,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Int/GCD.html#Nat.gcd_eq_gcd_ab
 mathlib:a9e119f57f9b28f409ef,Q719395,mathlib,category,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Category/Basic.html#CategoryTheory.Category
 mathlib:aa955f6282a64cd1e0b9,Q189136,mathlib,mean value theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/Deriv/MeanValue.html#exists_ratio_deriv_eq_ratio_slope
 mathlib:aabca847f27e62efee17,Q1350299,mathlib,satisfiability,https://leanprover-community.github.io/mathlib4_docs/Mathlib/ModelTheory/Satisfiability.html#FirstOrder.Language.Theory.IsSatisfiable
+mathlib:aad7f4d8dd3bab92e43e,Q1137014,mathlib,Tychonoff's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Compactness/Compact.html#isCompact_pi_infinite
 mathlib:abbb06581da45186db89,Q338886,mathlib,divergence theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/DivergenceTheorem.html#MeasureTheory.integral_divergence_of_hasFDerivWithinAt_off_countable
 mathlib:ac9dd00a95d38e02cc58,Q5171652,mathlib,Corners theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/Corner/Roth.html#corners_theorem_nat
+mathlib:ad21809d39ef694e86f8,Q91578938,mathlib,Borel space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.html#BorelSpace
 mathlib:ad6297020a5b483c4bbd,Q1501997,mathlib,Hausdorff distance,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/HausdorffDistance.html#EMetric.hausdorffEdist
+mathlib:adad791f3db2e26ab8db,Q607728,mathlib,irrational number,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Real/Irrational.html#Irrational
 mathlib:adc6fd0c1889f5729985,Q863912,mathlib,prime ideal,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Prime.html#Ideal.IsPrime
 mathlib:adce268886eca19bd52b,Q207522,mathlib,probability density function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Density.html#MeasureTheory.HasPDF
 mathlib:ae39305f0b8dd669951d,Q5478310,mathlib,Lie bracket of vector field,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/VectorField/LieBracket.html#VectorField.mlieBracket
 mathlib:ae69d32d99a982d57727,Q1143969,mathlib,principal ideal domain,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Span/Defs.html#Submodule.IsPrincipal
 mathlib:aea24c5854f32f41c6b3,Q245462,mathlib,cyclic group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Defs.html#IsCyclic
+mathlib:af1fec058e56b32cfa50,Q30704565,mathlib,Total algebra,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/TotalMonoidAlgebra/Defs.html#TotalMonoidAlgebra
+mathlib:af3d283ccbdec48f17a6,Q44382,mathlib,principal ideal,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Span/Defs.html#Submodule.IsPrincipal
 mathlib:b0918f5e289cff09cc0c,Q618814,mathlib,stream,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Stream/Defs.html#Stream'
 mathlib:b0aa05b38ad5e6bf2614,Q2895824,mathlib,definable set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/ModelTheory/Definability.html#Set.Definable
+mathlib:b0bd7d30e109827d8667,Q141488,mathlib,graph,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Basic.html#SimpleGraph
 mathlib:b0c9b8125bcd219ff07f,Q1067156,mathlib,dominated convergence theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/DominatedConvergence.html#MeasureTheory.tendsto_integral_of_dominated_convergence
 mathlib:b12e70cd6fc283482d01,Q2033899,mathlib,Stone-Cech compactification,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Compactification/StoneCech.html#StoneCech
 mathlib:b183efe96b48630620d5,Q338047,mathlib,context-free grammar,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/ContextFreeGrammar.html#ContextFreeGrammar
 mathlib:b1e4ffbefa7f91642cfd,Q1780921,mathlib,orthogonal complement,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/Orthogonal.html#Submodule.orthogonal
+mathlib:b202048c7753b37dd1da,Q595466,mathlib,Dini's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Dini.html#Monotone.tendstoLocallyUniformly_of_forall_tendsto
+mathlib:b2b1f376d9936ea3e8e1,Q616608,mathlib,Number field,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/NumberField/Basic.html#NumberField
 mathlib:b39ef276d7b249f1f61a,Q6500908,mathlib,self-adjoint operator,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Star/SelfAdjoint.html#IsSelfAdjoint
+mathlib:b3f53b913b6b6a5f4c00,Q942423,mathlib,projective module,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/Projective.html#Module.Projective
 mathlib:b45168d728a9a7c09a40,Q1047547,mathlib,algebraically closed field,https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/IsAlgClosed/Basic.html#IsAlgClosed
 mathlib:b4640bc66ba37c1c4b5f,Q1630568,mathlib,monad,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Monad/Basic.html#CategoryTheory.Monad
+mathlib:b4b844ec063dc95b27b0,Q213363,mathlib,Open set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#IsOpen
 mathlib:b4f4d9af86dc84e93ae9,Q1491995,mathlib,connectedness,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Connected/Basic.html#ConnectedSpace
 mathlib:b5518b424055a0a2a1c0,Q4751162,mathlib,analyticity of holomorphic functions,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/CauchyIntegral.html#DifferentiableOn.analyticAt
+mathlib:b5929a37e915e41ce371,Q1966978,mathlib,Lévy continuity theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/LevyConvergence.html#MeasureTheory.ProbabilityMeasure.tendsto_iff_tendsto_charFun
 mathlib:b595e639b63bc890b66f,Q163875,mathlib,cardinal,https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/Defs.html#Cardinal
+mathlib:b5fd02d13b4c52f19ddb,Q137164,mathlib,Besicovitch covering theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Covering/Besicovitch.html#Besicovitch.exists_disjoint_closedBall_covering_ae
 mathlib:b7326697735e648963d7,Q96373820,mathlib,Bornology,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Bornology/Basic.html#Bornology
+mathlib:b7e38a7b441c44d5a2e1,Q3229352,mathlib,Vitali covering theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Covering/Vitali.html#Vitali.exists_disjoint_covering_ae
 mathlib:b810a7cdf721eb8a9d80,Q163310,mathlib,Turing machine,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/PostTuringMachine.html#Turing.TM0.Machine
+mathlib:b8a6531fa9b90ee4c108,Q386228,mathlib,distribution function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/CDF.html#ProbabilityTheory.cdf
 mathlib:b8bedc174d985d6674b3,Q752532,mathlib,regular language,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/DFA.html#Language.IsRegular
+mathlib:b93abf89dc1d9eb12ef1,Q1632433,mathlib,Helly's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Convex/Radon.html#Convex.helly_theorem
 mathlib:b9f8b6a6e8402b4d6088,Q752487,mathlib,dual vector space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Dual/Defs.html#Module.Dual
+mathlib:ba058e066b563b47fb23,Q422187,mathlib,Myhill–Nerode theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/MyhillNerode.html#Language.isRegular_iff_finite_range_leftQuotient
 mathlib:ba4c803eb606affdd279,Q11756524,mathlib,$p$-adic integer,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Padics/PadicIntegers.html#PadicInt
+mathlib:ba8a4c5de994ccb4be76,Q1259814,mathlib,Nielsen–Schreier theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/FreeGroup/NielsenSchreier.html#Subgroup.isFreeGroupOfIsFreeGroup
+mathlib:bae04b3529334ee75c28,Q276082,mathlib,Wilson's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Wilson.html#ZMod.wilsons_lemma
+mathlib:baeb8ccb09baf50f7be4,Q534131,mathlib,root system,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/RootSystem/Defs.html#RootPairing.IsRootSystem
+mathlib:bb4a479ab454edb0e543,Q226014,mathlib,Poincaré recurrence theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Dynamics/Ergodic/Conservative.html#MeasureTheory.Conservative.ae_mem_imp_frequently_image_mem
 mathlib:bb5504b973f9cb31c731,Q550791,mathlib,algebraic extension,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Algebraic/Defs.html#Algebra.IsAlgebraic
+mathlib:bbe6756b7b4faa3abcb4,Q97623888,mathlib,comeagre set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/GDelta/Basic.html#residual
 mathlib:bc182cbd043749f9fa93,Q15838309,mathlib,simple graph,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Basic.html#SimpleGraph
 mathlib:bccbbc41942ae99aa4f0,Q1154996,mathlib,topological fiber bundle,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/FiberBundle/Basic.html#FiberBundle
+mathlib:bce8a76ddbf915ad9ba8,Q1358313,mathlib,Ring of integers,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/NumberField/Basic.html#NumberField.RingOfIntegers
 mathlib:bd45ff588b61f1dfb8f7,Q91198359,mathlib,completion,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Completion.html#UniformSpace.Completion
+mathlib:bd7193d700b2f72b7f77,Q318767,mathlib,Abel's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/AbelLimit.html#Real.tendsto_tsum_powerSeries_nhdsWithin_lt
+mathlib:be8ef056b8e9673e889a,Q1148215,mathlib,Mitchell's embedding theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Abelian/FreydMitchell.html#CategoryTheory.Abelian.freyd_mitchell
+mathlib:bee5b8c40720153f99bf,Q3527166,mathlib,Steinhaus theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Haar/Basic.html#MeasureTheory.Measure.div_mem_nhds_one_of_haar_pos
 mathlib:bf1c23627d29a423990b,Q110535159,mathlib,tangent map,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/MFDeriv/Defs.html#tangentMap
 mathlib:bf6be2d49258a36556db,Q4695203,mathlib,Four functions theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SetFamily/FourFunctions.html#four_functions_theorem
 mathlib:c05c1d673d334ab3c154,Q1068283,mathlib,Löwenheim-Skolem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/ModelTheory/Satisfiability.html#FirstOrder.Language.exists_elementaryEmbedding_card_eq
+mathlib:c07e73bb7989157c69c1,Q1008566,mathlib,Gauss–Lucas theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Polynomial/GaussLucas.html#Polynomial.eq_centerMass_of_eval_derivative_eq_zero
 mathlib:c09ca0fc71d42fff1de5,Q207643,mathlib,linear map,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/LinearMap/Defs.html#LinearMap
 mathlib:c0b4f469c6b8ef84c519,Q53067086,mathlib,Cauchy-Davenport theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/CauchyDavenport.html#ZMod.cauchy_davenport
 mathlib:c0feaf5b9f6c42aacea9,Q382504,mathlib,affine span,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.html#affineSpan
 mathlib:c11db80ba6eb0acff560,Q736753,mathlib,quadratic form,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/QuadraticForm/Basic.html#QuadraticForm
+mathlib:c1765c6c40a2a53fbb2a,Q1187646,mathlib,Fundamental theorem on homomorphisms,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/QuotientGroup/Basic.html#QuotientGroup.quotientKerEquivRange
 mathlib:c2c51fe4b52d9d4cda1d,Q245098,mathlib,intermediate value theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Order/IntermediateValue.html#intermediate_value_Icc
 mathlib:c2e241ca68ce5e8f93af,Q845060,mathlib,local extrema,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/LocalExtr/Basic.html#IsLocalMin.fderiv_eq_zero
 mathlib:c37188e69cac8067916a,Q769124,mathlib,Frobenius morphism,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/CharP/Lemmas.html#frobenius
+mathlib:c402ed37e0017313f35e,Q25378068,mathlib,standard Borel space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Constructions/Polish/Basic.html#StandardBorelSpace
 mathlib:c41fb95290d5dc239c1f,Q1491747,mathlib,Galois correspondence,https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/Galois/Basic.html#IsGalois.intermediateFieldEquivSubgroup
 mathlib:c4b3ee0e3cb72658e378,Q11197,mathlib,logarithm,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/SpecialFunctions/Log/Basic.html#Real.log
 mathlib:c507666a8e73fdd24c1b,Q12503,mathlib,integer,https://leanprover-community.github.io/mathlib4_docs/Init/Data/Int/Basic.html#Int
@@ -1190,17 +1370,29 @@ mathlib:c7401179a96611aeeeba,Q859254,mathlib,substructure,https://leanprover-com
 mathlib:c761c8cc5777d85b16f0,Q56653513,mathlib,open map,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#IsOpenMap
 mathlib:c8ad7afbd8508cc56699,Q582271,mathlib,Noetherian ring,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Noetherian/Defs.html#IsNoetherianRing
 mathlib:c9038705465c363faed2,Q516776,mathlib,measurable function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/MeasurableSpace/Defs.html#Measurable
+mathlib:c9881af24fb155629f09,Q5638886,mathlib,Hahn embedding theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/HahnSeries/HahnEmbedding.html#hahnEmbedding_isOrderedAddMonoid
+mathlib:caf31e9a8fdcf24b38f8,Q249748,mathlib,spectral radius,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Algebra/Spectrum.html#spectralRadius
 mathlib:cb59f67d27dee0bd2178,Q1196652,mathlib,exterior algebra,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/ExteriorAlgebra/Basic.html#ExteriorAlgebra
+mathlib:cb7a9453b6aa9ebe737c,Q718875,mathlib,Erdős–Ko–Rado theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SetFamily/KruskalKatona.html#Finset.erdos_ko_rado
 mathlib:cbe7b4ff328054a830fb,Q506496,mathlib,red-black tree,https://leanprover-community.github.io/mathlib4_docs/Batteries/Data/RBMap/Basic.html#Batteries.RBSet
 mathlib:cd391c826043fa70606e,Q85798239,mathlib,Ruzsa triangle inequality,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/PluenneckeRuzsa.html#Finset.ruzsa_triangle_inequality_sub_sub_sub
+mathlib:cd6861ef091e26341226,Q205966,mathlib,Riemann hypothesis,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LSeries/RiemannZeta.html#RiemannHypothesis
+mathlib:cda492851a6483b34bae,Q182505,mathlib,Bayes' theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/ConditionalProbability.html#ProbabilityTheory.cond_eq_inv_mul_cond_mul
+mathlib:ce1eb5bb72204e44fb0b,Q1227703,mathlib,Dirichlet's approximation theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/DiophantineApproximation/Basic.html#Real.exists_rat_abs_sub_le_and_den_le
 mathlib:ce40c18cf5d7ac480b1a,Q3984053,mathlib,inversion formula,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/Inversion.html#Continuous.fourier_inversion
+mathlib:ce555d133072cd518787,Q2275191,mathlib,Lebesgue differentiation theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Covering/Differentiation.html#VitaliFamily.ae_tendsto_lintegral_div
 mathlib:ce70cbee18151fecc9d9,Q1872826,mathlib,LYM inequality,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SetFamily/LYM.html#Finset.lubell_yamamoto_meshalkin_inequality_sum_card_div_choose
+mathlib:cfd79f439d75a07ecd9f,Q2226625,mathlib,Commandino's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/AffineSpace/Simplex/Centroid.html#Affine.Simplex.point_vsub_centroid_eq_smul_vsub
 mathlib:cfde2e9c77ce23bc40f2,Q327069,mathlib,conditional probability,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/ConditionalProbability.html#ProbabilityTheory.cond
 mathlib:d0ebdbcc5c02656358d1,Q1442189,mathlib,natural transformation,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/NatTrans.html#CategoryTheory.NatTrans
+mathlib:d10e0f0d99095ed81546,Q11518,mathlib,Pythagorean theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.html#EuclideanGeometry.dist_sq_eq_dist_sq_add_dist_sq_iff_angle_eq_pi_div_two
+mathlib:d1a0f9ed24007e5812d9,Q5421989,mathlib,Exterior angle theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Triangle.html#EuclideanGeometry.exterior_angle_eq_angle_add_angle
 mathlib:d1ecfef722fd023b508e,Q5958543,mathlib,hyper-real number,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Real/Hyperreal.html#Hyperreal
+mathlib:d1ef9d440812025a168c,Q644719,mathlib,half-space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/Instances/Real.html#EuclideanHalfSpace
 mathlib:d22c9f4a7d05f1eb0123,Q208237,mathlib,monoid,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Defs.html#Monoid
 mathlib:d258428b1930d502d2d2,Q864475,mathlib,functor,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Functor/Basic.html#CategoryTheory.Functor
 mathlib:d2ea6b4dc59dde9d219f,Q382734,mathlib,affine subspace,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.html#AffineSubspace
+mathlib:d3a9208d07d7e31af53f,Q3527028,mathlib,Cantor's isomorphism theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/CountableDenseLinearOrder.html#Order.iso_of_countable_dense
 mathlib:d3d3da9eea08b3541e22,Q474715,mathlib,ordered set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Ordmap/Ordset.html#Ordset
 mathlib:d3fbf1295c41251aae21,Q2100018,mathlib,symmetric bilinear form,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/BilinearForm/Properties.html#LinearMap.BilinForm.IsSymm
 mathlib:d4288a0ae4a0f7bdff54,Q3527102,mathlib,Kruskal-Katona theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SetFamily/KruskalKatona.html#Finset.kruskal_katona
@@ -1210,50 +1402,101 @@ mathlib:d4e85131e72cc928ae45,Q3229345,mathlib,Schreier's lemma,https://leanprove
 mathlib:d52493b9542fe2bd5f99,Q756946,mathlib,sum of four squares,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/SumFourSquares.html#Nat.sum_four_squares
 mathlib:d60c761679fde08caee7,Q1149458,mathlib,Compactness theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/ModelTheory/Satisfiability.html#FirstOrder.Language.Theory.isSatisfiable_iff_isFinitelySatisfiable
 mathlib:d695aaf3c4c2a8275426,Q91438488,mathlib,locally ringed space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/RingedSpace/LocallyRingedSpace.html#AlgebraicGeometry.LocallyRingedSpace
+mathlib:d6b4d2505e956fba3eb7,Q768074,mathlib,Weyl group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/RootSystem/WeylGroup.html#RootPairing.weylGroup
 mathlib:d744b92a0f1e1ed5825d,Q929536,mathlib,subring,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Subring/Defs.html#Subring
 mathlib:d77b5481caac2fe16b2e,Q1151539,mathlib,Jacobi/Leibniz identity,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/VectorField/LieBracket.html#VectorField.leibniz_identity_mlieBracket
+mathlib:d7ef9df3a58da241273e,Q642620,mathlib,Krein–Milman theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Convex/KreinMilman.html#closure_convexHull_extremePoints
+mathlib:d95a2e89b43df639c949,Q17003677,mathlib,bounded set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/LocallyConvex/Bounded.html#Bornology.IsVonNBounded
 mathlib:d9c8c6d6a37b5303e742,Q242188,mathlib,invertibility,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/NonsingularInverse.html#Matrix.inv
+mathlib:d9d1782e666d05ddb0a5,Q2226677,mathlib,Gelfand–Mazur theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Algebra/GelfandMazur.html#NormedAlgebra.Real.nonempty_algEquiv_or
+mathlib:da8560f85afd6aa48b8c,Q189112,mathlib,Isomorphism class,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Iso.html#CategoryTheory.Iso
 mathlib:da87630612a8437d3740,Q1288707,mathlib,stopping time,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Process/Stopping.html#MeasureTheory.IsStoppingTime
+mathlib:daa263ff469ebdba778e,Q1506253,mathlib,Euclid's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Prime/Infinite.html#Nat.exists_infinite_primes
 mathlib:db2dc4ae457c9194e847,Q1143328,mathlib,chain complex,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Homology/HomologicalComplex.html#ChainComplex
+mathlib:db9c56d7b1a4952758ee,Q3527219,mathlib,Weierstrass preparation theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/PowerSeries/WeierstrassPreparation.html#PowerSeries.exists_isWeierstrassFactorization
+mathlib:dc800ea2f0d00677a333,Q3229335,mathlib,Borel–Carathéodory theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/BorelCaratheodory.html#Complex.borelCaratheodory
 mathlib:dddde38917e87038ff09,Q1591095,mathlib,Hausdorff measure,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Hausdorff.html#MeasureTheory.Measure.hausdorffMeasure
 mathlib:ddebd81c57af4793a0b0,Q27948,mathlib,list,https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#List
 mathlib:de20a48797be0122a92e,Q1091024,mathlib,continuous linear map,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/Module/LinearMap.html#ContinuousLinearMap
+mathlib:de4ed0c89f227216ee44,Q364089,mathlib,linear difference equation,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/LinearRecurrence.html#LinearRecurrence
+mathlib:debc6b895c511642c0fb,Q1186808,mathlib,Lucas's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Choose/Lucas.html#Choose.lucas_theorem
 mathlib:dee58113e9db96e85be1,Q864377,mathlib,multiset,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Multiset/Defs.html#Multiset
 mathlib:df3e6269a25a72ec26e8,Q922339,mathlib,topological ring,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/Ring/Basic.html#IsTopologicalRing
+mathlib:e03d08d739aff617b479,Q726212,mathlib,Bounded set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Bornology/Basic.html#Bornology.IsBounded
+mathlib:e04472d9c104b9a85c11,Q180345,mathlib,Rational root theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Polynomial/RationalRoot.html#den_dvd_of_is_root
 mathlib:e0543ddb6f0067da24db,Q382698,mathlib,affine space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/AddTorsor/Defs.html#AddTorsor
+mathlib:e1aca19622b2dafb143b,Q632546,mathlib,Bertrand's postulate,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Bertrand.html#Nat.bertrand
+mathlib:e1be6195bd34e61d80f7,Q120976,mathlib,factorial,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Factorial/Basic.html#Nat.factorial
 mathlib:e1bf15349dc954cd92d4,Q131752,mathlib,greatest common divisor,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/GCDMonoid/Basic.html#GCDMonoid.gcd
 mathlib:e2146312eec14921cddc,Q102761,mathlib,least common multiple,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/GCDMonoid/Basic.html#GCDMonoid.lcm
 mathlib:e23df6ce282c434c0bcf,Q752375,mathlib,extreme value theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Order/Compact.html#IsCompact.exists_isMinOn
+mathlib:e365a474e3d61765a5c7,Q470877,mathlib,Stirling's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/SpecialFunctions/Stirling.html#Stirling.tendsto_stirlingSeq_sqrt_pi
+mathlib:e388d36bf40f59d3a851,Q1443036,mathlib,Parseval's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/AddCircle.html#AddCircle.tsum_sq_fourierCoeff
+mathlib:e3ce32e03537034b1ad2,Q2093886,mathlib,Primitive element theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/PrimitiveElement.html#Field.exists_primitive_element
 mathlib:e4bd302037de38c4d11b,Q652707,mathlib,Lipschitz continuity,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/EMetricSpace/Lipschitz.html#LipschitzWith
 mathlib:e4e96d6948b7475eb80c,Q2997763,mathlib,rupture field,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/AdjoinRoot.html#AdjoinRoot
+mathlib:e51dd6cde13e7a76f50d,Q1139041,mathlib,Cauchy's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Cycle/Type.html#exists_prime_orderOf_dvd_card
+mathlib:e5bc945849b354b0ef4f,Q7208500,mathlib,Poisson limit theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Distributions/Poisson/PoissonLimitThm.html#ProbabilityTheory.tendsto_choose_mul_pow_of_tendsto_mul_atTop
+mathlib:e6e1b6ba445cf09c264e,Q2342396,mathlib,bounded operator,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Operator/BoundedLinearMaps.html#IsBoundedLinearMap
+mathlib:e74a0f88ea20daf2ea5c,Q4116459,mathlib,Niven's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Niven.html#niven
+mathlib:e817fd13c8b7f7bf94b1,Q7433182,mathlib,Schwartz–Zippel theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/MvPolynomial/SchwartzZippel.html#MvPolynomial.schwartz_zippel_sup_sum
+mathlib:e87794fea775c6563ac1,Q191693,mathlib,Lebesgue's decomposition theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Decomposition/Lebesgue.html#MeasureTheory.Measure.haveLebesgueDecomposition_of_sigmaFinite
 mathlib:e9aed86a76a6980dfe8f,Q3555174,mathlib,eigenvector,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Eigenspace/Basic.html#Module.End.HasEigenvector
 mathlib:ea5e6676a46811ace532,Q125977,mathlib,vector space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/Defs.html#Module
+mathlib:ea86ff8b51da3eab134a,Q1191709,mathlib,Egorov's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/Egorov.html#MeasureTheory.tendstoUniformlyOn_of_ae_tendsto
 mathlib:eae823239151bb507973,Q1295910,mathlib,Regularity lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.html#szemeredi_regularity
+mathlib:eafedde3a10b5ea24b15,Q3153745,mathlib,integrable function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/L1Space/Integrable.html#MeasureTheory.Integrable
 mathlib:ebdeb4445601a7e8fc91,Q18848,mathlib,module,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/Defs.html#Module
+mathlib:ec626b35f0c230ffe5f0,Q1068085,mathlib,Closed graph theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Operator/Banach.html#LinearMap.continuous_of_isClosed_graph
+mathlib:ec79fd59f39d9bca82ec,Q1191319,mathlib,Radon–Nikodym theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.html#MeasureTheory.Measure.absolutelyContinuous_iff_withDensity_rnDeriv_eq
+mathlib:ed587e9468d910709805,Q3527263,mathlib,Kleene fixed-point theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/FixedPoints/Kleene.html#fixedPoints.lfp_eq_sSup_iterate
 mathlib:edbb1f25b1d4f5e8fb1c,Q311627,mathlib,$p$-adic number,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Padics/PadicNumbers.html#Padic
 mathlib:edcb6d82fe0aaea49489,Q915906,mathlib,presented group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/PresentedGroup.html#PresentedGroup
 mathlib:ee6c840d92fd2569b277,Q670618,mathlib,Arden's lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/Language.html#Language.self_eq_mul_add_iff
 mathlib:ef1ac9a0230b1fc82eed,Q1669863,mathlib,compact open topology,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/CompactOpen.html#ContinuousMap.compactOpen
 mathlib:ef768c68af079c7dad19,Q1047749,mathlib,Turán's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Extremal/Turan.html#SimpleGraph.isTuranMaximal_iff_nonempty_iso_turanGraph
 mathlib:ef8dacba39e811b1058b,Q217357,mathlib,sigma-algebra,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/MeasurableSpace/Defs.html#MeasurableSpace
+mathlib:f0db9eaafe80bca97c97,Q1033910,mathlib,Cantor–Bernstein–Schroeder theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/SchroederBernstein.html#Function.Embedding.schroeder_bernstein
 mathlib:f236b1445a380ae6c741,Q1725874,mathlib,cartesian closed,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Closed/Cartesian.html#CategoryTheory.CartesianClosed
+mathlib:f396c8691d93b3792906,Q53875,mathlib,parallelism,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.html#AffineSubspace.Parallel
+mathlib:f3f836cc4848c5df0532,Q1060343,mathlib,independent set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Clique.html#SimpleGraph.IsIndepSet
 mathlib:f41ed4b0a37b178f7366,Q431078,mathlib,free group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/FreeGroup/Basic.html#FreeGroup
+mathlib:f46decb66ade564569de,Q1150180,mathlib,Baire space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#BaireSpace
+mathlib:f4b880c4902f8378daaa,Q18630480,mathlib,Euler's quadrilateral theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/EulerQuadrilateral.html#EuclideanGeometry.dist_sq_add_dist_sq_add_dist_sq_add_dist_sq_eq_dist_sq_add_dist_sq_add_four_mul_dist_sq
 mathlib:f519768132797e815257,Q1149022,mathlib,Fubini's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/Prod.html#MeasureTheory.integral_prod
 mathlib:f52664ac71967a65901e,Q827230,mathlib,Lebesgue measure,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Haar/OfBasis.html#Real.measureSpace
 mathlib:f5d6b0ffab8e8751dfb2,Q1062934,mathlib,character,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RepresentationTheory/Character.html#FDRep.character
 mathlib:f672a67a4f11503d5fa0,Q2297777,mathlib,dual basis,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Dual/Basis.html#Module.Basis.dualBasis
+mathlib:f6eb879ce483a01def20,Q303402,mathlib,Rank–nullity theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Dimension/RankNullity.html#LinearMap.rank_range_add_rank_ker
+mathlib:f70b27a5b2a38bfe7e58,Q978688,mathlib,Gershgorin circle theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/Gershgorin.html#eigenvalue_mem_ball
 mathlib:f770c38b5c85b2dae5cd,Q866116,mathlib,Hahn-Banach theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/NormedSpace/HahnBanach/Extension.html#exists_extension_norm_eq
+mathlib:f7c9cbb364ad56dfa576,Q3058218,mathlib,measurable space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/MeasurableSpace/Defs.html#MeasurableSpace
 mathlib:f839cbdf89e1cd0f114c,Q1330377,mathlib,Burnside lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/GroupAction/Quotient.html#MulAction.sum_card_fixedBy_eq_card_orbits_mul_card_group
+mathlib:f88614b34e4c0675e2b0,Q214159,mathlib,inner product space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/Defs.html#InnerProductSpace
+mathlib:f89144c8c7f13ea6f3bb,Q944297,mathlib,Open mapping theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Operator/Banach.html#ContinuousLinearMap.isOpenMap
+mathlib:f9310072b931e82f9b81,Q18206266,mathlib,Euclid–Euler theorem,https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/PerfectNumbers.html#Theorems100.Nat.eq_two_pow_mul_prime_mersenne_of_even_perfect
 mathlib:fa0d32f37ee8e195928d,Q341835,mathlib,Ackermann function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/Ackermann.html#ack
+mathlib:fa67111454a5fb3fc996,Q213603,mathlib,Ceva's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Affine/Ceva.html#Affine.Triangle.prod_dist_div_dist_eq_one_of_mem_line_of_mem_line
 mathlib:fa70247b4b6585f3880c,Q877149,mathlib,elementary embedding,https://leanprover-community.github.io/mathlib4_docs/Mathlib/ModelTheory/ElementaryMaps.html#FirstOrder.Language.ElementaryEmbedding
 mathlib:fb12ae86130e57d0e1ff,Q11567,mathlib,complex number,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Complex/Basic.html#Complex
 mathlib:fb37ab169771ea0d753f,Q44337,mathlib,ring-valued matrix,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Matrix/Defs.html#Matrix
+mathlib:fb83ab4d48b3d636a8d2,Q17295,mathlib,Euclidean space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/PiL2.html#EuclideanSpace
+mathlib:fb8f0b5cb879cf8a4158,Q833293,mathlib,trapezoidal rule,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/IntervalIntegral/TrapezoidalRule.html#trapezoidal_integral
 mathlib:fba916ef58ae6c74ebd0,Q215084,mathlib,analytic function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Analytic/Basic.html#AnalyticAt
 mathlib:fc2968c099e09968bacc,Q1137573,mathlib,polynomial-time computation,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/TMComputable.html#Turing.TM2ComputableInPolyTime
+mathlib:fc4220f9aeb84d65cdd6,Q17098298,mathlib,Jacobson density theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/SimpleModule/Basic.html#jacobson_density
+mathlib:fcb44b7a1fb155df5da7,Q826467,mathlib,regular graph,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Finite.html#SimpleGraph.IsRegularOfDegree
+mathlib:fd3e3d774fb34cd4adcc,Q5361532,mathlib,Euler's continued fraction formula,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/ContinuedFractions/Euler.html#GenContFract.convs_euler
+mathlib:fd46e1826b0d7a331749,Q659746,mathlib,Well-ordered set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/RelClasses.html#IsWellOrder
 mathlib:fd8cd06ca5ade757430c,Q1153584,mathlib,monotone convergence theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/Lebesgue/Sub.html#MeasureTheory.lintegral_iInf_ae
 mathlib:fd8f25b0d288da7884ad,Q21199,mathlib,natural number,https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#Nat
+mathlib:fdbb8b1096b3dcf22006,Q474881,mathlib,Cantor's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Logic/Function/Basic.html#Function.cantor_surjective
 mathlib:fdc5b1d848ce2156251c,Q842436,mathlib,Markov inequality,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/Lebesgue/Markov.html#MeasureTheory.mul_meas_ge_le_lintegral
 mathlib:fdf9b45e2f8f12000192,Q3553768,mathlib,eigenvalue,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Eigenspace/Basic.html#Module.End.HasEigenvalue
+mathlib:fe2f8e666c7fd262f8cf,Q1140119,mathlib,Morera's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/HasPrimitives.html#Complex.isConservativeOn_and_continuousOn_iff_isDifferentiableOn
+mathlib:fed069fef0572545b0cb,Q2096184,mathlib,Plancherel theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Distribution/SchwartzSpace/Fourier.html#SchwartzMap.integral_inner_fourier_fourier
+mathlib:ff0208a10e22737a2403,Q45715,mathlib,complete graph,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Basic.html#SimpleGraph.completeGraph
+mathlib:ff371bdca74c0034611b,Q739403,mathlib,Stewart's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Triangle.html#EuclideanGeometry.dist_sq_mul_dist_add_dist_sq_mul_dist
 mathlib:ffd0e5fd0459dc08b95c,Q1476663,mathlib,irreducible polynomial,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Irreducible/Defs.html#Irreducible
 nlab:000ca79cb2197a28495e,Q125977,nlab,vector space,https://ncatlab.org/nlab/show/vector+space
 nlab:0019ed2fc11811f4533a,Q3393476,nlab,rational point,https://ncatlab.org/nlab/show/rational+point
@@ -5812,6 +6055,7 @@ planetmath:001aaad9cb45bebd6192,Q3553768,planetmath,eigenvalue,http://planetmath
 planetmath:002d7e0749ff9a373167,Q158688,planetmath,right triangle,http://planetmath.org/righttriangle
 planetmath:0034ef2b04b3ccfcc9ef,Q48999031,planetmath,category of representations,http://planetmath.org/categoryofrepresentations
 planetmath:00386029029b81165ad9,Q382698,planetmath,affine space,http://planetmath.org/affinespace
+planetmath:006a812f31911588b872,Q213603,planetmath,Ceva’s theorem,http://planetmath.org/cevastheorem
 planetmath:00956ef32e37180c5ad2,Q1663694,planetmath,inclusion mapping,http://planetmath.org/inclusionmapping
 planetmath:00b943ca58502c7d1c6b,Q451323,planetmath,derivation,http://planetmath.org/derivation
 planetmath:00bafd88fbe492fc0d73,Q91602659,planetmath,group of units,http://planetmath.org/groupofunits
@@ -5829,6 +6073,7 @@ planetmath:01fea347ec5248bb68d7,Q1140985,planetmath,separation axioms,http://pla
 planetmath:024e1cf2ee9918c99c06,Q13520655,planetmath,double factorial,http://planetmath.org/doublefactorial
 planetmath:02521b39c8339301a321,Q1186007,planetmath,Hartogs number,http://planetmath.org/hartogsnumber
 planetmath:0290c9a7c52f1ad85f07,Q642620,planetmath,Krein-Milman theorem,http://planetmath.org/kreinmilmantheorem
+planetmath:02d9a840e4c352ea61dc,Q3527205,planetmath,dimension formulae for vector spaces,http://planetmath.org/dimensionformulaeforvectorspaces
 planetmath:02e96e43bc9b9613a905,Q77980689,planetmath,outer automorphism group,http://planetmath.org/outerautomorphismgroup
 planetmath:02f0783dd585b0d4718e,Q848375,planetmath,implicit function theorem,http://planetmath.org/implicitfunctiontheorem
 planetmath:0305d0db90e3b96ca9d5,Q558339,planetmath,dihedral group,http://planetmath.org/dihedralgroup
@@ -5847,6 +6092,7 @@ planetmath:052af5c4e14f5c3b0bc6,Q1353233,planetmath,conjugacy class,http://plane
 planetmath:052ff6f08a8f3eeb6945,Q187631,planetmath,interpolation,http://planetmath.org/interpolation
 planetmath:0536f4b28e40e750ca7b,Q1420905,planetmath,Hilbert Theorem 90,http://planetmath.org/hilberttheorem90
 planetmath:05620457dcad0684db17,Q1196652,planetmath,exterior algebra,http://planetmath.org/exterioralgebra
+planetmath:0579c1016b3456f069f3,Q3527230,planetmath,congruence of Clausen and von Staudt,http://planetmath.org/congruenceofclausenandvonstaudt
 planetmath:059680581a77323c747b,Q1244890,planetmath,rational number,http://planetmath.org/rationalnumber
 planetmath:05afaf8f057bef74a2c0,Q2386260,planetmath,Bezout domain,http://planetmath.org/bezoutdomain
 planetmath:05f1baa52b2d30137441,Q576422,planetmath,quadrature,http://planetmath.org/quadrature
@@ -5900,6 +6146,7 @@ planetmath:0be513cc35eb19788866,Q214881,planetmath,curvature (space curve),http:
 planetmath:0be90f0facabda541170,Q176737,planetmath,stochastic process,http://planetmath.org/stochasticprocess
 planetmath:0bf7d82121fa94f2bc93,Q3889649,planetmath,normal complex analytic variety,http://planetmath.org/normalcomplexanalyticvariety
 planetmath:0c075c5e568e0d9d07d6,Q438814,planetmath,simplicity of the alternating groups,http://planetmath.org/simplicityofthealternatinggroups
+planetmath:0c1a3c9f780c9da1b8d2,Q190556,planetmath,de Moivre identity,http://planetmath.org/demoivreidentity
 planetmath:0c2c6e28398eea9b5151,Q2039387,planetmath,extended real numbers,http://planetmath.org/extendedrealnumbers
 planetmath:0c5259418612c6916257,Q1196038,planetmath,groupoid,http://planetmath.org/groupoid
 planetmath:0c558bf431f1a84ed490,Q505760,planetmath,weak* convergence in normed linear space,http://planetmath.org/weakconvergenceinnormedlinearspace
@@ -5921,13 +6168,16 @@ planetmath:0f00f8895056f3c5622f,Q850275,planetmath,conformal mapping theorem,htt
 planetmath:0f2878c6dbef466d14ce,Q1780131,planetmath,argument,http://planetmath.org/argument
 planetmath:0fa5e37cefbde4211dc3,Q6897118,planetmath,momentum map,http://planetmath.org/momentummap
 planetmath:0fc1944023c66f371c36,Q203484,planetmath,Laplacian,http://planetmath.org/laplacian
+planetmath:0fc437e0f59dd446a26d,Q1397059,planetmath,pseudometric space,http://planetmath.org/pseudometricspace
 planetmath:0fca0bf28f6876520431,Q1771121,planetmath,Gentzen system,http://planetmath.org/gentzensystem
 planetmath:0ff1916ee759915164c9,Q634557,planetmath,Killing form,http://planetmath.org/killingform
 planetmath:1040b3ef6b029c0e7c9a,Q1454111,planetmath,integral basis,http://planetmath.org/integralbasis
 planetmath:10436b667d93f5136e87,Q8778429,planetmath,sober space,http://planetmath.org/soberspace
 planetmath:109ba4b233a8729d8c67,Q1071270,planetmath,substitution for integration,http://planetmath.org/substitutionforintegration
 planetmath:10c00d3975bf35c3afbc,Q737851,planetmath,Banach-Tarski paradox,http://planetmath.org/banachtarskiparadox
+planetmath:10ce4467503b7eb7f3ca,Q739403,planetmath,Stewart’s theorem,http://planetmath.org/stewartstheorem
 planetmath:10e5c3bb4a19f41d79c3,Q3258885,planetmath,upper half plane,http://planetmath.org/upperhalfplane
+planetmath:10fd1c3b9f84944bb17b,Q2096184,planetmath,Plancherel’s theorem,http://planetmath.org/plancherelstheorem
 planetmath:1108421f3b1c790b96ff,Q50704,planetmath,completing the square,http://planetmath.org/completingthesquare
 planetmath:11364643f9e150ac1af1,Q4493451,planetmath,Morse function,http://planetmath.org/morsefunction
 planetmath:117e62a057f5590036ac,Q908207,planetmath,complexity class,http://planetmath.org/complexityclass
@@ -5956,6 +6206,7 @@ planetmath:180eac09cce731d70147,Q2602722,planetmath,group ring,http://planetmath
 planetmath:18106fad433a9b3454ca,Q485520,planetmath,Goldbach’s conjecture,http://planetmath.org/goldbachsconjecture
 planetmath:1816cc1f113fb39b9e02,Q1063579,planetmath,Dirichlet character,http://planetmath.org/dirichletcharacter
 planetmath:18597b6c7393c874580d,Q360830,planetmath,subnormal series,http://planetmath.org/subnormalseries
+planetmath:18a67c8858f9c792d7cc,Q1140119,planetmath,Morera’s theorem,http://planetmath.org/morerastheorem
 planetmath:1910e858fa37d4190101,Q21199,planetmath,natural number,http://planetmath.org/naturalnumber
 planetmath:1920661376271fab998b,Q208225,planetmath,Pythagorean triplet,http://planetmath.org/pythagoreantriplet
 planetmath:1928d21c929a092105f6,Q1226939,planetmath,division,http://planetmath.org/division
@@ -5971,6 +6222,7 @@ planetmath:1a6b2d5e6ef0ac7defb4,Q582271,planetmath,noetherian ring,http://planet
 planetmath:1a75ffd32f360508735c,Q120976,planetmath,factorial,http://planetmath.org/factorial
 planetmath:1a8b44aa49a30168bfbb,Q11567,planetmath,complex number,http://planetmath.org/complexnumber
 planetmath:1a8ff180a81046447785,Q592651,planetmath,nonabelian group,http://planetmath.org/nonabeliangroup
+planetmath:1af3fdbdde2c0a576bdf,Q276082,planetmath,Wilson’s theorem,http://planetmath.org/wilsonstheorem
 planetmath:1b190f39875bd3364830,Q118084,planetmath,unit,http://planetmath.org/unit
 planetmath:1b25a900e97dc3f2e540,Q842620,planetmath,disjoint union,http://planetmath.org/disjointunion
 planetmath:1c157fea3b705409a78d,Q332648,planetmath,covering space,http://planetmath.org/coveringspace
@@ -5989,6 +6241,7 @@ planetmath:1dde77b86225bb656c23,Q333871,planetmath,orthogonal matrices,http://pl
 planetmath:1de9efeaeb3d1db7baca,Q311627,planetmath,p-adic integers,http://planetmath.org/padicintegers
 planetmath:1dee3cee0960aa4b7c35,Q207455,planetmath,chain rule,http://planetmath.org/chainrule
 planetmath:1dee51dd625e0a846818,Q6073574,planetmath,irreducible component,http://planetmath.org/irreduciblecomponent1
+planetmath:1e0f7342eac33959f1e7,Q20971632,planetmath,Lie’s theorem,http://planetmath.org/liestheorem
 planetmath:1e2b7754846bd06a9f98,Q124257255,planetmath,positive element,http://planetmath.org/positiveelement
 planetmath:1eb377e01b929328d99f,Q1546924,planetmath,Cayley table,http://planetmath.org/cayleytable
 planetmath:1eecebb68bbc8b6ccc16,Q2270905,planetmath,Poincaré-Birkhoff-Witt theorem,http://planetmath.org/poincarebirkhoffwitttheorem
@@ -6004,6 +6257,7 @@ planetmath:20ff0cbffdc49da32195,Q83043,planetmath,hexagon,http://planetmath.org/
 planetmath:2104226861b34ff608ee,Q2546666,planetmath,oriented cobordism,http://planetmath.org/orientedcobordism
 planetmath:21367b522fb81290de93,Q91578938,planetmath,Borel space,http://planetmath.org/borelspace
 planetmath:2164ef3aabc257dc31d9,Q7874246,planetmath,Coxeter group,http://planetmath.org/coxetergroup
+planetmath:22154e070b6bc0021ef2,Q2275191,planetmath,Lebesgue differentiation theorem,http://planetmath.org/lebesguedifferentiationtheorem
 planetmath:2258eb99c3612faebae2,Q909669,planetmath,divisor,http://planetmath.org/divisor
 planetmath:22943f13b5a709369655,Q485287,planetmath,analytic continuation,http://planetmath.org/analyticcontinuation
 planetmath:22a0e955bff8152f2d9e,Q194737,planetmath,frame,http://planetmath.org/frame1
@@ -6017,6 +6271,7 @@ planetmath:243fcd0b1f17853a1d45,Q11214,planetmath,differential equation,http://p
 planetmath:246ff15318e4f2840d60,Q7268888,planetmath,quantale,http://planetmath.org/quantale
 planetmath:2504041411f95ba726cf,Q381060,planetmath,partition lattice,http://planetmath.org/partitionlattice
 planetmath:250d5130067ad0fbaa4e,Q50701,planetmath,variable,http://planetmath.org/variable
+planetmath:25388601a9dce96b9f01,Q285719,planetmath,Thales’ theorem,http://planetmath.org/thalestheorem
 planetmath:25b17efd5e753a1c01bc,Q3611545,planetmath,supercommutative,http://planetmath.org/supercommutative
 planetmath:25c54802a53a7bff4dca,Q938102,planetmath,elliptic function,http://planetmath.org/ellipticfunction
 planetmath:25d0b9f5ac8c0c3f691a,Q287419,planetmath,j-invariant,http://planetmath.org/jinvariant
@@ -6090,6 +6345,7 @@ planetmath:3028109e4d56261d5544,Q3324325,planetmath,flat morphism,http://planetm
 planetmath:304d755a03bdcf3b81f1,Q121074575,planetmath,faithful group action,http://planetmath.org/faithfulgroupaction
 planetmath:3054ba0cc662b066ff71,Q208216,planetmath,triangle inequality,http://planetmath.org/triangleinequality
 planetmath:305512a264a3b3a1ddc9,Q4381562,planetmath,Moore space,http://planetmath.org/moorespace
+planetmath:30e89e50af77038097e2,Q1119050,planetmath,Fodor’s lemma,http://planetmath.org/fodorslemma
 planetmath:31124b703293ca46df0a,Q5532504,planetmath,generalized quantifier,http://planetmath.org/generalizedquantifier
 planetmath:31398f2f5c799a2f094c,Q178546,planetmath,determinant,http://planetmath.org/determinant
 planetmath:313ed5f265ecbe087271,Q7686763,planetmath,Tarski group,http://planetmath.org/tarskigroup
@@ -6099,6 +6355,7 @@ planetmath:3209ed62d1e448bf5515,Q5535486,planetmath,geometry,http://planetmath.o
 planetmath:324126c7878d0941f7b2,Q253214,planetmath,Heine-Borel theorem,http://planetmath.org/heineboreltheorem
 planetmath:3264ef2821fca6791474,Q91327913,planetmath,subfield,http://planetmath.org/subfield
 planetmath:32780ccd85d6537268b3,Q7894108,planetmath,universal bundle,http://planetmath.org/universalbundle
+planetmath:328b56c4203c236b0331,Q386228,planetmath,distribution function,http://planetmath.org/distributionfunction
 planetmath:32a19fc9687511d19953,Q190913,planetmath,Chomsky hierarchy,http://planetmath.org/chomskyhierarchy
 planetmath:32ab807cae0a0f5619fd,Q2436606,planetmath,exotic R4’s,http://planetmath.org/exoticr4s
 planetmath:331cf8d466e1454cee63,Q339011,planetmath,symmetric matrix,http://planetmath.org/symmetricmatrix
@@ -6113,6 +6370,7 @@ planetmath:35002ddab53ad8e2b36c,Q64861,planetmath,transitive relation,http://pla
 planetmath:35f1b83dcebb068b546c,Q877945,planetmath,recursive set,http://planetmath.org/recursiveset
 planetmath:35f378b266afdf978f0e,Q429331,planetmath,Lambert W function,http://planetmath.org/lambertwfunction
 planetmath:35f6a7c0c6e38aee465e,Q2919401,planetmath,Ostrowski theorem,http://planetmath.org/ostrowskitheorem
+planetmath:3664e30243d1b8d6d627,Q193910,planetmath,Euler-Fermat theorem,http://planetmath.org/eulerfermattheorem
 planetmath:36b2a18b0820be0407eb,Q40112,planetmath,ellipse,http://planetmath.org/ellipse
 planetmath:36c9ee2dbfe33ffcd5c6,Q51501,planetmath,Maxwell’s equations,http://planetmath.org/maxwellsequations
 planetmath:36f9abaa02dd0a576b54,Q724975,planetmath,Gaussian integer,http://planetmath.org/gaussianinteger
@@ -6147,11 +6405,13 @@ planetmath:3c5fb550e64e3c091cc3,Q1456811,planetmath,Kolmogorov complexity,http:/
 planetmath:3c753c67a6feece9b315,Q573631,planetmath,Fredholm operator,http://planetmath.org/fredholmoperator
 planetmath:3caf73655fa747b0fe9d,Q894008,planetmath,bornological space,http://planetmath.org/bornologicalspace
 planetmath:3cc7ade8af227f10a860,Q1227387,planetmath,Dirac measure,http://planetmath.org/diracmeasure
+planetmath:3cea11d94f8b5f77f835,Q7208500,planetmath,law of rare events,http://planetmath.org/lawofrareevents
 planetmath:3cf3700d9d650f390952,Q1935541,planetmath,Seifert fiber space,http://planetmath.org/seifertfiberspace
 planetmath:3d05e5d9f7fd861940b9,Q178377,planetmath,induction,http://planetmath.org/induction
 planetmath:3d51e7eaecd74af89a9f,Q7979858,planetmath,weight (Lie algebras),http://planetmath.org/weightliealgebras
 planetmath:3dbc65ed20327ce7eaa0,Q9462417,planetmath,residuated lattice,http://planetmath.org/residuatedlattice
 planetmath:3dc5074bb0316be7ceef,Q526221,planetmath,Gauss sum,http://planetmath.org/gausssum
+planetmath:3de979899b310b96d725,Q619985,planetmath,multinomial theorem,http://planetmath.org/multinomialtheorem
 planetmath:3e211ebe21888aadf82e,Q2122223,planetmath,quantum groups,http://planetmath.org/quantumgroups
 planetmath:3e2f77b033afe80fe622,Q220433,planetmath,logically equivalent,http://planetmath.org/logicallyequivalent
 planetmath:3ec3f93f13596be863a8,Q193846,planetmath,wave equation,http://planetmath.org/waveequation
@@ -6160,6 +6420,7 @@ planetmath:3edc0dc427b9059bd282,Q1187724,planetmath,filtration,http://planetmath
 planetmath:3eef6b0690ffa6050cd4,Q4795851,planetmath,hyperplane arrangement,http://planetmath.org/hyperplanearrangement
 planetmath:3f3b2510d85861ef0112,Q606934,planetmath,Mellin transform,http://planetmath.org/mellintransform
 planetmath:3f5d4a25cb9ebed6e6b2,Q204884,planetmath,Löb’s theorem,http://planetmath.org/lobstheorem
+planetmath:3f7e3c32ebd25e3e333f,Q510197,planetmath,Tutte theorem,http://planetmath.org/tuttetheorem
 planetmath:3f8a071a7c00ab3260d1,Q4321370,planetmath,nilpotent ideal,http://planetmath.org/nilpotentideal
 planetmath:3fb1c1268f18857fadcd,Q824282,planetmath,elementary function,http://planetmath.org/elementaryfunction
 planetmath:403c66e74888825248cd,Q5530428,planetmath,Gelfand-Naimark-Segal construction,http://planetmath.org/gelfandnaimarksegalconstruction
@@ -6168,6 +6429,7 @@ planetmath:405dd756546cc5a3acf0,Q2735874,planetmath,ergodic theorem,http://plane
 planetmath:4071f80cb449fe3fbe8e,Q321102,planetmath,trace,http://planetmath.org/trace1
 planetmath:4073f52ce90f04115c59,Q565186,planetmath,Hausdorff dimension,http://planetmath.org/hausdorffdimension
 planetmath:4088d9126d4bd6d1bb95,Q7249465,planetmath,projective cover,http://planetmath.org/projectivecover
+planetmath:409dfd11712b6499954f,Q191693,planetmath,Lebesgue decomposition theorem,http://planetmath.org/lebesguedecompositiontheorem
 planetmath:41164b6b7ab60b84b97e,Q1068283,planetmath,upward Lowenheim-Skolem theorem,http://planetmath.org/upwardlowenheimskolemtheorem
 planetmath:4171a2ace92741fd0ec1,Q10944557,planetmath,word,http://planetmath.org/word
 planetmath:41eafe596f9446659c49,Q1437394,planetmath,concept lattice,http://planetmath.org/conceptlattice
@@ -6185,6 +6447,7 @@ planetmath:4353ec9798fe868eb245,Q50705,planetmath,square-free number,http://plan
 planetmath:438d95dee361f45f0826,Q851512,planetmath,permutation matrix,http://planetmath.org/permutationmatrix
 planetmath:438dbb3d4275e5e67a78,Q5156532,planetmath,completely metrizable,http://planetmath.org/completelymetrizable
 planetmath:43f85f3e69e9a393c8b2,Q217357,planetmath,σ-algebra,http://planetmath.org/sigmaalgebra1
+planetmath:4409fb282a8b992d19ec,Q943246,planetmath,Wedderburn’s theorem,http://planetmath.org/wedderburnstheorem
 planetmath:4429277518a81c17ee96,Q1307987,planetmath,suspension,http://planetmath.org/suspension
 planetmath:443a2a5610d746d6526c,Q11061460,planetmath,join,http://planetmath.org/join
 planetmath:444884aad95f90850cdd,Q214159,planetmath,inner product space,http://planetmath.org/innerproductspace
@@ -6201,12 +6464,14 @@ planetmath:479af38a87b6bdd413f6,Q21018636,planetmath,fixed field,http://planetma
 planetmath:47a8a0919e4526443d66,Q13471665,planetmath,vector,http://planetmath.org/vector
 planetmath:47e7687ba6ceff169b4a,Q124168363,planetmath,type,http://planetmath.org/type
 planetmath:47f1c52c547263f2d086,Q215405,planetmath,Legendre polynomial,http://planetmath.org/legendrepolynomial
+planetmath:483433040fb80217a01f,Q249748,planetmath,spectral radius,http://planetmath.org/spectralradius
 planetmath:48606015c5210c2c6dbf,Q2995691,planetmath,Newlander-Niremberg theorem,http://planetmath.org/newlandernirembergtheorem
 planetmath:487468555f23a84e3c96,Q5500180,planetmath,free associative algebra,http://planetmath.org/freeassociativealgebra
 planetmath:4943fdb791823a76fe51,Q189061,planetmath,CW complex,http://planetmath.org/cwcomplex
 planetmath:4950c1de19ec8106b9e4,Q484637,planetmath,linear equation,http://planetmath.org/linearequation
 planetmath:4961d5d2741cb618291e,Q2405805,planetmath,associator,http://planetmath.org/associator
 planetmath:497a75817db1f5c773cc,Q3845212,planetmath,mapping class group,http://planetmath.org/mappingclassgroup
+planetmath:49926b221074abb1b988,Q1188392,planetmath,Zeckendorf’s theorem,http://planetmath.org/zeckendorfstheorem
 planetmath:49e581e133eccc9b7bbb,Q720469,planetmath,Chevalley-Warning Theorem,http://planetmath.org/chevalleywarningtheorem
 planetmath:49fdf1125a68c6a5ab52,Q193657,planetmath,convex set,http://planetmath.org/convexset
 planetmath:4a0c8b2dbac5feb4fd39,Q1419329,planetmath,pointed topological space,http://planetmath.org/pointedtopologicalspace
@@ -6238,6 +6503,7 @@ planetmath:4e30921eaa3d9694d486,Q1137206,planetmath,Taylor’s theorem,http://pl
 planetmath:4e422806a3d87d64abdd,Q900456,planetmath,Brauer group,http://planetmath.org/brauergroup
 planetmath:4e746ce76d4e369b07ba,Q59489332,planetmath,proper subset,http://planetmath.org/propersubset
 planetmath:4f017777faf6e96311fc,Q83478,planetmath,group,http://planetmath.org/group
+planetmath:4fd431bf9f41e8798e82,Q3527241,planetmath,Krull’s principal ideal theorem,http://planetmath.org/krullsprincipalidealtheorem
 planetmath:4fdf5c0b36151530373d,Q5532500,planetmath,monomial matrix,http://planetmath.org/monomialmatrix
 planetmath:503c8acb0877cb912ea4,Q550791,planetmath,algebraic extension,http://planetmath.org/algebraicextension
 planetmath:50a85600d42fdf64dc78,Q15139721,planetmath,multigraph,http://planetmath.org/multigraph
@@ -6251,6 +6517,7 @@ planetmath:520e2fe14b3bc9e8bcc7,Q7512593,planetmath,sign relation,http://planetm
 planetmath:52236ef6f0a3936e2bf5,Q522216,planetmath,transfinite derived series,http://planetmath.org/transfinitederivedseries
 planetmath:52555fe50451456e5b31,Q193796,planetmath,imaginary unit,http://planetmath.org/imaginaryunit
 planetmath:52cd3d7e686707b8c556,Q2895315,planetmath,absolutely flat,http://planetmath.org/absolutelyflat
+planetmath:52cee2364d6ecede5be8,Q6783821,planetmath,Mason-Stothers theorem,http://planetmath.org/masonstotherstheorem
 planetmath:52d4af376dc7400747a9,Q2346201,planetmath,Bernoulli polynomial,http://planetmath.org/bernoullipolynomial
 planetmath:5309403dfd8b39e9cf19,Q547823,planetmath,planar graph,http://planetmath.org/planargraph
 planetmath:535930e21e3d0e672490,Q2269145,planetmath,semilinear transformation,http://planetmath.org/semilineartransformation
@@ -6265,6 +6532,7 @@ planetmath:53c4c083ce4a11c683eb,Q449470,planetmath,generic point,http://planetma
 planetmath:53df828032fea9bf401c,Q1778193,planetmath,direct product of modules,http://planetmath.org/directproductofmodules
 planetmath:541251ea5ccbe1edf419,Q867345,planetmath,Euclidean domain,http://planetmath.org/euclideandomain
 planetmath:541f90b0c449d144e9b7,Q1501997,planetmath,Hausdorff metric,http://planetmath.org/hausdorffmetric
+planetmath:544af644ce27b138204b,Q1057919,planetmath,Sylow theorems,http://planetmath.org/sylowtheorems
 planetmath:545b0661b9b30926f554,Q829653,planetmath,BV function,http://planetmath.org/bvfunction
 planetmath:549ca72cf0ba59c096b2,Q4739384,planetmath,amalgamation property,http://planetmath.org/amalgamationproperty
 planetmath:54a5ee6b66ca673e2515,Q7226641,planetmath,standard identity,http://planetmath.org/standardidentity
@@ -6290,6 +6558,7 @@ planetmath:57cbff8157db332cf56c,Q1503423,planetmath,loop and quasigroup,http://p
 planetmath:57d8215909f2f1bdb5d4,Q3893192,planetmath,totally positive matrix,http://planetmath.org/totallypositivematrix
 planetmath:57ef01cbfbc7a01806b3,Q1475760,planetmath,projective plane,http://planetmath.org/projectiveplane
 planetmath:5809b87739dfdb4ff545,Q726212,planetmath,bounded set,http://planetmath.org/boundedset
+planetmath:581c185a080a6d6464c2,Q1551745,planetmath,matrix inversion lemma,http://planetmath.org/matrixinversionlemma
 planetmath:58266da1965a4f214c40,Q4298935,planetmath,Schur polynomial,http://planetmath.org/schurpolynomial
 planetmath:58737f9e8485310ee8f0,Q5244640,planetmath,De Morgan algebra,http://planetmath.org/demorganalgebra
 planetmath:58920e14f97837077207,Q188211,planetmath,invariant,http://planetmath.org/invariant
@@ -6332,6 +6601,8 @@ planetmath:5e116278a9feb0235e1f,Q4558786,planetmath,loop,http://planetmath.org/l
 planetmath:5e1b07e4920df5d34916,Q7071450,planetmath,Néron-Severi group,http://planetmath.org/neronseverigroup
 planetmath:5e284ce8da1435b3b21c,Q2739990,planetmath,subbasis,http://planetmath.org/subbasis
 planetmath:5e3b4b1285ece245173e,Q190573,planetmath,gamma function,http://planetmath.org/gammafunction
+planetmath:5e50a805fa2dca022ee2,Q1038716,planetmath,identity theorem,http://planetmath.org/identitytheorem
+planetmath:5ea5899b9e698ead5575,Q847073,planetmath,Euclidean distance,http://planetmath.org/euclideandistance
 planetmath:5eae343703d368de8c90,Q2109761,planetmath,uniformization theorem,http://planetmath.org/uniformizationtheorem
 planetmath:5eb1836cad3e0f9ad776,Q382874,planetmath,torsion,http://planetmath.org/torsion
 planetmath:5eee45df50e3f3d747be,Q604907,planetmath,spinor,http://planetmath.org/spinor
@@ -6407,6 +6678,7 @@ planetmath:696c45cef1753fa34d79,Q6543824,planetmath,Lie groupoid,http://planetma
 planetmath:69aaa6499e31bb746da1,Q898572,planetmath,matroid,http://planetmath.org/matroid
 planetmath:69ce6411c5dc7d368417,Q774579,planetmath,fraction field,http://planetmath.org/fractionfield
 planetmath:6a01d0877e3eca044917,Q191884,planetmath,inverse function,http://planetmath.org/inversefunction
+planetmath:6a30a7635214bba65a09,Q1632433,planetmath,Helly’s theorem,http://planetmath.org/hellystheorem
 planetmath:6a373c71d16def5c3978,Q338057,planetmath,I-semigroup,http://planetmath.org/isemigroup
 planetmath:6a4d0c8c4a9acac4f87f,Q1695400,planetmath,group variety,http://planetmath.org/groupvariety
 planetmath:6ab5e11ea50c4820d855,Q3139850,planetmath,Morse homology,http://planetmath.org/morsehomology
@@ -6426,6 +6698,7 @@ planetmath:6c9926fdc94d7db727d0,Q715358,planetmath,negation,http://planetmath.or
 planetmath:6cae342ba2d98576bf86,Q105637427,planetmath,adjoint,http://planetmath.org/adjoint
 planetmath:6cdbbb21f3d547af0a99,Q1778098,planetmath,pointwise convergence,http://planetmath.org/pointwiseconvergence
 planetmath:6cf50b6d0df7c19b80a3,Q2989713,planetmath,commutant,http://planetmath.org/commutant
+planetmath:6d0b488fc374e0ad1704,Q1186808,planetmath,Lucas’s theorem,http://planetmath.org/lucasstheorem
 planetmath:6d1e90884ea6fac66b56,Q2634401,planetmath,Boolean ring,http://planetmath.org/booleanring
 planetmath:6d4669ea913a011249db,Q3147827,planetmath,Vandermonde identity,http://planetmath.org/vandermondeidentity
 planetmath:6d933527e79185b19bac,Q1952404,planetmath,multi-linear,http://planetmath.org/multilinear
@@ -6437,6 +6710,7 @@ planetmath:6ec194ca755425e45e07,Q2267362,planetmath,bounded function,http://plan
 planetmath:6eda2e3b27e5bf53f95a,Q6822437,planetmath,metacompact,http://planetmath.org/metacompact
 planetmath:6eda9be4f22151302152,Q23835349,planetmath,Fibonacci sequence,http://planetmath.org/fibonaccisequence
 planetmath:6ef616c310e6937a3e38,Q2226697,planetmath,Banach-Krein-Šmulian theorem,http://planetmath.org/banachkreinvsmuliantheorem
+planetmath:6f24a0e407abcd59f7c4,Q810431,planetmath,Basel problem,http://planetmath.org/baselproblem
 planetmath:6f6f75bb2a1778f0cb74,Q674533,planetmath,cyclometric functions,http://planetmath.org/cyclometricfunctions
 planetmath:6f7c530fb0120db43efc,Q6002514,planetmath,imaginaries,http://planetmath.org/imaginaries
 planetmath:70025c8bd4a1eb073a97,Q17123743,planetmath,matrix inverse,http://planetmath.org/matrixinverse
@@ -6444,6 +6718,7 @@ planetmath:70118d68c476eae45326,Q1363919,planetmath,second countable,http://plan
 planetmath:70298dc14c80be6c02d5,Q3782642,planetmath,ordered ring,http://planetmath.org/orderedring
 planetmath:7070e52f31f0433453be,Q848427,planetmath,Julia set,http://planetmath.org/juliaset
 planetmath:7072fdd2fe051d962f6f,Q91772173,planetmath,Homotopy type theory,http://planetmath.org/homotopytypetheory
+planetmath:708f959cd18c0d27866b,Q364089,planetmath,linear recurrence,http://planetmath.org/linearrecurrence
 planetmath:70969f54650c75522cb7,Q258374,planetmath,outer measure,http://planetmath.org/outermeasure
 planetmath:70e4b9c2cc408926ce31,Q104752,planetmath,probability that two positive integers are relatively prime,http://planetmath.org/probabilitythattwopositiveintegersarerelativelyprime
 planetmath:718430d77aed51c707ef,Q147978,planetmath,Zariski topology,http://planetmath.org/zariskitopology
@@ -6493,6 +6768,7 @@ planetmath:7901d3ed0adfc14a4353,Q986694,planetmath,discrete valuation ring,http:
 planetmath:791dbf7327fa9baf7615,Q45926,planetmath,annulus,http://planetmath.org/annulus1
 planetmath:7928c9f1295c9c5a63c0,Q5176824,planetmath,chain condition,http://planetmath.org/chaincondition
 planetmath:79443bba92eaa45b81de,Q1890389,planetmath,connected sum,http://planetmath.org/connectedsum1
+planetmath:796243e5f3aee1504bc1,Q1065257,planetmath,squeeze rule,http://planetmath.org/squeezerule
 planetmath:79680b9d76d8e3f72efe,Q1049869,planetmath,Lebesgue number lemma,http://planetmath.org/lebesguenumberlemma
 planetmath:796caac936895b728cf4,Q470877,planetmath,Stirling’s approximation,http://planetmath.org/stirlingsapproximation
 planetmath:799873033b2a72f8a946,Q697181,planetmath,Riemann integral,http://planetmath.org/riemannintegral
@@ -6510,6 +6786,7 @@ planetmath:7b928f147c937551f44a,Q226183,planetmath,empty set,http://planetmath.o
 planetmath:7bd9f41bc7c60a0e44ab,Q5299992,planetmath,double coset,http://planetmath.org/doublecoset
 planetmath:7c2257e05d7d20327c5d,Q1491747,planetmath,Galois connection,http://planetmath.org/galoisconnection
 planetmath:7c6b36a24728aa8be071,Q831390,planetmath,wavelet,http://planetmath.org/wavelet
+planetmath:7c8eec14131ec081db6e,Q182505,planetmath,Bayes’ theorem,http://planetmath.org/bayestheorem
 planetmath:7c9d238a723b3039038a,Q180345,planetmath,rational root theorem,http://planetmath.org/rationalroottheorem
 planetmath:7cbcb252e8a88f50aa52,Q859174,planetmath,Cayley graph,http://planetmath.org/cayleygraph
 planetmath:7cc31b4f477e1dd93497,Q1262627,planetmath,rigged Hilbert space,http://planetmath.org/riggedhilbertspace
@@ -6578,6 +6855,7 @@ planetmath:86b0b6f31cd2a63a3d21,Q2917823,planetmath,multiplicative set,http://pl
 planetmath:86d5b8f20889115871a7,Q1064500,planetmath,symplectic manifold,http://planetmath.org/symplecticmanifold
 planetmath:86d9171ab0e21fce1698,Q557624,planetmath,rule of product,http://planetmath.org/ruleofproduct
 planetmath:86e868a79bd83ab8d65e,Q185148,planetmath,subinterval,http://planetmath.org/subinterval
+planetmath:871243cf43fa85296cc8,Q877489,planetmath,Apollonius theorem,http://planetmath.org/apolloniustheorem
 planetmath:8722ad57ad76716c8b23,Q1703597,planetmath,polyrectangle,http://planetmath.org/polyrectangle
 planetmath:8775d02169c8d11eed41,Q895815,planetmath,Scott continuous,http://planetmath.org/scottcontinuous
 planetmath:877bad5cd6ebcac47f8f,Q527863,planetmath,Birch and Swinnerton-Dyer conjecture,http://planetmath.org/birchandswinnertondyerconjecture
@@ -6613,6 +6891,7 @@ planetmath:8ca2d30d225937fa2cac,Q2835957,planetmath,composition algebra,http://p
 planetmath:8cb09558c410bcf779b0,Q679367,planetmath,Latin square,http://planetmath.org/latinsquare
 planetmath:8cb8b68e22b1f111aa57,Q1782332,planetmath,divisible group,http://planetmath.org/divisiblegroup
 planetmath:8ced4bb84e03ac80d720,Q931187,planetmath,Stein manifold,http://planetmath.org/steinmanifold
+planetmath:8cee8a9ff1c63cd35652,Q609612,planetmath,Tarski-Knaster theorem,http://planetmath.org/tarskiknastertheorem
 planetmath:8d08bc8cdc082d86940f,Q338886,planetmath,Gauss Green theorem,http://planetmath.org/gaussgreentheorem
 planetmath:8d359ab3a7d8ff81831f,Q25447455,planetmath,Lebesgue outer measure,http://planetmath.org/lebesgueoutermeasure
 planetmath:8d3be7762eee8d6619f1,Q288465,planetmath,group action,http://planetmath.org/groupaction
@@ -6659,6 +6938,7 @@ planetmath:92e194d0984a68aab922,Q837528,planetmath,deterministic finite automato
 planetmath:92f529b8420e1f0a12b2,Q877802,planetmath,integral transform,http://planetmath.org/integraltransform
 planetmath:92ffd74ae9cfdbd6bf41,Q131187,planetmath,Taylor series,http://planetmath.org/taylorseries
 planetmath:933ffc6713d13738c74f,Q837924,planetmath,bilinear form,http://planetmath.org/bilinearform
+planetmath:9384b3eabc0ccfdac2d0,Q282649,planetmath,pentagonal number theorem,http://planetmath.org/pentagonalnumbertheorem
 planetmath:942c3f671f243aa20c70,Q111315902,planetmath,maximal element,http://planetmath.org/maximalelement
 planetmath:94a24b6be477f14d2c50,Q220409,planetmath,braid group,http://planetmath.org/braidgroup
 planetmath:94b42f9a47ea444044ca,Q1319773,planetmath,consistent,http://planetmath.org/consistent
@@ -6684,6 +6964,7 @@ planetmath:97c328133a6e381d4c87,Q865811,planetmath,distribution,http://planetmat
 planetmath:97ce14f9f2634d098a32,Q2362924,planetmath,complete lattice,http://planetmath.org/completelattice
 planetmath:9830143b33ffe23bff3f,Q548675,planetmath,Levi-Civita connection,http://planetmath.org/levicivitaconnection
 planetmath:984fa5ab6d2efe4ab21f,Q5137654,planetmath,coadjoint orbit,http://planetmath.org/coadjointorbit
+planetmath:985ce29297f06eb982af,Q1191709,planetmath,Egorov’s theorem,http://planetmath.org/egorovstheorem
 planetmath:9873243d1e20f6a73a50,Q4751141,planetmath,analytic space,http://planetmath.org/analyticspace
 planetmath:98d7c669e0d84083f980,Q2896043,planetmath,Euclidean field,http://planetmath.org/euclideanfield
 planetmath:98f255ab09c9c7c7d05e,Q4299465,planetmath,regular ideal,http://planetmath.org/regularideal
@@ -6722,6 +7003,7 @@ planetmath:9ca719049c28b7f76302,Q12503,planetmath,integer,http://planetmath.org/
 planetmath:9ca7e3054fa9976b7d8e,Q133250,planetmath,sequence,http://planetmath.org/sequence
 planetmath:9cb64db6f2c65b57248e,Q338021,planetmath,well-founded relation,http://planetmath.org/wellfoundedrelation
 planetmath:9d3656c041b15442a562,Q115471355,planetmath,recursive function,http://planetmath.org/recursivefunction
+planetmath:9d377dea2d7036cf9882,Q872088,planetmath,Boolean prime ideal theorem,http://planetmath.org/booleanprimeidealtheorem
 planetmath:9d4c59ea7324c2930ef8,Q125977,planetmath,vector space,http://planetmath.org/vectorspace
 planetmath:9d5264e6e5e533e27ebd,Q1057416,planetmath,Eisenstein criterion,http://planetmath.org/eisensteincriterion
 planetmath:9de14505e04a29d53fb7,Q91439979,planetmath,graded module,http://planetmath.org/gradedmodule
@@ -6729,8 +7011,10 @@ planetmath:9e40870c46f5da685db9,Q513175,planetmath,conformally equivalent,http:/
 planetmath:9e5f215b6b00462555a1,Q7449354,planetmath,semialgebraic set,http://planetmath.org/semialgebraicset
 planetmath:9e761d5d54ecac53f403,Q161172,planetmath,ring,http://planetmath.org/ring
 planetmath:9e8f694077de29acfa0a,Q185813,planetmath,identity element,http://planetmath.org/identityelement
+planetmath:9ebf41ddaea7ae2b76a6,Q53875,planetmath,parallel lines in hyperbolic geometry,http://planetmath.org/parallellinesinhyperbolicgeometry
 planetmath:9ecf5e2c1731f1c293cc,Q213488,planetmath,geodesic,http://planetmath.org/geodesic
 planetmath:9ee2a086e4ae9765aa8c,Q40754,planetmath,subtraction,http://planetmath.org/subtraction
+planetmath:9ef2c59202db80823ddb,Q226014,planetmath,Poincaré recurrence theorem,http://planetmath.org/poincarerecurrencetheorem
 planetmath:9f04115c4d0767affafc,Q189112,planetmath,isomorphism,http://planetmath.org/isomorphism
 planetmath:9f47cf3cb3493affef57,Q5156434,planetmath,complemented lattice,http://planetmath.org/complementedlattice
 planetmath:9ff6104c117b2d556fea,Q176244,planetmath,Frattini subgroup,http://planetmath.org/frattinisubgroup
@@ -6744,6 +7028,7 @@ planetmath:a19d3bc0c3ac78fad23f,Q947922,planetmath,Serret-Frenet equations,http:
 planetmath:a19ef2b5ac30404971dd,Q753375,planetmath,residue,http://planetmath.org/residue
 planetmath:a1e972ba3252fb28b3b6,Q906456,planetmath,lattice of topologies,http://planetmath.org/latticeoftopologies
 planetmath:a21639eb3a0bf7b5dcb3,Q1626409,planetmath,homotopy equivalence,http://planetmath.org/homotopyequivalence
+planetmath:a246fe771c4289a1ef12,Q132427,planetmath,Rademacher’s theorem,http://planetmath.org/rademacherstheorem
 planetmath:a25a7cd11b5f9aaea57f,Q7630879,planetmath,subbundle,http://planetmath.org/subbundle
 planetmath:a2710a4ab5f99fc48fc5,Q91050456,planetmath,connected component,http://planetmath.org/connectedcomponent
 planetmath:a2b67cf1706ac9481f08,Q141488,planetmath,graph,http://planetmath.org/graph1
@@ -6773,6 +7058,7 @@ planetmath:a6367de203312838cab9,Q203586,planetmath,Poincare conjecture,http://pl
 planetmath:a63a343c48e3115bc1f8,Q1357684,planetmath,Riesz representation theorem,http://planetmath.org/rieszrepresentationtheorem
 planetmath:a6f742c5372f6fc705fb,Q165474,planetmath,commutative,http://planetmath.org/commutative
 planetmath:a7371f47fc89eb0df907,Q583034,planetmath,locally compact,http://planetmath.org/locallycompact
+planetmath:a7407ab691e4ba89d7be,Q468391,planetmath,Bolzano-Weierstrass theorem,http://planetmath.org/bolzanoweierstrasstheorem
 planetmath:a75387b7b4c00dac6755,Q836088,planetmath,characteristic,http://planetmath.org/characteristic
 planetmath:a76828a8e17721c82b69,Q102761,planetmath,least common multiple,http://planetmath.org/leastcommonmultiple
 planetmath:a76cf389a77346e30920,Q746863,planetmath,algebraic function,http://planetmath.org/algebraicfunction
@@ -6834,6 +7120,7 @@ planetmath:ae4e73bad5a7a2f2ca9d,Q2462350,planetmath,Kripke semantics,http://plan
 planetmath:af170c737aa0eba76200,Q1991405,planetmath,nowhere dense,http://planetmath.org/nowheredense
 planetmath:af2bdfd48db063999a0c,Q652446,planetmath,uniform space,http://planetmath.org/uniformspace
 planetmath:af67ab91a80ba5309da3,Q2360148,planetmath,sum rule,http://planetmath.org/sumrule
+planetmath:af8fce6ba1e57238052a,Q595466,planetmath,Dini’s theorem,http://planetmath.org/dinistheorem
 planetmath:af9fc2e80744cab57f6b,Q48998319,planetmath,Frobenius reciprocity,http://planetmath.org/frobeniusreciprocity
 planetmath:afa7bb13ff9977001e8d,Q272621,planetmath,Dirac equation,http://planetmath.org/diracequation
 planetmath:afc658db439b55412336,Q254347,planetmath,Dedekind domain,http://planetmath.org/dedekinddomain
@@ -6901,6 +7188,7 @@ planetmath:bb3f68f15f07edd289d3,Q50698,planetmath,algebraic equation,http://plan
 planetmath:bb96cdd09efb04f3f819,Q7558992,planetmath,solvable Lie algebra,http://planetmath.org/solvableliealgebra
 planetmath:bb9714a16f2e05e338a8,Q6822327,planetmath,metabelian group,http://planetmath.org/metabeliangroup
 planetmath:bbd42530ef0862f0e7e8,Q919125,planetmath,parallelogram law,http://planetmath.org/parallelogramlaw1
+planetmath:bc9a2e6c0fe23e09802c,Q2631152,planetmath,Carathéodory’s extension theorem,http://planetmath.org/caratheodorysextensiontheorem
 planetmath:bca9d802ab07ba995de5,Q60748035,planetmath,cyclic vector theorem,http://planetmath.org/cyclicvectortheorem
 planetmath:bce752ec3144bad6846d,Q1220611,planetmath,canonical basis,http://planetmath.org/canonicalbasis
 planetmath:bd20e0cc06745ce53cc9,Q1399751,planetmath,Nakayama’s lemma,http://planetmath.org/nakayamaslemma
@@ -6951,6 +7239,7 @@ planetmath:c3f9712c90ce67780f45,Q131030,planetmath,operator,http://planetmath.or
 planetmath:c431ca1f6e4ea3d31617,Q44946,planetmath,point,http://planetmath.org/point
 planetmath:c4595873a0250f5247b9,Q755092,planetmath,Minkowski inequality,http://planetmath.org/minkowskiinequality
 planetmath:c49d1c07ea2eeca6ace4,Q6033616,planetmath,inhabited set,http://planetmath.org/inhabitedset
+planetmath:c4dd84183ae42a219fa7,Q11352023,planetmath,Vitali convergence theorem,http://planetmath.org/vitaliconvergencetheorem
 planetmath:c4f54c7377e50ae73b55,Q1128796,planetmath,uncountable,http://planetmath.org/uncountable
 planetmath:c5305f2d5820f91e0a3d,Q13366104,planetmath,even number,http://planetmath.org/evennumber
 planetmath:c543b900381574b765df,Q1999329,planetmath,Kuroda normal form,http://planetmath.org/kurodanormalform
@@ -6991,6 +7280,8 @@ planetmath:cb9152e2e909978979e4,Q1315869,planetmath,arity,http://planetmath.org/
 planetmath:cb9cc1c0434ec09aefd2,Q1194053,planetmath,metrizable,http://planetmath.org/metrizable
 planetmath:cbdb980616de77b1b9c5,Q5872687,planetmath,hitting time,http://planetmath.org/hittingtime
 planetmath:cbddbc84b2599c98a2a1,Q207264,planetmath,Fermat numbers,http://planetmath.org/fermatnumbers
+planetmath:cbfb00a526010c49ce44,Q1097021,planetmath,Minkowski’s theorem,http://planetmath.org/minkowskistheorem
+planetmath:cc1222f5b3f6c36c0572,Q1008566,planetmath,Gauss–Lucas theorem,http://planetmath.org/gausslucastheorem
 planetmath:cc2a6442145385ad85e0,Q579600,planetmath,functional,http://planetmath.org/functional
 planetmath:cc3becd97ecd6c7ef6f6,Q1949963,planetmath,statistic,http://planetmath.org/statistic
 planetmath:cc55659eab8ec4715817,Q4830558,planetmath,axiom of determinacy,http://planetmath.org/axiomofdeterminacy
@@ -7069,6 +7360,7 @@ planetmath:d7bc06dac6b08d0f00ad,Q5500266,planetmath,free semigroup,http://planet
 planetmath:d7d592d0eb7fd596b670,Q43260,planetmath,polynomial,http://planetmath.org/polynomial
 planetmath:d7e1093b23781289b866,Q200694,planetmath,propositional calculus,http://planetmath.org/propositionalcalculus
 planetmath:d7eb325da079d1195c6e,Q1425077,planetmath,spectral theorem,http://planetmath.org/spectraltheorem1
+planetmath:d8366a8e240f0af89e81,Q133871,planetmath,joint normal distribution,http://planetmath.org/jointnormaldistribution
 planetmath:d840d0c0c98744545b6f,Q382497,planetmath,affine transformation,http://planetmath.org/affinetransformation
 planetmath:d8898d47ec4bb134b264,Q1138961,planetmath,quotient group,http://planetmath.org/quotientgroup
 planetmath:d8e76863129bd6e9321b,Q45715,planetmath,complete graph,http://planetmath.org/completegraph
@@ -7092,9 +7384,11 @@ planetmath:dbbacff04718a62b1fda,Q601796,planetmath,Korteweg - de Vries equation,
 planetmath:dbbea5758aaddf4af681,Q1764371,planetmath,signed measure,http://planetmath.org/signedmeasure
 planetmath:dbcf8d128812d73a7491,Q11348,planetmath,function,http://planetmath.org/function
 planetmath:dbedbcae084862fc761a,Q175199,planetmath,variance,http://planetmath.org/variance
+planetmath:dc50160658be8fd4a943,Q1227703,planetmath,Dirichlet’s approximation theorem,http://planetmath.org/dirichletsapproximationtheorem
 planetmath:dc891b06263a88bd86fe,Q2103196,planetmath,polydisc,http://planetmath.org/polydisc
 planetmath:dcb9e91a1799d96c4774,Q193885,planetmath,infinitesimal,http://planetmath.org/infinitesimal
 planetmath:dcc4ed4845a7f4b5c10e,Q1191147,planetmath,net,http://planetmath.org/net
+planetmath:dce0f79a75faee058c30,Q422187,planetmath,Myhill-Nerode theorem,http://planetmath.org/myhillnerodetheorem
 planetmath:dcecd6fc03cb34aaea59,Q1786640,planetmath,wreath product,http://planetmath.org/wreathproduct
 planetmath:dd1f0d184d866dc00a49,Q1626416,planetmath,homotopy groups,http://planetmath.org/homotopygroups
 planetmath:dda883fb42067a91541c,Q1115699,planetmath,Hamilton equations,http://planetmath.org/hamiltonequations
@@ -7152,18 +7446,21 @@ planetmath:e45faa2c37b10665bf47,Q970119,planetmath,paracompact topological space
 planetmath:e4615cfef713c6383adf,Q401319,planetmath,Puiseux series,http://planetmath.org/puiseuxseries
 planetmath:e46e4e93123ec3da6226,Q1147242,planetmath,symmetric difference,http://planetmath.org/symmetricdifference
 planetmath:e491a483ef6159a5a545,Q78347520,planetmath,flag variety,http://planetmath.org/flagvariety
+planetmath:e4ec2e369153cf2f5c5d,Q842953,planetmath,Lebesgue density theorem,http://planetmath.org/lebesguedensitytheorem
 planetmath:e5585aeb35ed003e7185,Q5249756,planetmath,MacNeille completion,http://planetmath.org/macneillecompletion
 planetmath:e5a1a355f3de2bf0251d,Q662830,planetmath,fundamental group,http://planetmath.org/fundamentalgroup
 planetmath:e5b1936cd2be22a68051,Q1321469,planetmath,order topology,http://planetmath.org/ordertopology
 planetmath:e5b85d89ac4df8afcedc,Q7888360,planetmath,finitely generated modules over a principal ideal domain,http://planetmath.org/finitelygeneratedmodulesoveraprincipalidealdomain
 planetmath:e5b941b3b54a31643e8a,Q331481,planetmath,cover,http://planetmath.org/cover
 planetmath:e5c4f4c010c5149ac69a,Q2243424,planetmath,idempotent,http://planetmath.org/idempotent
+planetmath:e5e127a6be6ed1e9523c,Q858656,planetmath,commutative ring,http://planetmath.org/commutativering
 planetmath:e623963ae9acfb0be9be,Q176786,planetmath,intuitionistic logic,http://planetmath.org/intuitionisticlogic
 planetmath:e64f239da01f25531e63,Q341835,planetmath,Ackermann function,http://planetmath.org/ackermannfunction
 planetmath:e652afcd93e6c6a6c96d,Q242188,planetmath,invertible matrix,http://planetmath.org/invertiblematrix
 planetmath:e67a30df3608e572b9fa,Q1428097,planetmath,radius of convergence,http://planetmath.org/radiusofconvergence
 planetmath:e6addada2a8b62f1c71e,Q3675173,planetmath,Dehn surgery,http://planetmath.org/dehnsurgery
 planetmath:e6fbb5512e9f7952e0bd,Q78650261,planetmath,integral closure,http://planetmath.org/integralclosure
+planetmath:e707ac15297e691b16f9,Q833293,planetmath,trapezoidal rule,http://planetmath.org/trapezoidalrule
 planetmath:e71e7ee47a6cb700cfb5,Q161519,planetmath,permutation,http://planetmath.org/permutation
 planetmath:e77c5859babf1038864e,Q192161,planetmath,language,http://planetmath.org/language
 planetmath:e7fa30fd62afbeaa6c49,Q9382514,planetmath,homotopy extension property,http://planetmath.org/homotopyextensionproperty
@@ -7177,6 +7474,7 @@ planetmath:e98c39b399b0126ee56d,Q12510,planetmath,torus,http://planetmath.org/to
 planetmath:e9a666c01f09e076470f,Q4406885,planetmath,exchangeable random variables,http://planetmath.org/exchangeablerandomvariables
 planetmath:e9dfb97abc879c008637,Q15909572,planetmath,quadratic formula,http://planetmath.org/quadraticformula
 planetmath:e9e476a5fb557457a01d,Q2051983,planetmath,conjugate transpose,http://planetmath.org/conjugatetranspose
+planetmath:e9f61140ddc267563b66,Q534131,planetmath,root system,http://planetmath.org/rootsystem
 planetmath:e9f9a43d619974c0798d,Q179208,planetmath,Cayley’s theorem,http://planetmath.org/cayleystheorem
 planetmath:e9ffe8ad3460360ca634,Q2520206,planetmath,complex logarithm,http://planetmath.org/complexlogarithm
 planetmath:ea1d9ef968babe666341,Q1017106,planetmath,adjoint representation,http://planetmath.org/adjointrepresentation
@@ -7202,6 +7500,7 @@ planetmath:ec5020cc2b2887fad899,Q2835967,planetmath,quaternion algebra,http://pl
 planetmath:ecfbeae8eb6af0797e6c,Q211790,planetmath,logical connective,http://planetmath.org/logicalconnective
 planetmath:ed376381335b344d8a95,Q621743,planetmath,approximate identity,http://planetmath.org/approximateidentity
 planetmath:ed42f1aad0e4d698cdf7,Q7581979,planetmath,square root of polynomial,http://planetmath.org/squarerootofpolynomial
+planetmath:ed5d9a17b2a4bb18da19,Q459547,planetmath,Ptolemy’s theorem,http://planetmath.org/ptolemystheorem
 planetmath:ede46727aea733f40b3f,Q40276,planetmath,multiplication,http://planetmath.org/multiplication
 planetmath:edf7db9be8594d794a23,Q207643,planetmath,linear transformation,http://planetmath.org/lineartransformation
 planetmath:ee30d88b6145e221618f,Q2185349,planetmath,fundamental theorem of projective geometry,http://planetmath.org/fundamentaltheoremofprojectivegeometry
@@ -7243,6 +7542,7 @@ planetmath:f5a3d22a5dec44b47527,Q1851710,planetmath,structure,http://planetmath.
 planetmath:f5a660f6ea586a19a87d,Q2605695,planetmath,Jacobian conjecture,http://planetmath.org/jacobianconjecture
 planetmath:f5c53d27a41f2d14e0b2,Q36253,planetmath,length,http://planetmath.org/length
 planetmath:f5eda570e5a35ec86dc9,Q25377495,planetmath,strong law of large numbers,http://planetmath.org/stronglawoflargenumbers
+planetmath:f5f0f2c2829240641c9a,Q944297,planetmath,open mapping theorem,http://planetmath.org/openmappingtheorem
 planetmath:f61110a3172b96f74b3d,Q3055336,planetmath,Hartley function,http://planetmath.org/hartleyfunction
 planetmath:f614e12c94ddcbb645a5,Q1451046,planetmath,Gödel numbering,http://planetmath.org/godelnumbering
 planetmath:f645735ca0875cd7af4b,Q1499675,planetmath,Gelfand transform,http://planetmath.org/gelfandtransform
@@ -7254,6 +7554,7 @@ planetmath:f76a910ab620fd6df5d5,Q184410,planetmath,four-color conjecture,http://
 planetmath:f7db1f7f56c9c2153ee5,Q671944,planetmath,transitive,http://planetmath.org/transitive1
 planetmath:f806071da831c265477e,Q2138875,planetmath,regular local ring,http://planetmath.org/regularlocalring
 planetmath:f833abedfe498e25b2fe,Q859254,planetmath,substructure,http://planetmath.org/substructure
+planetmath:f83907ef4a06831c4087,Q550402,planetmath,Dirichlet’s theorem on primes in arithmetic progressions,http://planetmath.org/dirichletstheoremonprimesinarithmeticprogressions
 planetmath:f8bfd32c62fc205babff,Q245098,planetmath,intermediate value theorem,http://planetmath.org/intermediatevaluetheorem
 planetmath:f8d9da9a0734a48a1e6a,Q33401,planetmath,Russell’s paradox,http://planetmath.org/russellsparadox
 planetmath:f8e633d605955db4c7e5,Q1725409,planetmath,Peano curve,http://planetmath.org/peanocurve
@@ -7287,6 +7588,7 @@ planetmath:fccadf7ade0be0436fe3,Q263809,planetmath,C^*-algebra,http://planetmath
 planetmath:fccc01ae49636e611299,Q215084,planetmath,analytic curve,http://planetmath.org/analyticcurve
 planetmath:fce722101d06fecc7cb3,Q3554818,planetmath,projective variety,http://planetmath.org/projectivevariety
 planetmath:fcef1d44ce4ed92d9cd5,Q851333,planetmath,Dedekind cuts,http://planetmath.org/dedekindcuts
+planetmath:fcfad4b91d288702aa62,Q2093886,planetmath,primitive element theorem,http://planetmath.org/primitiveelementtheorem
 planetmath:fd862767dd0bddc77505,Q30587585,planetmath,Stone space,http://planetmath.org/stonespace
 planetmath:fd8cb4d4da785bb2c2a0,Q852757,planetmath,valuation,http://planetmath.org/valuation
 planetmath:fd94f53127896758927d,Q2326800,planetmath,simple ring,http://planetmath.org/simplering
