@@ -209,11 +209,11 @@ Q1753097,Buffon's needle,Buffon’s needle,http://planetmath.org/buffonsneedle,a
 Q4997547,bundle map,bundle map,http://planetmath.org/bundlemap,added
 Q1996305,Burnside's theorem,Burnside’s Theorem,http://planetmath.org/burnsidestheorem,added
 Q1996305,Burnside's theorem,Burnside p-q theorem,http://planetmath.org/burnsidepqtheorem,added
-Q5000649,bursting,bursting,http://planetmath.org/bursting,"wrong match, removed"
+Q5000649,bursting,bursting,http://planetmath.org/bursting,"matched, but not a mathematical concept"
 Q377047,butterfly theorem,butterfly theorem,http://planetmath.org/butterflytheorem,added
 Q214728,Bézier curve,Bézier curve,http://planetmath.org/beziercurve,added
-Q15777,C,C,http://planetmath.org/c1,"wrong match, removed"
-Q2407,C++,C++,http://planetmath.org/c,"wrong match, removed"
+Q15777,C,C,http://planetmath.org/c1,"matched, but not a mathematical concept"
+Q2407,C++,C++,http://planetmath.org/c,"matched, but not a mathematical concept"
 Q2708644,cabtaxi number,cabtaxi number,http://planetmath.org/cabtaxinumber,added
 Q1025756,Cahen's constant,Cahen’s constant,http://planetmath.org/cahensconstant,added
 Q31087,calculator,calculator,http://planetmath.org/calculator,"matched, but not a mathematical concept"
@@ -407,7 +407,7 @@ Q5199278,cylindric algebra,cylindric algebra,http://planetmath.org/cylindricalge
 Q211851,cylindrical coordinate system,cylindrical coordinates,http://planetmath.org/cylindricalcoordinates,added
 Q3676706,cylindroid,cylindroid,http://planetmath.org/cylindroid,added
 Q1272852,D'Alembert's equation,d’Alembert’s equation,http://planetmath.org/dalembertsequation,added
-Q1172540,data stream,data stream,http://planetmath.org/datastream,"wrong match, removed"
+Q1172540,data stream,data stream,http://planetmath.org/datastream,"matched, but not a mathematical concept"
 Q17008559,Davenport–Schmidt theorem,Davenport-Schmidt theorem,http://planetmath.org/davenportschmidttheorem,added
 Q857089,de Branges's theorem,schlicht functions,http://planetmath.org/schlichtfunctions,"wrong match, removed"
 Q3066095,De Bruijn graph,de Bruijn digraph,http://planetmath.org/debruijndigraph,added
@@ -573,7 +573,7 @@ Q3993517,Evenly spaced integer topology,relatively prime integer topology,http:/
 Q658654,evolute,evolute,http://planetmath.org/evolute,added
 Q2256719,exact differential,exact (differential form),http://planetmath.org/exactdifferentialform,added
 Q1366795,exact differential equation,exact differential equation,http://planetmath.org/exactdifferentialequation,added
-Q5420187,Exhaustion by compact sets,exhaustion by compact sets,http://planetmath.org/exhaustionbycompactsets,"wrong match, removed"
+Q5420187,Exhaustion by compact sets,exhaustion by compact sets,http://planetmath.org/exhaustionbycompactsets,added
 Q5420801,expansive homeomorphism,uniform expansivity,http://planetmath.org/uniformexpansivity,added
 Q200125,expectation,expected value,http://planetmath.org/expectedvalue,added
 Q2233915,exponent,exponent,http://planetmath.org/exponent,added
@@ -737,7 +737,7 @@ Q1165804,Hall's conjecture,Marshall Hall’s conjecture,http://planetmath.org/ma
 Q730222,ham sandwich theorem,ham sandwich theorem,http://planetmath.org/hamsandwichtheorem,added
 Q18011235,Hamiltonian graph,Hamiltonian graph,http://planetmath.org/hamiltoniangraph,added
 Q1573561,Hamiltonian group,Hamiltonian group,http://planetmath.org/hamiltoniangroup,added
-Q660488,Hamiltonian operator,Hamiltonian operator,http://planetmath.org/hamiltonianoperator,"wrong match, removed"
+Q660488,Hamiltonian operator,Hamiltonian operator,http://planetmath.org/hamiltonianoperator,added
 Q273037,Hamiltonian path,Hamiltonian path,http://planetmath.org/hamiltonianpath,added
 Q273037,Hamiltonian path,Bondy and Chvátal theorem,http://planetmath.org/bondyandchvataltheorem,added
 Q273037,Hamiltonian path,Hamiltonian cycle,http://planetmath.org/hamiltoniancycle,added
@@ -901,7 +901,7 @@ Q649616,isosceles triangle theorem,pons asinorum,http://planetmath.org/ponsasino
 Q6086323,Isospectral,isospectral,http://planetmath.org/isospectral,added
 Q60795289,Isotropy representation,isotropy representation,http://planetmath.org/isotropyrepresentation,added
 Q18352463,Iterated forcing,iterated forcing,http://planetmath.org/iteratedforcing,added
-Q651022,iteration,iteration,http://planetmath.org/iteration,"wrong match, removed"
+Q651022,iteration,iteration,http://planetmath.org/iteration,added
 Q1326388,iterator,iterator,http://planetmath.org/iterator,added
 Q947053,Itō calculus,Itô integral,http://planetmath.org/itointegral,added
 Q1151100,Itō's lemma,Ito’s lemma,http://planetmath.org/itoslemma,added
@@ -1015,7 +1015,7 @@ Q188597,linear function,linear function,http://planetmath.org/linearfunction,add
 Q743686,linear grammar,linear language,http://planetmath.org/linearlanguage,added
 Q6553462,Linear least squares,linear least squares,http://planetmath.org/linearleastsquares,added
 Q6553462,Linear least squares,linear least squares fit,http://planetmath.org/linearleastsquaresfit,added
-Q18088792,linear manifold,linear manifold,http://planetmath.org/linearmanifold,"wrong match, removed"
+Q18088792,linear manifold,linear manifold,http://planetmath.org/linearmanifold,added
 Q202843,linear programming,linear programming,http://planetmath.org/linearprogramming,added
 Q1520713,linearization,linearization,http://planetmath.org/linearization,added
 Q3062530,Linearly disjoint,linearly disjoint,http://planetmath.org/linearlydisjoint,added
@@ -1225,7 +1225,7 @@ Q601053,nth root,surd,http://planetmath.org/surd,added
 Q7068969,null semigroup,null semigroup,http://planetmath.org/nullsemigroup,added
 Q13905721,nullcline,nullcline,http://planetmath.org/nullcline,added
 Q666,number of the beast,number of the beast,http://planetmath.org/numberofthebeast,added
-Q5935,Numbers,NUMB3RS,http://planetmath.org/numb3rs,"wrong match, removed"
+Q5935,Numbers,NUMB3RS,http://planetmath.org/numb3rs,"matched, but not a mathematical concept"
 Q140732,numerology,numerology,http://planetmath.org/numerology,"matched, but not a mathematical concept"
 Q7071451,Néron–Ogg–Shafarevich criterion,criterion of Néron-Ogg-Shafarevich,http://planetmath.org/criterionofneronoggshafarevich,added
 Q1369844,observability,observability,http://planetmath.org/observability,added
@@ -1795,7 +1795,7 @@ Q12070446,system modeling,system model,http://planetmath.org/systemmodel,"wrong 
 Q1502997,systematic sampling,systematic sampling,http://planetmath.org/systematicsampling,added
 Q1046232,Szemerédi's theorem,Szemerédi’s theorem,http://planetmath.org/szemeredistheorem,added
 Q721695,Szemerédi–Trotter theorem,Szemerédi-Trotter theorem,http://planetmath.org/szemereditrottertheorem,added
-Q1456936,table of contents,Table of Contents,http://planetmath.org/tableofcontents,"wrong match, removed"
+Q1456936,table of contents,Table of Contents,http://planetmath.org/tableofcontents,"matched, but not a mathematical concept"
 Q122599350,Tait coloring,Tait coloring,http://planetmath.org/taitcoloring,added
 Q122599693,Takeuchi number,Takeuchi number,http://planetmath.org/takeuchinumber,added
 Q2641564,tangent half-angle formula,tangent of halved angle,http://planetmath.org/tangentofhalvedangle,added

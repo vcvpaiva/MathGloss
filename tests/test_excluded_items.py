@@ -30,3 +30,15 @@ def test_two_items_with_the_same_name_are_not_decided(tmp_path):
                      "--p31-cache", str(tmp_path / "none.json")])
     with open(tmp_path / "terms_layer_matches.csv", encoding="utf-8") as f:
         assert list(csv.DictReader(f)) == []
+
+
+def test_an_extra_word_makes_another_concept():
+    same = mapper_new.same_words
+    assert not same("abelian Lie algebra", "Lie algebra")
+    assert not same("strict 3-category", "3-category")
+    assert not same("quantum field theory", "field theory")
+    assert not same("Riemann \u0398 function", "Riemann function")
+    assert not same("integration by parts", "Integration by parts operator")
+    assert same("sequentially compact", "sequentially compact space")
+    assert same("Hilbert theorem 90", "Hilbert's Theorem 90")
+    assert same("degree of polynomial", "degree of a polynomial")

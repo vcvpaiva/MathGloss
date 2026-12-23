@@ -247,6 +247,8 @@ Q4997547,bundle map,http://planetmath.org/bundlemap,bundle map,layer3.csv,1.000,
 Q5000158,Burnside ring,http://planetmath.org/burnsidering,Burnside ring,layer4.csv,1.000,exact_letters,,layer_match
 Q1996305,Burnside’s Theorem,http://planetmath.org/burnsidestheorem,Burnside's theorem,layer3.csv,1.000,exact_letters,Q3527027 (1.000; exact_letters) Burnside's theorem [layer3.csv],layer_match
 Q377047,butterfly theorem,http://planetmath.org/butterflytheorem,butterfly theorem,layer3.csv,1.000,exact_letters,,layer_match
+Q2407,C++,http://planetmath.org/c,C++,,,,,name_correction
+Q15777,C,http://planetmath.org/c1,C,,,,,name_correction
 Q2708644,cabtaxi number,http://planetmath.org/cabtaxinumber,cabtaxi number,layer3.csv,1.000,exact_letters,,layer_match
 Q1025756,Cahen’s constant,http://planetmath.org/cahensconstant,Cahen's constant,layer2.csv,1.000,exact_letters,,layer_match
 Q31087,calculator,http://planetmath.org/calculator,calculator,,,,,film_correction
@@ -505,6 +507,7 @@ Q34132,cylinder,http://planetmath.org/cylinder,cylinder,,,,,name_correction
 Q5199278,cylindric algebra,http://planetmath.org/cylindricalgebra,cylindric algebra,layer2.csv,1.000,exact_letters,,layer_match
 Q3676706,cylindroid,http://planetmath.org/cylindroid,cylindroid,layer5.csv,1.000,exact_letters,,layer_match
 Q1272852,d’Alembert’s equation,http://planetmath.org/dalembertsequation,D'Alembert's equation,layer4.csv,1.000,exact_letters,Q2388753 (0.840; token_jaccard=0.60) d'Alembert's formula [layer1.csv]; Q284938 (0.840; token_jaccard=0.60) d'Alembert's paradox [layer1.csv]; Q753007 (0.840; token_jaccard=0.60) D'Alembert's principle [layer1.csv],layer_match
+Q1172540,data stream,http://planetmath.org/datastream,data stream,layer3.csv,1.000,exact_letters,,layer_match
 Q17008559,Davenport-Schmidt theorem,http://planetmath.org/davenportschmidttheorem,Davenport–Schmidt theorem,layer3.csv,1.000,exact_letters,Q3527157 (0.867; token_jaccard=0.67) Schmidt theorem [layer3.csv],layer_match
 Q3527054,De Bruijn–Erdős theorem,http://planetmath.org/debruijnerdhostheorem,De Bruijn–Erdős theorem,layer3.csv,1.000,exact_letters,Q3527056 (1.000; exact_letters) De Bruijn–Erdős theorem [layer3.csv]; Q5244285 (0.840; token_jaccard=0.60) De Bruijn's theorem [layer5.csv],layer_match
 Q840057,decimal fraction,http://planetmath.org/decimalfraction,decimal fraction,layer3.csv,1.000,exact_letters,,layer_match
@@ -960,6 +963,7 @@ Q622849,halting problem,http://planetmath.org/haltingproblem,halting problem,lay
 Q1115699,Hamilton equations,http://planetmath.org/hamiltonequations,Hamilton's equations,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q18011235,Hamiltonian graph,http://planetmath.org/hamiltoniangraph,Hamiltonian graph,layer3.csv,1.000,exact_letters,Q122897696 (0.867; token_jaccard=0.67) almost Hamiltonian graph [layer4.csv]; Q130598732 (0.867; token_jaccard=0.67) uniquely Hamiltonian graph [layer5.csv],layer_match
 Q1573561,Hamiltonian group,http://planetmath.org/hamiltoniangroup,Hamiltonian group,layer4.csv,1.000,exact_letters,,layer_match
+Q660488,Hamiltonian operator,http://planetmath.org/hamiltonianoperator,Hamiltonian operator,layer5.csv,1.000,exact_letters,,layer_match
 Q273037,Hamiltonian path,http://planetmath.org/hamiltonianpath,Hamiltonian path,,,,,shared_words_correction
 Q2256693,Hamiltonian vector field,http://planetmath.org/hamiltonianvectorfield,Hamiltonian vector field,layer4.csv,1.000,exact_letters,Q186247 (0.867; token_jaccard=0.67) vector field [layer3.csv],layer_match
 Q272172,Hamming distance,http://planetmath.org/hammingdistance,Hamming distance,layer1.csv,1.000,exact_letters,Q130691832 (0.867; token_jaccard=0.67) minimum Hamming distance [layer3.csv],layer_match
@@ -1158,6 +1162,7 @@ Q617417,isoperimetric inequality,http://planetmath.org/isoperimetricinequality,i
 Q875937,isosceles triangle,http://planetmath.org/isoscelestriangle,isosceles triangle,layer4.csv,1.000,exact_letters,Q649616 (0.867; token_jaccard=0.67) isosceles triangle theorem [layer5.csv],layer_match
 Q649616,isosceles triangle theorem,http://planetmath.org/isoscelestriangletheorem,isosceles triangle theorem,layer3.csv,1.000,exact_letters,Q875937 (0.867; token_jaccard=0.67) isosceles triangle [layer4.csv],layer_match
 Q62561074,isotopy,http://planetmath.org/isotopy,isotopy,layer4.csv,1.000,exact_letters,,layer_match
+Q651022,iteration,http://planetmath.org/iteration,iteration,layer5.csv,1.000,exact_letters,,layer_match
 Q1151100,Ito’s lemma,http://planetmath.org/itoslemma,Itō's lemma,layer2.csv,1.000,exact_letters,,layer_match
 Q750099,Iwasawa decomposition,http://planetmath.org/iwasawadecomposition,Iwasawa decomposition,layer3.csv,1.000,exact_letters,,layer_match
 Q2605695,Jacobian conjecture,http://planetmath.org/jacobianconjecture,Jacobian conjecture,layer2.csv,1.000,exact_letters,,layer_match
@@ -1298,6 +1303,7 @@ Q484637,linear equation,http://planetmath.org/linearequation,linear equation,,,,
 Q188597,linear function,http://planetmath.org/linearfunction,linear function,layer2.csv,1.000,exact_letters,Q60966716 (0.867; token_jaccard=0.67) linear boolean function [layer4.csv]; Q2375229 (0.867; token_jaccard=0.67) piecewise linear function [layer3.csv],layer_match
 Q261527,linear functional,http://planetmath.org/linearfunctional,linear functional,layer3.csv,1.000,exact_letters,Q7233279 (0.867; token_jaccard=0.67) positive linear functional [layer5.csv],layer_match
 Q77873528,linear isomorphism,http://planetmath.org/linearisomorphism,linear isomorphism,layer3.csv,1.000,exact_letters,,layer_match
+Q18088792,linear manifold,http://planetmath.org/linearmanifold,linear manifold,layer3.csv,1.000,exact_letters,Q7191425 (0.867; token_jaccard=0.67) piecewise linear manifold [layer5.csv],layer_match
 Q1808960,linear time invariant system,http://planetmath.org/lineartimeinvariantsystem,linear time-invariant system,,,,,shared_words_correction
 Q1509762,line bundle,http://planetmath.org/linebundle,line bundle,layer4.csv,1.000,exact_letters,Q4748472 (0.867; token_jaccard=0.67) ample line bundle [layer5.csv]; Q6987000 (0.867; token_jaccard=0.67) nef line bundle [layer5.csv],layer_match
 Q1378376,line graph,http://planetmath.org/linegraph,line graph,layer4.csv,1.000,exact_letters,Q136148433 (0.867; token_jaccard=0.67) co-line graph [layer5.csv]; Q30694209 (0.867; token_jaccard=0.67) line perfect graph [layer4.csv]; Q127537436 (0.867; token_jaccard=0.67) quasi-line graph [layer5.csv],layer_match
@@ -2591,6 +2597,7 @@ Q966582,Briggsian logarithms,http://planetmath.org/briggsianlogarithms,Common lo
 Q306564,Brouwer degree,http://planetmath.org/brouwerdegree,Degree of a continuous mapping,,,,,wikimapper
 Q1010269,Burali-Forti paradox,http://planetmath.org/buralifortiparadox,Burali-Forti paradox,,,,,wikimapper
 Q1996305,Burnside p-q theorem,http://planetmath.org/burnsidepqtheorem,Burnside's theorem,,,,,wikimapper
+Q5000649,bursting,http://planetmath.org/bursting,Bursting,,,,,wikimapper
 Q829653,BV function,http://planetmath.org/bvfunction,Bounded variation,,,,,wikimapper
 Q628792,cancellation ring,http://planetmath.org/cancellationring,Integral domain,,,,,wikimapper
 Q19596244,canonical,http://planetmath.org/canonical,Canonical mapping,,,,,wikimapper
@@ -2907,6 +2914,7 @@ Q188276,example of pigeonhole principle,http://planetmath.org/exampleofpigeonhol
 Q83478,examples of groups,http://planetmath.org/examplesofgroups,GrouP,,,,,wikimapper
 Q426491,examples of regular primes,http://planetmath.org/examplesofregularprimes,Regular prime,,,,,wikimapper
 Q4406885,exchangeable random variables,http://planetmath.org/exchangeablerandomvariables,Exchangeable random variables,,,,,wikimapper
+Q5420187,exhaustion by compact sets,http://planetmath.org/exhaustionbycompactsets,Exhaustion by compact sets,,,,,wikimapper
 Q2397775,existence of maximal ideals,http://planetmath.org/existenceofmaximalideals,Krull's theorem,,,,,wikimapper
 Q16908484,existence of maximal subgroups,http://planetmath.org/existenceofmaximalsubgroups,Maximal subgroup,,,,,wikimapper
 Q1163608,existence of the minimal polynomial,http://planetmath.org/existenceoftheminimalpolynomial,Algebraic number minimal polynomial,,,,,wikimapper
@@ -3460,6 +3468,7 @@ Q13905721,nullcline,http://planetmath.org/nullcline,Nullcline,,,,,wikimapper
 Q15838314,null graph,http://planetmath.org/nullgraph,Null graph,,,,,wikimapper
 Q746083,nullhomotopic map,http://planetmath.org/nullhomotopicmap,Homotopy,,,,,wikimapper
 Q15838314,null tree,http://planetmath.org/nulltree,Null graph,,,,,wikimapper
+Q5935,NUMB3RS,http://planetmath.org/numb3rs,Numbers (TV series),,,,,wikimapper
 Q616608,number field,http://planetmath.org/numberfield,Number field,,,,,wikimapper
 Q12479,number theory,http://planetmath.org/numbertheory,Number theory,,,,,wikimapper
 Q734737,NURBS curve,http://planetmath.org/nurbscurve,Nurbs,,,,,wikimapper
@@ -3876,6 +3885,7 @@ Q2208651,system of distinct representatives,http://planetmath.org/systemofdistin
 Q465274,system of ordinary differential equations,http://planetmath.org/systemofordinarydifferentialequations,Ordinary differential equations,,,,,wikimapper
 Q1148924,T0 space,http://planetmath.org/t0space,Kolmogorov axiom,,,,,wikimapper
 Q1193403,T3 space,http://planetmath.org/t3space,Regular space,,,,,wikimapper
+Q1456936,Table of Contents,http://planetmath.org/tableofcontents,Table of contents,,,,,wikimapper
 Q6520159,table of Fourier transforms,http://planetmath.org/tableoffouriertransforms,Fourier Transform,,,,,wikimapper
 Q2004664,tail event,http://planetmath.org/tailevent,Kolmogorov's zero–one law,,,,,wikimapper
 Q131251,tangent line,http://planetmath.org/tangentline,Tangent,,,,,wikimapper

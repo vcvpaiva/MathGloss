@@ -24,13 +24,13 @@ from typing import Iterable, List, Sequence
 
 try:  # allow execution as standalone script
     from scripts.building.layer_catalog import LayerCatalog, MatchCandidate
-    from scripts.building.text_norm import normalize_letters
+    from scripts.building.text_norm import normalize_letters, normalize_simple
 except ModuleNotFoundError:  # pragma: no cover
     import sys
 
     sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
     from scripts.building.layer_catalog import LayerCatalog, MatchCandidate
-    from scripts.building.text_norm import normalize_letters
+    from scripts.building.text_norm import normalize_letters, normalize_simple
 
 
 def ensure_outdir(path: Path) -> None:
@@ -121,7 +121,33 @@ def load_termlist(csv_path: Path) -> List[dict]:
         return [row for row in reader]
 
 
-def decide_accept(top: MatchCandidate | None, others: Sequence[MatchCandidate], args: argparse.Namespace) -> bool:
+# Words which add nothing to a name, and nouns for the kind of object which are
+# often left out after a property ("sequentially compact" for "sequentially
+# compact space").
+SMALL_WORDS = {"a", "an", "the", "of", "in", "on", "for", "and", "to", "s", "several"}
+KIND_NOUNS = {"space", "set", "category", "module", "sheaf", "ring", "subset"}
+
+
+def same_words(title: str, label: str) -> bool:
+    """Decide whether two names which share most of their words name one concept.
+
+    An extra word usually makes a special case ("abelian Lie algebra" and "Lie
+    algebra"), so the names must have the same words, apart from articles and
+    possessives, or the term must lack only the noun at the end of the label.
+    """
+    def words(text: str) -> List[str]:
+        return [w for w in normalize_simple(text).split() if w not in SMALL_WORDS]
+
+    t, name = words(title), words(label)
+    if sorted(t) == sorted(name):
+        # Greek letters and symbols are not among the words: compare them too
+        def symbols(text: str) -> List[str]:
+            return sorted(c for c in text.lower() if not c.isascii() and not c.isspace() and c not in "’‘–—" and not normalize_simple(c))
+        return symbols(title) == symbols(label)
+    return len(name) > 1 and name[-1] in KIND_NOUNS and t == name[:-1]
+
+
+def decide_accept(top: MatchCandidate | None, others: Sequence[MatchCandidate], args: argparse.Namespace, title: str) -> bool:
     if top is None:
         return False
     if top.reason.startswith("exact_"):
@@ -132,6 +158,8 @@ def decide_accept(top: MatchCandidate | None, others: Sequence[MatchCandidate], 
     if top.reason.startswith("of_swap"):
         return True
     if top.score < args.accept_threshold:
+        return False
+    if not same_words(title, top.item.label):
         return False
     second = others[1] if len(others) > 1 else None
     if not second:
@@ -203,7 +231,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         top = candidates[0] if candidates else None
         normalized = normalize_letters(title)
         alternates = format_candidates(candidates, skip=1)
-        if decide_accept(top, candidates, args):
+        if decide_accept(top, candidates, args, title):
             matches.append(
                 [
                     top.item.qid,

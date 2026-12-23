@@ -1849,6 +1849,7 @@ Q180634,Distributed programming,,,,,,,,,,,distributed computing,https://ncatlab.
 Q1807879,Wick rotation,,,,,,,,,,,Wick rotation,https://ncatlab.org/nlab/show/Wick+rotation,,
 Q18085712,Permutation model,,,,,,,,,,,permutation model,https://ncatlab.org/nlab/show/permutation+model,permutation model,http://planetmath.org/permutationmodel
 Q18088147,prime field,,,,,,,,,,,prime field,https://ncatlab.org/nlab/show/prime+field,,
+Q18088792,linear manifold,,,,,,,,,,,,,linear manifold,http://planetmath.org/linearmanifold
 Q1808960,Linear time-invariant system,,,,,,,,,,,,,linear time invariant system,http://planetmath.org/lineartimeinvariantsystem
 Q180907,Bijection,,,bijective,https://mathgloss.github.io/MathGloss/chicago/bijective,subsection-bijective-relations,https://www.clowderproject.com/tag/02Y8.html,,,,,bijection,https://ncatlab.org/nlab/show/bijection,bijection,http://planetmath.org/bijection
 Q180953,metric space,metric space,https://arxiv.org/pdf/1612.09375#page=99,metric space,https://mathgloss.github.io/MathGloss/chicago/metric_space,,,,,metric space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/Defs.html#MetricSpace,metric space,https://ncatlab.org/nlab/show/metric+space,metric space,http://planetmath.org/metricspace
@@ -4516,6 +4517,7 @@ Q5419510,exceptional inverse image functor,,,,,,,,,,,exceptional inverse image,h
 Q5419511,Exceptional object,,,,,,,,,,,exceptional structure,https://ncatlab.org/nlab/show/exceptional+structure,,
 Q541961,Classification of discontinuities,,,,,,,,,,,,,discontinuous,http://planetmath.org/discontinuous
 Q5420020,Exercise (mathematics),,,,,,,,,,,exercise,https://ncatlab.org/nlab/show/exercise,,
+Q5420187,Exhaustion by compact sets,,,,,,,,,,,,,exhaustion by compact sets,http://planetmath.org/exhaustionbycompactsets
 Q5420362,Existentially closed model,,,,,,,,,,,existentially closed model,https://ncatlab.org/nlab/show/existentially+closed+model,,
 Q5420776,expansion,,,,,,,,,,,expansion,https://ncatlab.org/nlab/show/expansion,,
 Q5420801,Expansive homeomorphism,,,,,,,,,,,,,uniform expansivity,http://planetmath.org/uniformexpansivity
@@ -5101,6 +5103,7 @@ Q650741,division ring,,,division ring,https://mathgloss.github.io/MathGloss/chic
 Q65088643,Height function,,,,,,,,,,,,,height function,http://planetmath.org/heightfunction
 Q65089963,Bredon cohomology,,,,,,,,,,,Bredon cohomology,https://ncatlab.org/nlab/show/Bredon+cohomology,,
 Q65090869,Compact object (mathematics),,,,,,,,,,,compact object,https://ncatlab.org/nlab/show/compact+object,,
+Q651022,Iteration,,,,,,,,,,,,,iteration,http://planetmath.org/iteration
 Q6510488,heat equation,,,,,,,,,,,heat equation,https://ncatlab.org/nlab/show/heat+equation,heat equation,http://planetmath.org/heatequation
 Q65118817,Gapped Hamiltonian,,,,,,,,,,,gapped Hamiltonian,https://ncatlab.org/nlab/show/gapped+Hamiltonian,,
 Q65122115,Game semantics,,,,,,,,,,,game semantics,https://ncatlab.org/nlab/show/game+semantics,,
@@ -5159,6 +5162,7 @@ Q658654,Evolute,,,,,,,,,,,,,evolute,http://planetmath.org/evolute
 Q6588186,Radical extension,,,,,,,,,,,,,radical extension,http://planetmath.org/radicalextension
 Q65943,theorem,,,,,,,,,,,theorem,https://ncatlab.org/nlab/show/theorem,,
 Q659746,Well-ordered set,,,,,,,,,Well-ordered set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/RelClasses.html#IsWellOrder,well-order,https://ncatlab.org/nlab/show/well-order,,
+Q660488,Hamiltonian (quantum mechanics),,,,,,,,,,,,,Hamiltonian operator,http://planetmath.org/hamiltonianoperator
 Q66055,Fraction,,,,,,,,,,,fraction,https://ncatlab.org/nlab/show/fraction,fraction,http://planetmath.org/fraction
 Q660730,subspace topology,,,subspace topology,https://mathgloss.github.io/MathGloss/chicago/subspace_topology,,,,,subspace topology,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Induced.html#TopologicalSpace.induced,subspace topology,https://ncatlab.org/nlab/show/subspace+topology,subspace topology,http://planetmath.org/subspacetopology
 Q660799,Darboux's theorem (analysis),,,,,,,,,Darboux's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/Darboux.html#exists_hasDerivWithinAt_eq_of_le_of_ge,,,,
