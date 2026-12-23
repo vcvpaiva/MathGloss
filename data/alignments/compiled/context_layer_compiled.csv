@@ -41,7 +41,6 @@ Q215071,supremum,https://emilyriehl.github.io/files/context.pdf#page=31,supremum
 Q864475,functor,https://emilyriehl.github.io/files/context.pdf#page=31,functor,layer2.csv,1.000,exact_letters,,layer_match
 Q2646117,forgetful functor,https://emilyriehl.github.io/files/context.pdf#page=31,forgetful functor,layer4.csv,1.000,exact_letters,,layer_match
 Q662830,fundamental group,https://emilyriehl.github.io/files/context.pdf#page=32,fundamental group,layer4.csv,1.000,exact_letters,Q5508957 (0.867; token_jaccard=0.67) fundamental group scheme [layer5.csv]; Q114703944 (0.867; token_jaccard=0.67) fundamental group theory [layer2.csv]; Q288764 (0.867; token_jaccard=0.67) étale fundamental group [layer4.csv],layer_match
-Q1143328,chain complex cycle,https://emilyriehl.github.io/files/context.pdf#page=32,chain complex,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q431078,free group,https://emilyriehl.github.io/files/context.pdf#page=32,free group,layer2.csv,1.000,exact_letters,Q1454111 (0.867; token_jaccard=0.67) free abelian group [layer3.csv]; Q121069543 (0.867; token_jaccard=0.67) free group action [layer5.csv]; Q122364643 (0.867; token_jaccard=0.67) torsion-free group [layer4.csv],layer_match
 Q207455,chain rule,https://emilyriehl.github.io/files/context.pdf#page=32,chain rule,,,,,name_correction
 Q636889,total derivative,https://emilyriehl.github.io/files/context.pdf#page=32,total derivative,layer1.csv,1.000,exact_letters,,layer_match
@@ -57,7 +56,6 @@ Q133868384,G-set,https://emilyriehl.github.io/files/context.pdf#page=36,G-set,la
 Q20827113,G-space,https://emilyriehl.github.io/files/context.pdf#page=36,G-space,layer2.csv,1.000,exact_letters,,layer_match
 Q13443840,product of category,https://emilyriehl.github.io/files/context.pdf#page=37,product category,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q5051852,category of categories,https://emilyriehl.github.io/files/context.pdf#page=38,category of small categories,layer5.csv,0.900,token_jaccard=0.75,,layer_match
-Q766522,categorification of the fundamental theorem of Galois theory,https://emilyriehl.github.io/files/context.pdf#page=39,fundamental theorem of Galois theory,layer3.csv,0.886,token_jaccard=0.71,,layer_match
 Q2020004,Galois extension,https://emilyriehl.github.io/files/context.pdf#page=39,Galois extension,layer5.csv,1.000,exact_letters,,layer_match
 Q730384,Galois group,https://emilyriehl.github.io/files/context.pdf#page=39,Galois group,layer3.csv,1.000,exact_letters,Q332407 (0.867; token_jaccard=0.67) absolute Galois group [layer5.csv],layer_match
 Q1756942,partial function,https://emilyriehl.github.io/files/context.pdf#page=39,partial function,layer1.csv,1.000,exact_letters,,layer_match
@@ -70,7 +68,6 @@ Q1751823,no cloning theorem,https://emilyriehl.github.io/files/context.pdf#page=
 Q2293759,torsion subgroup,https://emilyriehl.github.io/files/context.pdf#page=44,torsion subgroup,layer4.csv,1.000,exact_letters,,layer_match
 Q1357684,Riesz representation theorem,https://emilyriehl.github.io/files/context.pdf#page=44,Riesz representation theorem,layer3.csv,1.000,exact_letters,Q7314222 (0.867; token_jaccard=0.67) Representation theorem [layer5.csv]; Q17098001 (0.840; token_jaccard=0.60) Riesz–Markov–Kakutani representation theorem [layer4.csv],layer_match
 Q188211,invariant,https://emilyriehl.github.io/files/context.pdf#page=45,invariant,layer2.csv,1.000,exact_letters,Q2370229 (1.000; exact_letters) invariant [layer3.csv]; Q385374 (1.000; exact_letters) invariant [layer4.csv],layer_match
-Q1442189,invertible natural transformation,https://emilyriehl.github.io/files/context.pdf#page=46,natural transformation,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q1082992,equivalence of categories,https://emilyriehl.github.io/files/context.pdf#page=48,equivalence of categories,layer4.csv,1.000,exact_letters,,layer_match
 Q33059348,full functor,https://emilyriehl.github.io/files/context.pdf#page=48,full functor,layer3.csv,1.000,exact_letters,,layer_match
 Q12175350,faithful functor,https://emilyriehl.github.io/files/context.pdf#page=48,faithful functor,layer3.csv,1.000,exact_letters,Q120721906 (0.867; token_jaccard=0.67) fully faithful functor [layer4.csv],layer_match
@@ -79,7 +76,6 @@ Q980509,embedding,https://emilyriehl.github.io/files/context.pdf#page=49,embeddi
 Q103927515,full subcategory,https://emilyriehl.github.io/files/context.pdf#page=49,full subcategory,layer2.csv,1.000,exact_letters,,layer_match
 Q17859776,orbit,https://emilyriehl.github.io/files/context.pdf#page=52,orbit of a group action,,,,,name_correction
 Q800350,orbit-stabilizer theorem,https://emilyriehl.github.io/files/context.pdf#page=53,orbit–stabilizer theorem,layer3.csv,1.000,exact_letters,,layer_match
-Q10567583,essentially small category,https://emilyriehl.github.io/files/context.pdf#page=53,small category,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q1084766,abstract nonsense,https://emilyriehl.github.io/files/context.pdf#page=54,abstract nonsense,layer1.csv,1.000,exact_letters,,layer_match
 Q843237,diagram,https://emilyriehl.github.io/files/context.pdf#page=54,diagram,,,,,name_correction
 Q621542,commutative diagram,https://emilyriehl.github.io/files/context.pdf#page=54,commutative diagram,layer2.csv,1.000,exact_letters,,layer_match
@@ -92,12 +88,10 @@ Q91432273,terminal object,https://emilyriehl.github.io/files/context.pdf#page=59
 Q16089841,zero object,https://emilyriehl.github.io/files/context.pdf#page=61,zero object,layer1.csv,1.000,exact_letters,Q91432807 (1.000; exact_letters) zero object [layer2.csv],layer_match
 Q6034125,initial algebra,https://emilyriehl.github.io/files/context.pdf#page=62,initial algebra,layer3.csv,1.000,exact_letters,Q19286128 (1.000; token_jaccard=1.00) initial σ-algebra [layer4.csv],layer_match
 Q2007878,functor category,https://emilyriehl.github.io/files/context.pdf#page=62,functor category,layer3.csv,1.000,exact_letters,,layer_match
-Q1442189,natural transformation composition,https://emilyriehl.github.io/files/context.pdf#page=62,natural transformation,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q4596935,2 category,https://emilyriehl.github.io/files/context.pdf#page=64,strict 2-category,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q25304059,2-functor,https://emilyriehl.github.io/files/context.pdf#page=65,2-functor,layer4.csv,1.000,exact_letters,,layer_match
 Q45715,complete graph,https://emilyriehl.github.io/files/context.pdf#page=67,complete graph,layer2.csv,1.000,exact_letters,Q913598 (0.867; token_jaccard=0.67) complete bipartite graph [layer5.csv]; Q131179462 (0.867; token_jaccard=0.67) complete graph K10 [layer5.csv]; Q131179481 (0.867; token_jaccard=0.67) complete graph K11 [layer5.csv]; Q126735112 (0.867; token_jaccard=0.67) complete graph K2 [layer5.csv],layer_match
 Q184410,four color theorem,https://emilyriehl.github.io/files/context.pdf#page=67,four color theorem,layer3.csv,1.000,exact_letters,,layer_match
-Q638328,discrete dynamical system,https://emilyriehl.github.io/files/context.pdf#page=68,dynamical system,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q179976,recursion,https://emilyriehl.github.io/files/context.pdf#page=68,recursion,layer5.csv,1.000,exact_letters,,layer_match
 Q386320,representable functor,https://emilyriehl.github.io/files/context.pdf#page=69,representable functor,layer3.csv,1.000,exact_letters,,layer_match
 Q1454111,free abelian group,https://emilyriehl.github.io/files/context.pdf#page=70,free abelian group,layer2.csv,1.000,exact_letters,Q7827198 (0.900; token_jaccard=0.75) torsion-free abelian group [layer4.csv]; Q181296 (0.867; token_jaccard=0.67) abelian group [layer1.csv]; Q431078 (0.867; token_jaccard=0.67) free group [layer5.csv],layer_match
@@ -107,22 +101,18 @@ Q1144925,currying,https://emilyriehl.github.io/files/context.pdf#page=72,curryin
 Q5349490,Eilenberg--MacLane space,https://emilyriehl.github.io/files/context.pdf#page=72,Eilenberg–MacLane space,layer1.csv,1.000,exact_letters,,layer_match
 Q121069543,free action,https://emilyriehl.github.io/files/context.pdf#page=74,free group action,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q320577,Yoneda lemma,https://emilyriehl.github.io/files/context.pdf#page=75,Yoneda lemma,layer3.csv,1.000,exact_letters,,layer_match
-Q320577,Yoneda lemma corollary,https://emilyriehl.github.io/files/context.pdf#page=78,Yoneda lemma,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q179208,Cayley's theorem,https://emilyriehl.github.io/files/context.pdf#page=79,Cayley's theorem,layer3.csv,1.000,exact_letters,,layer_match
 Q121074938,transitive group action,https://emilyriehl.github.io/files/context.pdf#page=81,transitive group action,layer3.csv,1.000,exact_letters,Q288465 (0.867; token_jaccard=0.67) group action [layer2.csv],layer_match
 Q17104225,torsor,https://emilyriehl.github.io/files/context.pdf#page=81,torsor,layer4.csv,1.000,exact_letters,,layer_match
 Q382698,affine space,https://emilyriehl.github.io/files/context.pdf#page=81,affine space,layer2.csv,1.000,exact_letters,Q3058163 (0.867; token_jaccard=0.67) eucidean affine space [layer3.csv],layer_match
 Q1163016,tensor product,https://emilyriehl.github.io/files/context.pdf#page=81,tensor product,layer4.csv,1.000,exact_letters,Q39046230 (0.867; token_jaccard=0.67) derived tensor product [layer4.csv]; Q96382131 (0.867; token_jaccard=0.67) inductive tensor product [layer5.csv]; Q1663619 (0.867; token_jaccard=0.67) injective tensor product [layer4.csv]; Q89672221 (0.867; token_jaccard=0.67) projective tensor product [layer4.csv],layer_match
-Q1163016,tensor product symmetry,https://emilyriehl.github.io/files/context.pdf#page=82,tensor product,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q2602722,group ring,https://emilyriehl.github.io/files/context.pdf#page=83,group ring,layer4.csv,1.000,exact_letters,,layer_match
-Q1163016,tensor product associativity,https://emilyriehl.github.io/files/context.pdf#page=83,tensor product,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q5051844,category of elements,https://emilyriehl.github.io/files/context.pdf#page=84,category of elements,layer3.csv,1.000,exact_letters,,layer_match
 Q7631737,subobject classifier,https://emilyriehl.github.io/files/context.pdf#page=88,subobject classifier,layer4.csv,1.000,exact_letters,,layer_match
 Q919107,product,https://emilyriehl.github.io/files/context.pdf#page=91,product,,,,,name_correction
 Q2547089,subobject,https://emilyriehl.github.io/files/context.pdf#page=91,subobject,layer4.csv,1.000,exact_letters,,layer_match
 Q1322614,limit,https://emilyriehl.github.io/files/context.pdf#page=91,limit,,,,,name_correction
 Q111204834,colimit,https://emilyriehl.github.io/files/context.pdf#page=91,colimit,layer1.csv,1.000,exact_letters,,layer_match
-Q1442189,constant natural transformation,https://emilyriehl.github.io/files/context.pdf#page=92,natural transformation,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q1850712,cone,https://emilyriehl.github.io/files/context.pdf#page=92,Cone (category theory),,,,,name_correction
 Q1397439,pullback,https://emilyriehl.github.io/files/context.pdf#page=96,pullback,layer2.csv,1.000,exact_letters,Q25345330 (1.000; exact_letters) pullback [layer3.csv]; Q978505 (1.000; exact_letters) pullback [layer3.csv],layer_match
 Q1640811,fiber,https://emilyriehl.github.io/files/context.pdf#page=97,fiber,layer3.csv,1.000,exact_letters,,layer_match
@@ -146,12 +136,10 @@ Q188524,tensor,https://emilyriehl.github.io/files/context.pdf#page=114,tensor,la
 Q41636387,configuration space,https://emilyriehl.github.io/files/context.pdf#page=119,configuration space,,,,,name_correction
 Q2362924,complete lattice,https://emilyriehl.github.io/files/context.pdf#page=121,complete lattice,layer3.csv,1.000,exact_letters,,layer_match
 Q203066,relation,https://emilyriehl.github.io/files/context.pdf#page=121,relation,layer2.csv,1.000,exact_letters,,layer_match
-Q1935541,fiber space,https://emilyriehl.github.io/files/context.pdf#page=123,Seifert fiber space,layer1.csv,0.867,token_jaccard=0.67,,layer_match
 Q847204,limit of a sequence,https://emilyriehl.github.io/files/context.pdf#page=131,limit of a sequence,layer4.csv,1.000,exact_letters,Q33540 (0.840; token_jaccard=0.60) limit of a function [layer2.csv]; Q58623169 (0.840; token_jaccard=0.60) product of a sequence [layer2.csv],layer_match
 Q5449247,filtered category,https://emilyriehl.github.io/files/context.pdf#page=132,filtered category,layer3.csv,1.000,exact_letters,,layer_match
 Q357858,adjoint functor,https://emilyriehl.github.io/files/context.pdf#page=136,adjoint functor,layer3.csv,1.000,exact_letters,,layer_match
-Q1491747,monotone Galois connection,https://emilyriehl.github.io/files/context.pdf#page=138,Galois connection,layer5.csv,0.867,token_jaccard=0.67,,layer_match
-Q6060386,inverse image,https://emilyriehl.github.io/files/context.pdf#page=138,inverse image functor,layer3.csv,0.867,token_jaccard=0.67,,layer_match
+Q5637899,inverse image,https://emilyriehl.github.io/files/context.pdf#page=138,preimage,,,,,shared_words_correction
 Q5280340,direct image,https://emilyriehl.github.io/files/context.pdf#page=138,direct image functor,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q3606768,propositional function,https://emilyriehl.github.io/files/context.pdf#page=138,propositional function,layer2.csv,1.000,exact_letters,,layer_match
 Q773483,existential quantification,https://emilyriehl.github.io/files/context.pdf#page=138,existential quantification,layer5.csv,1.000,exact_letters,,layer_match
@@ -160,7 +148,6 @@ Q5500266,free monoid,https://emilyriehl.github.io/files/context.pdf#page=139,fre
 Q1292333,free module,https://emilyriehl.github.io/files/context.pdf#page=139,free module,layer3.csv,1.000,exact_letters,Q13163760 (0.867; token_jaccard=0.67) topologically free module [layer3.csv]; Q7827200 (0.867; token_jaccard=0.67) torsion-free module [layer4.csv],layer_match
 Q48998319,Frobenius reciprocity,https://emilyriehl.github.io/files/context.pdf#page=140,Frobenius reciprocity,layer3.csv,1.000,exact_letters,,layer_match
 Q5500202,free category,https://emilyriehl.github.io/files/context.pdf#page=140,free category,layer3.csv,1.000,exact_letters,,layer_match
-Q1491747,antitone Galois connection,https://emilyriehl.github.io/files/context.pdf#page=147,Galois connection,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q147978,Zariski topology,https://emilyriehl.github.io/files/context.pdf#page=147,Zariski topology,layer1.csv,1.000,exact_letters,,layer_match
 Q1068976,Hilbert's Nullstellensatz,https://emilyriehl.github.io/files/context.pdf#page=147,Hilbert's Nullstellensatz,layer3.csv,1.000,exact_letters,,layer_match
 Q1851710,structure,https://emilyriehl.github.io/files/context.pdf#page=147,structure,layer2.csv,1.000,exact_letters,,layer_match
@@ -170,10 +157,9 @@ Q1071203,free space,https://emilyriehl.github.io/files/context.pdf#page=151,free
 Q2295009,smash product,https://emilyriehl.github.io/files/context.pdf#page=151,smash product,layer2.csv,1.000,exact_letters,,layer_match
 Q2066070,loop space,https://emilyriehl.github.io/files/context.pdf#page=151,loop space,layer2.csv,1.000,exact_letters,,layer_match
 Q91791780,reduced suspension,https://emilyriehl.github.io/files/context.pdf#page=151,reduced suspension,layer2.csv,1.000,exact_letters,,layer_match
-Q357858,multivariable adjoint functor,https://emilyriehl.github.io/files/context.pdf#page=151,adjoint functor,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q25304059,2 functor,https://emilyriehl.github.io/files/context.pdf#page=155,2-functor,layer4.csv,1.000,exact_letters,,layer_match
 Q318737,abelian category,https://emilyriehl.github.io/files/context.pdf#page=159,abelian category,layer1.csv,1.000,exact_letters,Q7239192 (0.867; token_jaccard=0.67) pre-abelian category [layer5.csv]; Q7254426 (0.867; token_jaccard=0.67) pseudo-abelian category [layer4.csv]; Q30715304 (0.867; token_jaccard=0.67) semi-abelian category [layer5.csv],layer_match
-Q381725,left exact functor,https://emilyriehl.github.io/files/context.pdf#page=159,exact functor,layer3.csv,0.867,token_jaccard=0.67,,layer_match
+Q140167529,left exact functor,https://emilyriehl.github.io/files/context.pdf#page=159,left exact functor,,,,,shared_words_correction
 Q2920416,kernel,https://emilyriehl.github.io/files/context.pdf#page=159,kernel,,,,,name_correction
 Q6101219,reflective sub category,https://emilyriehl.github.io/files/context.pdf#page=160,reflective subcategory,layer3.csv,1.000,exact_letters,,layer_match
 Q2033899,Stone--Cech compactification,https://emilyriehl.github.io/files/context.pdf#page=160,Stone–Čech compactification,layer2.csv,1.000,exact_letters,,layer_match
@@ -182,7 +168,6 @@ Q318598,abelianization,https://emilyriehl.github.io/files/context.pdf#page=161,a
 Q595298,sheaf,https://emilyriehl.github.io/files/context.pdf#page=161,sheaf,layer3.csv,1.000,exact_letters,,layer_match
 Q124131888,sheafification,https://emilyriehl.github.io/files/context.pdf#page=161,sheafification,layer3.csv,1.000,exact_letters,,layer_match
 Q17099363,nerve of a category,https://emilyriehl.github.io/files/context.pdf#page=162,nerve of a category,layer4.csv,1.000,exact_letters,Q117328064 (0.840; token_jaccard=0.60) A Man of Nerve [layer5.csv]; Q6664610 (0.840; token_jaccard=0.60) localization of a category [layer3.csv]; Q1424012 (0.840; token_jaccard=0.60) nerve of a covering [layer5.csv]; Q15975724 (0.840; token_jaccard=0.60) object of a category [layer3.csv],layer_match
-Q357858,adjoint functor theorem,https://emilyriehl.github.io/files/context.pdf#page=164,adjoint functor,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q1751685,solution set,https://emilyriehl.github.io/files/context.pdf#page=165,solution set,layer2.csv,1.000,exact_letters,,layer_match
 Q185837,intersection,https://emilyriehl.github.io/files/context.pdf#page=168,intersection,,,,,film_correction
 Q123015498,locally presentable category,https://emilyriehl.github.io/files/context.pdf#page=170,locally presentable category,layer4.csv,1.000,exact_letters,,layer_match
@@ -212,19 +197,13 @@ Q23808682,conservative functor,https://emilyriehl.github.io/files/context.pdf#pa
 Q1454165,free product,https://emilyriehl.github.io/files/context.pdf#page=203,free product,layer3.csv,1.000,exact_letters,Q123736846 (0.867; token_jaccard=0.67) amalgamated free product [layer5.csv],layer_match
 Q1723418,Kan extension,https://emilyriehl.github.io/files/context.pdf#page=210,Kan extension,layer3.csv,1.000,exact_letters,,layer_match
 Q3427423,induced representation,https://emilyriehl.github.io/files/context.pdf#page=212,Induced representation,layer4.csv,1.000,exact_letters,,layer_match
-Q1467124,augmented simplicial set,https://emilyriehl.github.io/files/context.pdf#page=213,simplicial set,layer4.csv,0.867,token_jaccard=0.67,,layer_match
-Q1723418,Kan extension formula,https://emilyriehl.github.io/files/context.pdf#page=214,Kan extension,layer3.csv,0.867,token_jaccard=0.67,,layer_match
-Q217608,fixed point functor,https://emilyriehl.github.io/files/context.pdf#page=218,fixed point,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q5154570,n skeleton,https://emilyriehl.github.io/files/context.pdf#page=219,N-skeleton,layer3.csv,1.000,exact_letters,,layer_match
 Q1137726,directed graph,https://emilyriehl.github.io/files/context.pdf#page=219,directed graph,layer2.csv,1.000,exact_letters,Q1195339 (0.867; token_jaccard=0.67) directed acyclic graph [layer5.csv]; Q134972231 (0.867; token_jaccard=0.67) directed cyclic graph [layer3.csv]; Q115636432 (0.867; token_jaccard=0.67) labeled directed graph [layer4.csv]; Q130342284 (0.867; token_jaccard=0.67) rooted directed graph [layer5.csv],layer_match
-Q1723418,pointwise Kan extension,https://emilyriehl.github.io/files/context.pdf#page=219,Kan extension,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q20878207,weak equivalence,https://emilyriehl.github.io/files/context.pdf#page=225,weak homotopy equivalence,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q14775269,homotopy category,https://emilyriehl.github.io/files/context.pdf#page=225,homotopy category,layer3.csv,1.000,exact_letters,,layer_match
 Q3413378,quasi-isomorphism,https://emilyriehl.github.io/files/context.pdf#page=226,quasi-isomorphism,layer4.csv,1.000,exact_letters,,layer_match
 Q1626409,homotopy equivalence,https://emilyriehl.github.io/files/context.pdf#page=226,homotopy equivalence,layer2.csv,1.000,exact_letters,Q20878207 (0.867; token_jaccard=0.67) weak homotopy equivalence [layer4.csv],layer_match
 Q20878207,weak homotopy equivalence,https://emilyriehl.github.io/files/context.pdf#page=226,weak homotopy equivalence,layer3.csv,1.000,exact_letters,Q1626409 (0.867; token_jaccard=0.67) homotopy equivalence [layer2.csv],layer_match
-Q320245,total derived functor,https://emilyriehl.github.io/files/context.pdf#page=226,derived functor,layer3.csv,0.867,token_jaccard=0.67,,layer_match
-Q1723418,absolute Kan extension,https://emilyriehl.github.io/files/context.pdf#page=228,Kan extension,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q48996306,density theorem,https://emilyriehl.github.io/files/context.pdf#page=232,Density theorem,layer3.csv,1.000,exact_letters,Q17098298 (0.867; token_jaccard=0.67) Jacobson density theorem [layer4.csv]; Q1209546 (0.867; token_jaccard=0.67) Kaplansky density theorem [layer4.csv],layer_match
 Q97359844,codensity monad,https://emilyriehl.github.io/files/context.pdf#page=234,codensity monad,layer3.csv,1.000,exact_letters,,layer_match
 Q17103860,symmetric monoidal category,https://emilyriehl.github.io/files/context.pdf#page=239,symmetric monoidal category,layer2.csv,1.000,exact_letters,Q5208531 (0.900; token_jaccard=0.75) Dagger symmetric monoidal category [layer5.csv]; Q1945014 (0.867; token_jaccard=0.67) monoidal category [layer3.csv],layer_match

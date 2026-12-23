@@ -1,9 +1,8 @@
 Wikidata ID,Title,Link,Label,Layer,Score,Reason,Alternates,Provenance
 Q318598,abelianization,https://arxiv.org/pdf/1612.09375#page=53,abelianization,layer2.csv,1.000,exact_letters,,layer_match
-Q357858,adjoint functor theorems,https://arxiv.org/pdf/1612.09375#page=167,adjoint functor,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q3968,algebra,https://arxiv.org/pdf/1612.09375#page=100,algebra,layer2.csv,1.000,exact_letters,Q2836000 (1.000; exact_letters) *-algebra [layer3.csv],layer_match
 Q744960,associative algebra,https://arxiv.org/pdf/1612.09375#page=50,associative algebra,layer2.csv,1.000,exact_letters,Q97165845 (0.867; token_jaccard=0.67) homotopy associative algebra [layer3.csv]; Q4391941 (0.867; token_jaccard=0.67) non-associative algebra [layer5.csv],layer_match
-Q613048,algebraic theory,https://arxiv.org/pdf/1612.09375#page=54,algebraic number theory,layer2.csv,0.867,token_jaccard=0.67,,layer_match
+Q4724020,algebraic theory,https://arxiv.org/pdf/1612.09375#page=54,algebraic theory,,,,,shared_words_correction
 Q4724021,algebraic topology,https://arxiv.org/pdf/1612.09375#page=28,algebraic topology,layer5.csv,1.000,exact_letters,,layer_match
 Q1315869,arity,https://arxiv.org/pdf/1612.09375#page=54,arity,layer2.csv,1.000,exact_letters,,layer_match
 Q671836,arrow,https://arxiv.org/pdf/1612.09375#page=18,Arrow,layer5.csv,1.000,exact_letters,,layer_match
@@ -18,7 +17,6 @@ Q5051852,category of categories,https://arxiv.org/pdf/1612.09375#page=26,categor
 Q4370335,complete category,https://arxiv.org/pdf/1612.09375#page=167,complete category,layer3.csv,1.000,exact_letters,Q121504772 (0.867; token_jaccard=0.67) finitely complete category [layer5.csv],layer_match
 Q1228851,discrete category,https://arxiv.org/pdf/1612.09375#page=21,discrete category,layer3.csv,1.000,exact_letters,,layer_match
 Q5051844,of elements category,https://arxiv.org/pdf/1612.09375#page=162,category of elements,layer5.csv,1.000,token_jaccard=1.00,,layer_match
-Q10567583,essentially small category,https://arxiv.org/pdf/1612.09375#page=84,small category,layer2.csv,0.867,token_jaccard=0.67,,layer_match
 Q121771058,locally small category,https://arxiv.org/pdf/1612.09375#page=83,locally small category,layer3.csv,1.000,exact_letters,Q10567583 (0.867; token_jaccard=0.67) small category [layer2.csv],layer_match
 Q5135347,monoidal closed category,https://arxiv.org/pdf/1612.09375#page=173,closed monoidal category,layer5.csv,1.000,token_jaccard=1.00,Q5135329 (0.867; token_jaccard=0.67) closed category [layer5.csv]; Q1945014 (0.867; token_jaccard=0.67) monoidal category [layer3.csv],layer_match
 Q7098616,opposite category,https://arxiv.org/pdf/1612.09375#page=24,opposite category,layer3.csv,1.000,exact_letters,,layer_match
@@ -52,10 +50,6 @@ Q1082992,equivalence of categories,https://arxiv.org/pdf/1612.09375#page=42,equi
 Q190109,field,https://arxiv.org/pdf/1612.09375#page=54,field,,,,,name_correction
 Q217608,fixed point,https://arxiv.org/pdf/1612.09375#page=65,fixed point,layer2.csv,1.000,exact_letters,Q131832357 (0.867; token_jaccard=0.67) fixed point theory [layer3.csv]; Q2976255 (0.867; token_jaccard=0.67) fixed-point combinator [layer5.csv]; Q1030759 (0.867; token_jaccard=0.67) fixed-point iteration [layer4.csv]; Q5456331 (0.867; token_jaccard=0.67) fixed-point property [layer3.csv],layer_match
 Q1149022,Fubini's theorem,https://arxiv.org/pdf/1612.09375#page=159,Fubini's theorem,layer3.csv,1.000,exact_letters,Q1841237 (0.840; token_jaccard=0.60) Fubini's theorem on differentiation [layer3.csv],layer_match
-Q1149022,characteristic Fubini's theorem,https://arxiv.org/pdf/1612.09375#page=77,Fubini's theorem,layer3.csv,0.900,token_jaccard=0.75,,layer_match
-Q1149022,injective Fubini's theorem,https://arxiv.org/pdf/1612.09375#page=131,Fubini's theorem,layer3.csv,0.900,token_jaccard=0.75,,layer_match
-Q1149022,partial Fubini's theorem,https://arxiv.org/pdf/1612.09375#page=72,Fubini's theorem,layer3.csv,0.900,token_jaccard=0.75,,layer_match
-Q1149022,surjective Fubini's theorem,https://arxiv.org/pdf/1612.09375#page=141,Fubini's theorem,layer3.csv,0.900,token_jaccard=0.75,,layer_match
 Q864475,functor,https://arxiv.org/pdf/1612.09375#page=25,functor,layer2.csv,1.000,exact_letters,,layer_match
 Q2007878,category functor,https://arxiv.org/pdf/1612.09375#page=38,functor category,layer3.csv,1.000,token_jaccard=1.00,,layer_match
 Q124662529,contravariant functor,https://arxiv.org/pdf/1612.09375#page=30,contravariant functor,layer3.csv,1.000,exact_letters,,layer_match
@@ -88,7 +82,7 @@ Q182003,injection,https://arxiv.org/pdf/1612.09375#page=131,injection,layer2.csv
 Q1625040,injective object,https://arxiv.org/pdf/1612.09375#page=148,injective object,layer4.csv,1.000,exact_letters,,layer_match
 Q185837,intersection,https://arxiv.org/pdf/1612.09375#page=118,intersection,,,,,film_correction
 Q7017933,inverse,https://arxiv.org/pdf/1612.09375#page=20,inverse,layer1.csv,1.000,exact_letters,,layer_match
-Q6060386,image inverse,https://arxiv.org/pdf/1612.09375#page=65,inverse image functor,layer3.csv,0.867,token_jaccard=0.67,,layer_match
+Q5637899,image inverse,https://arxiv.org/pdf/1612.09375#page=65,preimage,,,,,shared_words_correction
 Q2634828,limit inverse,https://arxiv.org/pdf/1612.09375#page=128,inverse limit,layer5.csv,1.000,token_jaccard=1.00,,layer_match
 Q6086107,of categories isomorphism,https://arxiv.org/pdf/1612.09375#page=34,isomorphism of categories,layer5.csv,1.000,token_jaccard=1.00,,layer_match
 Q110535030,natural isomorphism,https://arxiv.org/pdf/1612.09375#page=39,natural isomorphism,layer3.csv,1.000,exact_letters,,layer_match
@@ -97,7 +91,7 @@ Q1723418,Kan extension,https://arxiv.org/pdf/1612.09375#page=165,Kan extension,l
 Q574844,kernel,https://arxiv.org/pdf/1612.09375#page=14,kernel,,,,,name_correction
 Q664495,Lie algebra,https://arxiv.org/pdf/1612.09375#page=50,Lie algebra,layer2.csv,1.000,exact_letters,Q632521 (0.867; token_jaccard=0.67) affine Lie algebra [layer5.csv]; Q28852305 (0.867; token_jaccard=0.67) classical Lie algebra [layer5.csv]; Q5155287 (0.867; token_jaccard=0.67) compact Lie algebra [layer3.csv]; Q5499906 (0.867; token_jaccard=0.67) free Lie algebra [layer4.csv],layer_match
 Q1322614,limit,https://arxiv.org/pdf/1612.09375#page=126,limit,,,,,name_correction
-Q10855396,lowest common multiple,https://arxiv.org/pdf/1612.09375#page=136,common multiple,layer3.csv,0.867,token_jaccard=0.67,,layer_match
+Q102761,lowest common multiple,https://arxiv.org/pdf/1612.09375#page=136,least common multiple,,,,,shared_words_correction
 Q203920,manifold,https://arxiv.org/pdf/1612.09375#page=141,manifold,layer2.csv,1.000,exact_letters,,layer_match
 Q1053064,map,https://arxiv.org/pdf/1612.09375#page=18,map,layer5.csv,1.000,exact_letters,,layer_match
 Q1086961,bilinear map,https://arxiv.org/pdf/1612.09375#page=12,bilinear map,layer4.csv,1.000,exact_letters,,layer_match
@@ -109,11 +103,9 @@ Q208237,monoid,https://arxiv.org/pdf/1612.09375#page=23,monoid,layer2.csv,1.000,
 Q1945067,monomorphism,https://arxiv.org/pdf/1612.09375#page=131,monomorphism,layer4.csv,1.000,exact_letters,,layer_match
 Q1948412,morphism,https://arxiv.org/pdf/1612.09375#page=18,morphism,layer3.csv,1.000,exact_letters,,layer_match
 Q1442189,natural transformation,https://arxiv.org/pdf/1612.09375#page=36,natural transformation,layer2.csv,1.000,exact_letters,Q25304046 (0.867; token_jaccard=0.67) lax natural transformation [layer1.csv],layer_match
-Q1442189,identity natural transformation,https://arxiv.org/pdf/1612.09375#page=38,natural transformation,layer5.csv,0.867,token_jaccard=0.67,,layer_match
 Q10535634,initial object,https://arxiv.org/pdf/1612.09375#page=56,initial object,layer2.csv,1.000,exact_letters,Q25098887 (0.867; token_jaccard=0.67) strict initial object [layer5.csv],layer_match
 Q2112502,projective object,https://arxiv.org/pdf/1612.09375#page=148,projective object,layer4.csv,1.000,exact_letters,,layer_match
 Q91432273,terminal object,https://arxiv.org/pdf/1612.09375#page=56,terminal object,layer2.csv,1.000,exact_letters,,layer_match
-Q78054942,vs.\ preordered set,https://arxiv.org/pdf/1612.09375#page=24,preordered set,layer4.csv,0.867,token_jaccard=0.67,,layer_match
 Q3054922,totally ordered set,https://arxiv.org/pdf/1612.09375#page=47,totally ordered set,layer1.csv,1.000,exact_letters,,layer_match
 Q1756942,partial function,https://arxiv.org/pdf/1612.09375#page=72,partial function,layer1.csv,1.000,exact_letters,,layer_match
 Q474715,partially ordered set,https://arxiv.org/pdf/1612.09375#page=23,partially ordered set,layer4.csv,1.000,exact_letters,,layer_match
@@ -131,7 +123,6 @@ Q3966112,of set quotient,https://arxiv.org/pdf/1612.09375#page=78,quotient set,l
 Q203066,relation,https://arxiv.org/pdf/1612.09375#page=136,relation,layer2.csv,1.000,exact_letters,,layer_match
 Q161172,ring,https://arxiv.org/pdf/1612.09375#page=10,ring,layer3.csv,1.000,exact_letters,Q25415527 (1.000; exact_letters) Ring [layer5.csv]; Q531328 (1.000; exact_letters) Ring [layer5.csv]; Q60837942 (1.000; exact_letters) Ring [layer5.csv]; Q111962410 (1.000; token_jaccard=1.00) Ring Ring [layer5.csv],layer_match
 Q5051859,category of rings,https://arxiv.org/pdf/1612.09375#page=19,category of rings,layer4.csv,1.000,exact_letters,,layer_match
-Q17102788,of functions ring,https://arxiv.org/pdf/1612.09375#page=30,ring of symmetric functions,layer4.csv,0.900,token_jaccard=0.75,,layer_match
 Q1455652,polynomial ring,https://arxiv.org/pdf/1612.09375#page=16,polynomial ring,layer3.csv,1.000,exact_letters,Q7226641 (0.867; token_jaccard=0.67) polynomial identity ring [layer4.csv],layer_match
 Q1155772,scheme,https://arxiv.org/pdf/1612.09375#page=29,scheme,,,,,film_correction
 Q17103180,section,https://arxiv.org/pdf/1612.09375#page=79,section,,,,,name_correction
@@ -149,7 +140,6 @@ Q3505239,surface,https://arxiv.org/pdf/1612.09375#page=140,surface,layer4.csv,1.
 Q1163016,tensor product,https://arxiv.org/pdf/1612.09375#page=13,tensor product,layer4.csv,1.000,exact_letters,Q39046230 (0.867; token_jaccard=0.67) derived tensor product [layer4.csv]; Q96382131 (0.867; token_jaccard=0.67) inductive tensor product [layer5.csv]; Q1663619 (0.867; token_jaccard=0.67) injective tensor product [layer4.csv]; Q89672221 (0.867; token_jaccard=0.67) projective tensor product [layer4.csv],layer_match
 Q179899,topological space,https://arxiv.org/pdf/1612.09375#page=14,topological space,layer1.csv,1.000,exact_letters,Q4352436 (0.867; token_jaccard=0.67) finite topological space [layer4.csv]; Q590554 (0.867; token_jaccard=0.67) noetherian topological space [layer5.csv]; Q1139111 (0.867; token_jaccard=0.67) quotient topological space [layer4.csv]; Q114716129 (0.867; token_jaccard=0.67) topological space theory [layer2.csv],layer_match
 Q2000555,category of topological spaces,https://arxiv.org/pdf/1612.09375#page=20,category of topological spaces,layer2.csv,1.000,exact_letters,Q113834084 (0.920; token_jaccard=0.80) category of pointed topological spaces [layer2.csv]; Q5051854 (0.920; token_jaccard=0.80) category of topological vector spaces [layer5.csv]; Q5051850 (0.840; token_jaccard=0.60) category of metric spaces [layer2.csv],layer_match
-Q179899,indiscrete topological space,https://arxiv.org/pdf/1612.09375#page=15,topological space,layer1.csv,0.867,token_jaccard=0.67,,layer_match
 Q2143621,topos,https://arxiv.org/pdf/1612.09375#page=90,topos,layer1.csv,1.000,exact_letters,Q25098768 (1.000; token_jaccard=1.00) ∞-topos [layer5.csv],layer_match
 Q4596935,2-category,https://arxiv.org/pdf/1612.09375#page=46,strict 2-category,layer3.csv,0.867,token_jaccard=0.67,,layer_match
 Q124168363,type,https://arxiv.org/pdf/1612.09375#page=87,type,layer1.csv,1.000,exact_letters,Q834884 (1.000; exact_letters) type [layer1.csv],layer_match
@@ -157,7 +147,6 @@ Q185359,union,https://arxiv.org/pdf/1612.09375#page=76,union,,,,,film_correction
 Q17548110,uniqueness,https://arxiv.org/pdf/1612.09375#page=9,uniqueness,layer4.csv,1.000,exact_letters,,layer_match
 Q3502010,variety,https://arxiv.org/pdf/1612.09375#page=44,variety (universal algebra),,,,,film_correction
 Q125977,vector space,https://arxiv.org/pdf/1612.09375#page=11,vector space,layer2.csv,1.000,exact_letters,Q5156614 (0.867; token_jaccard=0.67) complex vector space [layer3.csv]; Q3058338 (0.867; token_jaccard=0.67) finite vector space [layer4.csv]; Q42797338 (0.867; token_jaccard=0.67) function vector space [layer5.csv]; Q3058206 (0.867; token_jaccard=0.67) graded vector space [layer5.csv],layer_match
-Q98929437,of linear maps vector space,https://arxiv.org/pdf/1612.09375#page=31,space of linear maps,layer5.csv,0.920,token_jaccard=0.80,,layer_match
 Q26401,vertex,https://arxiv.org/pdf/1612.09375#page=126,vertex,layer3.csv,1.000,exact_letters,Q362765 (1.000; exact_letters) vertex [layer4.csv],layer_match
 Q10944557,word,https://arxiv.org/pdf/1612.09375#page=27,word,layer1.csv,1.000,exact_letters,Q2594083 (1.000; exact_letters) word [layer3.csv],layer_match
 Q320577,Yoneda lemma,https://arxiv.org/pdf/1612.09375#page=102,Yoneda lemma,layer3.csv,1.000,exact_letters,,layer_match
