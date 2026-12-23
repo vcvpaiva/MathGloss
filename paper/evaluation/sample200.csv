@@ -1,0 +1,201 @@
+number,source,term,link,wikidata_item,item_label,match_rule
+1,PlanetMath,Dilworth’s theorem,http://planetmath.org/dilworthstheorem,Q1134776,Dilworth's theorem,equal names
+2,PlanetMath,countably infinite,http://planetmath.org/countablyinfinite,Q185478,countably infinite set,shared words
+3,Context,commutative diagram,https://emilyriehl.github.io/files/context.pdf#page=54,Q621542,commutative diagram,equal names
+4,Context,exact functor,https://emilyriehl.github.io/files/context.pdf#page=243,Q381725,exact functor,equal names
+5,PlanetMath,stable manifold theorem,http://planetmath.org/stablemanifoldtheorem,Q7595768,stable manifold theorem,equal names
+6,Mathlib,Focal subgroup theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Focal.html#Subgroup.commutator_inf_eq_focalSubgroup,Q5463860,Focal subgroup theorem,given by Mathlib
+7,nLab,Fivebrane group,https://ncatlab.org/nlab/show/Fivebrane+group,Q135067466,fivebrane group,corrected
+8,Mathlib,satisfiability,https://leanprover-community.github.io/mathlib4_docs/Mathlib/ModelTheory/Satisfiability.html#FirstOrder.Language.Theory.IsSatisfiable,Q1350299,satisfiability,title lookup
+9,PlanetMath,homotopy of maps,http://planetmath.org/homotopyofmaps,Q746083,homotopy,title lookup
+10,PlanetMath,Barbălat’s lemma,http://planetmath.org/barbualatslemma,Q109043086,Barbalat's lemma,equal names
+11,PlanetMath,Eilenberg-MacLane space,http://planetmath.org/eilenbergmaclanespace,Q5349490,Eilenberg–MacLane space,equal names
+12,PlanetMath,multi-linear,http://planetmath.org/multilinear,Q1952404,multilinear map,title lookup
+13,PlanetMath,transitive relation,http://planetmath.org/transitiverelation,Q64861,transitive relation,equal names
+14,Mathlib,cofinality,https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/Cofinality/Basic.html#Order.cof,Q1283623,cofinality,given by Mathlib
+15,Chicago,proper ring ideal,https://mathgloss.github.io/MathGloss/chicago/proper_ring_ideal,Q132227547,proper ideal,shared words
+16,BCT,representable functor,https://arxiv.org/pdf/1612.09375#page=92,Q386320,representable functor,equal names
+17,Mathlib,symplectic group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/SymplecticGroup.html#Matrix.symplecticGroup,Q936434,symplectic group,given by Mathlib
+18,Mathlib,affine span,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Defs.html#affineSpan,Q382504,affine hull,title lookup
+19,PlanetMath,Helmholtz equation,http://planetmath.org/helmholtzequation,Q860615,Helmholtz equation,equal names
+20,nLab,Bergman kernel,https://ncatlab.org/nlab/show/Bergman+kernel,Q3345664,Bergman kernel,equal names
+21,Mathlib,Sylvester's law of inertia,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/QuadraticForm/Real.html#QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared,Q1752621,Sylvester's law of inertia,given by Mathlib
+22,nLab,oriented matroid,https://ncatlab.org/nlab/show/oriented+matroid,Q16155113,oriented matroid,equal names
+23,nLab,hypersurface,https://ncatlab.org/nlab/show/hypersurface,Q973321,hypersurface,equal names
+24,PlanetMath,linearly independent,http://planetmath.org/linearlyindependent,Q27670,linear independence,title lookup
+25,nLab,quantized enveloping algebra,https://ncatlab.org/nlab/show/quantized+enveloping+algebra,Q13164644,quantum enveloping algebra,title lookup
+26,PlanetMath,linear language,http://planetmath.org/linearlanguage,Q1826433,linear language,corrected
+27,Mathlib,subgroup,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Subgroup/Defs.html#Subgroup,Q466109,subgroup,equal names
+28,PlanetMath,opposite number,http://planetmath.org/oppositenumber,Q715358,opposite number,equal names
+29,Mathlib,Urysohn's lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UrysohnsLemma.html#exists_continuous_zero_one_of_isClosed,Q1816967,Urysohn's lemma,equal names
+30,PlanetMath,Catalan’s identity,http://planetmath.org/catalansidentity,Q118220479,Catalan's identity,equal names
+31,nLab,reductionism,https://ncatlab.org/nlab/show/reductionism,Q206829,reductionism,title lookup
+32,PlanetMath,locally closed,http://planetmath.org/locallyclosed,Q113518200,locally closed subset,shared words
+33,Chicago,semidirect product,https://mathgloss.github.io/MathGloss/chicago/semidirect_product,Q291126,semidirect product,equal names
+34,Chicago,product measure,https://mathgloss.github.io/MathGloss/chicago/product_measure,Q1572094,product measure,equal names
+35,PlanetMath,Schnirelmann density,http://planetmath.org/schnirelmanndensity,Q2482753,Schnirelmann density,equal names
+36,nLab,skeleton,https://ncatlab.org/nlab/show/skeleton,Q2291918,skeleton,title lookup
+37,Chicago,Lie group,https://mathgloss.github.io/MathGloss/chicago/Lie_group,Q622679,Lie group,equal names
+38,PlanetMath,free product,http://planetmath.org/freeproduct,Q1454165,free product,equal names
+39,nLab,de Bruijn indices,https://ncatlab.org/nlab/show/de+Bruijn+indices,Q5244288,De Bruijn index,title lookup
+40,PlanetMath,weight (Lie algebras),http://planetmath.org/weightliealgebras,Q7979858,weight,title lookup
+41,nLab,h-cobordism theorem,https://ncatlab.org/nlab/show/h-cobordism+theorem,Q131567726,h-cobordism theorem,equal names
+42,Mathlib,Heine-Cantor theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/HeineCantor.html#CompactSpace.uniformContinuous_of_continuous,Q765987,Heine–Cantor theorem,equal names
+43,nLab,Hasse-Schmidt derivation,https://ncatlab.org/nlab/show/Hasse-Schmidt+derivation,Q65042670,Hasse–Schmidt derivation,title lookup
+44,Context,abstract nonsense,https://emilyriehl.github.io/files/context.pdf#page=54,Q1084766,abstract nonsense,equal names
+45,PlanetMath,conformally equivalent,http://planetmath.org/conformallyequivalent,Q513175,conformal geometry,title lookup
+46,PlanetMath,adherent point,http://planetmath.org/adherentpoint,Q15217424,adherent point,equal names
+47,nLab,link,https://ncatlab.org/nlab/show/link,Q1760728,link,corrected
+48,nLab,propagation of singularities theorem,https://ncatlab.org/nlab/show/propagation+of+singularities+theorem,Q112571087,propagation of singularities theorem,equal names
+49,nLab,Gauss-Bonnet theorem,https://ncatlab.org/nlab/show/Gauss-Bonnet+theorem,Q742833,Gauss–Bonnet theorem,equal names
+50,PlanetMath,Goormaghtigh conjecture,http://planetmath.org/goormaghtighconjecture,Q593203,Goormaghtigh conjecture,equal names
+51,nLab,vertex coloring,https://ncatlab.org/nlab/show/vertex+coloring,Q124246880,vertex coloring,equal names
+52,nLab,flux quantum,https://ncatlab.org/nlab/show/flux+quantum,Q2265632,magnetic flux quantum,shared words
+53,PlanetMath,adjoint,http://planetmath.org/adjoint,Q105637427,adjoint,title lookup
+54,PlanetMath,mixed fraction,http://planetmath.org/mixedfraction,Q10338613,mixed number,corrected
+55,PlanetMath,Lienard system,http://planetmath.org/lienardsystem,Q2500406,Liénard equation,title lookup
+56,PlanetMath,deviance,http://planetmath.org/deviance,Q3706279,deviance,corrected
+57,Chicago,matrix,https://mathgloss.github.io/MathGloss/chicago/matrix,Q44337,matrix,equal names
+58,PlanetMath,ordered ring,http://planetmath.org/orderedring,Q3782642,ordered ring,equal names
+59,PlanetMath,alternative algebra,http://planetmath.org/alternativealgebra,Q2165111,alternative algebra,equal names
+60,nLab,meager set,https://ncatlab.org/nlab/show/meager+set,Q1747745,meagre set,title lookup
+61,PlanetMath,maximal ideal,http://planetmath.org/maximalideal,Q1203540,maximal ideal,equal names
+62,Chicago,idempotent,https://mathgloss.github.io/MathGloss/chicago/idempotent,Q2243424,idempotent element,title lookup
+63,PlanetMath,sine integral,http://planetmath.org/sineintegral,Q2732008,sine integral,equal names
+64,nLab,concrete object,https://ncatlab.org/nlab/show/concrete+object,Q4406616,concrete object,corrected
+65,nLab,infinity-groupoid,https://ncatlab.org/nlab/show/infinity-groupoid,Q16911578,∞-groupoid,title lookup
+66,Mathlib,strong law of large numbers,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/StrongLaw.html#ProbabilityTheory.strong_law_ae,Q25377495,strong law of large numbers,equal names
+67,nLab,locally connected topological space,https://ncatlab.org/nlab/show/locally+connected+topological+space,Q865967,locally connected space,title lookup
+68,PlanetMath,Bregman divergence,http://planetmath.org/bregmandivergence,Q4960382,Bregman divergence,equal names
+69,PlanetMath,circular reasoning,http://planetmath.org/circularreasoning,Q6011160,circular reasoning,title lookup
+70,PlanetMath,complete lattice,http://planetmath.org/completelattice,Q2362924,complete lattice,equal names
+71,nLab,semigroup,https://ncatlab.org/nlab/show/semigroup,Q207348,semigroup,equal names
+72,PlanetMath,Fitting’s lemma,http://planetmath.org/fittingslemma,Q3229338,Fitting lemma,shared words
+73,PlanetMath,Alexandrov one-point compactification,http://planetmath.org/alexandrovonepointcompactification,Q864919,Alexandroff extension,title lookup
+74,nLab,Bost-Connes system,https://ncatlab.org/nlab/show/Bost-Connes+system,Q4948320,Bost–Connes system,title lookup
+75,PlanetMath,product measure,http://planetmath.org/productmeasure,Q1572094,product measure,equal names
+76,nLab,finite-dimensional vector space,https://ncatlab.org/nlab/show/finite-dimensional+vector+space,Q3058336,finite dimension vector space,corrected
+77,Mathlib,Sylow theorems,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Sylow.html#card_sylow_modEq_one,Q1057919,Sylow theorems,given by Mathlib
+78,Mathlib,greatest common divisor,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/GCDMonoid/Basic.html#GCDMonoid.gcd,Q131752,greatest common divisor,equal names
+79,PlanetMath,adapted process,http://planetmath.org/adaptedprocess,Q4680695,Adapted process,equal names
+80,nLab,prime knot,https://ncatlab.org/nlab/show/prime+knot,Q1014491,prime knot,equal names
+81,PlanetMath,fundamental theorem of space curves,http://planetmath.org/fundamentaltheoremofspacecurves,Q57486,fundamental theorem of curves,shared words
+82,PlanetMath,Poisson bracket,http://planetmath.org/poissonbracket,Q1052775,Poisson bracket,equal names
+83,PlanetMath,Poincaré-Birkhoff-Witt theorem,http://planetmath.org/poincarebirkhoffwitttheorem,Q2270905,Poincaré–Birkhoff–Witt theorem,equal names
+84,PlanetMath,formally real field,http://planetmath.org/formallyrealfield,Q17097900,formally real field,equal names
+85,BCT,discrete category,https://arxiv.org/pdf/1612.09375#page=21,Q1228851,discrete category,equal names
+86,PlanetMath,N-Topological Spaces,http://planetmath.org/ntopologicalspaces,Q17093245,N-topological space,title lookup
+87,nLab,unique factorization domain,https://ncatlab.org/nlab/show/unique+factorization+domain,Q1052579,unique factorization domain,title lookup
+88,nLab,Łukasiewicz logic,https://ncatlab.org/nlab/show/%C5%81ukasiewicz+logic,Q8080919,Łukasiewicz logic,title lookup
+89,nLab,geometric transformation,https://ncatlab.org/nlab/show/geometric+transformation,Q1196371,geometric transformation,title lookup
+90,PlanetMath,crossing number,http://planetmath.org/crossingnumber,Q266775,crossing number,corrected
+91,PlanetMath,complemented lattice,http://planetmath.org/complementedlattice,Q5156434,complemented lattice,equal names
+92,PlanetMath,circular segment,http://planetmath.org/circularsegment,Q783081,circular segment,equal names
+93,PlanetMath,symmetric power,http://planetmath.org/symmetricpower,Q55643402,symmetric power,equal names
+94,nLab,max-entropy,https://ncatlab.org/nlab/show/max-entropy,Q3055336,Hartley function,title lookup
+95,nLab,string,https://ncatlab.org/nlab/show/string,Q184754,string,equal names
+96,Clowder,relations,https://www.clowderproject.com/tag/00HG.html,Q130901,binary relation,title lookup
+97,nLab,mind,https://ncatlab.org/nlab/show/mind,Q450,mind,title lookup
+98,PlanetMath,Riemann-Lebesgue lemma,http://planetmath.org/riemannlebesguelemma,Q9363284,Riemann–Lebesgue lemma,equal names
+99,nLab,hook length formula,https://ncatlab.org/nlab/show/hook+length+formula,Q17163411,hook length formula,equal names
+100,PlanetMath,pullback,http://planetmath.org/pullback,Q1397439,pullback,equal names
+101,PlanetMath,constructible numbers,http://planetmath.org/constructiblenumbers,Q1321926,constructible number,title lookup
+102,nLab,Lusternik-Schnirelmann category,https://ncatlab.org/nlab/show/Lusternik-Schnirelmann+category,Q2361277,Lusternik–Schnirelmann category,equal names
+103,PlanetMath,fully invariant subgroup,http://planetmath.org/fullyinvariantsubgroup,Q135019777,fully invariant subgroup,corrected
+104,PlanetMath,Schreier domain,http://planetmath.org/schreierdomain,Q7432871,Schreier domain,equal names
+105,Mathlib,Dirac delta function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Distribution/Distribution.html#Distribution.delta,Q209675,Dirac delta function,given by Mathlib
+106,PlanetMath,six exponentials theorem,http://planetmath.org/sixexponentialstheorem,Q3527245,six exponentials theorem,equal names
+107,PlanetMath,logical axiom,http://planetmath.org/logicalaxiom,Q2874792,logical axiom,equal names
+108,nLab,range,https://ncatlab.org/nlab/show/range,Q1165839,range,equal names
+109,nLab,double negation,https://ncatlab.org/nlab/show/double+negation,Q5300067,double negation,equal names
+110,Mathlib,set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Set/Defs.html#Set,Q36161,set,corrected
+111,Clowder,differences,https://www.clowderproject.com/tag/004E.html,Q40754,subtraction,title lookup
+112,PlanetMath,polynomial function,http://planetmath.org/polynomialfunction,Q1244652,polynomial function,equal names
+113,nLab,Bloch's theorem,https://ncatlab.org/nlab/show/Bloch%27s+theorem,Q266291,Bloch's theorem,equal names
+114,PlanetMath,asymptote,http://planetmath.org/asymptote,Q179436,asymptote,equal names
+115,PlanetMath,Blaschke product,http://planetmath.org/blaschkeproduct,Q4380191,Blaschke product,equal names
+116,BCT,direct limit,https://arxiv.org/pdf/1612.09375#page=139,Q906015,direct limit,equal names
+117,PlanetMath,Gaussian prime,http://planetmath.org/gaussianprime,Q3343089,Gaussian prime,equal names
+118,nLab,Hawaiian earring space,https://ncatlab.org/nlab/show/Hawaiian+earring+space,Q5684591,Hawaiian earring,shared words
+119,nLab,wave packet,https://ncatlab.org/nlab/show/wave+packet,Q1412691,wave packet,equal names
+120,nLab,projective transformation,https://ncatlab.org/nlab/show/projective+transformation,Q2920099,projective transformation,equal names
+121,PlanetMath,definition,http://planetmath.org/definition,Q101072,definition,equal names
+122,Chicago,minor,https://mathgloss.github.io/MathGloss/chicago/minor,Q1341061,minor,corrected
+123,Context,product of category,https://emilyriehl.github.io/files/context.pdf#page=37,Q13443840,product category (math),shared words
+124,nLab,sequentially complete space,https://ncatlab.org/nlab/show/sequentially+complete+space,Q96405314,Sequentially complete,title lookup
+125,PlanetMath,least squares,http://planetmath.org/leastsquares,Q74304,least squares method,corrected
+126,nLab,type preservation,https://ncatlab.org/nlab/show/type+preservation,Q7631400,subject reduction,title lookup
+127,PlanetMath,condensation point,http://planetmath.org/condensationpoint,Q3014744,condensation point,equal names
+128,BCT,metric space,https://arxiv.org/pdf/1612.09375#page=99,Q180953,metric space,equal names
+129,PlanetMath,flexible algebra,http://planetmath.org/flexiblealgebra,Q259590,flexible algebra,equal names
+130,PlanetMath,Kronecker’s lemma,http://planetmath.org/kroneckerslemma,Q911141,Kronecker's lemma,equal names
+131,nLab,generalized complex geometry,https://ncatlab.org/nlab/show/generalized+complex+geometry,Q5532467,generalized complex structure,title lookup
+132,PlanetMath,concyclic,http://planetmath.org/concyclic,Q1783746,concyclic points,title lookup
+133,nLab,Nijenhuis–Richardson bracket,https://ncatlab.org/nlab/show/Nijenhuis%E2%80%93Richardson+bracket,Q7034537,Nijenhuis–Richardson bracket,equal names
+134,PlanetMath,Cayley-Dickson construction,http://planetmath.org/cayleydicksonconstruction,Q1756828,Cayley–Dickson construction,equal names
+135,Mathlib,generalized continued fraction,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/ContinuedFractions/Basic.html#GenContFract,Q4115724,generalized continued fraction,given by Mathlib
+136,PlanetMath,normed vector space,http://planetmath.org/normedvectorspace,Q726210,normed vector space,equal names
+137,PlanetMath,perfect ruler,http://planetmath.org/perfectruler,Q7168097,perfect ruler,title lookup
+138,PlanetMath,Hessian matrix,http://planetmath.org/hessianmatrix,Q620495,Hessian matrix,equal names
+139,PlanetMath,square root of 3,http://planetmath.org/squarerootof3,Q1150815,square root of 3,equal names
+140,PlanetMath,combinatory logic,http://planetmath.org/combinatorylogic,Q1481571,combinatory logic,title lookup
+141,PlanetMath,locally finite poset,http://planetmath.org/locallyfiniteposet,Q6664687,locally finite poset,equal names
+142,PlanetMath,Kato-Rellich theorem,http://planetmath.org/katorellichtheorem,Q97175856,Kato–Rellich theorem,equal names
+143,Mathlib,Eisenstein's criterion,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Polynomial/Eisenstein/Criterion.html#Polynomial.irreducible_of_eisenstein_criterion,Q1057416,Eisenstein's criterion,equal names
+144,nLab,pi-calculus,https://ncatlab.org/nlab/show/pi-calculus,Q602886,π-calculus,title lookup
+145,PlanetMath,factor system,http://planetmath.org/factorsystem,Q5428731,Factor system,title lookup
+146,Context,monad,https://emilyriehl.github.io/files/context.pdf#page=174,Q1630568,monad,corrected
+147,PlanetMath,relation,http://planetmath.org/relation,Q203066,finitary relation,equal names
+148,nLab,Auslander-Buchsbaum formula,https://ncatlab.org/nlab/show/Auslander-Buchsbaum+formula,Q4822773,Auslander–Buchsbaum formula,equal names
+149,Chicago,torsion free module,https://mathgloss.github.io/MathGloss/chicago/torsion_free_module,Q7827200,torsion-free module,equal names
+150,nLab,p-adic modular form,https://ncatlab.org/nlab/show/p-adic+modular+form,Q7116918,𝑝-adic modular form,title lookup
+151,PlanetMath,Erdős-Straus conjecture,http://planetmath.org/erdhosstrausconjecture,Q1349651,Erdős–Straus conjecture,equal names
+152,PlanetMath,Cauchy-Schwarz inequality,http://planetmath.org/cauchyschwarzinequality,Q190546,Cauchy–Schwarz inequality,equal names
+153,PlanetMath,Basel problem,http://planetmath.org/baselproblem,Q810431,Basel problem,equal names
+154,PlanetMath,Mian-Chowla sequence,http://planetmath.org/mianchowlasequence,Q3976569,Mian–Chowla sequence,equal names
+155,nLab,Liouville theory,https://ncatlab.org/nlab/show/Liouville+theory,Q6556124,Liouville field theory,corrected
+156,PlanetMath,quotient rule,http://planetmath.org/quotientrule,Q531392,quotient rule,corrected
+157,PlanetMath,Bolyai-Gerwien theorem,http://planetmath.org/bolyaigerwientheorem,Q834211,Wallace–Bolyai–Gerwien theorem,shared words
+158,nLab,spectral measure,https://ncatlab.org/nlab/show/spectral+measure,Q339722,projection-valued measure,title lookup
+159,BCT,cardinality,https://arxiv.org/pdf/1612.09375#page=82,Q4049983,cardinality,corrected
+160,PlanetMath,lexicographic order,http://planetmath.org/lexicographicorder,Q1144915,lexicographical order,title lookup
+161,nLab,truss,https://ncatlab.org/nlab/show/truss,Q7848077,truss,equal names
+162,PlanetMath,semi-inner product,http://planetmath.org/semiinnerproduct,Q2269045,Semi-inner-product,title lookup
+163,Context,epimorphism,https://emilyriehl.github.io/files/context.pdf#page=29,Q1347208,epimorphism,equal names
+164,BCT,discrete topological space,https://arxiv.org/pdf/1612.09375#page=12,Q175116,discrete space,title lookup
+165,nLab,quantum secret sharing,https://ncatlab.org/nlab/show/quantum+secret+sharing,Q110877322,quantum secret sharing,title lookup
+166,PlanetMath,primitive element theorem,http://planetmath.org/primitiveelementtheorem,Q2093886,primitive element theorem,equal names
+167,PlanetMath,modus tollens,http://planetmath.org/modustollens,Q844118,modus tollens,equal names
+168,PlanetMath,BN-pair,http://planetmath.org/bnpair,Q1317188,"(B, N) pair",equal names
+169,Mathlib,Bounded set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Bornology/Basic.html#Bornology.IsBounded,Q726212,bounded set,given by Mathlib
+170,nLab,cosmic string,https://ncatlab.org/nlab/show/cosmic+string,Q1431196,cosmic string,title lookup
+171,nLab,mesoscopic physics,https://ncatlab.org/nlab/show/mesoscopic+physics,Q2622244,mesoscopic physics,title lookup
+172,PlanetMath,structure,http://planetmath.org/structure,Q1851710,structure (model theory),equal names
+173,nLab,invariant measure,https://ncatlab.org/nlab/show/invariant+measure,Q4200518,Invariant measure,equal names
+174,Chicago,ring homomorphism,https://mathgloss.github.io/MathGloss/chicago/ring_homomorphism,Q1194212,ring homomorphism,equal names
+175,PlanetMath,affine algebraic group,http://planetmath.org/affinealgebraicgroup,Q6553407,linear algebraic group,title lookup
+176,nLab,reductive dual pair,https://ncatlab.org/nlab/show/reductive+dual+pair,Q7306388,Reductive dual pair,title lookup
+177,PlanetMath,axiom of foundation,http://planetmath.org/axiomoffoundation,Q470981,axiom of regularity,title lookup
+178,PlanetMath,independent increment,http://planetmath.org/independentincrement,Q21045319,independent increments,title lookup
+179,Chicago,topological basis,https://mathgloss.github.io/MathGloss/chicago/topological_basis,Q810214,base,title lookup
+180,Chicago,Euler's totient function,https://mathgloss.github.io/MathGloss/chicago/Euler's_totient_function,Q190026,Euler's totient function,equal names
+181,PlanetMath,Mayan math,http://planetmath.org/mayanmath,Q335109,Maya numerals,title lookup
+182,PlanetMath,module homomorphism,http://planetmath.org/modulehomomorphism,Q1942302,module homomorphism,equal names
+183,nLab,near-field,https://ncatlab.org/nlab/show/near-field,Q571787,near-field,equal names
+184,Chicago,inner product space,https://mathgloss.github.io/MathGloss/chicago/inner_product_space,Q214159,inner product space,equal names
+185,PlanetMath,holomorph of a group,http://planetmath.org/holomorphofagroup,Q3139500,holomorph of a group,equal names
+186,nLab,interpolation,https://ncatlab.org/nlab/show/interpolation,Q187631,mathematical interpolation,title lookup
+187,Chicago,interior,https://mathgloss.github.io/MathGloss/chicago/interior,Q862761,interior,corrected
+188,PlanetMath,valency,http://planetmath.org/valency,Q383444,degree,title lookup
+189,PlanetMath,cardinal number,http://planetmath.org/cardinalnumber,Q163875,cardinal number,equal names
+190,nLab,dynamical system,https://ncatlab.org/nlab/show/dynamical+system,Q638328,dynamical system,equal names
+191,PlanetMath,semicontinuous,http://planetmath.org/semicontinuous1,Q955072,semi-continuity,title lookup
+192,Mathlib,Ostrowski's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/RatFunc/Ostrowski.html#RatFunc.valuation_isEquiv_infty_or_adic,Q2919401,Ostrowski's theorem,given by Mathlib
+193,Context,extranatural transformation,https://emilyriehl.github.io/files/context.pdf#page=46,Q5422217,extranatural transformation,title lookup
+194,Context,coalgebra,https://emilyriehl.github.io/files/context.pdf#page=182,Q1777803,coalgebra,equal names
+195,Context,smash product,https://emilyriehl.github.io/files/context.pdf#page=151,Q2295009,smash product,equal names
+196,nLab,Grp,https://ncatlab.org/nlab/show/Grp,Q3912012,category of groups,title lookup
+197,nLab,semiconductor,https://ncatlab.org/nlab/show/semiconductor,Q11456,semiconductor,corrected
+198,Chicago,complex numbers,https://mathgloss.github.io/MathGloss/chicago/complex_numbers,Q11567,complex number,title lookup
+199,nLab,surreal number,https://ncatlab.org/nlab/show/surreal+number,Q875333,surreal number,equal names
+200,PlanetMath,AVL tree,http://planetmath.org/avltree,Q300159,AVL tree,title lookup

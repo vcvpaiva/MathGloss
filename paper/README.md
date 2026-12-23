@@ -47,6 +47,10 @@ The developers of Mathlib give Wikidata items for its declarations in two places
 
 Two of the items added have since been merged with others in Wikidata, and the database has the new identifiers. The added matches have the provenance `mathlib_developers` in `data/alignments/compiled/mathlib_layer_compiled.csv`. The statements of Wikidata about the new concepts were collected on 23 December 2026, and the relations from the class hierarchy of Mathlib were extended with the version of the same day.
 
+## Sample for checking by hand
+
+`evaluation/sample200.csv` has 200 of the 5,767 links of the database which cannot be compared with a link in Wikidata. They were drawn on 23 December 2026 (commit `39d0d412`) at equal steps from the list ordered by source and rule, so each source and rule has its share, and then put in random order. The verdicts have still to be given.
+
 ## Corrections of December 2026
 
 Wikidata used to place films below *mathematical concept*, so 409 terms were matched to a film or a television programme and then removed by the pruning. *Closure*, *trace*, *triangle*, *circle* and *scheme* were missing for this reason. The file `data/film_corrections_dec2026.csv` lists all of them with the new match, if there is one:
