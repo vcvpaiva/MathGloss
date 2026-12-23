@@ -33,7 +33,7 @@ alternative characterizations of Noetherian topological spaces,http://planetmath
 Amdahl’s Law,http://planetmath.org/amdahlslaw,Q460419,Q460419,yes,1,equal names,yes
 amenable group,http://planetmath.org/amenablegroup,Q1857002,Q1857002,yes,1,title lookup,yes
 American Mathematical Society,http://planetmath.org/americanmathematicalsociety,Q465654,Q465654,yes,1,title lookup,no
-ample,http://planetmath.org/ample,Q4748472,Q4748472,yes,2,title lookup,yes
+ample,http://planetmath.org/ample,Q4748472,Q4748472,yes,1,title lookup,yes
 an outline of Hilbert’s programme,http://planetmath.org/anoutlineofhilbertsprogramme,Q968548,,,,,
 An over view of Ahmes Papyrus,http://planetmath.org/anoverviewofahmespapyrus,Q213540,,,,,
 analytic geometry,http://planetmath.org/analyticgeometry,Q134787,Q134787,yes,1,title lookup,no
@@ -104,9 +104,9 @@ C,http://planetmath.org/c1,Q15777,Q15777,yes,1,corrected,no
 C++,http://planetmath.org/c,Q2407,Q2407,yes,1,corrected,no
 C^*-algebra,http://planetmath.org/calgebra,Q263809,Q263809,yes,1,equal names,yes
 calculus of variations,http://planetmath.org/calculusofvariations,Q216861,Q216861,yes,1,equal names,no
-canonical,http://planetmath.org/canonical,Q124416742,Q19596244,no,1,title lookup,yes
+canonical,http://planetmath.org/canonical,Q124416742,,,,,
 canonical quantization,http://planetmath.org/canonicalquantization,Q5961083,Q5961083,yes,1,title lookup,yes
-cardinal arithmetic,http://planetmath.org/cardinalarithmetic,Q1729107,Q163875,no,2,title lookup,yes
+cardinal arithmetic,http://planetmath.org/cardinalarithmetic,Q1729107,Q1729107,yes,1,corrected,yes
 cardinality of the continuum,http://planetmath.org/cardinalityofthecontinuum,Q22952648,Q22952648,yes,1,equal names,yes
 Carl Gustav Jacob Jacobi,http://planetmath.org/carlgustavjacobjacobi,Q76564,Q76564,yes,1,title lookup,no
 Carl Pomerance,http://planetmath.org/carlpomerance,Q761544,Q761544,yes,1,title lookup,no
@@ -125,7 +125,7 @@ Cayley-Hamilton theorem,http://planetmath.org/cayleyhamiltontheorem,Q656772,Q656
 cellular homology,http://planetmath.org/cellularhomology,Q3139849,Q3139849,yes,1,title lookup,yes
 center of a group,http://planetmath.org/centerofagroup,Q1195852,Q1195852,yes,1,title lookup,yes
 centralizer,http://planetmath.org/centralizer1,Q190629,Q190629,yes,2,equal names,yes
-characteristic subgroup,http://planetmath.org/characteristicsubgroup,Q747027,Q747027,yes,2,title lookup,yes
+characteristic subgroup,http://planetmath.org/characteristicsubgroup,Q747027,Q747027,yes,1,title lookup,yes
 Charles Fefferman,http://planetmath.org/charlesfefferman,Q284129,Q284129,yes,1,title lookup,no
 Charles Sanders Peirce,http://planetmath.org/charlessanderspeirce,Q187520,Q187520,yes,2,title lookup,no
 Chauvenet Prize,http://planetmath.org/chauvenetprize,Q1068479,Q1068479,yes,1,title lookup,no
@@ -154,11 +154,11 @@ common formulas in calculus of differential forms,http://planetmath.org/commonfo
 compass and straightedge construction,http://planetmath.org/compassandstraightedgeconstruction,Q115368,Q115368,yes,1,equal names,yes
 complete bipartite graph,http://planetmath.org/completebipartitegraph,Q913598,Q913598,yes,1,equal names,yes
 complete graph,http://planetmath.org/completegraph,Q45715,Q45715,yes,1,equal names,yes
-complex exponential function,http://planetmath.org/complexexponentialfunction,Q168698,Q168698,yes,2,title lookup,yes
+complex exponential function,http://planetmath.org/complexexponentialfunction,Q168698,,,,,
 complexity class,http://planetmath.org/complexityclass,Q908207,Q908207,yes,1,equal names,yes
 computer representation of integers,http://planetmath.org/computerrepresentationofintegers,Q729138,,,,,
 confluence,http://planetmath.org/confluence,Q1140902,Q1140902,yes,2,equal names,yes
-conjugacy class,http://planetmath.org/conjugacyclass,Q1353233,Q1353233,yes,3,equal names,yes
+conjugacy class,http://planetmath.org/conjugacyclass,Q1353233,Q1353233,yes,2,equal names,yes
 connected graph,http://planetmath.org/connectedgraph,Q230655,Q230655,yes,1,equal names,yes
 contact manifold,http://planetmath.org/contactmanifold,Q111652279,Q111652279,yes,1,equal names,yes
 context-free language,http://planetmath.org/contextfreelanguage,Q729271,Q729271,yes,1,title lookup,yes
@@ -170,14 +170,14 @@ controllability,http://planetmath.org/controllability,Q1331104,Q1331104,yes,1,ti
 controllability of LTI systems,http://planetmath.org/controllabilityofltisystems,Q1808960,,,,,
 convergent series,http://planetmath.org/convergentseries,Q1211057,Q1211057,yes,1,equal names,yes
 converse to Taylor’s theorem,http://planetmath.org/conversetotaylorstheorem,Q1137206,,,,,
-Cook reduction,http://planetmath.org/cookreduction,Q109545521,Q4489310,no,1,title lookup,yes
+Cook reduction,http://planetmath.org/cookreduction,Q109545521,Q109545521,yes,1,corrected,yes
 copositive matrix,http://planetmath.org/copositivematrix,Q2655506,Q2655506,yes,1,equal names,yes
 cotangent bundle,http://planetmath.org/cotangentbundle,Q1142143,Q1142143,yes,1,equal names,yes
 cotangent bundle is a bundle,http://planetmath.org/cotangentbundleisabundle,Q1142143,,,,,
 counting problem,http://planetmath.org/countingproblem,Q5177154,Q5177152,no,1,title lookup,no
 cover,http://planetmath.org/cover,Q331481,Q331481,yes,1,equal names,yes
 Coxeter group,http://planetmath.org/coxetergroup,Q7874246,Q7874246,yes,1,equal names,yes
-CR submanifold,http://planetmath.org/crsubmanifold,Q5014001,Q5014001,yes,1,title lookup,yes
+CR submanifold,http://planetmath.org/crsubmanifold,Q5014001,,,,,
 Crafoord Prize,http://planetmath.org/crafoordprize,Q583069,Q583069,yes,1,title lookup,no
 Cramér-Wold theorem,http://planetmath.org/cramerwoldtheorem,Q966837,Q966837,yes,1,equal names,yes
 cube of a number,http://planetmath.org/cubeofanumber,Q861555,Q861555,yes,1,title lookup,yes
@@ -185,7 +185,7 @@ current,http://planetmath.org/current,Q3001145,Q3001145,yes,1,corrected,yes
 currying,http://planetmath.org/currying,Q1144925,Q1144925,yes,1,equal names,yes
 curvature of Nielsen’s spiral,http://planetmath.org/curvatureofnielsensspiral,Q121145668,,,,,
 cyclic number,http://planetmath.org/cyclicnumber,Q245463,Q245463,yes,1,equal names,yes
-cyclic subspace,http://planetmath.org/cyclicsubspace,Q17097842,Q17097842,yes,2,equal names,yes
+cyclic subspace,http://planetmath.org/cyclicsubspace,Q17097842,Q17097842,yes,1,equal names,yes
 cylindric algebra,http://planetmath.org/cylindricalgebra,Q5199278,Q5199278,yes,1,equal names,yes
 Danica McKellar,http://planetmath.org/danicamckellar,Q242949,Q242949,yes,1,title lookup,no
 David Eppstein,http://planetmath.org/davideppstein,Q3017847,Q3017847,yes,1,title lookup,no
@@ -233,7 +233,7 @@ Efim Zelmanov,http://planetmath.org/efimzelmanov,Q334054,Q334054,yes,1,title loo
 Egyptian fraction,http://planetmath.org/egyptianfraction,Q1764362,Q1764362,yes,1,equal names,yes
 Einstein field equations,http://planetmath.org/einsteinfieldequations,Q273711,Q273711,yes,1,title lookup,yes
 Ekeland’s variational principle,http://planetmath.org/ekelandsvariationalprinciple,Q1945203,,,,,
-elementary symmetric polynomial,http://planetmath.org/elementarysymmetricpolynomial,Q2235316,Q2235316,yes,2,equal names,yes
+elementary symmetric polynomial,http://planetmath.org/elementarysymmetricpolynomial,Q2235316,Q2235316,yes,1,equal names,yes
 Elena Cornaro Piscopia,http://planetmath.org/elenacornaropiscopia,Q466851,Q466851,yes,1,title lookup,no
 Elias Stein,http://planetmath.org/eliasstein,Q1329182,Q1329182,yes,1,title lookup,no
 Elizaveta Litvinova,http://planetmath.org/elizavetalitvinova,Q3051298,Q3051298,yes,1,title lookup,no
@@ -262,7 +262,7 @@ Evelyn Boyd Granville,http://planetmath.org/evelynboydgranville,Q3061381,Q306138
 Evelyn Nelson,http://planetmath.org/evelynnelson,Q3740765,Q5416397,no,1,title lookup,no
 even code,http://planetmath.org/evencode,Q5416566,Q5416566,yes,1,title lookup,yes
 exact differential equation,http://planetmath.org/exactdifferentialequation,Q1366795,Q1366795,yes,1,equal names,yes
-exact sequence,http://planetmath.org/exactsequence,Q1326955,Q1326955,yes,2,equal names,yes
+exact sequence,http://planetmath.org/exactsequence,Q1326955,Q1326955,yes,1,equal names,yes
 example of divided difference interpolaton,http://planetmath.org/exampleofdivideddifferenceinterpolaton,Q2993265,,,,,
 example of fibre product,http://planetmath.org/exampleoffibreproduct,Q1397439,,,,,
 example of functor of points of a scheme,http://planetmath.org/exampleoffunctorofpointsofascheme,Q85762284,,,,,
@@ -286,14 +286,14 @@ fibre product,http://planetmath.org/fibreproduct,Q49001120,Q1397439,no,2,title l
 Fields medal,http://planetmath.org/fieldsmedal,Q28835,Q28835,yes,2,title lookup,no
 filter,http://planetmath.org/filter,Q1052692,Q1052692,yes,1,corrected,yes
 finite,http://planetmath.org/finite,Q272404,Q11516722,no,1,title lookup,no
-finite complement topology,http://planetmath.org/finitecomplementtopology,Q281212,Q3491998,no,1,title lookup,yes
+finite complement topology,http://planetmath.org/finitecomplementtopology,Q281212,Q281212,yes,1,corrected,yes
 finite morphism,http://planetmath.org/finitemorphism,Q2370289,Q2370289,yes,1,title lookup,yes
 finitely generated group,http://planetmath.org/finitelygeneratedgroup,Q21083858,Q21083858,yes,1,equal names,yes
-Finsler geometry,http://planetmath.org/finslergeometry,Q130619523,Q2498782,no,1,title lookup,yes
+Finsler geometry,http://planetmath.org/finslergeometry,Q130619523,Q130619523,yes,1,corrected,no
 first axiom of countability,http://planetmath.org/firstaxiomofcountability,Q926996,Q926996,yes,2,title lookup,yes
 first countable,http://planetmath.org/firstcountable,Q926996,Q926996,yes,2,shared words,yes
 first fundamental form,http://planetmath.org/firstfundamentalform,Q939725,Q939725,yes,1,title lookup,yes
-first order logic,http://planetmath.org/firstorderlogic,Q4055684,Q4055684,yes,3,equal names,yes
+first order logic,http://planetmath.org/firstorderlogic,Q4055684,Q4055684,yes,2,equal names,yes
 Fitting’s theorem,http://planetmath.org/fittingstheorem,Q5455495,Q5455495,yes,1,equal names,yes
 flat morphism,http://planetmath.org/flatmorphism,Q3324325,Q3324325,yes,1,equal names,yes
 Floyd’s algorithm,http://planetmath.org/floydsalgorithm,Q1047576,,,,,
@@ -316,7 +316,7 @@ fundamental group,http://planetmath.org/fundamentalgroup,Q662830,Q662830,yes,1,e
 fundamental theorem of arithmetic,http://planetmath.org/fundamentaltheoremofarithmetic,Q670235,Q670235,yes,1,equal names,yes
 G-Set,http://planetmath.org/gset,Q133868384,Q133868384,yes,1,equal names,yes
 Gabrielle-Émilie le Tonnelier de Breteuil,http://planetmath.org/gabrielleemilieletonnelierdebreteuil,Q7286,Q7286,yes,1,title lookup,no
-Galois closure,http://planetmath.org/galoisclosure,Q91331020,Q1996100,no,2,title lookup,yes
+Galois closure,http://planetmath.org/galoisclosure,Q91331020,Q91331020,yes,1,corrected,yes
 Gaston Julia,http://planetmath.org/gastonjulia,Q323238,Q323238,yes,1,title lookup,no
 "Gauss, Carl Friedrich",http://planetmath.org/gausscarlfriedrich,Q6722,,,,,
 Gelfand transform,http://planetmath.org/gelfandtransform,Q1499675,Q1499675,yes,1,title lookup,yes
@@ -331,7 +331,7 @@ Gertrude Cox,http://planetmath.org/gertrudecox,Q450290,Q450290,yes,1,title looku
 getting Taylor series from differential equation,http://planetmath.org/gettingtaylorseriesfromdifferentialequation,Q131187,,,,,
 Giuseppe Peano,http://planetmath.org/giuseppepeano,Q191029,Q191029,yes,1,title lookup,no
 golden ratio,http://planetmath.org/goldenratio,Q41690,Q41690,yes,1,equal names,yes
-Goldie’s theorem,http://planetmath.org/goldiestheorem,Q5580171,Q5580171,yes,2,equal names,yes
+Goldie’s theorem,http://planetmath.org/goldiestheorem,Q5580171,Q5580171,yes,1,equal names,yes
 Google calculator,http://planetmath.org/googlecalculator,Q114773385,,,,,
 Grace Hopper,http://planetmath.org/gracehopper,Q11641,Q11641,yes,1,title lookup,no
 gradient,http://planetmath.org/gradient,Q173582,Q173582,yes,1,equal names,yes
@@ -345,8 +345,8 @@ Greek alphabet,http://planetmath.org/greekalphabet,Q8216,Q8216,yes,1,title looku
 Greibach normal form,http://planetmath.org/greibachnormalform,Q1499325,Q1499325,yes,1,corrected,yes
 Grete Hermann,http://planetmath.org/gretehermann,Q68550,Q68550,yes,1,title lookup,no
 Grigori Perelman,http://planetmath.org/grigoriperelman,Q117346,Q117346,yes,1,title lookup,no
-group,http://planetmath.org/group,Q83478,Q83478,yes,2,equal names,yes
-group action,http://planetmath.org/groupaction,Q288465,Q288465,yes,4,equal names,yes
+group,http://planetmath.org/group,Q83478,Q83478,yes,1,equal names,yes
+group action,http://planetmath.org/groupaction,Q288465,Q288465,yes,1,equal names,yes
 group cohomology,http://planetmath.org/groupcohomology,Q1408937,Q1408937,yes,1,equal names,yes
 group of units,http://planetmath.org/groupofunits,Q91602659,Q91602659,yes,1,equal names,yes
 grouplike elements in Hopf algebras,http://planetmath.org/grouplikeelementsinhopfalgebras,Q91594216,,,,,
@@ -356,10 +356,10 @@ H-space,http://planetmath.org/hspace,Q1562471,Q1562471,yes,1,equal names,yes
 Hall subgroup,http://planetmath.org/hallsubgroup,Q1571916,Q1571916,yes,1,equal names,yes
 Hall’s marriage theorem,http://planetmath.org/hallsmarriagetheorem,Q536640,Q536640,yes,1,equal names,yes
 "Hall’s marriage theorem, proof of",http://planetmath.org/hallsmarriagetheoremproofof,Q536640,,,,,
-Hamiltonian cycle,http://planetmath.org/hamiltoniancycle,Q9197353,Q273037,no,3,title lookup,yes
+Hamiltonian cycle,http://planetmath.org/hamiltoniancycle,Q9197353,,,,,
 Hamiltonian graph,http://planetmath.org/hamiltoniangraph,Q18011235,Q18011235,yes,1,equal names,yes
 Hamiltonian operator,http://planetmath.org/hamiltonianoperator,Q660488,Q660488,yes,1,equal names,yes
-Hamiltonian path,http://planetmath.org/hamiltonianpath,Q273037,Q273037,yes,3,corrected,yes
+Hamiltonian path,http://planetmath.org/hamiltonianpath,Q273037,Q273037,yes,1,corrected,yes
 Hamiltonian vector field,http://planetmath.org/hamiltonianvectorfield,Q2256693,Q2256693,yes,1,equal names,yes
 Hanna Neumann,http://planetmath.org/hannaneumann,Q71633,,,,,
 harmonic function,http://planetmath.org/harmonicfunction,Q599027,Q599027,yes,2,equal names,yes
@@ -387,7 +387,7 @@ Hilbert’s sixteenth problem,http://planetmath.org/hilbertssixteenthproblem,Q25
 Hilda Geiringer,http://planetmath.org/hildageiringer,Q168267,Q168267,yes,1,title lookup,no
 history of mathematics in the United States of America,http://planetmath.org/historyofmathematicsintheunitedstatesofamerica,Q4314270,,,,,
 Hjalmar Mellin,http://planetmath.org/hjalmarmellin,Q155381,Q155381,yes,1,title lookup,no
-Hodge star operator,http://planetmath.org/hodgestaroperator,Q1622692,Q1622692,yes,2,equal names,yes
+Hodge star operator,http://planetmath.org/hodgestaroperator,Q1622692,Q1622692,yes,1,equal names,yes
 holomorphic functions of several variables,http://planetmath.org/holomorphicfunctionsofseveralvariables,Q2052951,,,,,
 homotopy groups,http://planetmath.org/homotopygroups,Q1626416,Q1626416,yes,1,title lookup,yes
 Hopf algebra,http://planetmath.org/hopfalgebra,Q1627597,Q1627597,yes,1,equal names,yes
@@ -406,7 +406,7 @@ hyperkähler manifold,http://planetmath.org/hyperkahlermanifold,Q3082377,Q308237
 Hypertext,http://planetmath.org/hypertext,Q93241,Q93241,yes,1,title lookup,no
 Hypertext Markup Language,http://planetmath.org/hypertextmarkuplanguage,Q8811,Q8811,yes,1,title lookup,no
 hypohamiltonian,http://planetmath.org/hypohamiltonian,Q3115577,,,,,
-identity element,http://planetmath.org/identityelement,Q185813,Q185813,yes,3,equal names,yes
+identity element,http://planetmath.org/identityelement,Q185813,Q185813,yes,2,equal names,yes
 imaginary,http://planetmath.org/imaginary,Q9165172,,,,,
 incenter,http://planetmath.org/incenter,Q10614739,Q10614739,yes,1,equal names,yes
 indeterminate,http://planetmath.org/indeterminate,Q3150667,Q3150667,yes,1,equal names,yes
@@ -422,8 +422,8 @@ insertion sort,http://planetmath.org/insertionsort,Q117241,Q117241,yes,1,equal n
 integral equation,http://planetmath.org/integralequation,Q580101,Q580101,yes,1,equal names,yes
 International Congress of Mathematicians,http://planetmath.org/internationalcongressofmathematicians,Q860611,Q860611,yes,1,title lookup,no
 interpolation,http://planetmath.org/interpolation,Q187631,Q187631,yes,1,title lookup,yes
-interval halving,http://planetmath.org/intervalhalving,Q866300,Q866300,yes,2,title lookup,yes
-interval halving converges linearly,http://planetmath.org/intervalhalvingconvergeslinearly,Q866300,Q866300,yes,2,title lookup,yes
+interval halving,http://planetmath.org/intervalhalving,Q866300,Q866300,yes,1,title lookup,yes
+interval halving converges linearly,http://planetmath.org/intervalhalvingconvergeslinearly,Q866300,,,,,
 intuitionistic logic,http://planetmath.org/intuitionisticlogic,Q176786,Q176786,yes,1,title lookup,yes
 invariant polynomial,http://planetmath.org/invariantpolynomial,Q2920801,Q2920801,yes,1,equal names,yes
 Irmgard Flügge-Lotz,http://planetmath.org/irmgardfluggelotz,Q91675,Q91675,yes,1,title lookup,no
@@ -465,14 +465,14 @@ Klein 4-group,http://planetmath.org/klein4group,Q550593,Q550593,yes,1,title look
 Klein-Gordon equation,http://planetmath.org/kleingordonequation,Q868967,Q868967,yes,1,equal names,yes
 Kolmogorov complexity,http://planetmath.org/kolmogorovcomplexity,Q1456811,Q1456811,yes,1,equal names,yes
 Kolmogorov complexity function,http://planetmath.org/kolmogorovcomplexityfunction,Q1456811,,,,,
-Krull dimension,http://planetmath.org/krulldimension,Q1225713,Q1225713,yes,2,equal names,yes
+Krull dimension,http://planetmath.org/krulldimension,Q1225713,Q1225713,yes,1,equal names,yes
 Krystyna Kuperberg,http://planetmath.org/krystynakuperberg,Q450393,Q450393,yes,1,title lookup,no
 Kunihiko Kodaira,http://planetmath.org/kunihikokodaira,Q333918,Q333918,yes,1,title lookup,no
 Kuroda normal form,http://planetmath.org/kurodanormalform,Q1452617,Q1452617,yes,1,corrected,yes
 Kurt Heegner,http://planetmath.org/kurtheegner,Q72980,Q72980,yes,1,title lookup,no
 Kurt Mahler,http://planetmath.org/kurtmahler,Q327167,Q327167,yes,1,title lookup,no
 Kustaa Inkeri,http://planetmath.org/kustaainkeri,Q727664,,,,,
-Kähler manifold,http://planetmath.org/kahlermanifold,Q1353916,Q1353916,yes,2,equal names,yes
+Kähler manifold,http://planetmath.org/kahlermanifold,Q1353916,Q1353916,yes,1,equal names,yes
 Käte Fenchel,http://planetmath.org/katefenchel,Q6453511,Q6453511,yes,1,title lookup,no
 labelled digraph,http://planetmath.org/labelleddigraph,Q115636432,,,,,
 Lagrange multiplier method,http://planetmath.org/lagrangemultipliermethod,Q598870,Q598870,yes,1,title lookup,yes
@@ -481,12 +481,12 @@ Lagrange multipliers on Banach spaces,http://planetmath.org/lagrangemultiplierso
 Lagrange multipliers on manifolds,http://planetmath.org/lagrangemultipliersonmanifolds,Q598870,,,,,
 Landau’s problems,http://planetmath.org/landausproblems,Q2293126,Q2293126,yes,1,equal names,yes
 Landsberg-Schaar relation,http://planetmath.org/landsbergschaarrelation,Q3147824,Q3147824,yes,1,equal names,yes
-Laplace transform,http://planetmath.org/laplacetransform,Q199691,Q199691,yes,2,equal names,yes
+Laplace transform,http://planetmath.org/laplacetransform,Q199691,Q199691,yes,1,equal names,yes
 Laplacian,http://planetmath.org/laplacian,Q203484,Q203484,yes,1,title lookup,yes
 Laplacian matrix of a graph,http://planetmath.org/laplacianmatrixofagraph,Q772067,Q772067,yes,1,title lookup,yes
 Lars Ahlfors,http://planetmath.org/larsahlfors,Q211642,Q211642,yes,1,title lookup,no
 Lars Hörmander,http://planetmath.org/larshormander,Q333941,Q333941,yes,1,title lookup,no
-lattice,http://planetmath.org/lattice,Q595364,Q595364,yes,2,corrected,yes
+lattice,http://planetmath.org/lattice,Q595364,Q595364,yes,1,corrected,yes
 Laurent Lafforgue,http://planetmath.org/laurentlafforgue,Q315396,Q315396,yes,1,title lookup,no
 law of trichotomy,http://planetmath.org/lawoftrichotomy,Q2713184,Q2713184,yes,1,turned around of,yes
 Lebesgue measure,http://planetmath.org/lebesguemeasure,Q827230,Q827230,yes,1,equal names,yes
@@ -542,7 +542,7 @@ MATLAB,http://planetmath.org/matlab,Q169478,Q169478,yes,1,title lookup,no
 matrix inverse,http://planetmath.org/matrixinverse,Q17123743,Q17123743,yes,1,shared words,yes
 matrix ring,http://planetmath.org/matrixring,Q2915729,Q2915729,yes,1,equal names,yes
 matrix unit,http://planetmath.org/matrixunit,Q6787895,Q6787895,yes,1,equal names,yes
-matroid,http://planetmath.org/matroid,Q898572,Q898572,yes,2,equal names,yes
+matroid,http://planetmath.org/matroid,Q898572,Q898572,yes,1,equal names,yes
 maximum principle,http://planetmath.org/maximumprinciple,Q1914255,Q1914255,yes,1,equal names,yes
 Maxwell’s equations,http://planetmath.org/maxwellsequations,Q51501,Q51501,yes,1,equal names,yes
 Mayer-Vietoris sequence,http://planetmath.org/mayervietorissequence,Q2421905,Q2421905,yes,1,equal names,yes
@@ -556,7 +556,7 @@ minimal prime,http://planetmath.org/minimalprime,Q6865333,Q6865333,yes,1,equal n
 Minkowski space,http://planetmath.org/minkowskispace,Q464794,Q464794,yes,1,title lookup,yes
 minor (of a graph),http://planetmath.org/minorofagraph,Q905837,Q905837,yes,1,title lookup,yes
 miracle octad generator,http://planetmath.org/miracleoctadgenerator,Q6872431,,,,,
-modular discriminant,http://planetmath.org/modulardiscriminant,Q56296629,Q2343600,no,2,title lookup,yes
+modular discriminant,http://planetmath.org/modulardiscriminant,Q56296629,Q56296629,yes,1,corrected,yes
 modular lattice,http://planetmath.org/modularlattice,Q1538614,Q1538614,yes,2,equal names,yes
 monad,http://planetmath.org/monad,Q1630568,Q1630568,yes,1,corrected,yes
 monoid,http://planetmath.org/monoid,Q208237,Q208237,yes,1,equal names,yes
@@ -591,7 +591,7 @@ non-deterministic finite automaton,http://planetmath.org/nondeterministicfinitea
 non-deterministic Turing machine,http://planetmath.org/nondeterministicturingmachine,Q1190223,Q1190223,yes,1,equal names,yes
 noncommutative geometry,http://planetmath.org/noncommutativegeometry,Q2746792,Q2746792,yes,1,title lookup,no
 nonogram,http://planetmath.org/nonogram,Q835894,Q835894,yes,1,equal names,yes
-normal bundle,http://planetmath.org/normalbundle,Q2370925,Q2370925,yes,2,equal names,yes
+normal bundle,http://planetmath.org/normalbundle,Q2370925,Q2370925,yes,1,equal names,yes
 normal subgroup,http://planetmath.org/normalsubgroup,Q743179,Q743179,yes,1,equal names,yes
 normalizer,http://planetmath.org/normalizer,Q1761121,Q1761121,yes,1,equal names,yes
 not a number,http://planetmath.org/notanumber,Q858684,Q858684,yes,1,title lookup,yes
@@ -614,7 +614,7 @@ orbit,http://planetmath.org/orbit,Q17859776,Q17859776,yes,1,corrected,yes
 orbit-stabilizer theorem,http://planetmath.org/orbitstabilizertheorem,Q800350,Q800350,yes,1,equal names,yes
 order (of a group),http://planetmath.org/orderofagroup,Q18408315,Q18408315,yes,1,turned around of,yes
 ordinal arithmetic,http://planetmath.org/ordinalarithmetic,Q1142215,Q1142215,yes,1,title lookup,yes
-Ore condition,http://planetmath.org/orecondition,Q986499,Q986499,yes,3,equal names,yes
+Ore condition,http://planetmath.org/orecondition,Q986499,Q986499,yes,1,equal names,yes
 origins of Wedderburn’s theorem,http://planetmath.org/originsofwedderburnstheorem,Q943246,,,,,
 Otto Hölder,http://planetmath.org/ottoholder,Q60895,Q60895,yes,1,title lookup,no
 outer measure,http://planetmath.org/outermeasure,Q258374,Q258374,yes,1,equal names,yes
@@ -647,13 +647,13 @@ Poincaré duality,http://planetmath.org/poincareduality,Q2063099,Q2063099,yes,1,
 Poincaré recurrence theorem,http://planetmath.org/poincarerecurrencetheorem,Q226014,Q226014,yes,1,equal names,yes
 pointwise,http://planetmath.org/pointwise,Q122391649,Q122391649,yes,1,title lookup,yes
 polar set,http://planetmath.org/polarset,Q7209102,Q2101025,no,1,equal names,yes
-pole,http://planetmath.org/pole,Q899731,Q899731,yes,2,equal names,yes
+pole,http://planetmath.org/pole,Q899731,Q899731,yes,1,equal names,yes
 Polish notation,http://planetmath.org/polishnotation,Q214510,Q214510,yes,1,title lookup,yes
-Polish space,http://planetmath.org/polishspace,Q1207972,Q1207972,yes,2,equal names,yes
+Polish space,http://planetmath.org/polishspace,Q1207972,Q1207972,yes,1,equal names,yes
 polycyclic group,http://planetmath.org/polycyclicgroup,Q1658427,Q1658427,yes,1,equal names,yes
 polydisc,http://planetmath.org/polydisc,Q2103196,Q2103196,yes,1,equal names,yes
 polygonal number,http://planetmath.org/polygonalnumber,Q836270,Q836270,yes,1,equal names,yes
-polynomial,http://planetmath.org/polynomial,Q43260,Q43260,yes,2,equal names,yes
+polynomial,http://planetmath.org/polynomial,Q43260,Q43260,yes,1,equal names,yes
 polynomial hierarchy,http://planetmath.org/polynomialhierarchy,Q2103021,Q2103021,yes,1,title lookup,yes
 polynomial hierarchy is a hierarchy,http://planetmath.org/polynomialhierarchyisahierarchy,Q2103021,,,,,
 Post correspondence problem,http://planetmath.org/postcorrespondenceproblem,Q798572,Q798572,yes,1,equal names,yes
@@ -663,9 +663,9 @@ precision recall,http://planetmath.org/precisionrecall,Q2359161,Q2359161,yes,1,s
 Prime Pages,http://planetmath.org/primepages,Q3360437,Q3360437,yes,1,title lookup,no
 prime spectrum,http://planetmath.org/primespectrum,Q1154351,Q1154351,yes,1,title lookup,yes
 principal bundle,http://planetmath.org/principalbundle,Q1365548,Q1365548,yes,1,equal names,yes
-projective module,http://planetmath.org/projectivemodule,Q942423,Q942423,yes,2,equal names,yes
+projective module,http://planetmath.org/projectivemodule,Q942423,Q942423,yes,1,equal names,yes
 projective space,http://planetmath.org/projectivespace,Q877775,Q877775,yes,1,equal names,yes
-projective variety,http://planetmath.org/projectivevariety,Q3554818,Q3554818,yes,2,title lookup,yes
+projective variety,http://planetmath.org/projectivevariety,Q3554818,Q3554818,yes,1,title lookup,yes
 promise problem,http://planetmath.org/promiseproblem,Q130203,Q130203,yes,1,equal names,yes
 proof of Amdahl’s Law,http://planetmath.org/proofofamdahlslaw,Q460419,,,,,
 proof of arithmetic-geometric means inequality,http://planetmath.org/proofofarithmeticgeometricmeansinequality,Q841170,,,,,
@@ -682,7 +682,7 @@ property,http://planetmath.org/property,Q3924032,Q3924032,yes,1,corrected,yes
 Prosthaphaeresis formulas,http://planetmath.org/prosthaphaeresisformulas,Q15140913,Q2257608,no,1,title lookup,yes
 pseudograph,http://planetmath.org/pseudograph,Q118574724,Q118574724,yes,1,equal names,yes
 pseudoinverse,http://planetmath.org/pseudoinverse,Q370634,Q370634,yes,2,title lookup,yes
-pseudorandom,http://planetmath.org/pseudorandom,Q2115856,Q2115856,yes,2,title lookup,yes
+pseudorandom,http://planetmath.org/pseudorandom,Q2115856,Q2115856,yes,1,title lookup,yes
 pseudorandom generator,http://planetmath.org/pseudorandomgenerator,Q1623338,Q7255474,no,1,corrected,yes
 Ptolemy’s theorem,http://planetmath.org/ptolemystheorem,Q459547,Q459547,yes,1,equal names,yes
 Puiseux series,http://planetmath.org/puiseuxseries,Q401319,Q401319,yes,1,equal names,yes
@@ -703,10 +703,10 @@ quicksort,http://planetmath.org/quicksort,Q486598,Q486598,yes,1,equal names,yes
 R-algebroid,http://planetmath.org/ralgebroid,Q7273278,Q7273278,yes,1,equal names,yes
 radian,http://planetmath.org/radian,Q33680,Q33680,yes,1,title lookup,yes
 radical extension,http://planetmath.org/radicalextension,Q6588186,Q6588186,yes,1,equal names,yes
-radical of an ideal,http://planetmath.org/radicalofanideal,Q1199022,Q1199022,yes,2,equal names,yes
+radical of an ideal,http://planetmath.org/radicalofanideal,Q1199022,Q1199022,yes,1,equal names,yes
 Rado’s theorem,http://planetmath.org/radostheorem,Q973359,Q973359,yes,1,corrected,yes
-Ramsey numbers,http://planetmath.org/ramseynumbers,Q16424100,Q918099,no,3,title lookup,yes
-Ramsey’s theorem,http://planetmath.org/ramseystheorem,Q918099,Q918099,yes,3,equal names,yes
+Ramsey numbers,http://planetmath.org/ramseynumbers,Q16424100,,,,,
+Ramsey’s theorem,http://planetmath.org/ramseystheorem,Q918099,Q918099,yes,2,equal names,yes
 ratio test,http://planetmath.org/ratiotest,Q165638,Q165638,yes,1,equal names,yes
 rational root theorem,http://planetmath.org/rationalroottheorem,Q180345,Q180345,yes,1,equal names,yes
 rectifiable set,http://planetmath.org/rectifiableset,Q3038340,Q3038340,yes,1,equal names,yes
@@ -716,7 +716,7 @@ red-black tree,http://planetmath.org/redblacktree,Q506496,Q506496,yes,1,title lo
 reducible matrix,http://planetmath.org/reduciblematrix,Q119720261,Q119720261,yes,1,equal names,yes
 reduction formulas for integration of powers,http://planetmath.org/reductionformulasforintegrationofpowers,Q140299171,,,,,
 regular language,http://planetmath.org/regularlanguage,Q752532,Q752532,yes,1,title lookup,yes
-regular map,http://planetmath.org/regularmap,Q7309604,Q7309604,yes,2,equal names,yes
+regular map,http://planetmath.org/regularmap,Q7309604,Q7309604,yes,1,equal names,yes
 Reinhardt domain,http://planetmath.org/reinhardtdomain,Q7310358,Q7310358,yes,1,equal names,yes
 Reisner Papyrus,http://planetmath.org/reisnerpapyrus,Q7310478,Q7310478,yes,1,title lookup,no
 relative homology groups,http://planetmath.org/relativehomologygroups,Q1959911,Q1959911,yes,1,shared words,yes
@@ -739,7 +739,7 @@ Ruth Lawrence,http://planetmath.org/ruthlawrence,Q450409,Q450409,yes,1,title loo
 Ruth Moufang,http://planetmath.org/ruthmoufang,Q91649,Q91649,yes,1,title lookup,no
 Rózsa Péter,http://planetmath.org/rozsapeter,Q453518,Q453518,yes,1,title lookup,no
 Sarah Flannery,http://planetmath.org/sarahflannery,Q3672830,Q3672830,yes,1,title lookup,no
-satisfaction relation,http://planetmath.org/satisfactionrelation,Q120610351,Q4055684,no,3,title lookup,yes
+satisfaction relation,http://planetmath.org/satisfactionrelation,Q120610351,Q120610351,yes,1,corrected,yes
 scheme,http://planetmath.org/scheme,Q1155772,Q1155772,yes,1,corrected,yes
 Schinzel’s Hypothesis H,http://planetmath.org/schinzelshypothesish,Q137885,Q137885,yes,1,equal names,yes
 Schock Prize,http://planetmath.org/schockprize,Q550609,Q550609,yes,1,title lookup,no
@@ -763,7 +763,7 @@ separated scheme,http://planetmath.org/separatedscheme,Q124663039,Q124663039,yes
 Serre duality,http://planetmath.org/serreduality,Q11095962,Q11095962,yes,1,equal names,yes
 set,http://planetmath.org/set,Q36161,Q36161,yes,1,corrected,yes
 Seventeen or Bust,http://planetmath.org/seventeenorbust,Q2519677,,,,,
-several complex variables,http://planetmath.org/severalcomplexvariables,Q114728138,Q2052951,no,2,title lookup,yes
+several complex variables,http://planetmath.org/severalcomplexvariables,Q114728138,Q114728138,yes,1,corrected,yes
 Shapiro inequality,http://planetmath.org/shapiroinequality,Q601134,Q601134,yes,1,equal names,yes
 sheaf,http://planetmath.org/sheaf,Q595298,Q595298,yes,2,equal names,yes
 sheaf,http://planetmath.org/sheaf1,Q595298,Q595298,yes,2,equal names,yes
@@ -793,8 +793,8 @@ Sophie Germain,http://planetmath.org/sophiegermain,Q7103,,,,,
 Sorgenfrey line,http://planetmath.org/sorgenfreyline,Q117921997,Q117921997,yes,1,equal names,yes
 space of rapidly decreasing functions,http://planetmath.org/spaceofrapidlydecreasingfunctions,Q1369621,,,,,
 spectral radius,http://planetmath.org/spectralradius,Q249748,Q249748,yes,1,equal names,yes
-spectral theorem,http://planetmath.org/spectraltheorem,Q1425077,Q1425077,yes,3,equal names,yes
-spectral theorem,http://planetmath.org/spectraltheorem1,Q1425077,Q1425077,yes,3,equal names,yes
+spectral theorem,http://planetmath.org/spectraltheorem,Q1425077,Q1425077,yes,2,equal names,yes
+spectral theorem,http://planetmath.org/spectraltheorem1,Q1425077,Q1425077,yes,2,equal names,yes
 spin networks and spin foams,http://planetmath.org/spinnetworksandspinfoams,Q654081,,,,,
 spinor,http://planetmath.org/spinor,Q604907,Q604907,yes,1,equal names,yes
 square-free number,http://planetmath.org/squarefreenumber,Q50706,,,,,
@@ -830,11 +830,11 @@ surreal number,http://planetmath.org/surrealnumber,Q875333,Q875333,yes,1,equal n
 Susan Howson,http://planetmath.org/susanhowson,Q930603,Q92781912,no,1,title lookup,no
 suspension,http://planetmath.org/suspension,Q1307987,Q1307987,yes,1,equal names,yes
 Sylow p-subgroup,http://planetmath.org/sylowpsubgroup,Q10686808,Q10686808,yes,1,shared words,yes
-Sylow theorems,http://planetmath.org/sylowtheorems,Q1057919,Q1057919,yes,2,equal names,yes
+Sylow theorems,http://planetmath.org/sylowtheorems,Q1057919,Q1057919,yes,1,equal names,yes
 symbolic computation,http://planetmath.org/symboliccomputation,Q2670846,Q2670846,yes,1,title lookup,no
 symmetric difference,http://planetmath.org/symmetricdifference,Q1147242,Q1147242,yes,1,equal names,yes
 symmetry of divided differences,http://planetmath.org/symmetryofdivideddifferences,Q2993265,,,,,
-symplectic manifold,http://planetmath.org/symplecticmanifold,Q1064500,Q1064500,yes,2,equal names,yes
+symplectic manifold,http://planetmath.org/symplecticmanifold,Q1064500,Q1064500,yes,1,equal names,yes
 Szemerédi’s theorem,http://planetmath.org/szemeredistheorem,Q1046232,Q1046232,yes,1,equal names,yes
 table of common logarithms,http://planetmath.org/tableofcommonlogarithms,Q1867961,,,,,
 Tait coloring,http://planetmath.org/taitcoloring,Q122599350,Q122599350,yes,1,equal names,yes
@@ -874,15 +874,15 @@ topological group,http://planetmath.org/topologicalgroup,Q1046291,Q1046291,yes,1
 topological invariant,http://planetmath.org/topologicalinvariant,Q625948,Q625948,yes,1,title lookup,yes
 total variation,http://planetmath.org/totalvariation,Q1936288,Q1936288,yes,1,equal names,yes
 transfer function,http://planetmath.org/transferfunction,Q334269,Q334269,yes,1,equal names,yes
-trapezoidal rule,http://planetmath.org/trapezoidalrule,Q833293,Q833293,yes,2,corrected,yes
+trapezoidal rule,http://planetmath.org/trapezoidalrule,Q833293,Q833293,yes,1,corrected,yes
 trigonometry,http://planetmath.org/trigonometry,Q8084,Q8084,yes,1,corrected,no
 trisection of angle,http://planetmath.org/trisectionofangle,Q733081,Q733081,yes,1,turned around of,yes
 tubular neighborhood,http://planetmath.org/tubularneighborhood,Q1141920,Q1141920,yes,1,equal names,yes
 Turing machine,http://planetmath.org/turingmachine,Q163310,Q163310,yes,2,equal names,yes
 type,http://planetmath.org/type,Q834884,Q124168363,no,1,equal names,yes
-uniform space,http://planetmath.org/uniformspace,Q652446,Q652446,yes,3,equal names,yes
+uniform space,http://planetmath.org/uniformspace,Q652446,Q652446,yes,1,equal names,yes
 uniformly integrable,http://planetmath.org/uniformlyintegrable,Q1530275,Q1530275,yes,1,title lookup,yes
-unimodular group,http://planetmath.org/unimodulargroup,Q124178631,Q1162676,no,3,title lookup,yes
+unimodular group,http://planetmath.org/unimodulargroup,Q124178631,Q124178631,yes,1,corrected,yes
 United States of America Mathematical Olympiad,http://planetmath.org/unitedstatesofamericamathematicalolympiad,Q7892616,Q7892616,yes,1,title lookup,no
 universal enveloping algebra,http://planetmath.org/universalenvelopingalgebra,Q1673406,Q1673406,yes,1,equal names,yes
 universal relation,http://planetmath.org/universalrelation,Q91124530,Q91124530,yes,1,equal names,yes
@@ -908,7 +908,7 @@ weight (strings),http://planetmath.org/weightstrings,Q5645805,,,,,
 Weil divisors on schemes,http://planetmath.org/weildivisorsonschemes,Q91783803,,,,,
 well ordered set,http://planetmath.org/wellorderedset,Q54561312,Q54561312,yes,1,equal names,yes
 well-defined,http://planetmath.org/welldefined,Q371730,Q371730,yes,1,title lookup,yes
-well-founded relation,http://planetmath.org/wellfoundedrelation,Q338021,Q338021,yes,2,title lookup,yes
+well-founded relation,http://planetmath.org/wellfoundedrelation,Q338021,Q338021,yes,1,title lookup,yes
 wheel graph,http://planetmath.org/wheelgraph,Q948887,Q948887,yes,1,equal names,yes
 Whitehead Prize,http://planetmath.org/whiteheadprize,Q1814850,Q1814850,yes,1,title lookup,no
 Whitehead theorem,http://planetmath.org/whiteheadtheorem,Q3527185,Q3527185,yes,1,equal names,yes
@@ -922,7 +922,7 @@ wreath product,http://planetmath.org/wreathproduct,Q1786640,Q1786640,yes,1,equal
 Wronskian determinant,http://planetmath.org/wronskiandeterminant,Q124743,Q124743,yes,1,title lookup,yes
 XML,http://planetmath.org/xml,Q2115,Q2115,yes,1,title lookup,no
 Young’s inequality,http://planetmath.org/youngsinequality,Q910563,Q910563,yes,1,equal names,yes
-Zariski topology,http://planetmath.org/zariskitopology,Q147978,Q147978,yes,2,equal names,yes
+Zariski topology,http://planetmath.org/zariskitopology,Q147978,Q147978,yes,1,equal names,yes
 Zeno’s paradox,http://planetmath.org/zenosparadox,Q33378,,,,,
 zero divisor,http://planetmath.org/zerodivisor,Q828111,Q828111,yes,1,equal names,yes
 zero ideal,http://planetmath.org/zeroideal,Q124407607,Q124407607,yes,2,equal names,yes
@@ -934,5 +934,5 @@ zero ideal,http://planetmath.org/zeroideal,Q124407607,Q124407607,yes,2,equal nam
 Øystein Ore,http://planetmath.org/oysteinore,Q329846,Q329846,yes,1,title lookup,no
 Štefan Znám,http://planetmath.org/vstefanznam,Q338374,Q338374,yes,1,title lookup,no
 ℓ-adic étale cohomology,http://planetmath.org/elladicetalecohomology,Q8078429,,,,,
-℘-function,http://planetmath.org/wpfunction,Q2343600,Q2343600,yes,2,corrected,yes
+℘-function,http://planetmath.org/wpfunction,Q2343600,Q2343600,yes,1,corrected,yes
 ℤ_n,http://planetmath.org/mathbbzn,Q2146022,,,,,

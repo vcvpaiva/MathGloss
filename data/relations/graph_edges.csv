@@ -10639,3 +10639,242 @@ Q91251069,partial sum,P461,opposite of,Q91134123,sum of a series
 Q929302,dimension of a vector space,P31,instance of,Q3924032,mathematical property
 Q65118817,Gapped Hamiltonian,P279,subclass of,Q660488,Hamiltonian operator
 Q1890692,Schrödinger operator,P279,subclass of,Q660488,Hamiltonian operator
+Q130402,boson star,P186,made from material,Q46202,Bose–Einstein condensate
+Q1029485,W boson,P517,interaction,Q11412,gravity
+Q1029485,W boson,P279,subclass of,Q43116,elementary particle
+Q1029485,W boson,P2670,has part(s) of the class,Q43101,boson
+Q1029485,W boson,P2670,has part(s) of the class,Q43116,elementary particle
+Q1029485,W boson,P279,subclass of,Q105580,gauge boson
+Q1029485,W boson,P2670,has part(s) of the class,Q105580,gauge boson
+Q1129196,tangent,P31,instance of,Q217616,meromorphic function
+Q1129196,tangent,P8865,mathematical inverse,Q1264373,cotangent
+Q1129196,tangent,P8865,mathematical inverse,Q2257242,arcus tangent
+Q1199948,infimum,P461,opposite of,Q215071,supremum
+Q1199948,infimum,P13044,characteristic of,Q177646,subset
+Q1199948,infimum,P14540,P14540,Q215071,supremum
+Q1199948,infimum,P1889,different from,Q10585806,minimum
+Q1199948,infimum,P279,subclass of,Q12254923,lower bound
+Q1199948,infimum,P1889,different from,Q12254923,lower bound
+Q1199948,infimum,P1889,different from,Q20920008,essential infimum
+Q1199948,infimum,P460,said to be the same as,Q117713552,meet
+Q1225472,Dilepton,P31,instance of,Q43116,elementary particle
+Q1264373,cotangent,P31,instance of,Q93344,trigonometric function
+Q1264373,cotangent,P31,instance of,Q217616,meromorphic function
+Q1264373,cotangent,P8865,mathematical inverse,Q1129196,tangent
+Q10301595,predicativism,P921,main subject,Q3149511,impredicativity
+Q10338613,mixed number,P279,subclass of,Q1244890,rational number
+Q12254923,lower bound,P279,subclass of,Q1069998,partial order
+Q12254923,lower bound,P461,opposite of,Q42866132,upper bound
+Q11091744,least element,P279,subclass of,Q1199948,infimum
+Q11091744,least element,P279,subclass of,Q10585806,minimum
+Q105526129,deleted neighborhood,P279,subclass of,Q2478475,neighborhood
+Q12254923,lower bound,P1889,different from,Q1199948,infimum
+Q111454257,constant functor,P279,subclass of,Q864475,functor
+Q13368660,transfinite recursion,P1889,different from,Q840810,transfinite induction
+Q114728138,complex analysis in several variables,P361,part of,Q7754,Mathematical analysis
+Q138276884,quasi-component,P13044,characteristic of,Q1419329,pointed space
+Q138276884,quasi-component,P31,instance of,Q3924032,mathematical property
+Q138643938,scissors congruence,P1568,definition domain,Q747980,polytope
+Q138643938,scissors congruence,P1571,codomain,Q747980,polytope
+Q138643938,scissors congruence,P31,instance of,Q130998,equivalence relation
+Q135019777,fully invariant subgroup,P31,instance of,Q64861,transitive relation
+Q117384190,complex quadrilateral,P279,subclass of,Q36810,quadrilateral
+Q124178631,unimodular group,P279,subclass of,Q2147620,locally compact Hausdorff group
+Q124251629,Wiener measure,P279,subclass of,Q355020,probability measure
+Q124247536,Whitney sum,P279,subclass of,Q13582243,direct sum
+Q124457730,Chevalley group,P279,subclass of,Q1406425,group of Lie type
+Q138036390,integrand,P144,based on,Q80091,integral
+Q124633554,compact metric space,P12322,underlying structure(s),Q381892,compact space
+Q124633554,compact metric space,P279,subclass of,Q848569,complete metric space
+Q124633554,compact metric space,P12322,underlying structure(s),Q680081,separable space
+Q124633554,compact metric space,P12322,underlying structure(s),Q1363919,second-countable space
+Q135019777,fully invariant subgroup,P279,subclass of,Q747027,characteristic subgroup
+Q121504301,orthomodular lattice,P279,subclass of,Q121504326,orthocomplemented lattice
+Q122390492,pointwise order,P279,subclass of,Q1069998,partial order
+Q2257242,arcus tangent,P31,instance of,Q674533,inverse trigonometric function
+Q214070,physical law,P2579,studied by,Q413,physics
+Q1532424,quotient mapping,P279,subclass of,Q215111,homomorphism
+Q1532424,quotient mapping,P461,opposite of,Q1663694,inclusion map
+Q1532424,quotient mapping,P279,subclass of,Q5140810,coequalizer
+Q1826433,linear language,P279,subclass of,Q729271,context-free language
+Q2160418,complex integral,P279,subclass of,Q80091,integral
+Q2257242,arcus tangent,P8865,mathematical inverse,Q1129196,tangent
+Q2488741,logic circuit,P527,has part(s),Q170451,logic gate
+Q2488741,logic circuit,P366,has use,Q942353,Boolean function
+Q3027958,dilatino,P138,named after,Q1193090,dilaton
+Q3058336,finite dimension vector space,P279,subclass of,Q125977,vector space
+Q20180528,measure-theoretic entropy,P1269,facet of,Q638328,dynamical system
+Q20180528,measure-theoretic entropy,P31,instance of,Q192276,measure
+Q3254711,spinor field,P279,subclass of,Q185674,field
+Q3254711,spinor field,P527,has part(s),Q604907,spinor
+Q21193136,quantum system,P1552,has characteristic,Q230883,quantum state
+Q20180528,measure-theoretic entropy,P279,subclass of,Q45003,entropy
+Q21193136,quantum system,P1552,has characteristic,Q44746,Uncertainty principle
+Q23924662,inner product,P361,part of,Q214159,inner product space
+Q23924662,inner product,P279,subclass of,Q837924,bilinear form
+Q23924662,inner product,P12457,invariant under,Q2495534,unitary transformation
+Q140914670,monadic functor,P279,subclass of,Q12175350,faithful functor
+Q140914670,monadic functor,P279,subclass of,Q23808682,conservative functor
+Q140914670,monadic functor,P279,subclass of,Q121546687,right adjoint
+Q141189906,absolute coequalizer,P279,subclass of,Q5140810,coequalizer
+Q141316292,Fortunate prime,P279,subclass of,Q5151604,fortunate number
+Q141189893,split coequalizer,P279,subclass of,Q141189906,absolute coequalizer
+Q142026977,quasimetric space,P279,subclass of,Q179899,topological space
+Q140247459,regular epimorphism,P279,subclass of,Q1347208,epimorphism
+Q140247451,regular monomorphism,P279,subclass of,Q1945067,monomorphism
+Q140247173,direct product of modules,P31,instance of,Q3884033,operation
+Q140263279,tensor product of abelian groups,P1269,facet of,Q3406761,tensor product of modules
+Q140263279,tensor product of abelian groups,P31,instance of,Q3884033,operation
+Q140156619,continuous functor,P14540,P14540,Q140159449,cocontinuous functor
+Q140159449,cocontinuous functor,P14540,P14540,Q140156619,continuous functor
+Q49938,Peano arithmetic,P31,instance of,Q10859910,theory
+Q354337,inscribed circle,P1889,different from,Q110176,circumscribed circle
+Q354337,inscribed circle,P1552,has characteristic,Q10614739,incenter
+Q456782,pure state,P279,subclass of,Q230883,quantum state
+Q456782,pure state,P279,subclass of,Q13471665,vector
+Q615599,Aristotelian logic,P1552,has characteristic,Q107342,syllogism
+Q674517,arcsine,P8865,mathematical inverse,Q152415,sine
+Q674517,arcsine,P31,instance of,Q674533,inverse trigonometric function
+Q5533830,genus-two surface,P155,follows,Q12510,torus
+Q4349566,primitive nth root of unity,P279,subclass of,Q756747,root of unity
+Q4349566,primitive nth root of unity,P361,part of,Q903820,field theory
+Q4475749,universal cover,P279,subclass of,Q912058,simply connected space
+Q5533830,genus-two surface,P279,subclass of,Q1517914,closed manifold
+Q5533830,genus-two surface,P279,subclass of,Q2721559,topological manifold
+Q66439846,asymptotically locally Euclidean space,P279,subclass of,Q2566544,4-manifold
+Q66439846,asymptotically locally Euclidean space,P279,subclass of,Q3082377,hyperkähler manifold
+Q66439846,asymptotically locally Euclidean space,P138,named after,Q17295,Euclidean space
+Q42866132,upper bound,P1889,different from,Q215071,supremum
+Q42866132,upper bound,P279,subclass of,Q1069998,partial order
+Q42866132,upper bound,P461,opposite of,Q12254923,lower bound
+Q56296592,Coulomb gauge,P31,instance of,Q832289,gauge fixing
+Q56296629,modular discriminant,P31,instance of,Q870797,modular form
+Q56298292,group homology,P461,opposite of,Q1408937,group cohomology
+Q56298292,group homology,P31,instance of,Q864475,functor
+Q56312691,elliptic curve discrete logarithm,P1269,facet of,Q268493,elliptic curve
+Q56312691,elliptic curve discrete logarithm,P279,subclass of,Q864003,discrete logarithm
+Q56312691,elliptic curve discrete logarithm,P366,has use,Q1048911,elliptic curve cryptography
+Q47690787,superparticle,P1269,facet of,Q193442,supersymmetry
+Q47690787,superparticle,P279,subclass of,Q1621273,particle
+Q44437955,ADM mass,P279,subclass of,Q11423,mass
+Q44437955,ADM mass,P361,part of,Q11452,general relativity
+Q3507960,gauge symmetry,P279,subclass of,Q1455736,symmetry
+Q3518153,Levi-Civita tensor,P279,subclass of,Q188524,tensor
+Q3518153,Levi-Civita tensor,P144,based on,Q623761,Levi-Civita symbol
+Q3859858,Friedmann universe,P31,instance of,Q1647152,shape of the universe
+Q3927329,4-tuple,P155,follows,Q20088882,triple
+Q3927329,4-tuple,P156,followed by,Q41205798,5-tuple
+Q716221,superfield,P279,subclass of,Q185674,field
+Q38581752,closed differential form,P279,subclass of,Q1047080,differential form
+Q38581752,closed differential form,P361,part of,Q2100733,closed and exact differential forms
+Q6130374,slepton,P517,interaction,Q11412,gravity
+Q40549622,local extremum,P279,subclass of,Q845060,maxima and minima
+Q41205798,5-tuple,P155,follows,Q3927329,4-tuple
+Q5533830,genus-two surface,P1552,has characteristic,Q28517129,genus
+Q6130374,slepton,P2376,superpartner of,Q82586,lepton
+Q6130374,slepton,P279,subclass of,Q2347008,sfermion
+Q91592841,Sweedler notation,P1269,facet of,Q1777803,coalgebra
+Q78322695,coboundary operator,P279,subclass of,Q1948412,morphism
+Q78322695,coboundary operator,P361,part of,Q78271410,cochain complex
+Q78322695,coboundary operator,P1889,different from,Q78321178,coboundary
+Q78657438,descending chain condition,P461,opposite of,Q2528476,ascending chain condition
+Q78657438,descending chain condition,P279,subclass of,Q78657959,chain condition
+Q77583424,Hermitian inner product,P279,subclass of,Q3058204,Hermitian form
+Q77583424,Hermitian inner product,P279,subclass of,Q23924662,inner product
+Q91052291,local minimum,P279,subclass of,Q10585806,minimum
+Q91052280,local maximum,P279,subclass of,Q40549622,local extremum
+Q91052291,local minimum,P279,subclass of,Q40549622,local extremum
+Q91052280,local maximum,P461,opposite of,Q91052291,local minimum
+Q91052291,local minimum,P461,opposite of,Q91052280,local maximum
+Q91331020,Galois closure,P279,subclass of,Q2020004,Galois extension
+Q91435997,affine scheme,P460,said to be the same as,Q858656,commutative ring
+Q91435997,affine scheme,P1889,different from,Q1154351,spectrum of a ring
+Q91435997,affine scheme,P1889,different from,Q1155772,scheme
+Q91435997,affine scheme,P12322,underlying structure(s),Q858656,commutative ring
+Q91435997,affine scheme,P12322,underlying structure(s),Q7575210,spectral space
+Q91435997,affine scheme,P279,subclass of,Q124663039,separated scheme
+Q107342,syllogism,P279,subclass of,Q1156402,reasoning
+Q110176,circumscribed circle,P1889,different from,Q354337,inscribed circle
+Q1032070,coherent state,P279,subclass of,Q456782,pure state
+Q1077442,contraposition,P279,subclass of,Q1156402,reasoning
+Q1070305,Chernoff bound,P31,instance of,Q42866132,upper bound
+Q1050932,Hartogs' theorem,P2579,studied by,Q114728138,complex analysis in several variables
+Q1082992,equivalence of categories,P279,subclass of,Q140914670,monadic functor
+Q10585806,minimum,P1889,different from,Q1199948,infimum
+Q10614739,incenter,P361,part of,Q354337,inscribed circle
+Q119692675,left adjoint,P279,subclass of,Q140159449,cocontinuous functor
+Q116233307,spin chain,P279,subclass of,Q21193136,quantum system
+Q127380,abstract syntax tree,P12322,underlying structure(s),Q10396021,ordered tree
+Q121546687,right adjoint,P279,subclass of,Q140156619,continuous functor
+Q1154351,spectrum of a ring,P1889,different from,Q91435997,affine scheme
+Q1155772,scheme,P1889,different from,Q91435997,affine scheme
+Q1194053,metrizable space,P279,subclass of,Q117922447,perfectly normal space
+Q117713552,meet,P279,subclass of,Q1199948,infimum
+Q117921997,Sorgenfrey line,P31,instance of,Q117922447,perfectly normal space
+Q11455,special relativity,P31,instance of,Q214070,physical law
+Q11452,general relativity,P31,instance of,Q214070,physical law
+Q12510,torus,P156,followed by,Q5533830,genus-two surface
+Q136980,interference,P279,subclass of,Q214070,physical law
+Q128709,viscosity,P2579,studied by,Q12016129,hydrodynamics
+Q1408937,group cohomology,P461,opposite of,Q56298292,group homology
+Q1464944,quantum Fourier transform,P2283,uses,Q21193136,quantum system
+Q152415,sine,P8865,mathematical inverse,Q674517,arcsine
+Q170451,logic gate,P361,part of,Q2488741,logic circuit
+Q1568269,Unruh effect,P31,instance of,Q214070,physical law
+Q1663694,inclusion map,P461,opposite of,Q1532424,quotient mapping
+Q1663458,Prime quadruplet,P279,subclass of,Q3927329,4-tuple
+Q173356,Gauss's law,P31,instance of,Q214070,physical law
+Q179916,Hubble–Lemaître law,P31,instance of,Q214070,physical law
+Q185148,interval,P1552,has characteristic,Q1199948,infimum
+Q181365,scalar product,P279,subclass of,Q23924662,inner product
+Q180953,metric space,P279,subclass of,Q142026977,quasimetric space
+Q17295,Euclidean space,P12322,underlying structure(s),Q3058336,finite dimension vector space
+Q20920008,essential infimum,P1889,different from,Q1199948,infimum
+Q205805,conservation law,P279,subclass of,Q214070,physical law
+Q215071,supremum,P461,opposite of,Q1199948,infimum
+Q215071,supremum,P14540,P14540,Q1199948,infimum
+Q214850,gauge theory,P1552,has characteristic,Q3507960,gauge symmetry
+Q214159,inner product space,P527,has part(s),Q23924662,inner product
+Q215071,supremum,P279,subclass of,Q42866132,upper bound
+Q215071,supremum,P1889,different from,Q42866132,upper bound
+Q2000555,category of topological spaces,P14623,regular epimorphisms,Q1532424,quotient mapping
+Q20088882,triple,P156,followed by,Q3927329,4-tuple
+Q2395230,syntax,P361,part of,Q1003009,formal logic
+Q2495111,open quantum system,P279,subclass of,Q21193136,quantum system
+Q2549249,magnetohydrodynamics,P361,part of,Q12016129,hydrodynamics
+Q2528476,ascending chain condition,P279,subclass of,Q78657959,chain condition
+Q2528476,ascending chain condition,P461,opposite of,Q78657438,descending chain condition
+Q2638561,general covariance,P31,instance of,Q214070,physical law
+Q2849637,vacuum angle,P279,subclass of,Q456782,pure state
+Q2898260,Bell state,P279,subclass of,Q456782,pure state
+Q3062526,finite extension,P12322,underlying structure(s),Q3058336,finite dimension vector space
+Q273711,Einstein field equations,P31,instance of,Q214070,physical law
+Q33456,exponentiation,P913,notation,Q6659977,superscript
+Q3554813,affine variety,P279,subclass of,Q91435997,affine scheme
+Q308495,abductive reasoning,P279,subclass of,Q1156402,reasoning
+Q38433,Newton's laws of motion,P2670,has part(s) of the class,Q214070,physical law
+Q41591,Ohm's law,P31,instance of,Q214070,physical law
+Q51501,Maxwell's equations,P279,subclass of,Q214070,physical law
+Q484284,deductive reasoning,P279,subclass of,Q1156402,reasoning
+Q484511,inductive reasoning,P279,subclass of,Q1156402,reasoning
+Q4973304,Boolean algebra,P279,subclass of,Q121504301,orthomodular lattice
+Q5606780,Gregory's series,P1268,represents,Q2257242,arcus tangent
+Q5695308,Heawood number,P279,subclass of,Q42866132,upper bound
+Q621673,search tree,P279,subclass of,Q10396021,ordered tree
+Q627921,parse tree,P279,subclass of,Q10396021,ordered tree
+Q6407805,Killing spinor,P279,subclass of,Q3254711,spinor field
+Q6489148,large gauge transformation,P361,part of,Q3507960,gauge symmetry
+Q692197,Lambda-CDM model,P527,has part(s),Q3859858,Friedmann universe
+Q692197,Lambda-CDM model,P144,based on,Q3859858,Friedmann universe
+Q713084,artinian ring,P1552,has characteristic,Q78657438,descending chain condition
+Q78271410,cochain complex,P2670,has part(s) of the class,Q78322695,coboundary operator
+Q78321178,coboundary,P1889,different from,Q78322695,coboundary operator
+Q76250,redshift,P31,instance of,Q214070,physical law
+Q766202,vacuum state,P279,subclass of,Q456782,pure state
+Q77610627,Cartesian power,P913,notation,Q6659977,superscript
+Q82586,lepton,P2375,has superpartner,Q6130374,slepton
+Q832289,gauge fixing,P1269,facet of,Q3507960,gauge symmetry
+Q840810,transfinite induction,P1889,different from,Q13368660,transfinite recursion
+Q854457,complex system,P527,has part(s),Q2362312,subsystem
+Q858656,commutative ring,P460,said to be the same as,Q91435997,affine scheme
+Q834211,Wallace–Bolyai–Gerwien theorem,P518,applies to part,Q138643938,scissors congruence

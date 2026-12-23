@@ -8,8 +8,8 @@ Wikidata records the nLab page of an item in property P4215, and the PlanetMath 
 
 | Source | Pages compared | Same item | Same item, single match |
 |---|---|---|---|
-| nLab | 2,796 | 2,655 (95%) | 2,316 of 2,402 (96%) |
-| PlanetMath | 781 | 739 (95%) | 667 of 698 (96%) |
+| nLab | 2,774 | 2,694 (97%) | 2,549 of 2,616 (97%) |
+| PlanetMath | 775 | 745 (96%) | 708 of 735 (96%) |
 
 `roundtrip/nlab_roundtrip.csv` and `roundtrip/planetmath_roundtrip.csv` have one row for each page with a link in Wikidata:
 
@@ -31,9 +31,9 @@ Pages of the nLab about people are left out, using their `category: people` tag 
 
 `graph/` holds the graph made by the two Neo4j loading programs of MathGloss, as tables that can be read without Neo4j. The programs were run unchanged, with a small in-memory store in place of the Neo4j server.
 
-- `concepts.csv`: 7,205 concepts, 6,617 of them in the present database
-- `mentions.csv`: 9,158 mentions of a concept in a source
-- `assertions.csv`: 11,259 relations, with their origin (10,640 from Wikidata, 48 from Mathlib, 571 from the language model)
+- `concepts.csv`: 7,223 concepts, 6,495 of them in the present database
+- `mentions.csv`: 8,929 mentions of a concept in a source
+- `assertions.csv`: 11,498 relations, with their origin (10,879 from Wikidata, 48 from Mathlib, 571 from the language model)
 - `build_graph.py`: the program which does this; run it with the path to a copy of MathGloss
 
 ## Items from the developers of Mathlib
@@ -62,7 +62,7 @@ Wikidata's own links to the nLab and PlanetMath were not used for this, so the r
 
 Several items of Wikidata can have the same name, and the matching program took the first in the order of their identifiers. This decided 564 matches. They were compared with the labels and descriptions of all the items concerned and, where these left a doubt, with the text of the source. For 319 the item was wrong: *field* was a part of a database record and *monad* a pattern in programming. 274 of them have another item now and 45 have none.
 
-Another 39 matches were corrected at the same time, 36 of them from Mathlib. For Mathlib the items were compared with the ones given by its developers, in `@[wikidata]` tags and in `docs/1000.yaml` (Mathlib commit `c4c5745`, 23 December 2026). Before the corrections MathGloss agreed with the developers on 93 of 115 terms, and then on 107. After the review of the shared words it agrees on 105, has another item for eight and none for two.
+Another 39 matches were corrected at the same time, 36 of them from Mathlib. For Mathlib the items were compared with the ones given by its developers, in `@[wikidata]` tags and in `docs/1000.yaml` (Mathlib commit `c4c5745`, 23 December 2026). Before the corrections MathGloss agreed with the developers on 93 of 115 terms, and then on 107. After the reviews described below it agrees on 103, has another item for eight and none for four.
 
 `data/name_corrections_dec2026.csv` lists all 358 changes. `scripts/building/mapper_new.py` no longer accepts a match when two items have the same name, and passes the term to the lookup of titles. The list has not yet had a full check by hand.
 
@@ -85,5 +85,15 @@ These had been removed from the database in 2025. `data/planetmath_only_review_d
 - 62 have a right match but are not mathematical concepts, and are not in the database
 
 Names equal to the name of an item with an identifier in MathWorld, the nLab, the Encyclopedia of Mathematics or ProofWiki were accepted after a quick reading, and the others were read more closely. A few decisions were changed after a comparison with Wikidata's links to PlanetMath, so for these the round trip is not a test. The relations of the new concepts were collected from Wikidata on 23 December 2026.
+
+### Lookup of titles
+
+Terms which are not in the layers were looked up as titles of Wikipedia articles. Many titles are redirected to an article about something related, and the match is then wrong: *evaluation map* had the item for *initial topology*. The lookups whose item is in the database were reviewed. The names of the item were compared with the term by a program first, and 2,121 matches, those with another name and a few with the same name but another subject, are in `data/title_lookup_review_dec2026.csv` with the decision:
+
+- 1,010 were kept, since the two names mean the same (*oblong number* and *pronic number*)
+- 171 now have another item, usually the one which has the term among its names
+- 940 were removed
+
+Wikidata's links to the nLab and PlanetMath were not used. Before the review 865 of the 957 matches with such a link agreed with it, and now 910 of 929. `scripts/building/check_title_lookups.py` sets aside the lookups which lead to another name, so that they can be read before they are merged.
 
 The reviews were made with the help of a language model, and have not yet been checked by hand.

@@ -3,7 +3,7 @@ page,url,wikidata_items,mathgloss_item,same_item,pages_sharing_item,match_rule,i
 "(2,1)-presheaf",https://ncatlab.org/nlab/show/%282%2C1%29-presheaf,Q30588174,,,,,
 "(infinity,1)-operad",https://ncatlab.org/nlab/show/%28infinity%2C1%29-operad,Q55643078,,,,,
 120-cell,https://ncatlab.org/nlab/show/120-cell,Q736191,Q736191,yes,1,equal names,yes
-2-category,https://ncatlab.org/nlab/show/2-category,Q4596935,Q4596935,yes,4,shared words,yes
+2-category,https://ncatlab.org/nlab/show/2-category,Q4596935,Q4596935,yes,3,shared words,yes
 2-functor,https://ncatlab.org/nlab/show/2-functor,Q25304059,Q25304059,yes,1,equal names,yes
 2-group,https://ncatlab.org/nlab/show/2-group,Q4596948,Q4596948,yes,1,equal names,yes
 2-groupoid,https://ncatlab.org/nlab/show/2-groupoid,Q124423945,Q124423945,yes,2,equal names,yes
@@ -23,10 +23,10 @@ abc conjecture,https://ncatlab.org/nlab/show/abc+conjecture,Q306393,Q306393,yes,
 abductive reasoning,https://ncatlab.org/nlab/show/abductive+reasoning,Q308495,Q308495,yes,1,title lookup,yes
 abelian category,https://ncatlab.org/nlab/show/abelian+category,Q318737,Q318737,yes,1,equal names,yes
 abelian group,https://ncatlab.org/nlab/show/abelian+group,Q181296,Q181296,yes,1,equal names,yes
-abelian sheaf,https://ncatlab.org/nlab/show/abelian+sheaf,Q131077085,Q18695611,no,2,title lookup,yes
+abelian sheaf,https://ncatlab.org/nlab/show/abelian+sheaf,Q131077085,Q131077085,yes,2,corrected,yes
 abelian variety,https://ncatlab.org/nlab/show/abelian+variety,Q318751,Q318751,yes,1,equal names,yes
 abelianization,https://ncatlab.org/nlab/show/abelianization,Q318598,Q318598,yes,1,equal names,yes
-absolute coequalizer,https://ncatlab.org/nlab/show/absolute+coequalizer,Q141189906,Q5140810,no,3,title lookup,yes
+absolute coequalizer,https://ncatlab.org/nlab/show/absolute+coequalizer,Q141189906,Q141189906,yes,1,corrected,yes
 absolute convergence,https://ncatlab.org/nlab/show/absolute+convergence,Q332465,Q332465,yes,1,equal names,yes
 absolute Galois group,https://ncatlab.org/nlab/show/absolute+Galois+group,Q332407,Q332407,yes,1,equal names,yes
 absolute idealism,https://ncatlab.org/nlab/show/absolute+idealism,Q13474384,Q13474384,yes,1,title lookup,yes
@@ -36,7 +36,7 @@ abstract elementary class,https://ncatlab.org/nlab/show/abstract+elementary+clas
 abstract model theory,https://ncatlab.org/nlab/show/abstract+model+theory,Q4669950,Q4669950,yes,1,corrected,yes
 abstraction,https://ncatlab.org/nlab/show/abstraction,Q4669982,Q4669982,yes,1,title lookup,yes
 acceleration,https://ncatlab.org/nlab/show/acceleration,Q11376,Q11376,yes,1,equal names,yes
-accessible category,https://ncatlab.org/nlab/show/accessible+category,Q4672496,Q4672496,yes,2,equal names,yes
+accessible category,https://ncatlab.org/nlab/show/accessible+category,Q4672496,Q4672496,yes,1,equal names,yes
 acyclic object,https://ncatlab.org/nlab/show/acyclic+object,Q4677987,Q4677987,yes,1,equal names,yes
 Adam Krupicka,https://ncatlab.org/nlab/show/Adam+Krupicka,Q95093719,,,,,
 Adams operation,https://ncatlab.org/nlab/show/Adams+operation,Q4680478,Q4680478,yes,1,equal names,yes
@@ -45,11 +45,11 @@ additive category,https://ncatlab.org/nlab/show/additive+category,Q4681343,Q4681
 additive functor,https://ncatlab.org/nlab/show/additive+functor,Q353285,Q353285,yes,1,equal names,yes
 additive K-theory,https://ncatlab.org/nlab/show/additive+K-theory,Q4681337,Q4681337,yes,1,title lookup,yes
 ADE classification,https://ncatlab.org/nlab/show/ADE+classification,Q2976517,Q2976517,yes,1,title lookup,yes
-adequate equivalence relation,https://ncatlab.org/nlab/show/adequate+equivalence+relation,Q4682344,Q4682344,yes,2,title lookup,yes
+adequate equivalence relation,https://ncatlab.org/nlab/show/adequate+equivalence+relation,Q4682344,Q4682344,yes,1,title lookup,yes
 adhesive category,https://ncatlab.org/nlab/show/adhesive+category,Q17001823,Q17001823,yes,1,title lookup,yes
 ADHM construction,https://ncatlab.org/nlab/show/ADHM+construction,Q4651121,Q4651121,yes,1,equal names,yes
 adjoint bundle,https://ncatlab.org/nlab/show/adjoint+bundle,Q4683171,Q4683171,yes,1,equal names,yes
-adjoint functor,https://ncatlab.org/nlab/show/adjoint+functor,Q357858,Q357858,yes,3,equal names,yes
+adjoint functor,https://ncatlab.org/nlab/show/adjoint+functor,Q357858,Q357858,yes,2,equal names,yes
 adjoint operator,https://ncatlab.org/nlab/show/adjoint+operator,Q1509647,Q1509647,yes,1,title lookup,yes
 adjoint representation,https://ncatlab.org/nlab/show/adjoint+representation,Q1017106,Q1017106,yes,2,equal names,yes
 admissible rule,https://ncatlab.org/nlab/show/admissible+rule,Q1560157,Q1560157,yes,1,title lookup,yes
@@ -62,8 +62,8 @@ affine group,https://ncatlab.org/nlab/show/affine+group,Q686291,Q686291,yes,1,eq
 affine Lie algebra,https://ncatlab.org/nlab/show/affine+Lie+algebra,Q632521,Q632521,yes,1,equal names,yes
 affine logic,https://ncatlab.org/nlab/show/affine+logic,Q4688943,Q4688943,yes,1,title lookup,yes
 affine morphism,https://ncatlab.org/nlab/show/affine+morphism,Q3324322,Q3324322,yes,1,equal names,yes
-affine scheme,https://ncatlab.org/nlab/show/affine+scheme,Q91435997,Q1154351,no,2,title lookup,yes
-affine space,https://ncatlab.org/nlab/show/affine+space,Q382698,Q382698,yes,2,equal names,yes
+affine scheme,https://ncatlab.org/nlab/show/affine+scheme,Q91435997,Q91435997,yes,1,corrected,yes
+affine space,https://ncatlab.org/nlab/show/affine+space,Q382698,Q382698,yes,1,equal names,yes
 affine variety,https://ncatlab.org/nlab/show/affine+variety,Q3554813,Q3554813,yes,1,title lookup,yes
 Agda,https://ncatlab.org/nlab/show/Agda,Q20479,Q4691672,no,1,title lookup,no
 AGT correspondence,https://ncatlab.org/nlab/show/AGT+correspondence,Q17338668,Q17338668,yes,1,title lookup,yes
@@ -71,14 +71,14 @@ Airy function,https://ncatlab.org/nlab/show/Airy+function,Q409415,Q409415,yes,1,
 AKSZ sigma-model,https://ncatlab.org/nlab/show/AKSZ+sigma-model,Q55098081,,,,,
 Albanese variety,https://ncatlab.org/nlab/show/Albanese+variety,Q4709029,Q4709029,yes,1,equal names,yes
 Albert algebra,https://ncatlab.org/nlab/show/Albert+algebra,Q12204658,Q12204658,yes,1,equal names,yes
-ALE space,https://ncatlab.org/nlab/show/ALE+space,Q66439846,Q5597999,no,2,title lookup,yes
+ALE space,https://ncatlab.org/nlab/show/ALE+space,Q66439846,Q66439846,yes,1,corrected,yes
 aleph,https://ncatlab.org/nlab/show/aleph,Q908627,,,,,
 Alexander polynomial,https://ncatlab.org/nlab/show/Alexander+polynomial,Q1634206,Q1634206,yes,1,equal names,yes
 Alexandrov space,https://ncatlab.org/nlab/show/Alexandrov+space,Q28401130,Q28401130,yes,1,equal names,yes
 algebra over an operad,https://ncatlab.org/nlab/show/algebra+over+an+operad,Q16827071,Q16827071,yes,1,equal names,yes
 algebraic analysis,https://ncatlab.org/nlab/show/algebraic+analysis,Q4723988,Q4723988,yes,1,equal names,no
 algebraic cobordism,https://ncatlab.org/nlab/show/algebraic+cobordism,Q4723991,Q4723991,yes,1,title lookup,yes
-algebraic curve,https://ncatlab.org/nlab/show/algebraic+curve,Q266237,Q266237,yes,2,equal names,yes
+algebraic curve,https://ncatlab.org/nlab/show/algebraic+curve,Q266237,Q266237,yes,1,equal names,yes
 algebraic cycle,https://ncatlab.org/nlab/show/algebraic+cycle,Q4723996,Q4723996,yes,1,equal names,yes
 algebraic equation,https://ncatlab.org/nlab/show/algebraic+equation,Q50698,Q50698,yes,1,equal names,yes
 algebraic extension,https://ncatlab.org/nlab/show/algebraic+extension,Q550791,Q550791,yes,1,equal names,yes
@@ -90,7 +90,7 @@ algebraic K-theory,https://ncatlab.org/nlab/show/algebraic+K-theory,Q2553675,Q25
 algebraic number,https://ncatlab.org/nlab/show/algebraic+number,Q168817,Q168817,yes,1,equal names,yes
 algebraic number theory,https://ncatlab.org/nlab/show/algebraic+number+theory,Q613048,Q613048,yes,1,equal names,no
 algebraic space,https://ncatlab.org/nlab/show/algebraic+space,Q4724016,Q4724016,yes,1,equal names,yes
-algebraic stack,https://ncatlab.org/nlab/show/algebraic+stack,Q1687845,Q1687845,yes,1,equal names,yes
+algebraic stack,https://ncatlab.org/nlab/show/algebraic+stack,Q1687845,Q1687845,yes,2,equal names,yes
 algebraic structure,https://ncatlab.org/nlab/show/algebraic+structure,Q205464,Q205464,yes,1,equal names,yes
 algebraic theory,https://ncatlab.org/nlab/show/algebraic+theory,Q4724020,Q4724020,yes,1,corrected,yes
 algebraic topology,https://ncatlab.org/nlab/show/algebraic+topology,Q212803,Q4724021,no,1,equal names,yes
@@ -120,7 +120,7 @@ analytic philosophy,https://ncatlab.org/nlab/show/analytic+philosophy,Q183216,Q1
 analytic space,https://ncatlab.org/nlab/show/analytic+space,Q4751141,Q4751141,yes,1,equal names,yes
 analytic torsion,https://ncatlab.org/nlab/show/analytic+torsion,Q4751142,Q4751142,yes,1,equal names,yes
 analytic variety,https://ncatlab.org/nlab/show/analytic+variety,Q3889649,Q3889649,yes,2,shared words,yes
-angle,https://ncatlab.org/nlab/show/angle,Q11352,Q11352,yes,2,title lookup,yes
+angle,https://ncatlab.org/nlab/show/angle,Q11352,Q11352,yes,1,title lookup,yes
 angular momentum,https://ncatlab.org/nlab/show/angular+momentum,Q161254,Q161254,yes,1,equal names,yes
 angular velocity,https://ncatlab.org/nlab/show/angular+velocity,Q161635,Q161635,yes,1,equal names,yes
 annulus,https://ncatlab.org/nlab/show/annulus,Q45926,Q45926,yes,1,title lookup,yes
@@ -139,7 +139,7 @@ approach space,https://ncatlab.org/nlab/show/approach+space,Q4781718,Q4781718,ye
 approximation,https://ncatlab.org/nlab/show/approximation,Q27058,Q27058,yes,1,corrected,yes
 AQFT on curved spacetimes,https://ncatlab.org/nlab/show/AQFT+on+curved+spacetimes,Q2246697,,,,,
 Archimedean field,https://ncatlab.org/nlab/show/Archimedean+field,Q2920412,Q2920412,yes,1,equal names,yes
-arctangent,https://ncatlab.org/nlab/show/arctangent,Q2257242,Q674533,no,3,title lookup,yes
+arctangent,https://ncatlab.org/nlab/show/arctangent,Q2257242,Q2257242,yes,1,corrected,yes
 area,https://ncatlab.org/nlab/show/area,Q11500,Q11500,yes,1,corrected,yes
 Arf invariant,https://ncatlab.org/nlab/show/Arf+invariant,Q4789139,Q4789139,yes,1,equal names,yes
 arithmetic,https://ncatlab.org/nlab/show/arithmetic,Q11205,Q11205,yes,1,title lookup,no
@@ -151,7 +151,7 @@ arithmetic zeta function,https://ncatlab.org/nlab/show/arithmetic+zeta+function,
 arrangement of hyperplanes,https://ncatlab.org/nlab/show/arrangement+of+hyperplanes,Q4795851,Q4795851,yes,1,equal names,yes
 Artin L-function,https://ncatlab.org/nlab/show/Artin+L-function,Q2993300,Q2993300,yes,1,equal names,yes
 Artin reciprocity law,https://ncatlab.org/nlab/show/Artin+reciprocity+law,Q713069,Q713069,yes,1,equal names,yes
-artinian ring,https://ncatlab.org/nlab/show/artinian+ring,Q713084,Q713084,yes,2,equal names,yes
+artinian ring,https://ncatlab.org/nlab/show/artinian+ring,Q713084,Q713084,yes,1,equal names,yes
 assembly map,https://ncatlab.org/nlab/show/assembly+map,Q4808684,Q4808684,yes,1,title lookup,yes
 associahedron,https://ncatlab.org/nlab/show/associahedron,Q4809117,Q4809117,yes,1,equal names,yes
 associated bundle,https://ncatlab.org/nlab/show/associated+bundle,Q427018,Q427018,yes,1,equal names,yes
@@ -195,7 +195,7 @@ Baire category theorem,https://ncatlab.org/nlab/show/Baire+category+theorem,Q105
 Baire space,https://ncatlab.org/nlab/show/Baire+space,Q803936,Q1150180,no,1,equal names,yes
 balanced set,https://ncatlab.org/nlab/show/balanced+set,Q778785,Q778785,yes,2,equal names,yes
 ball,https://ncatlab.org/nlab/show/ball,Q838611,Q838611,yes,1,corrected,yes
-Banach algebra,https://ncatlab.org/nlab/show/Banach+algebra,Q806066,Q806066,yes,2,equal names,yes
+Banach algebra,https://ncatlab.org/nlab/show/Banach+algebra,Q806066,Q806066,yes,1,equal names,yes
 Banach bundle,https://ncatlab.org/nlab/show/Banach+bundle,Q4853761,Q4853761,yes,1,equal names,yes
 Banach lattice,https://ncatlab.org/nlab/show/Banach+lattice,Q30676598,Q30676598,yes,1,equal names,yes
 Banach manifold,https://ncatlab.org/nlab/show/Banach+manifold,Q3554819,Q3554819,yes,1,equal names,yes
@@ -274,10 +274,10 @@ Borel-Weil theorem,https://ncatlab.org/nlab/show/Borel-Weil+theorem,Q4944922,Q49
 Born-Oppenheimer approximation,https://ncatlab.org/nlab/show/Born-Oppenheimer+approximation,Q633824,Q633824,yes,1,equal names,yes
 bornological space,https://ncatlab.org/nlab/show/bornological+space,Q894008,Q894008,yes,1,equal names,yes
 boson,https://ncatlab.org/nlab/show/boson,Q43101,Q43101,yes,1,title lookup,yes
-boson star,https://ncatlab.org/nlab/show/boson+star,Q130402,Q15218857,no,1,title lookup,yes
+boson star,https://ncatlab.org/nlab/show/boson+star,Q130402,Q130402,yes,1,corrected,yes
 bosonic string theory,https://ncatlab.org/nlab/show/bosonic+string+theory,Q1202882,Q1202882,yes,2,title lookup,yes
 bosonization,https://ncatlab.org/nlab/show/bosonization,Q4947448,Q4947448,yes,1,title lookup,yes
-Bott periodicity,https://ncatlab.org/nlab/show/Bott+periodicity,Q4948983,Q4948983,yes,2,shared words,yes
+Bott periodicity,https://ncatlab.org/nlab/show/Bott+periodicity,Q4948983,Q4948983,yes,1,shared words,yes
 bottom quark,https://ncatlab.org/nlab/show/bottom+quark,Q6786,Q6786,yes,1,title lookup,yes
 bound state,https://ncatlab.org/nlab/show/bound+state,Q908049,Q908049,yes,1,title lookup,yes
 boundary condition,https://ncatlab.org/nlab/show/boundary+condition,Q18382796,Q1332643,no,1,title lookup,yes
@@ -290,7 +290,7 @@ box topology,https://ncatlab.org/nlab/show/box+topology,Q4951625,Q4951625,yes,1,
 BPS state,https://ncatlab.org/nlab/show/BPS+state,Q4836283,Q4836283,yes,1,title lookup,yes
 braid group,https://ncatlab.org/nlab/show/braid+group,Q220409,Q220409,yes,1,equal names,yes
 braided monoidal category,https://ncatlab.org/nlab/show/braided+monoidal+category,Q2943034,Q2943034,yes,1,equal names,yes
-braiding,https://ncatlab.org/nlab/show/braiding,Q43066161,Q320809,no,1,title lookup,yes
+braiding,https://ncatlab.org/nlab/show/braiding,Q43066161,,,,,
 branched cover,https://ncatlab.org/nlab/show/branched+cover,Q4956410,Q4956410,yes,1,title lookup,yes
 branched manifold,https://ncatlab.org/nlab/show/branched+manifold,Q4956412,Q4956412,yes,1,title lookup,yes
 branching,https://ncatlab.org/nlab/show/branching,Q5876926,Q116909111,no,1,title lookup,no
@@ -300,7 +300,7 @@ Bredon cohomology,https://ncatlab.org/nlab/show/Bredon+cohomology,Q65089963,Q650
 bridge number,https://ncatlab.org/nlab/show/bridge+number,Q4966409,Q4966409,yes,1,equal names,yes
 Bridgeland stability condition,https://ncatlab.org/nlab/show/Bridgeland+stability+condition,Q96373948,Q96373948,yes,1,title lookup,yes
 Brouwer's fixed point theorem,https://ncatlab.org/nlab/show/Brouwer%27s+fixed+point+theorem,Q1144897,Q1144897,yes,1,title lookup,yes
-Brown representability theorem,https://ncatlab.org/nlab/show/Brown+representability+theorem,Q4975963,Q4975963,yes,2,shared words,yes
+Brown representability theorem,https://ncatlab.org/nlab/show/Brown+representability+theorem,Q4975963,Q4975963,yes,1,shared words,yes
 Brown-Gitler spectrum,https://ncatlab.org/nlab/show/Brown-Gitler+spectrum,Q30590144,Q30590144,yes,1,equal names,yes
 Brownian motion,https://ncatlab.org/nlab/show/Brownian+motion,Q178036,Q178036,yes,1,corrected,yes
 BRST,https://ncatlab.org/nlab/show/BRST,Q2752849,Q15784981,no,1,title lookup,no
@@ -319,7 +319,7 @@ BV-algebra,https://ncatlab.org/nlab/show/BV-algebra,Q4868564,,,,,
 Bézout domain,https://ncatlab.org/nlab/show/B%C3%A9zout+domain,Q2386260,Q2386260,yes,1,equal names,yes
 Bézout's theorem,https://ncatlab.org/nlab/show/B%C3%A9zout%27s+theorem,Q1542114,Q1542114,yes,1,equal names,yes
 C-star-algebra,https://ncatlab.org/nlab/show/C-star-algebra,Q263809,Q263809,yes,1,title lookup,yes
-Calabi-Yau variety,https://ncatlab.org/nlab/show/Calabi-Yau+variety,Q549959,Q549959,yes,2,title lookup,yes
+Calabi-Yau variety,https://ncatlab.org/nlab/show/Calabi-Yau+variety,Q549959,Q549959,yes,1,title lookup,yes
 calculus,https://ncatlab.org/nlab/show/calculus,Q149972,Q149972,yes,1,equal names,no
 calculus of constructions,https://ncatlab.org/nlab/show/calculus+of+constructions,Q858320,Q858320,yes,1,title lookup,yes
 Calculus on Manifolds,https://ncatlab.org/nlab/show/Calculus+on+Manifolds,Q5018904,Q5018905,no,1,title lookup,no
@@ -334,13 +334,13 @@ Cantor space,https://ncatlab.org/nlab/show/Cantor+space,Q616653,Q616653,yes,1,eq
 Cantor's paradox,https://ncatlab.org/nlab/show/Cantor%27s+paradox,Q379078,Q379078,yes,1,title lookup,yes
 Cantor's theorem,https://ncatlab.org/nlab/show/Cantor%27s+theorem,Q474881,Q474881,yes,1,equal names,yes
 Cantor-Schroeder-Bernstein theorem,https://ncatlab.org/nlab/show/Cantor-Schroeder-Bernstein+theorem,Q1033910,Q1033910,yes,1,title lookup,yes
-cap product,https://ncatlab.org/nlab/show/cap+product,Q5034459,Q5034459,yes,2,equal names,yes
+cap product,https://ncatlab.org/nlab/show/cap+product,Q5034459,Q5034459,yes,1,equal names,yes
 carbon,https://ncatlab.org/nlab/show/carbon,Q623,Q623,yes,1,corrected,yes
-cardinal arithmetic,https://ncatlab.org/nlab/show/cardinal+arithmetic,Q1729107,Q163875,no,2,title lookup,yes
-cardinal number,https://ncatlab.org/nlab/show/cardinal+number,Q163875,Q163875,yes,2,equal names,yes
+cardinal arithmetic,https://ncatlab.org/nlab/show/cardinal+arithmetic,Q1729107,Q1729107,yes,1,corrected,yes
+cardinal number,https://ncatlab.org/nlab/show/cardinal+number,Q163875,Q163875,yes,1,equal names,yes
 Cartan connection,https://ncatlab.org/nlab/show/Cartan+connection,Q1068049,Q1068049,yes,2,equal names,yes
 Cartan subalgebra,https://ncatlab.org/nlab/show/Cartan+subalgebra,Q2912114,Q2912114,yes,1,equal names,yes
-Cartan subgroup,https://ncatlab.org/nlab/show/Cartan+subgroup,Q5047045,Q5047045,yes,2,equal names,yes
+Cartan subgroup,https://ncatlab.org/nlab/show/Cartan+subgroup,Q5047045,Q5047045,yes,1,equal names,yes
 cartesian closed category,https://ncatlab.org/nlab/show/cartesian+closed+category,Q1725874,Q1725874,yes,1,equal names,yes
 cartesian monoidal category,https://ncatlab.org/nlab/show/cartesian+monoidal+category,Q18205845,Q18205845,yes,1,equal names,yes
 cartesian power,https://ncatlab.org/nlab/show/cartesian+power,Q77610627,Q77610627,yes,1,equal names,yes
@@ -349,7 +349,7 @@ Cartier divisor,https://ncatlab.org/nlab/show/Cartier+divisor,Q44950770,Q4495077
 Cartier duality,https://ncatlab.org/nlab/show/Cartier+duality,Q28455141,Q28455141,yes,1,equal names,yes
 Casimir effect,https://ncatlab.org/nlab/show/Casimir+effect,Q275393,Q275393,yes,1,title lookup,yes
 Casson invariant,https://ncatlab.org/nlab/show/Casson+invariant,Q5049507,Q5049507,yes,1,title lookup,yes
-Cat,https://ncatlab.org/nlab/show/Cat,Q5051852,Q5051852,yes,3,title lookup,yes
+Cat,https://ncatlab.org/nlab/show/Cat,Q5051852,Q5051852,yes,1,title lookup,yes
 Catalan number,https://ncatlab.org/nlab/show/Catalan+number,Q270513,Q270513,yes,1,equal names,yes
 catamorphism,https://ncatlab.org/nlab/show/catamorphism,Q1959790,Q1959790,yes,1,title lookup,yes
 categorial grammar,https://ncatlab.org/nlab/show/categorial+grammar,Q1841499,Q1841499,yes,1,corrected,yes
@@ -357,9 +357,9 @@ categorical algebra,https://ncatlab.org/nlab/show/categorical+algebra,Q39045406,
 categorical distribution,https://ncatlab.org/nlab/show/categorical+distribution,Q5051810,Q5051810,yes,1,equal names,yes
 Categorical Homotopy Theory,https://ncatlab.org/nlab/show/Categorical+Homotopy+Theory,Q64356095,,,,,
 categorical trace,https://ncatlab.org/nlab/show/categorical+trace,Q97359632,Q97359632,yes,1,title lookup,yes
-category,https://ncatlab.org/nlab/show/category,Q719395,Q719395,yes,3,equal names,yes
+category,https://ncatlab.org/nlab/show/category,Q719395,Q719395,yes,1,equal names,yes
 category algebra,https://ncatlab.org/nlab/show/category+algebra,Q5051809,Q5051809,yes,1,title lookup,yes
-category of being,https://ncatlab.org/nlab/show/category+of+being,Q714737,Q714737,yes,3,title lookup,yes
+category of being,https://ncatlab.org/nlab/show/category+of+being,Q714737,Q714737,yes,1,title lookup,yes
 category of elements,https://ncatlab.org/nlab/show/category+of+elements,Q5051844,Q5051844,yes,1,equal names,yes
 category of representations,https://ncatlab.org/nlab/show/category+of+representations,Q48999031,Q48999031,yes,1,equal names,yes
 category theory,https://ncatlab.org/nlab/show/category+theory,Q217413,Q217413,yes,1,title lookup,no
@@ -384,15 +384,15 @@ center of an additive category,https://ncatlab.org/nlab/show/center+of+an+additi
 central charge,https://ncatlab.org/nlab/show/central+charge,Q3658596,Q3658596,yes,1,title lookup,yes
 central extension,https://ncatlab.org/nlab/show/central+extension,Q114145344,Q114145344,yes,1,corrected,yes
 central limit theorem,https://ncatlab.org/nlab/show/central+limit+theorem,Q190391,Q190391,yes,1,equal names,yes
-central simple algebra,https://ncatlab.org/nlab/show/central+simple+algebra,Q2428439,Q2428439,yes,2,equal names,yes
+central simple algebra,https://ncatlab.org/nlab/show/central+simple+algebra,Q2428439,Q2428439,yes,1,equal names,yes
 centralizer,https://ncatlab.org/nlab/show/centralizer,Q190629,Q190629,yes,1,equal names,yes
 chain,https://ncatlab.org/nlab/show/chain,Q4504468,,,,,
-chain complex,https://ncatlab.org/nlab/show/chain+complex,Q1143328,Q1143328,yes,2,equal names,yes
-chain homotopy,https://ncatlab.org/nlab/show/chain+homotopy,Q1430845,Q1430845,yes,2,equal names,yes
+chain complex,https://ncatlab.org/nlab/show/chain+complex,Q1143328,Q1143328,yes,1,equal names,yes
+chain homotopy,https://ncatlab.org/nlab/show/chain+homotopy,Q1430845,Q1430845,yes,1,equal names,yes
 chain map,https://ncatlab.org/nlab/show/chain+map,Q124450475,Q124450475,yes,1,equal names,yes
 chain rule,https://ncatlab.org/nlab/show/chain+rule,Q207455,Q207455,yes,1,corrected,yes
 character,https://ncatlab.org/nlab/show/character,Q600043,Q1062934,no,1,corrected,yes
-characteristic,https://ncatlab.org/nlab/show/characteristic,Q836088,Q836088,yes,3,equal names,yes
+characteristic,https://ncatlab.org/nlab/show/characteristic,Q836088,Q836088,yes,1,equal names,yes
 characteristic class,https://ncatlab.org/nlab/show/characteristic+class,Q1062978,Q1062978,yes,1,equal names,yes
 characteristic polynomial,https://ncatlab.org/nlab/show/characteristic+polynomial,Q849705,Q849705,yes,1,equal names,yes
 characteristic variety,https://ncatlab.org/nlab/show/characteristic+variety,Q16858979,Q16858979,yes,1,title lookup,yes
@@ -400,14 +400,14 @@ charged current,https://ncatlab.org/nlab/show/charged+current,Q4115391,Q4115391,
 charm quark,https://ncatlab.org/nlab/show/charm+quark,Q6754,Q6754,yes,1,title lookup,yes
 chemical element,https://ncatlab.org/nlab/show/chemical+element,Q11344,Q11344,yes,1,title lookup,yes
 chemistry,https://ncatlab.org/nlab/show/chemistry,Q2329,Q2329,yes,1,corrected,yes
-Chern character,https://ncatlab.org/nlab/show/Chern+character,Q16535996,Q1069818,no,3,title lookup,yes
-Chern class,https://ncatlab.org/nlab/show/Chern+class,Q1069818,Q1069818,yes,3,equal names,yes
+Chern character,https://ncatlab.org/nlab/show/Chern+character,Q16535996,Q16535996,yes,1,corrected,yes
+Chern class,https://ncatlab.org/nlab/show/Chern+class,Q1069818,Q1069818,yes,1,equal names,yes
 Chern-Simons element,https://ncatlab.org/nlab/show/Chern-Simons+element,Q375489,,,,,
 Chern-Simons theory,https://ncatlab.org/nlab/show/Chern-Simons+theory,Q1528019,Q1528019,yes,1,title lookup,yes
 Chern-Weil homomorphism,https://ncatlab.org/nlab/show/Chern-Weil+homomorphism,Q3087844,Q3087844,yes,1,equal names,yes
-Chevalley group,https://ncatlab.org/nlab/show/Chevalley+group,Q124457730,Q1406425,no,2,title lookup,yes
+Chevalley group,https://ncatlab.org/nlab/show/Chevalley+group,Q124457730,Q124457730,yes,1,corrected,yes
 Chevalley-Eilenberg algebra,https://ncatlab.org/nlab/show/Chevalley-Eilenberg+algebra,Q43097389,Q43097389,yes,1,equal names,yes
-child's drawing,https://ncatlab.org/nlab/show/child%27s+drawing,Q3024615,Q1430886,no,1,title lookup,yes
+child's drawing,https://ncatlab.org/nlab/show/child%27s+drawing,Q3024615,,,,,
 chiral algebra,https://ncatlab.org/nlab/show/chiral+algebra,Q5101825,Q5101825,yes,1,equal names,yes
 chiral anomaly,https://ncatlab.org/nlab/show/chiral+anomaly,Q5101826,Q5101826,yes,1,title lookup,yes
 chiral perturbation theory,https://ncatlab.org/nlab/show/chiral+perturbation+theory,Q3984130,Q3984130,yes,1,corrected,yes
@@ -419,7 +419,7 @@ chromatic spectral sequence,https://ncatlab.org/nlab/show/chromatic+spectral+seq
 Church-Turing thesis,https://ncatlab.org/nlab/show/Church-Turing+thesis,Q309157,Q309157,yes,1,equal names,yes
 circle,https://ncatlab.org/nlab/show/circle,Q17278,Q17278,yes,1,corrected,yes
 circle bundle,https://ncatlab.org/nlab/show/circle+bundle,Q5121446,Q5121446,yes,1,equal names,yes
-circle group,https://ncatlab.org/nlab/show/circle+group,Q105356493,Q105356493,yes,2,title lookup,yes
+circle group,https://ncatlab.org/nlab/show/circle+group,Q105356493,Q105356493,yes,1,title lookup,yes
 class,https://ncatlab.org/nlab/show/class,Q217594,Q217594,yes,1,corrected,yes
 class field theory,https://ncatlab.org/nlab/show/class+field+theory,Q1744580,Q1744580,yes,1,equal names,yes
 class function,https://ncatlab.org/nlab/show/class+function,Q986909,Q986909,yes,1,equal names,yes
@@ -441,7 +441,7 @@ Clifford bundle,https://ncatlab.org/nlab/show/Clifford+bundle,Q5133084,Q5133084,
 Clifford module,https://ncatlab.org/nlab/show/Clifford+module,Q7879936,Q7879936,yes,1,equal names,yes
 Clifford module bundle,https://ncatlab.org/nlab/show/Clifford+module+bundle,Q16949216,Q16949216,yes,1,equal names,yes
 closed category,https://ncatlab.org/nlab/show/closed+category,Q5135329,Q5135329,yes,1,equal names,yes
-closed differential form,https://ncatlab.org/nlab/show/closed+differential+form,Q38581752,Q2100733,no,2,title lookup,yes
+closed differential form,https://ncatlab.org/nlab/show/closed+differential+form,Q38581752,Q38581752,yes,1,corrected,yes
 closed graph theorem,https://ncatlab.org/nlab/show/closed+graph+theorem,Q1068085,Q1068085,yes,1,corrected,yes
 closed immersion of schemes,https://ncatlab.org/nlab/show/closed+immersion+of+schemes,Q5135342,,,,,
 closed manifold,https://ncatlab.org/nlab/show/closed+manifold,Q1517914,Q1517914,yes,1,equal names,yes
@@ -451,24 +451,24 @@ closed subscheme,https://ncatlab.org/nlab/show/closed+subscheme,Q123172485,Q1231
 closure operator,https://ncatlab.org/nlab/show/closure+operator,Q10564851,Q10564851,yes,1,equal names,yes
 clutching construction,https://ncatlab.org/nlab/show/clutching+construction,Q5136742,Q5136742,yes,1,title lookup,yes
 co-H-space,https://ncatlab.org/nlab/show/co-H-space,Q124630682,Q124630682,yes,1,equal names,yes
-coadjoint action,https://ncatlab.org/nlab/show/coadjoint+action,Q5137654,Q5137654,yes,2,title lookup,yes
-coalgebra,https://ncatlab.org/nlab/show/coalgebra,Q1777803,Q1777803,yes,4,equal names,yes
+coadjoint action,https://ncatlab.org/nlab/show/coadjoint+action,Q5137654,Q5137654,yes,1,title lookup,yes
+coalgebra,https://ncatlab.org/nlab/show/coalgebra,Q1777803,Q1777803,yes,1,equal names,yes
 coarse structure,https://ncatlab.org/nlab/show/coarse+structure,Q4502433,Q4502433,yes,1,title lookup,yes
 cobordism,https://ncatlab.org/nlab/show/cobordism,Q2546666,Q2546666,yes,2,equal names,yes
 cobordism cohomology theory,https://ncatlab.org/nlab/show/cobordism+cohomology+theory,Q5156571,,,,,
-cobordism hypothesis,https://ncatlab.org/nlab/show/cobordism+hypothesis,Q16910990,Q16910990,yes,2,equal names,yes
+cobordism hypothesis,https://ncatlab.org/nlab/show/cobordism+hypothesis,Q16910990,Q16910990,yes,1,equal names,yes
 coboundary,https://ncatlab.org/nlab/show/coboundary,Q78321178,Q78321178,yes,1,equal names,yes
 cochain,https://ncatlab.org/nlab/show/cochain,Q78320522,Q78320522,yes,1,equal names,yes
 cochain complex,https://ncatlab.org/nlab/show/cochain+complex,Q78271410,Q78271410,yes,1,equal names,yes
 cocomplete category,https://ncatlab.org/nlab/show/cocomplete+category,Q47007889,Q47007889,yes,1,equal names,yes
-cocontinuous functor,https://ncatlab.org/nlab/show/cocontinuous+functor,Q140159449,Q1322614,no,3,title lookup,yes
+cocontinuous functor,https://ncatlab.org/nlab/show/cocontinuous+functor,Q140159449,Q140159449,yes,1,corrected,yes
 cocycle,https://ncatlab.org/nlab/show/cocycle,Q5139921,Q5139921,yes,1,equal names,yes
 codensity monad,https://ncatlab.org/nlab/show/codensity+monad,Q97359844,Q97359844,yes,1,equal names,yes
 codimension,https://ncatlab.org/nlab/show/codimension,Q1778247,Q1778247,yes,1,equal names,yes
 coding theory,https://ncatlab.org/nlab/show/coding+theory,Q602136,Q602136,yes,1,equal names,yes
 codiscrete space,https://ncatlab.org/nlab/show/codiscrete+space,Q91267747,Q91267747,yes,1,equal names,yes
 coefficient,https://ncatlab.org/nlab/show/coefficient,Q50700,Q50700,yes,1,equal names,yes
-coequalizer,https://ncatlab.org/nlab/show/coequalizer,Q5140810,Q5140810,yes,3,equal names,yes
+coequalizer,https://ncatlab.org/nlab/show/coequalizer,Q5140810,Q5140810,yes,1,equal names,yes
 cofibration,https://ncatlab.org/nlab/show/cofibration,Q1048949,Q1048949,yes,1,title lookup,yes
 cofinality,https://ncatlab.org/nlab/show/cofinality,Q1283623,Q1283623,yes,1,equal names,yes
 cofinite subset,https://ncatlab.org/nlab/show/cofinite+subset,Q3491998,Q3491998,yes,1,equal names,yes
@@ -481,7 +481,7 @@ coherent space,https://ncatlab.org/nlab/show/coherent+space,Q7575210,Q5141363,no
 coherent topos,https://ncatlab.org/nlab/show/coherent+topos,Q97354613,Q97354613,yes,1,equal names,yes
 cohomological descent,https://ncatlab.org/nlab/show/cohomological+descent,Q19596425,Q19596425,yes,1,title lookup,yes
 cohomological dimension,https://ncatlab.org/nlab/show/cohomological+dimension,Q5141396,Q5141396,yes,1,equal names,yes
-cohomology,https://ncatlab.org/nlab/show/cohomology,Q1198376,Q1198376,yes,3,equal names,yes
+cohomology,https://ncatlab.org/nlab/show/cohomology,Q1198376,Q1198376,yes,1,equal names,yes
 cohomology operation,https://ncatlab.org/nlab/show/cohomology+operation,Q5141397,Q5141397,yes,1,equal names,yes
 cohomology ring,https://ncatlab.org/nlab/show/cohomology+ring,Q5141399,Q5141399,yes,1,title lookup,yes
 cohomotopy,https://ncatlab.org/nlab/show/cohomotopy,Q5141401,Q5141401,yes,1,title lookup,yes
@@ -495,12 +495,12 @@ combinatorial design,https://ncatlab.org/nlab/show/combinatorial+design,Q5150824
 combinatorial map,https://ncatlab.org/nlab/show/combinatorial+map,Q2940480,Q2940480,yes,1,equal names,yes
 combinatorics,https://ncatlab.org/nlab/show/combinatorics,Q76592,Q76592,yes,1,equal names,no
 combinatory logic,https://ncatlab.org/nlab/show/combinatory+logic,Q1481571,Q1481571,yes,1,title lookup,yes
-comma category,https://ncatlab.org/nlab/show/comma+category,Q1780005,Q1780005,yes,2,title lookup,yes
+comma category,https://ncatlab.org/nlab/show/comma+category,Q1780005,Q1780005,yes,1,title lookup,yes
 commutant,https://ncatlab.org/nlab/show/commutant,Q2989713,Q2989713,yes,1,equal names,yes
-commutative diagram,https://ncatlab.org/nlab/show/commutative+diagram,Q621542,Q621542,yes,4,equal names,yes
+commutative diagram,https://ncatlab.org/nlab/show/commutative+diagram,Q621542,Q621542,yes,3,equal names,yes
 commutative magma,https://ncatlab.org/nlab/show/commutative+magma,Q5419309,Q5419309,yes,1,equal names,yes
 commutative monoid,https://ncatlab.org/nlab/show/commutative+monoid,Q19934355,Q19934355,yes,1,equal names,yes
-commutator subgroup,https://ncatlab.org/nlab/show/commutator+subgroup,Q522216,Q522216,yes,2,title lookup,yes
+commutator subgroup,https://ncatlab.org/nlab/show/commutator+subgroup,Q522216,Q522216,yes,1,title lookup,yes
 comodule,https://ncatlab.org/nlab/show/comodule,Q5155179,Q5155179,yes,2,equal names,yes
 compact closed category,https://ncatlab.org/nlab/show/compact+closed+category,Q5155301,Q5155301,yes,1,equal names,yes
 compact element,https://ncatlab.org/nlab/show/compact+element,Q5155306,Q5155306,yes,1,title lookup,yes
@@ -509,15 +509,15 @@ compact Lie group,https://ncatlab.org/nlab/show/compact+Lie+group,Q3117689,Q3117
 compact metrizable space,https://ncatlab.org/nlab/show/compact+metrizable+space,Q124633554,,,,,
 compact object,https://ncatlab.org/nlab/show/compact+object,Q65090869,Q65090869,yes,1,title lookup,yes
 compact operator,https://ncatlab.org/nlab/show/compact+operator,Q1780743,Q1780743,yes,1,equal names,yes
-compact space,https://ncatlab.org/nlab/show/compact+space,Q381892,Q381892,yes,3,equal names,yes
+compact space,https://ncatlab.org/nlab/show/compact+space,Q381892,Q381892,yes,1,equal names,yes
 compact symplectic group,https://ncatlab.org/nlab/show/compact+symplectic+group,Q78484790,Q78484790,yes,2,equal names,yes
 compact-open topology,https://ncatlab.org/nlab/show/compact-open+topology,Q1669863,Q1669863,yes,1,equal names,yes
-compactification,https://ncatlab.org/nlab/show/compactification,Q546145,Q546145,yes,2,equal names,yes
+compactification,https://ncatlab.org/nlab/show/compactification,Q546145,Q546145,yes,1,equal names,yes
 compactly generated topological space,https://ncatlab.org/nlab/show/compactly+generated+topological+space,Q1738274,Q1738274,yes,1,shared words,yes
 compactly supported cohomology,https://ncatlab.org/nlab/show/compactly+supported+cohomology,Q5141400,,,,,
 compactness theorem,https://ncatlab.org/nlab/show/compactness+theorem,Q1149458,Q1149458,yes,1,equal names,yes
 comparison theorem,https://ncatlab.org/nlab/show/comparison+theorem,Q5156040,Q5156040,yes,1,equal names,no
-complemented lattice,https://ncatlab.org/nlab/show/complemented+lattice,Q5156434,Q5156434,yes,2,equal names,yes
+complemented lattice,https://ncatlab.org/nlab/show/complemented+lattice,Q5156434,Q5156434,yes,1,equal names,yes
 complete algebraic variety,https://ncatlab.org/nlab/show/complete+algebraic+variety,Q5156516,Q5156516,yes,1,corrected,yes
 complete Boolean algebra,https://ncatlab.org/nlab/show/complete+Boolean+algebra,Q5156447,Q5156447,yes,1,equal names,yes
 complete category,https://ncatlab.org/nlab/show/complete+category,Q4370335,Q4370335,yes,1,equal names,yes
@@ -568,7 +568,7 @@ congruence subgroup,https://ncatlab.org/nlab/show/congruence+subgroup,Q5161000,Q
 conic section,https://ncatlab.org/nlab/show/conic+section,Q124255,Q124255,yes,1,equal names,yes
 conifold transition,https://ncatlab.org/nlab/show/conifold+transition,Q5161070,Q5161070,yes,1,title lookup,yes
 conjecture,https://ncatlab.org/nlab/show/conjecture,Q319141,Q319141,yes,1,equal names,yes
-conjugacy class,https://ncatlab.org/nlab/show/conjugacy+class,Q1353233,Q1353233,yes,2,equal names,yes
+conjugacy class,https://ncatlab.org/nlab/show/conjugacy+class,Q1353233,Q1353233,yes,1,equal names,yes
 connected category,https://ncatlab.org/nlab/show/connected+category,Q5161408,Q5161408,yes,1,title lookup,yes
 connected graph,https://ncatlab.org/nlab/show/connected+graph,Q230655,Q230655,yes,1,equal names,yes
 connected sum,https://ncatlab.org/nlab/show/connected+sum,Q1890389,Q1890389,yes,1,equal names,yes
@@ -578,7 +578,7 @@ conservative functor,https://ncatlab.org/nlab/show/conservative+functor,Q2380868
 conserved current,https://ncatlab.org/nlab/show/conserved+current,Q5163158,Q5163158,yes,1,title lookup,yes
 constant morphism,https://ncatlab.org/nlab/show/constant+morphism,Q91435439,Q91435439,yes,1,equal names,yes
 constant sheaf,https://ncatlab.org/nlab/show/constant+sheaf,Q5163667,Q5163667,yes,2,equal names,yes
-constructible set,https://ncatlab.org/nlab/show/constructible+set,Q3366885,Q3366885,yes,2,equal names,yes
+constructible set,https://ncatlab.org/nlab/show/constructible+set,Q3366885,Q3366885,yes,1,equal names,yes
 constructible sheaf,https://ncatlab.org/nlab/show/constructible+sheaf,Q5164407,Q5164407,yes,1,equal names,yes
 constructible universe,https://ncatlab.org/nlab/show/constructible+universe,Q2777107,Q2777107,yes,1,equal names,yes
 constructive analysis,https://ncatlab.org/nlab/show/constructive+analysis,Q2845197,Q2845197,yes,2,equal names,no
@@ -588,7 +588,7 @@ constructive set theory,https://ncatlab.org/nlab/show/constructive+set+theory,Q5
 contact manifold,https://ncatlab.org/nlab/show/contact+manifold,Q111652279,Q111652279,yes,1,equal names,yes
 context-free grammar,https://ncatlab.org/nlab/show/context-free+grammar,Q338047,Q338047,yes,1,equal names,yes
 continuation-passing style,https://ncatlab.org/nlab/show/continuation-passing+style,Q749893,Q749893,yes,1,title lookup,yes
-continuous functor,https://ncatlab.org/nlab/show/continuous+functor,Q140156619,Q1322614,no,3,title lookup,yes
+continuous functor,https://ncatlab.org/nlab/show/continuous+functor,Q140156619,Q140156619,yes,1,corrected,yes
 continuous map,https://ncatlab.org/nlab/show/continuous+map,Q170058,Q170058,yes,1,title lookup,yes
 continuous poset,https://ncatlab.org/nlab/show/continuous+poset,Q113216894,Q113216894,yes,1,equal names,yes
 continuous predicate,https://ncatlab.org/nlab/show/continuous+predicate,Q5165503,Q5165503,yes,1,title lookup,yes
@@ -617,19 +617,19 @@ cosmic censorship hypothesis,https://ncatlab.org/nlab/show/cosmic+censorship+hyp
 cosmic inflation,https://ncatlab.org/nlab/show/cosmic+inflation,Q273508,Q273508,yes,1,title lookup,yes
 cotangent bundle,https://ncatlab.org/nlab/show/cotangent+bundle,Q1142143,Q1142143,yes,1,equal names,yes
 cotangent complex,https://ncatlab.org/nlab/show/cotangent+complex,Q5175289,Q5175289,yes,1,title lookup,yes
-Coulomb gauge,https://ncatlab.org/nlab/show/Coulomb+gauge,Q56296592,Q832289,no,4,title lookup,yes
+Coulomb gauge,https://ncatlab.org/nlab/show/Coulomb+gauge,Q56296592,Q56296592,yes,1,corrected,yes
 countable chain condition,https://ncatlab.org/nlab/show/countable+chain+condition,Q5176824,Q5176824,yes,1,title lookup,yes
 countable choice,https://ncatlab.org/nlab/show/countable+choice,Q1000116,Q1000116,yes,1,title lookup,yes
-counterterm,https://ncatlab.org/nlab/show/counterterm,Q4231754,Q1047702,no,3,title lookup,yes
+counterterm,https://ncatlab.org/nlab/show/counterterm,Q4231754,Q4231754,yes,1,corrected,yes
 counting measure,https://ncatlab.org/nlab/show/counting+measure,Q247204,Q247204,yes,1,equal names,yes
 coupling constant,https://ncatlab.org/nlab/show/coupling+constant,Q1193095,Q1193095,yes,2,equal names,yes
 Courant algebroid,https://ncatlab.org/nlab/show/Courant+algebroid,Q5178094,Q5178094,yes,1,equal names,yes
 Cours d'Analyse,https://ncatlab.org/nlab/show/Cours+d%27Analyse,Q16747603,Q16747603,yes,1,title lookup,yes
 Course of Theoretical Physics,https://ncatlab.org/nlab/show/Course+of+Theoretical+Physics,Q1965801,Q1965801,yes,1,title lookup,yes
 covariant derivative,https://ncatlab.org/nlab/show/covariant+derivative,Q2287715,Q2287715,yes,1,equal names,yes
-cover,https://ncatlab.org/nlab/show/cover,Q331481,Q331481,yes,2,equal names,yes
+cover,https://ncatlab.org/nlab/show/cover,Q331481,Q331481,yes,1,equal names,yes
 covering relation,https://ncatlab.org/nlab/show/covering+relation,Q5179263,Q5179263,yes,1,equal names,yes
-covering space,https://ncatlab.org/nlab/show/covering+space,Q332648,Q332648,yes,3,equal names,yes
+covering space,https://ncatlab.org/nlab/show/covering+space,Q332648,Q332648,yes,1,equal names,yes
 Coxeter group,https://ncatlab.org/nlab/show/Coxeter+group,Q7874246,Q7874246,yes,1,equal names,yes
 CP violation,https://ncatlab.org/nlab/show/CP+violation,Q12794416,Q12794416,yes,1,title lookup,yes
 CR manifold,https://ncatlab.org/nlab/show/CR+manifold,Q5014001,Q5014001,yes,2,equal names,yes
@@ -639,7 +639,7 @@ cross product,https://ncatlab.org/nlab/show/cross+product,Q178192,Q178192,yes,1,
 cross ratio,https://ncatlab.org/nlab/show/cross+ratio,Q899539,Q899539,yes,1,equal names,yes
 crossed module,https://ncatlab.org/nlab/show/crossed+module,Q5188565,Q5188565,yes,1,equal names,yes
 crystal basis,https://ncatlab.org/nlab/show/crystal+basis,Q5191404,Q5191404,yes,1,title lookup,yes
-crystalline cohomology,https://ncatlab.org/nlab/show/crystalline+cohomology,Q5191431,Q5191431,yes,2,equal names,yes
+crystalline cohomology,https://ncatlab.org/nlab/show/crystalline+cohomology,Q5191431,Q5191431,yes,1,equal names,yes
 cubical set,https://ncatlab.org/nlab/show/cubical+set,Q25098845,Q25098845,yes,1,title lookup,yes
 cumulant,https://ncatlab.org/nlab/show/cumulant,Q746007,Q746007,yes,1,equal names,yes
 cumulative hierarchy,https://ncatlab.org/nlab/show/cumulative+hierarchy,Q18349448,Q18349448,yes,1,equal names,yes
@@ -659,10 +659,10 @@ cyclic permutation,https://ncatlab.org/nlab/show/cyclic+permutation,Q212130,Q212
 cyclic set,https://ncatlab.org/nlab/show/cyclic+set,Q5198230,Q5198230,yes,1,title lookup,yes
 cyclic vector,https://ncatlab.org/nlab/show/cyclic+vector,Q60748035,Q60748035,yes,1,equal names,yes
 cyclotomic field,https://ncatlab.org/nlab/show/cyclotomic+field,Q1554628,Q1554628,yes,1,equal names,yes
-D-brane,https://ncatlab.org/nlab/show/D-brane,Q137880,Q137880,yes,8,title lookup,yes
+D-brane,https://ncatlab.org/nlab/show/D-brane,Q137880,Q137880,yes,1,title lookup,yes
 D-module,https://ncatlab.org/nlab/show/D-module,Q5203328,Q5203328,yes,1,equal names,yes
 D=11 N=1 supergravity,https://ncatlab.org/nlab/show/D%3D11+N%3D1+supergravity,Q3504646,,,,,
-dagger category,https://ncatlab.org/nlab/show/dagger+category,Q5208525,Q5208525,yes,4,equal names,yes
+dagger category,https://ncatlab.org/nlab/show/dagger+category,Q5208525,Q5208525,yes,1,equal names,yes
 Daniell integral,https://ncatlab.org/nlab/show/Daniell+integral,Q2996956,Q2996956,yes,1,equal names,yes
 Darboux's theorem,https://ncatlab.org/nlab/show/Darboux%27s+theorem,Q1058662,Q1058662,yes,1,equal names,yes
 dark radiation,https://ncatlab.org/nlab/show/dark+radiation,Q5223546,Q5223546,yes,1,title lookup,yes
@@ -687,7 +687,7 @@ Dehn twist,https://ncatlab.org/nlab/show/Dehn+twist,Q5252320,Q5252320,yes,1,equa
 del Pezzo surface,https://ncatlab.org/nlab/show/del+Pezzo+surface,Q2067112,Q2067112,yes,1,equal names,yes
 Deligne cohomology,https://ncatlab.org/nlab/show/Deligne+cohomology,Q5253964,Q5253964,yes,1,equal names,yes
 Deligne-Mumford stack,https://ncatlab.org/nlab/show/Deligne-Mumford+stack,Q16955706,Q16955706,yes,1,equal names,yes
-dendroidal set,https://ncatlab.org/nlab/show/dendroidal+set,Q5256755,Q5256755,yes,2,title lookup,yes
+dendroidal set,https://ncatlab.org/nlab/show/dendroidal+set,Q5256755,Q5256755,yes,1,title lookup,yes
 denotational semantics,https://ncatlab.org/nlab/show/denotational+semantics,Q1189746,Q1189746,yes,1,title lookup,yes
 dense subspace,https://ncatlab.org/nlab/show/dense+subspace,Q673444,Q673444,yes,1,title lookup,yes
 density,https://ncatlab.org/nlab/show/density,Q1209467,Q5259331,no,1,equal names,yes
@@ -702,7 +702,7 @@ derived functor,https://ncatlab.org/nlab/show/derived+functor,Q320245,Q320245,ye
 derived scheme,https://ncatlab.org/nlab/show/derived+scheme,Q16959947,Q16959947,yes,1,equal names,yes
 derived stack,https://ncatlab.org/nlab/show/derived+stack,Q16937241,Q16937241,yes,1,equal names,yes
 derived tensor product,https://ncatlab.org/nlab/show/derived+tensor+product,Q39046230,Q39046230,yes,1,equal names,yes
-descending chain condition,https://ncatlab.org/nlab/show/descending+chain+condition,Q78657438,Q2528476,no,2,title lookup,yes
+descending chain condition,https://ncatlab.org/nlab/show/descending+chain+condition,Q78657438,Q78657438,yes,1,corrected,yes
 descent,https://ncatlab.org/nlab/show/descent,Q5263725,Q5263725,yes,1,corrected,yes
 descent algebra,https://ncatlab.org/nlab/show/descent+algebra,Q16944786,Q16944786,yes,1,title lookup,yes
 descriptive set theory,https://ncatlab.org/nlab/show/descriptive+set+theory,Q225869,Q225869,yes,1,corrected,no
@@ -728,16 +728,16 @@ differential Galois theory,https://ncatlab.org/nlab/show/differential+Galois+the
 differential geometry,https://ncatlab.org/nlab/show/differential+geometry,Q188444,Q188444,yes,1,equal names,no
 differential graded Lie algebra,https://ncatlab.org/nlab/show/differential+graded+Lie+algebra,Q15241040,Q15241040,yes,1,equal names,yes
 differential graded-commutative algebra,https://ncatlab.org/nlab/show/differential+graded-commutative+algebra,Q125379340,Q125379340,yes,1,equal names,yes
-differential ideal,https://ncatlab.org/nlab/show/differential+ideal,Q5275350,Q5275350,yes,2,equal names,yes
-differential operator,https://ncatlab.org/nlab/show/differential+operator,Q1058681,Q1058681,yes,3,equal names,yes
+differential ideal,https://ncatlab.org/nlab/show/differential+ideal,Q5275350,Q5275350,yes,1,equal names,yes
+differential operator,https://ncatlab.org/nlab/show/differential+operator,Q1058681,Q1058681,yes,1,equal names,yes
 differential topology,https://ncatlab.org/nlab/show/differential+topology,Q1224402,Q1224402,yes,1,equal names,no
 diffiety,https://ncatlab.org/nlab/show/diffiety,Q5275393,Q5275393,yes,1,title lookup,yes
 digital identity,https://ncatlab.org/nlab/show/digital+identity,Q528053,Q528053,yes,1,title lookup,yes
 dihedral group,https://ncatlab.org/nlab/show/dihedral+group,Q558339,Q558339,yes,1,equal names,yes
 dihedral group of order 6,https://ncatlab.org/nlab/show/dihedral+group+of+order+6,Q2204630,Q2204630,yes,1,equal names,yes
 dihedral group of order 8,https://ncatlab.org/nlab/show/dihedral+group+of+order+8,Q115556877,Q115556877,yes,1,equal names,yes
-dilatino,https://ncatlab.org/nlab/show/dilatino,Q3027958,Q1193090,no,2,title lookup,yes
-dilaton,https://ncatlab.org/nlab/show/dilaton,Q1193090,Q1193090,yes,2,title lookup,yes
+dilatino,https://ncatlab.org/nlab/show/dilatino,Q3027958,Q3027958,yes,1,corrected,yes
+dilaton,https://ncatlab.org/nlab/show/dilaton,Q1193090,Q1193090,yes,1,title lookup,yes
 dimensional regularization,https://ncatlab.org/nlab/show/dimensional+regularization,Q5277275,Q5277275,yes,1,equal names,yes
 diquark,https://ncatlab.org/nlab/show/diquark,Q265326,Q265326,yes,1,title lookup,yes
 Dirac equation,https://ncatlab.org/nlab/show/Dirac+equation,Q272621,Q272621,yes,1,title lookup,yes
@@ -747,15 +747,15 @@ Dirac measure,https://ncatlab.org/nlab/show/Dirac+measure,Q1227387,Q1227387,yes,
 Dirac operator,https://ncatlab.org/nlab/show/Dirac+operator,Q907439,Q907439,yes,1,equal names,yes
 Dirac spinor,https://ncatlab.org/nlab/show/Dirac+spinor,Q688945,Q688945,yes,1,equal names,yes
 Dirac-Born-Infeld action,https://ncatlab.org/nlab/show/Dirac-Born-Infeld+action,Q852824,,,,,
-direct image,https://ncatlab.org/nlab/show/direct+image,Q5280340,Q5280340,yes,2,shared words,yes
+direct image,https://ncatlab.org/nlab/show/direct+image,Q5280340,Q5280340,yes,1,shared words,yes
 direct image with compact support,https://ncatlab.org/nlab/show/direct+image+with+compact+support,Q5280341,Q5280341,yes,1,equal names,yes
 direct limit,https://ncatlab.org/nlab/show/direct+limit,Q906015,Q906015,yes,2,equal names,yes
-direct sum of vector bundles,https://ncatlab.org/nlab/show/direct+sum+of+vector+bundles,Q124247536,Q658429,no,4,title lookup,yes
+direct sum of vector bundles,https://ncatlab.org/nlab/show/direct+sum+of+vector+bundles,Q124247536,Q124247536,yes,1,corrected,yes
 Directed Algebraic Topology,https://ncatlab.org/nlab/show/Directed+Algebraic+Topology,Q5280404,Q5280404,yes,1,corrected,yes
 directional derivative,https://ncatlab.org/nlab/show/directional+derivative,Q383851,Q383851,yes,1,equal names,yes
 Dirichlet character,https://ncatlab.org/nlab/show/Dirichlet+character,Q1063579,Q1063579,yes,1,equal names,yes
 Dirichlet L-function,https://ncatlab.org/nlab/show/Dirichlet+L-function,Q2264419,Q2264419,yes,1,equal names,yes
-Dirichlet's unit theorem,https://ncatlab.org/nlab/show/Dirichlet%27s+unit+theorem,Q1227702,Q1227702,yes,3,equal names,yes
+Dirichlet's unit theorem,https://ncatlab.org/nlab/show/Dirichlet%27s+unit+theorem,Q1227702,Q1227702,yes,1,equal names,yes
 discrete category,https://ncatlab.org/nlab/show/discrete+category,Q1228851,Q1228851,yes,1,equal names,yes
 discrete Fourier transform,https://ncatlab.org/nlab/show/discrete+Fourier+transform,Q2878,Q2878,yes,1,corrected,yes
 discrete group,https://ncatlab.org/nlab/show/discrete+group,Q1361055,Q1361055,yes,1,equal names,yes
@@ -773,15 +773,15 @@ distributive category,https://ncatlab.org/nlab/show/distributive+category,Q52832
 distributive lattice,https://ncatlab.org/nlab/show/distributive+lattice,Q2363730,Q2363730,yes,1,equal names,yes
 distributive law,https://ncatlab.org/nlab/show/distributive+law,Q5283215,Q187959,no,1,title lookup,yes
 divergence theorem,https://ncatlab.org/nlab/show/divergence+theorem,Q338886,Q338886,yes,1,equal names,yes
-divisible group,https://ncatlab.org/nlab/show/divisible+group,Q1782332,Q1782332,yes,2,equal names,yes
+divisible group,https://ncatlab.org/nlab/show/divisible+group,Q1782332,Q1782332,yes,1,equal names,yes
 divisor (algebraic geometry),https://ncatlab.org/nlab/show/divisor+%28algebraic+geometry%29,Q909669,Q909669,yes,1,title lookup,yes
 dodecahedron,https://ncatlab.org/nlab/show/dodecahedron,Q178296,Q178296,yes,1,equal names,yes
-Dolbeault cohomology,https://ncatlab.org/nlab/show/Dolbeault+cohomology,Q1235317,Q1235317,yes,3,equal names,yes
+Dolbeault cohomology,https://ncatlab.org/nlab/show/Dolbeault+cohomology,Q1235317,Q1235317,yes,2,equal names,yes
 Dold-Kan correspondence,https://ncatlab.org/nlab/show/Dold-Kan+correspondence,Q16962174,Q16962174,yes,1,title lookup,yes
 Dold-Thom theorem,https://ncatlab.org/nlab/show/Dold-Thom+theorem,Q3527062,Q3527062,yes,1,equal names,yes
 domain of holomorphy,https://ncatlab.org/nlab/show/domain+of+holomorphy,Q1625065,Q1625065,yes,1,title lookup,yes
-domain theory,https://ncatlab.org/nlab/show/domain+theory,Q1079166,Q1079166,yes,2,title lookup,yes
-Donaldson theory,https://ncatlab.org/nlab/show/Donaldson+theory,Q5295371,Q5295371,yes,2,corrected,yes
+domain theory,https://ncatlab.org/nlab/show/domain+theory,Q1079166,Q1079166,yes,1,title lookup,yes
+Donaldson theory,https://ncatlab.org/nlab/show/Donaldson+theory,Q5295371,Q5295371,yes,1,corrected,yes
 double affine Hecke algebra,https://ncatlab.org/nlab/show/double+affine+Hecke+algebra,Q5299963,Q5299963,yes,1,equal names,yes
 double category,https://ncatlab.org/nlab/show/double+category,Q99613675,Q99613675,yes,1,equal names,yes
 double coset,https://ncatlab.org/nlab/show/double+coset,Q5299992,Q5299992,yes,1,title lookup,yes
@@ -806,7 +806,7 @@ Eckmann-Hilton duality,https://ncatlab.org/nlab/show/Eckmann-Hilton+duality,Q533
 edge,https://ncatlab.org/nlab/show/edge,Q3297804,Q3297804,yes,1,corrected,yes
 effect algebra,https://ncatlab.org/nlab/show/effect+algebra,Q25101846,Q25101846,yes,1,equal names,yes
 effective action,https://ncatlab.org/nlab/show/effective+action,Q5347246,Q5347246,yes,1,title lookup,yes
-effective topos,https://ncatlab.org/nlab/show/effective+topos,Q5347283,Q5347283,yes,2,equal names,yes
+effective topos,https://ncatlab.org/nlab/show/effective+topos,Q5347283,Q5347283,yes,1,equal names,yes
 EHP spectral sequence,https://ncatlab.org/nlab/show/EHP+spectral+sequence,Q5323100,Q5323100,yes,1,equal names,yes
 Ehresmann connection,https://ncatlab.org/nlab/show/Ehresmann+connection,Q2993471,Q2993471,yes,1,equal names,yes
 Ehresmann's theorem,https://ncatlab.org/nlab/show/Ehresmann%27s+theorem,Q867141,Q867141,yes,1,equal names,yes
@@ -824,10 +824,10 @@ electric charge,https://ncatlab.org/nlab/show/electric+charge,Q1111,Q1111,yes,1,
 electric dipole moment,https://ncatlab.org/nlab/show/electric+dipole+moment,Q735135,Q735135,yes,1,equal names,yes
 electric field,https://ncatlab.org/nlab/show/electric+field,Q46221,Q46221,yes,1,equal names,yes
 electromagnetic radiation,https://ncatlab.org/nlab/show/electromagnetic+radiation,Q12969754,Q12969754,yes,1,title lookup,yes
-electronvolt,https://ncatlab.org/nlab/show/electronvolt,Q83327,Q83327,yes,4,equal names,yes
+electronvolt,https://ncatlab.org/nlab/show/electronvolt,Q83327,Q83327,yes,3,equal names,yes
 electroweak field,https://ncatlab.org/nlab/show/electroweak+field,Q466416,,,,,
 element,https://ncatlab.org/nlab/show/element,Q379825,Q379825,yes,2,equal names,yes
-elementary equivalence,https://ncatlab.org/nlab/show/elementary+equivalence,Q877149,Q877149,yes,2,title lookup,yes
+elementary equivalence,https://ncatlab.org/nlab/show/elementary+equivalence,Q877149,Q877149,yes,1,title lookup,yes
 elementary function,https://ncatlab.org/nlab/show/elementary+function,Q824282,Q824282,yes,1,equal names,yes
 elementary function arithmetic,https://ncatlab.org/nlab/show/elementary+function+arithmetic,Q5358906,Q5358906,yes,1,title lookup,yes
 elementary mathematics,https://ncatlab.org/nlab/show/elementary+mathematics,Q3284266,Q3284266,yes,1,title lookup,yes
@@ -837,7 +837,7 @@ elliptic cohomology,https://ncatlab.org/nlab/show/elliptic+cohomology,Q5365789,Q
 elliptic function,https://ncatlab.org/nlab/show/elliptic+function,Q938102,Q938102,yes,1,equal names,yes
 elliptic geometry,https://ncatlab.org/nlab/show/elliptic+geometry,Q1332450,Q1332450,yes,1,title lookup,no
 empiricism,https://ncatlab.org/nlab/show/empiricism,Q83368,Q83368,yes,1,title lookup,yes
-empty category,https://ncatlab.org/nlab/show/empty+category,Q5374730,Q5051852,no,3,title lookup,yes
+empty category,https://ncatlab.org/nlab/show/empty+category,Q5374730,,,,,
 empty function,https://ncatlab.org/nlab/show/empty+function,Q2295354,Q2295354,yes,1,equal names,yes
 empty graph,https://ncatlab.org/nlab/show/empty+graph,Q15838314,Q3033506,no,1,corrected,yes
 empty set,https://ncatlab.org/nlab/show/empty+set,Q226183,Q226183,yes,2,equal names,yes
@@ -847,24 +847,24 @@ end,https://ncatlab.org/nlab/show/end,Q5375781,Q5375781,yes,1,equal names,yes
 endofunction,https://ncatlab.org/nlab/show/endofunction,Q15140858,Q15140858,yes,1,equal names,yes
 energy,https://ncatlab.org/nlab/show/energy,Q11379,Q11379,yes,1,equal names,yes
 energy condition,https://ncatlab.org/nlab/show/energy+condition,Q986455,Q986455,yes,1,title lookup,yes
-enriched category,https://ncatlab.org/nlab/show/enriched+category,Q5379515,Q5379515,yes,2,equal names,yes
+enriched category,https://ncatlab.org/nlab/show/enriched+category,Q5379515,Q5379515,yes,1,equal names,yes
 entanglement,https://ncatlab.org/nlab/show/entanglement,Q215675,,,,,
 entropic force,https://ncatlab.org/nlab/show/entropic+force,Q901768,Q901768,yes,1,title lookup,yes
 enumerated type,https://ncatlab.org/nlab/show/enumerated+type,Q760170,Q760170,yes,1,corrected,yes
 enumerative combinatorics,https://ncatlab.org/nlab/show/enumerative+combinatorics,Q336787,Q336787,yes,1,equal names,yes
 enumerative geometry,https://ncatlab.org/nlab/show/enumerative+geometry,Q2429676,Q2429676,yes,1,title lookup,no
 enveloping von Neumann algebra,https://ncatlab.org/nlab/show/enveloping+von+Neumann+algebra,Q5380924,Q5380924,yes,1,title lookup,yes
-epimorphism,https://ncatlab.org/nlab/show/epimorphism,Q1347208,Q1347208,yes,4,equal names,yes
+epimorphism,https://ncatlab.org/nlab/show/epimorphism,Q1347208,Q1347208,yes,1,equal names,yes
 epistemology,https://ncatlab.org/nlab/show/epistemology,Q9471,Q9471,yes,1,title lookup,yes
 EPR paradox,https://ncatlab.org/nlab/show/EPR+paradox,Q214975,Q214975,yes,1,title lookup,yes
 equalizer,https://ncatlab.org/nlab/show/equalizer,Q1224487,Q1224487,yes,1,title lookup,yes
 equation of state,https://ncatlab.org/nlab/show/equation+of+state,Q214967,Q214967,yes,1,equal names,yes
 equivalence class,https://ncatlab.org/nlab/show/equivalence+class,Q1211071,Q1211071,yes,1,equal names,yes
-equivalence of categories,https://ncatlab.org/nlab/show/equivalence+of+categories,Q1082992,Q1082992,yes,2,equal names,yes
-equivalence relation,https://ncatlab.org/nlab/show/equivalence+relation,Q130998,Q130998,yes,2,title lookup,yes
+equivalence of categories,https://ncatlab.org/nlab/show/equivalence+of+categories,Q1082992,Q1082992,yes,1,equal names,yes
+equivalence relation,https://ncatlab.org/nlab/show/equivalence+relation,Q130998,Q130998,yes,1,title lookup,yes
 equivariant algebraic K-theory,https://ncatlab.org/nlab/show/equivariant+algebraic+K-theory,Q17012383,Q17012383,yes,1,title lookup,yes
 equivariant bundle,https://ncatlab.org/nlab/show/equivariant+bundle,Q16909066,Q16909066,yes,1,equal names,yes
-equivariant cohomology,https://ncatlab.org/nlab/show/equivariant+cohomology,Q5384738,Q5384738,yes,2,title lookup,yes
+equivariant cohomology,https://ncatlab.org/nlab/show/equivariant+cohomology,Q5384738,Q5384738,yes,1,title lookup,yes
 equivariant sheaf,https://ncatlab.org/nlab/show/equivariant+sheaf,Q15734022,Q15734022,yes,1,equal names,yes
 Equivariant stable homotopy theory,https://ncatlab.org/nlab/show/Equivariant+stable+homotopy+theory,Q16908668,Q16908668,yes,2,title lookup,no
 equivariant stable homotopy theory,https://ncatlab.org/nlab/show/equivariant+stable+homotopy+theory,Q16908668,Q16908668,yes,2,title lookup,no
@@ -893,7 +893,7 @@ event structure,https://ncatlab.org/nlab/show/event+structure,Q5416730,Q5416730,
 evolution equation,https://ncatlab.org/nlab/show/evolution+equation,Q10912775,Q10912775,yes,1,equal names,yes
 exact category,https://ncatlab.org/nlab/show/exact+category,Q5419218,Q5419218,yes,1,title lookup,yes
 exact couple,https://ncatlab.org/nlab/show/exact+couple,Q25098609,Q25098609,yes,1,title lookup,yes
-exact form,https://ncatlab.org/nlab/show/exact+form,Q10492887,Q2100733,no,2,title lookup,yes
+exact form,https://ncatlab.org/nlab/show/exact+form,Q10492887,Q2100733,no,1,title lookup,yes
 exact functor,https://ncatlab.org/nlab/show/exact+functor,Q381725,Q381725,yes,1,equal names,yes
 exact sequence,https://ncatlab.org/nlab/show/exact+sequence,Q1326955,Q1326955,yes,1,equal names,yes
 exceptional inverse image,https://ncatlab.org/nlab/show/exceptional+inverse+image,Q5419510,Q5419510,yes,1,shared words,yes
@@ -911,7 +911,7 @@ exponential object,https://ncatlab.org/nlab/show/exponential+object,Q4391173,Q43
 Ext,https://ncatlab.org/nlab/show/Ext,Q1384902,Q406145,no,1,title lookup,no
 extended supersymmetry,https://ncatlab.org/nlab/show/extended+supersymmetry,Q55643022,Q55643022,yes,1,title lookup,yes
 extendible cardinal,https://ncatlab.org/nlab/show/extendible+cardinal,Q5421910,Q5421910,yes,1,title lookup,yes
-extension of scalars,https://ncatlab.org/nlab/show/extension+of+scalars,Q5421950,Q16858946,no,3,title lookup,yes
+extension of scalars,https://ncatlab.org/nlab/show/extension+of+scalars,Q5421950,Q5421950,yes,1,corrected,yes
 extensive category,https://ncatlab.org/nlab/show/extensive+category,Q55611299,Q55611299,yes,1,title lookup,yes
 exterior algebra,https://ncatlab.org/nlab/show/exterior+algebra,Q1196652,Q1196652,yes,1,equal names,yes
 exterior bundle,https://ncatlab.org/nlab/show/exterior+bundle,Q5421983,Q5421983,yes,1,equal names,yes
@@ -941,7 +941,7 @@ fermion,https://ncatlab.org/nlab/show/fermion,Q44363,Q44363,yes,1,title lookup,y
 Feynman diagram,https://ncatlab.org/nlab/show/Feynman+diagram,Q386272,Q386272,yes,1,title lookup,yes
 Feynman slash notation,https://ncatlab.org/nlab/show/Feynman+slash+notation,Q2305761,Q2305761,yes,1,equal names,yes
 fiber,https://ncatlab.org/nlab/show/fiber,Q1640811,Q1640811,yes,1,equal names,yes
-fiber bundle,https://ncatlab.org/nlab/show/fiber+bundle,Q1154996,Q1154996,yes,2,equal names,yes
+fiber bundle,https://ncatlab.org/nlab/show/fiber+bundle,Q1154996,Q1154996,yes,1,equal names,yes
 fiber functor,https://ncatlab.org/nlab/show/fiber+functor,Q16897605,Q16897605,yes,1,equal names,yes
 fiber integration,https://ncatlab.org/nlab/show/fiber+integration,Q17100615,Q17100615,yes,1,title lookup,yes
 fibrant object,https://ncatlab.org/nlab/show/fibrant+object,Q5446408,Q5446408,yes,1,title lookup,yes
@@ -951,8 +951,8 @@ field with one element,https://ncatlab.org/nlab/show/field+with+one+element,Q365
 Fields medal,https://ncatlab.org/nlab/show/Fields+medal,Q28835,Q28835,yes,1,title lookup,no
 Fierz identity,https://ncatlab.org/nlab/show/Fierz+identity,Q5447297,Q5447297,yes,1,equal names,yes
 filter,https://ncatlab.org/nlab/show/filter,Q1052692,Q1052692,yes,1,corrected,yes
-filtered category,https://ncatlab.org/nlab/show/filtered+category,Q5449247,Q5449247,yes,2,equal names,yes
-filtered ring,https://ncatlab.org/nlab/show/filtered+ring,Q5449241,Q1187724,no,2,title lookup,yes
+filtered category,https://ncatlab.org/nlab/show/filtered+category,Q5449247,Q5449247,yes,1,equal names,yes
+filtered ring,https://ncatlab.org/nlab/show/filtered+ring,Q5449241,,,,,
 final functor,https://ncatlab.org/nlab/show/final+functor,Q18207102,Q18207102,yes,1,title lookup,yes
 fine sheaf,https://ncatlab.org/nlab/show/fine+sheaf,Q130728888,Q130728888,yes,1,equal names,yes
 finite field,https://ncatlab.org/nlab/show/finite+field,Q603880,Q603880,yes,1,equal names,yes
@@ -962,13 +962,13 @@ finite intersection property,https://ncatlab.org/nlab/show/finite+intersection+p
 finite rotation group,https://ncatlab.org/nlab/show/finite+rotation+group,Q123399538,,,,,
 finite set,https://ncatlab.org/nlab/show/finite+set,Q272404,Q272404,yes,1,equal names,yes
 finitely generated algebra,https://ncatlab.org/nlab/show/finitely+generated+algebra,Q2835968,Q2835968,yes,1,equal names,yes
-finitely generated module,https://ncatlab.org/nlab/show/finitely+generated+module,Q1340572,Q1340572,yes,3,equal names,yes
+finitely generated module,https://ncatlab.org/nlab/show/finitely+generated+module,Q1340572,Q1340572,yes,2,equal names,yes
 finitely generated object,https://ncatlab.org/nlab/show/finitely+generated+object,Q5450412,Q5450412,yes,1,equal names,yes
 first class constraint,https://ncatlab.org/nlab/show/first+class+constraint,Q5454146,Q5454146,yes,1,title lookup,yes
 first uncountable ordinal,https://ncatlab.org/nlab/show/first+uncountable+ordinal,Q3401770,Q3401770,yes,1,equal names,yes
 first-countable space,https://ncatlab.org/nlab/show/first-countable+space,Q926996,Q926996,yes,1,equal names,yes
 Fischer group,https://ncatlab.org/nlab/show/Fischer+group,Q3117683,Q3117683,yes,1,equal names,yes
-five lemma,https://ncatlab.org/nlab/show/five+lemma,Q1479523,Q1479523,yes,2,equal names,yes
+five lemma,https://ncatlab.org/nlab/show/five+lemma,Q1479523,Q1479523,yes,1,equal names,yes
 fixed point,https://ncatlab.org/nlab/show/fixed+point,Q217608,Q217608,yes,2,equal names,yes
 fixed-point combinator,https://ncatlab.org/nlab/show/fixed-point+combinator,Q2976255,Q2976255,yes,1,equal names,yes
 flabby sheaf,https://ncatlab.org/nlab/show/flabby+sheaf,Q20641813,Q20641813,yes,1,equal names,yes
@@ -981,7 +981,7 @@ Fock space,https://ncatlab.org/nlab/show/Fock+space,Q899044,Q899044,yes,1,equal 
 foliation,https://ncatlab.org/nlab/show/foliation,Q684220,Q684220,yes,1,equal names,yes
 folk theorem,https://ncatlab.org/nlab/show/folk+theorem,Q650738,Q650738,yes,1,equal names,yes
 forgetful functor,https://ncatlab.org/nlab/show/forgetful+functor,Q2646117,Q2646117,yes,1,equal names,yes
-formal scheme,https://ncatlab.org/nlab/show/formal+scheme,Q5469967,Q5469967,yes,4,equal names,yes
+formal scheme,https://ncatlab.org/nlab/show/formal+scheme,Q5469967,Q5469967,yes,2,equal names,yes
 formality,https://ncatlab.org/nlab/show/formality,Q1757948,Q1757948,yes,1,title lookup,yes
 formally real field,https://ncatlab.org/nlab/show/formally+real+field,Q17097900,Q17097900,yes,1,equal names,yes
 formally étale morphism,https://ncatlab.org/nlab/show/formally+%C3%A9tale+morphism,Q5469989,Q5469989,yes,1,equal names,yes
@@ -994,12 +994,12 @@ fractal,https://ncatlab.org/nlab/show/fractal,Q81392,Q81392,yes,1,corrected,yes
 fractal dimension,https://ncatlab.org/nlab/show/fractal+dimension,Q1412452,Q1412452,yes,1,equal names,yes
 fractional ideal,https://ncatlab.org/nlab/show/fractional+ideal,Q1497184,Q1497184,yes,1,equal names,yes
 frame bundle,https://ncatlab.org/nlab/show/frame+bundle,Q5477902,Q5477902,yes,1,equal names,yes
-frame of a vector space,https://ncatlab.org/nlab/show/frame+of+a+vector+space,Q194737,Q194737,yes,2,corrected,yes
+frame of a vector space,https://ncatlab.org/nlab/show/frame+of+a+vector+space,Q194737,Q194737,yes,1,corrected,yes
 framed manifold,https://ncatlab.org/nlab/show/framed+manifold,Q1014612,Q1014612,yes,1,title lookup,yes
 Fraïssé limit,https://ncatlab.org/nlab/show/Fra%C3%AFss%C3%A9+limit,Q85850626,Q85850626,yes,1,equal names,yes
 Fredholm determinant,https://ncatlab.org/nlab/show/Fredholm+determinant,Q3045336,Q3045336,yes,1,equal names,yes
 Fredholm module,https://ncatlab.org/nlab/show/Fredholm+module,Q5499350,Q5499350,yes,1,equal names,yes
-Fredholm operator,https://ncatlab.org/nlab/show/Fredholm+operator,Q573631,Q573631,yes,2,equal names,yes
+Fredholm operator,https://ncatlab.org/nlab/show/Fredholm+operator,Q573631,Q573631,yes,1,equal names,yes
 free abelian group,https://ncatlab.org/nlab/show/free+abelian+group,Q1454111,Q1454111,yes,1,equal names,yes
 free action,https://ncatlab.org/nlab/show/free+action,Q121069543,Q121069543,yes,1,shared words,yes
 free category,https://ncatlab.org/nlab/show/free+category,Q5500202,Q5500202,yes,2,equal names,yes
@@ -1007,7 +1007,7 @@ free field,https://ncatlab.org/nlab/show/free+field,Q5500226,Q5500226,yes,1,corr
 free group,https://ncatlab.org/nlab/show/free+group,Q431078,Q431078,yes,1,equal names,yes
 free Lie algebra,https://ncatlab.org/nlab/show/free+Lie+algebra,Q5499906,Q5499906,yes,1,equal names,yes
 free module,https://ncatlab.org/nlab/show/free+module,Q1292333,Q1292333,yes,1,equal names,yes
-free monoid,https://ncatlab.org/nlab/show/free+monoid,Q5500266,Q5500266,yes,2,equal names,yes
+free monoid,https://ncatlab.org/nlab/show/free+monoid,Q5500266,Q5500266,yes,1,equal names,yes
 free object,https://ncatlab.org/nlab/show/free+object,Q5500272,Q5500272,yes,2,equal names,yes
 free probability,https://ncatlab.org/nlab/show/free+probability,Q515893,Q515893,yes,1,title lookup,no
 freshman's dream,https://ncatlab.org/nlab/show/freshman%27s+dream,Q4120528,Q4120528,yes,1,equal names,yes
@@ -1020,7 +1020,7 @@ Frobenius algebra,https://ncatlab.org/nlab/show/Frobenius+algebra,Q5505100,Q5505
 Frobenius category,https://ncatlab.org/nlab/show/Frobenius+category,Q16889063,Q16889063,yes,1,title lookup,yes
 Frobenius manifold,https://ncatlab.org/nlab/show/Frobenius+manifold,Q5505101,Q5505101,yes,1,equal names,yes
 Frobenius morphism,https://ncatlab.org/nlab/show/Frobenius+morphism,Q769124,Q769124,yes,1,title lookup,yes
-FRW model,https://ncatlab.org/nlab/show/FRW+model,Q3859858,Q467736,no,1,title lookup,yes
+FRW model,https://ncatlab.org/nlab/show/FRW+model,Q3859858,Q3859858,yes,1,corrected,yes
 Fréchet derivative,https://ncatlab.org/nlab/show/Fr%C3%A9chet+derivative,Q1305350,Q1305350,yes,1,equal names,yes
 Fréchet manifold,https://ncatlab.org/nlab/show/Fr%C3%A9chet+manifold,Q3554820,Q3554820,yes,1,equal names,yes
 Fréchet space,https://ncatlab.org/nlab/show/Fr%C3%A9chet+space,Q1471397,Q1471397,yes,1,equal names,yes
@@ -1041,7 +1041,7 @@ functional derivative,https://ncatlab.org/nlab/show/functional+derivative,Q26212
 functional equation,https://ncatlab.org/nlab/show/functional+equation,Q594452,Q594452,yes,1,equal names,yes
 functional programming,https://ncatlab.org/nlab/show/functional+programming,Q193076,Q193076,yes,1,title lookup,yes
 functional relation,https://ncatlab.org/nlab/show/functional+relation,Q110854274,Q110854274,yes,1,equal names,yes
-functor,https://ncatlab.org/nlab/show/functor,Q864475,Q864475,yes,5,equal names,yes
+functor,https://ncatlab.org/nlab/show/functor,Q864475,Q864475,yes,3,equal names,yes
 functor category,https://ncatlab.org/nlab/show/functor+category,Q2007878,Q2007878,yes,1,equal names,yes
 fundamental class,https://ncatlab.org/nlab/show/fundamental+class,Q4493388,Q4493388,yes,1,equal names,yes
 fundamental group,https://ncatlab.org/nlab/show/fundamental+group,Q662830,Q662830,yes,1,equal names,yes
@@ -1066,7 +1066,7 @@ Galois cohomology,https://ncatlab.org/nlab/show/Galois+cohomology,Q382839,Q38283
 Galois connection,https://ncatlab.org/nlab/show/Galois+connection,Q1491747,Q1491747,yes,1,equal names,yes
 Galois extension,https://ncatlab.org/nlab/show/Galois+extension,Q2020004,Q2020004,yes,1,equal names,yes
 Galois group,https://ncatlab.org/nlab/show/Galois+group,Q730384,Q730384,yes,1,equal names,yes
-Galois module,https://ncatlab.org/nlab/show/Galois+module,Q3427418,Q3427418,yes,3,equal names,yes
+Galois module,https://ncatlab.org/nlab/show/Galois+module,Q3427418,Q3427418,yes,2,equal names,yes
 Galois theory,https://ncatlab.org/nlab/show/Galois+theory,Q92552,Q92552,yes,1,equal names,yes
 game semantics,https://ncatlab.org/nlab/show/game+semantics,Q65122115,Q65122115,yes,1,title lookup,yes
 Gamma function,https://ncatlab.org/nlab/show/Gamma+function,Q190573,Q190573,yes,1,equal names,yes
@@ -1074,10 +1074,10 @@ GAP,https://ncatlab.org/nlab/show/GAP,Q677161,Q224083,no,1,title lookup,no
 gapped Hamiltonian,https://ncatlab.org/nlab/show/gapped+Hamiltonian,Q65118817,Q65118817,yes,1,title lookup,yes
 Gaudin integrable model,https://ncatlab.org/nlab/show/Gaudin+integrable+model,Q116881111,Q114585938,no,1,shared words,yes
 gauge boson,https://ncatlab.org/nlab/show/gauge+boson,Q105580,Q105580,yes,1,title lookup,yes
-gauge fixing,https://ncatlab.org/nlab/show/gauge+fixing,Q832289,Q832289,yes,4,title lookup,yes
+gauge fixing,https://ncatlab.org/nlab/show/gauge+fixing,Q832289,Q832289,yes,1,title lookup,yes
 gauge group,https://ncatlab.org/nlab/show/gauge+group,Q11301672,Q11301672,yes,1,equal names,yes
 gauge theory,https://ncatlab.org/nlab/show/gauge+theory,Q214850,Q97356881,no,1,title lookup,no
-gauge transformation,https://ncatlab.org/nlab/show/gauge+transformation,Q3507960,Q832289,no,4,title lookup,yes
+gauge transformation,https://ncatlab.org/nlab/show/gauge+transformation,Q3507960,,,,,
 gauged supergravity,https://ncatlab.org/nlab/show/gauged+supergravity,Q5527637,Q5527637,yes,1,title lookup,yes
 gaugino,https://ncatlab.org/nlab/show/gaugino,Q1060144,Q1060144,yes,1,title lookup,yes
 gaugino condensation,https://ncatlab.org/nlab/show/gaugino+condensation,Q5527639,Q5527639,yes,1,title lookup,yes
@@ -1088,14 +1088,14 @@ Gaussian number,https://ncatlab.org/nlab/show/Gaussian+number,Q7888828,,,,,
 Gelfand-Fuks cohomology,https://ncatlab.org/nlab/show/Gelfand-Fuks+cohomology,Q96379141,Q96379141,yes,1,equal names,yes
 Gelfand-Raikov theorem,https://ncatlab.org/nlab/show/Gelfand-Raikov+theorem,Q18207320,Q18207320,yes,1,equal names,yes
 general covariance,https://ncatlab.org/nlab/show/general+covariance,Q2638561,Q2638561,yes,1,equal names,yes
-general linear group,https://ncatlab.org/nlab/show/general+linear+group,Q524607,Q524607,yes,2,equal names,yes
+general linear group,https://ncatlab.org/nlab/show/general+linear+group,Q524607,Q524607,yes,1,equal names,yes
 general linear Lie algebra,https://ncatlab.org/nlab/show/general+linear+Lie+algebra,Q17521172,Q17521172,yes,1,equal names,yes
 general topology,https://ncatlab.org/nlab/show/general+topology,Q621550,Q621550,yes,1,title lookup,no
 generalized quantifier,https://ncatlab.org/nlab/show/generalized+quantifier,Q5532504,Q5532504,yes,1,equal names,yes
 generating function,https://ncatlab.org/nlab/show/generating+function,Q860609,Q860609,yes,1,corrected,yes
 generic interval,https://ncatlab.org/nlab/show/generic+interval,Q5532674,Q5532674,yes,1,title lookup,yes
 generic point,https://ncatlab.org/nlab/show/generic+point,Q449470,Q449470,yes,1,title lookup,yes
-genus of a surface,https://ncatlab.org/nlab/show/genus+of+a+surface,Q28517129,Q28517129,yes,1,title lookup,yes
+genus of a surface,https://ncatlab.org/nlab/show/genus+of+a+surface,Q28517129,,,,,
 geodesic,https://ncatlab.org/nlab/show/geodesic,Q213488,Q213488,yes,1,title lookup,yes
 geodesic convexity,https://ncatlab.org/nlab/show/geodesic+convexity,Q5533980,Q5533980,yes,1,equal names,yes
 geodesic flow,https://ncatlab.org/nlab/show/geodesic+flow,Q20874135,Q20874135,yes,1,equal names,yes
@@ -1112,11 +1112,11 @@ geometric series,https://ncatlab.org/nlab/show/geometric+series,Q1306887,Q130688
 geometrical optics,https://ncatlab.org/nlab/show/geometrical+optics,Q467980,Q467980,yes,1,title lookup,yes
 geometrization conjecture,https://ncatlab.org/nlab/show/geometrization+conjecture,Q1503309,Q1503309,yes,1,equal names,yes
 geometrodynamics,https://ncatlab.org/nlab/show/geometrodynamics,Q1542117,Q1542117,yes,1,title lookup,yes
-geometry,https://ncatlab.org/nlab/show/geometry,Q8087,Q5535486,no,1,title lookup,yes
+geometry,https://ncatlab.org/nlab/show/geometry,Q8087,,,,,
 Geometry of Interaction,https://ncatlab.org/nlab/show/Geometry+of+Interaction,Q5535524,Q5535524,yes,1,title lookup,yes
 germ,https://ncatlab.org/nlab/show/germ,Q2520842,Q2520842,yes,1,corrected,yes
 Gerstenhaber algebra,https://ncatlab.org/nlab/show/Gerstenhaber+algebra,Q5553164,Q5553164,yes,1,equal names,yes
-GeV,https://ncatlab.org/nlab/show/GeV,Q12789864,Q83327,no,4,title lookup,yes
+GeV,https://ncatlab.org/nlab/show/GeV,Q12789864,,,,,
 ghost field,https://ncatlab.org/nlab/show/ghost+field,Q1391812,,,,,
 Gleason's theorem,https://ncatlab.org/nlab/show/Gleason%27s+theorem,Q5567394,Q5567394,yes,1,equal names,yes
 global element,https://ncatlab.org/nlab/show/global+element,Q5570834,Q5570834,yes,1,equal names,yes
@@ -1153,31 +1153,31 @@ Grothendieck category,https://ncatlab.org/nlab/show/Grothendieck+category,Q56107
 Grothendieck connection,https://ncatlab.org/nlab/show/Grothendieck+connection,Q5610720,Q5610720,yes,1,equal names,yes
 Grothendieck construction,https://ncatlab.org/nlab/show/Grothendieck+construction,Q5610722,Q5610722,yes,1,equal names,yes
 Grothendieck duality,https://ncatlab.org/nlab/show/Grothendieck+duality,Q5610723,,,,,
-Grothendieck fibration,https://ncatlab.org/nlab/show/Grothendieck+fibration,Q5446431,Q5446431,yes,2,title lookup,yes
+Grothendieck fibration,https://ncatlab.org/nlab/show/Grothendieck+fibration,Q5446431,Q5446431,yes,1,title lookup,yes
 Grothendieck group,https://ncatlab.org/nlab/show/Grothendieck+group,Q1128678,Q1128678,yes,2,equal names,yes
 Grothendieck inequality,https://ncatlab.org/nlab/show/Grothendieck+inequality,Q5610731,Q5610731,yes,1,equal names,yes
-Grothendieck ring,https://ncatlab.org/nlab/show/Grothendieck+ring,Q17097924,Q17097924,yes,1,title lookup,yes
+Grothendieck ring,https://ncatlab.org/nlab/show/Grothendieck+ring,Q17097924,,,,,
 Grothendieck spectral sequence,https://ncatlab.org/nlab/show/Grothendieck+spectral+sequence,Q5610729,Q5610729,yes,1,equal names,yes
-Grothendieck topology,https://ncatlab.org/nlab/show/Grothendieck+topology,Q1062242,Q1062242,yes,2,equal names,yes
+Grothendieck topology,https://ncatlab.org/nlab/show/Grothendieck+topology,Q1062242,Q1062242,yes,1,equal names,yes
 Grothendieck topos,https://ncatlab.org/nlab/show/Grothendieck+topos,Q106548123,Q106548123,yes,1,equal names,yes
 Grothendieck universe,https://ncatlab.org/nlab/show/Grothendieck+universe,Q1465090,Q1465090,yes,1,equal names,yes
 Grothendieck's Galois theory,https://ncatlab.org/nlab/show/Grothendieck%27s+Galois+theory,Q5610719,Q5610719,yes,2,title lookup,no
 group,https://ncatlab.org/nlab/show/group,Q83478,Q83478,yes,1,equal names,yes
-group algebra,https://ncatlab.org/nlab/show/group+algebra,Q17019511,Q17019511,yes,2,equal names,yes
-group cohomology,https://ncatlab.org/nlab/show/group+cohomology,Q1408937,Q1408937,yes,3,equal names,yes
-group commutator,https://ncatlab.org/nlab/show/group+commutator,Q94578760,Q2989763,no,2,title lookup,yes
+group algebra,https://ncatlab.org/nlab/show/group+algebra,Q17019511,Q17019511,yes,1,equal names,yes
+group cohomology,https://ncatlab.org/nlab/show/group+cohomology,Q1408937,Q1408937,yes,1,equal names,yes
+group commutator,https://ncatlab.org/nlab/show/group+commutator,Q94578760,Q2989763,no,1,title lookup,yes
 group extension,https://ncatlab.org/nlab/show/group+extension,Q3041173,Q3041173,yes,1,equal names,yes
 group field theory,https://ncatlab.org/nlab/show/group+field+theory,Q17019528,Q17019528,yes,1,title lookup,yes
 group functor,https://ncatlab.org/nlab/show/group+functor,Q55613030,Q55613030,yes,1,equal names,yes
-group homology,https://ncatlab.org/nlab/show/group+homology,Q56298292,Q1408937,no,3,title lookup,yes
-group object,https://ncatlab.org/nlab/show/group+object,Q765994,Q765994,yes,2,equal names,yes
-group of Lie type,https://ncatlab.org/nlab/show/group+of+Lie+type,Q1406425,Q1406425,yes,2,equal names,yes
+group homology,https://ncatlab.org/nlab/show/group+homology,Q56298292,Q56298292,yes,1,corrected,yes
+group object,https://ncatlab.org/nlab/show/group+object,Q765994,Q765994,yes,1,equal names,yes
+group of Lie type,https://ncatlab.org/nlab/show/group+of+Lie+type,Q1406425,Q1406425,yes,1,equal names,yes
 group of units,https://ncatlab.org/nlab/show/group+of+units,Q91602659,Q91602659,yes,1,equal names,yes
-group scheme,https://ncatlab.org/nlab/show/group+scheme,Q5611270,Q5611270,yes,4,equal names,yes
+group scheme,https://ncatlab.org/nlab/show/group+scheme,Q5611270,Q5611270,yes,1,equal names,yes
 group theory,https://ncatlab.org/nlab/show/group+theory,Q874429,Q874429,yes,1,equal names,no
 grouplike element,https://ncatlab.org/nlab/show/grouplike+element,Q91594216,Q91594216,yes,1,equal names,yes
 groupoid,https://ncatlab.org/nlab/show/groupoid,Q1196038,Q1196038,yes,3,equal names,yes
-groupoid object,https://ncatlab.org/nlab/show/groupoid+object,Q17077830,Q17077830,yes,2,equal names,yes
+groupoid object,https://ncatlab.org/nlab/show/groupoid+object,Q17077830,Q17077830,yes,1,equal names,yes
 Grover's algorithm,https://ncatlab.org/nlab/show/Grover%27s+algorithm,Q1028292,Q1028292,yes,1,title lookup,yes
 GSO projection,https://ncatlab.org/nlab/show/GSO+projection,Q611375,Q611375,yes,1,title lookup,yes
 GUT,https://ncatlab.org/nlab/show/GUT,Q382037,,,,,
@@ -1186,7 +1186,7 @@ h-cobordism,https://ncatlab.org/nlab/show/h-cobordism,Q1946642,Q1946642,yes,1,eq
 H-space,https://ncatlab.org/nlab/show/H-space,Q1562471,Q1562471,yes,1,equal names,yes
 Haag's theorem,https://ncatlab.org/nlab/show/Haag%27s+theorem,Q1566372,Q1566372,yes,1,equal names,yes
 Haag–Łopuszański–Sohnius theorem,https://ncatlab.org/nlab/show/Haag%E2%80%93%C5%81opusza%C5%84ski%E2%80%93Sohnius+theorem,Q586051,Q586051,yes,1,title lookup,yes
-Haar integral,https://ncatlab.org/nlab/show/Haar+integral,Q1162676,Q1162676,yes,1,title lookup,yes
+Haar integral,https://ncatlab.org/nlab/show/Haar+integral,Q1162676,,,,,
 hadron,https://ncatlab.org/nlab/show/hadron,Q101667,Q101667,yes,1,title lookup,yes
 Hadwiger's theorem,https://ncatlab.org/nlab/show/Hadwiger%27s+theorem,Q5638112,Q5638112,yes,1,equal names,yes
 Haefliger structure,https://ncatlab.org/nlab/show/Haefliger+structure,Q5638159,Q5638159,yes,1,equal names,yes
@@ -1195,7 +1195,7 @@ Hahn series,https://ncatlab.org/nlab/show/Hahn+series,Q5638887,Q5638887,yes,1,eq
 Haken manifold,https://ncatlab.org/nlab/show/Haken+manifold,Q2589609,Q2589609,yes,1,equal names,yes
 Hall algebra,https://ncatlab.org/nlab/show/Hall+algebra,Q5642657,Q5642657,yes,1,equal names,yes
 Hamilton's equations,https://ncatlab.org/nlab/show/Hamilton%27s+equations,Q1115699,Q1115699,yes,1,equal names,yes
-Hamilton-Jacobi equation,https://ncatlab.org/nlab/show/Hamilton-Jacobi+equation,Q1060137,Q1060137,yes,2,equal names,yes
+Hamilton-Jacobi equation,https://ncatlab.org/nlab/show/Hamilton-Jacobi+equation,Q1060137,Q1060137,yes,1,equal names,yes
 Hamiltonian mechanics,https://ncatlab.org/nlab/show/Hamiltonian+mechanics,Q477921,Q477921,yes,1,title lookup,yes
 Hamiltonian vector field,https://ncatlab.org/nlab/show/Hamiltonian+vector+field,Q2256693,Q2256693,yes,3,equal names,yes
 Hamming code,https://ncatlab.org/nlab/show/Hamming+code,Q853922,Q853922,yes,1,title lookup,yes
@@ -1214,7 +1214,7 @@ Hausdorff space,https://ncatlab.org/nlab/show/Hausdorff+space,Q326908,Q326908,ye
 hearing the shape of a drum,https://ncatlab.org/nlab/show/hearing+the+shape+of+a+drum,Q5691670,Q5691670,yes,1,equal names,yes
 heat equation,https://ncatlab.org/nlab/show/heat+equation,Q6510488,Q6510488,yes,1,equal names,yes
 heat kernel,https://ncatlab.org/nlab/show/heat+kernel,Q3345669,Q3345669,yes,1,equal names,yes
-Heisenberg group,https://ncatlab.org/nlab/show/Heisenberg+group,Q1601337,Q1601337,yes,2,equal names,yes
+Heisenberg group,https://ncatlab.org/nlab/show/Heisenberg+group,Q1601337,Q1601337,yes,1,equal names,yes
 hemicompact space,https://ncatlab.org/nlab/show/hemicompact+space,Q5711485,Q5711485,yes,1,equal names,yes
 Henning Krause,https://ncatlab.org/nlab/show/Henning+Krause,Q44374576,,,,,
 Hensel's lemma,https://ncatlab.org/nlab/show/Hensel%27s+lemma,Q1424496,Q1424496,yes,1,equal names,yes
@@ -1227,7 +1227,7 @@ Hermite normal form,https://ncatlab.org/nlab/show/Hermite+normal+form,Q13650324,
 Hermitian form,https://ncatlab.org/nlab/show/Hermitian+form,Q3058204,Q3058204,yes,1,equal names,yes
 Hermitian manifold,https://ncatlab.org/nlab/show/Hermitian+manifold,Q5741935,Q5741935,yes,1,equal names,yes
 hermitian matrix,https://ncatlab.org/nlab/show/hermitian+matrix,Q652941,Q652941,yes,1,equal names,yes
-heterotic string theory,https://ncatlab.org/nlab/show/heterotic+string+theory,Q1140761,Q1140761,yes,2,title lookup,yes
+heterotic string theory,https://ncatlab.org/nlab/show/heterotic+string+theory,Q1140761,Q1140761,yes,1,title lookup,yes
 Heyting algebra,https://ncatlab.org/nlab/show/Heyting+algebra,Q1617044,Q1617044,yes,1,equal names,yes
 Heyting arithmetic,https://ncatlab.org/nlab/show/Heyting+arithmetic,Q5548813,Q5548813,yes,1,title lookup,yes
 hidden sector,https://ncatlab.org/nlab/show/hidden+sector,Q16919810,Q16919810,yes,1,equal names,yes
@@ -1245,7 +1245,7 @@ Hilbert cube,https://ncatlab.org/nlab/show/Hilbert+cube,Q1618171,Q1618171,yes,1,
 Hilbert manifold,https://ncatlab.org/nlab/show/Hilbert+manifold,Q3554824,Q3554824,yes,1,equal names,yes
 Hilbert modular form,https://ncatlab.org/nlab/show/Hilbert+modular+form,Q5761218,Q5761218,yes,1,equal names,yes
 Hilbert scheme,https://ncatlab.org/nlab/show/Hilbert+scheme,Q5761225,Q5761225,yes,1,equal names,yes
-Hilbert space,https://ncatlab.org/nlab/show/Hilbert+space,Q190056,Q190056,yes,2,equal names,yes
+Hilbert space,https://ncatlab.org/nlab/show/Hilbert+space,Q190056,Q190056,yes,1,equal names,yes
 Hilbert system,https://ncatlab.org/nlab/show/Hilbert+system,Q910361,Q910361,yes,1,title lookup,yes
 Hilbert's basis theorem,https://ncatlab.org/nlab/show/Hilbert%27s+basis+theorem,Q656645,Q656645,yes,1,equal names,yes
 Hilbert's fifth problem,https://ncatlab.org/nlab/show/Hilbert%27s+fifth+problem,Q3893331,Q3893331,yes,1,equal names,yes
@@ -1255,12 +1255,12 @@ Hilbert's sixth problem,https://ncatlab.org/nlab/show/Hilbert%27s+sixth+problem,
 Hilbert's Theorem 90,https://ncatlab.org/nlab/show/Hilbert%27s+Theorem+90,Q1420905,Q1420905,yes,1,equal names,yes
 Hirosi Ooguri,https://ncatlab.org/nlab/show/Hirosi+Ooguri,Q1620293,Q1620293,yes,1,title lookup,no
 Hitchin functional,https://ncatlab.org/nlab/show/Hitchin+functional,Q5871859,Q5871859,yes,1,title lookup,yes
-Hochschild cohomology,https://ncatlab.org/nlab/show/Hochschild+cohomology,Q1622047,Q1622047,yes,1,title lookup,yes
+Hochschild cohomology,https://ncatlab.org/nlab/show/Hochschild+cohomology,Q1622047,,,,,
 Hodge bundle,https://ncatlab.org/nlab/show/Hodge+bundle,Q5876053,Q5876053,yes,1,equal names,yes
 Hodge cycle,https://ncatlab.org/nlab/show/Hodge+cycle,Q5876056,Q5876056,yes,1,title lookup,yes
-Hodge star operator,https://ncatlab.org/nlab/show/Hodge+star+operator,Q1622692,Q1622692,yes,2,equal names,yes
-Hodge structure,https://ncatlab.org/nlab/show/Hodge+structure,Q4444341,Q4444341,yes,2,equal names,yes
-Hodge theory,https://ncatlab.org/nlab/show/Hodge+theory,Q1317202,Q1317202,yes,4,equal names,yes
+Hodge star operator,https://ncatlab.org/nlab/show/Hodge+star+operator,Q1622692,Q1622692,yes,1,equal names,yes
+Hodge structure,https://ncatlab.org/nlab/show/Hodge+structure,Q4444341,Q4444341,yes,1,equal names,yes
+Hodge theory,https://ncatlab.org/nlab/show/Hodge+theory,Q1317202,Q1317202,yes,1,equal names,yes
 Hodge–de Rham spectral sequence,https://ncatlab.org/nlab/show/Hodge%E2%80%93de+Rham+spectral+sequence,Q18207801,Q18207801,yes,1,equal names,yes
 HOL,https://ncatlab.org/nlab/show/HOL,Q17030435,Q355340,no,1,title lookup,no
 HOL Light,https://ncatlab.org/nlab/show/HOL+Light,Q5635438,Q5635438,yes,1,title lookup,yes
@@ -1282,7 +1282,7 @@ homological algebra,https://ncatlab.org/nlab/show/homological+algebra,Q579978,Q5
 homology sphere,https://ncatlab.org/nlab/show/homology+sphere,Q1502277,Q1502277,yes,1,equal names,yes
 homomorphism,https://ncatlab.org/nlab/show/homomorphism,Q215111,Q215111,yes,1,equal names,yes
 homotopical algebra,https://ncatlab.org/nlab/show/homotopical+algebra,Q5891810,Q5891810,yes,1,title lookup,no
-homotopy,https://ncatlab.org/nlab/show/homotopy,Q746083,Q746083,yes,3,equal names,yes
+homotopy,https://ncatlab.org/nlab/show/homotopy,Q746083,Q746083,yes,2,equal names,yes
 homotopy category,https://ncatlab.org/nlab/show/homotopy+category,Q14775269,Q14775269,yes,1,equal names,yes
 homotopy class,https://ncatlab.org/nlab/show/homotopy+class,Q91773244,Q91773244,yes,1,equal names,yes
 homotopy equivalence,https://ncatlab.org/nlab/show/homotopy+equivalence,Q1626409,Q1626409,yes,1,equal names,yes
@@ -1294,7 +1294,7 @@ homotopy lifting property,https://ncatlab.org/nlab/show/homotopy+lifting+propert
 homotopy sphere,https://ncatlab.org/nlab/show/homotopy+sphere,Q5891833,Q5891833,yes,1,equal names,yes
 homotopy theory,https://ncatlab.org/nlab/show/homotopy+theory,Q9357062,Q9357062,yes,1,title lookup,no
 homotopy type,https://ncatlab.org/nlab/show/homotopy+type,Q91772173,Q91772173,yes,1,equal names,yes
-homotopy type theory,https://ncatlab.org/nlab/show/homotopy+type+theory,Q5891840,Q5891840,yes,4,corrected,yes
+homotopy type theory,https://ncatlab.org/nlab/show/homotopy+type+theory,Q5891840,Q5891840,yes,1,corrected,yes
 Hopf algebra,https://ncatlab.org/nlab/show/Hopf+algebra,Q1627597,Q1627597,yes,1,equal names,yes
 Hopf algebroid,https://ncatlab.org/nlab/show/Hopf+algebroid,Q18207846,Q18207846,yes,1,equal names,yes
 Hopf construction,https://ncatlab.org/nlab/show/Hopf+construction,Q18350004,Q18350004,yes,1,equal names,yes
@@ -1368,11 +1368,11 @@ inhabited set,https://ncatlab.org/nlab/show/inhabited+set,Q6033616,Q6033616,yes,
 inhomogeneous cosmology,https://ncatlab.org/nlab/show/inhomogeneous+cosmology,Q6033847,Q6033847,yes,1,title lookup,yes
 initial object,https://ncatlab.org/nlab/show/initial+object,Q10535634,Q10535634,yes,1,equal names,yes
 initial value problem,https://ncatlab.org/nlab/show/initial+value+problem,Q10167591,Q10167591,yes,1,equal names,yes
-injective module,https://ncatlab.org/nlab/show/injective+module,Q2716519,Q2716519,yes,2,equal names,yes
+injective module,https://ncatlab.org/nlab/show/injective+module,Q2716519,Q2716519,yes,1,equal names,yes
 injective object,https://ncatlab.org/nlab/show/injective+object,Q1625040,Q1625040,yes,1,equal names,yes
 inner automorphism,https://ncatlab.org/nlab/show/inner+automorphism,Q1139583,Q1139583,yes,1,equal names,yes
 inner product space,https://ncatlab.org/nlab/show/inner+product+space,Q214159,Q214159,yes,1,equal names,yes
-instanton,https://ncatlab.org/nlab/show/instanton,Q1192916,Q1192916,yes,2,title lookup,yes
+instanton,https://ncatlab.org/nlab/show/instanton,Q1192916,Q1192916,yes,1,title lookup,yes
 integrable distribution of subspaces,https://ncatlab.org/nlab/show/integrable+distribution+of+subspaces,Q117309066,,,,,
 integrable system,https://ncatlab.org/nlab/show/integrable+system,Q1957758,Q1957758,yes,1,equal names,yes
 integral calculus,https://ncatlab.org/nlab/show/integral+calculus,Q150008,Q150008,yes,1,equal names,no
@@ -1400,9 +1400,9 @@ invariant theory,https://ncatlab.org/nlab/show/invariant+theory,Q1855669,Q185566
 inverse function theorem,https://ncatlab.org/nlab/show/inverse+function+theorem,Q931001,Q931001,yes,1,equal names,yes
 inverse Galois problem,https://ncatlab.org/nlab/show/inverse+Galois+problem,Q2358071,Q2358071,yes,1,equal names,yes
 inverse image,https://ncatlab.org/nlab/show/inverse+image,Q6060386,Q5637899,no,2,corrected,yes
-inverse limit,https://ncatlab.org/nlab/show/inverse+limit,Q2634828,Q2634828,yes,3,equal names,yes
-inverse semigroup,https://ncatlab.org/nlab/show/inverse+semigroup,Q3022118,Q3022118,yes,2,equal names,yes
-inverse trigonometric function,https://ncatlab.org/nlab/show/inverse+trigonometric+function,Q674533,Q674533,yes,3,equal names,yes
+inverse limit,https://ncatlab.org/nlab/show/inverse+limit,Q2634828,Q2634828,yes,2,equal names,yes
+inverse semigroup,https://ncatlab.org/nlab/show/inverse+semigroup,Q3022118,Q3022118,yes,1,equal names,yes
+inverse trigonometric function,https://ncatlab.org/nlab/show/inverse+trigonometric+function,Q674533,Q674533,yes,1,equal names,yes
 irreducible component,https://ncatlab.org/nlab/show/irreducible+component,Q6073574,Q6073574,yes,1,equal names,yes
 irreducible element,https://ncatlab.org/nlab/show/irreducible+element,Q2989575,Q2989575,yes,1,equal names,yes
 irreducible ideal,https://ncatlab.org/nlab/show/irreducible+ideal,Q17098198,Q17098198,yes,1,equal names,yes
@@ -1420,10 +1420,10 @@ isotopy,https://ncatlab.org/nlab/show/isotopy,Q13424747,Q62561074,no,1,equal nam
 iterated integral,https://ncatlab.org/nlab/show/iterated+integral,Q6094400,Q6094400,yes,1,title lookup,yes
 Ittay Weiss,https://ncatlab.org/nlab/show/Ittay+Weiss,Q57550897,,,,,
 Iwahori–Hecke algebra,https://ncatlab.org/nlab/show/Iwahori%E2%80%93Hecke+algebra,Q1012612,Q1012612,yes,1,equal names,yes
-Iwasawa algebra,https://ncatlab.org/nlab/show/Iwasawa+algebra,Q6100701,Q6100701,yes,2,equal names,yes
+Iwasawa algebra,https://ncatlab.org/nlab/show/Iwasawa+algebra,Q6100701,Q6100701,yes,1,equal names,yes
 Iwasawa decomposition,https://ncatlab.org/nlab/show/Iwasawa+decomposition,Q750099,Q750099,yes,1,equal names,yes
 Iwasawa theory,https://ncatlab.org/nlab/show/Iwasawa+theory,Q1392559,Q1392559,yes,1,title lookup,no
-J-homomorphism,https://ncatlab.org/nlab/show/J-homomorphism,Q6103838,Q6103838,yes,3,equal names,yes
+J-homomorphism,https://ncatlab.org/nlab/show/J-homomorphism,Q6103838,Q6103838,yes,1,equal names,yes
 j-invariant,https://ncatlab.org/nlab/show/j-invariant,Q287419,Q287419,yes,1,title lookup,yes
 Jacobi form,https://ncatlab.org/nlab/show/Jacobi+form,Q6119638,Q6119638,yes,1,equal names,yes
 Jacobi identity,https://ncatlab.org/nlab/show/Jacobi+identity,Q1151539,Q1151539,yes,1,equal names,yes
@@ -1431,14 +1431,14 @@ Jacobi triple product,https://ncatlab.org/nlab/show/Jacobi+triple+product,Q50739
 Jacobian,https://ncatlab.org/nlab/show/Jacobian,Q506041,Q506041,yes,1,title lookup,yes
 Jacobian conjecture,https://ncatlab.org/nlab/show/Jacobian+conjecture,Q2605695,Q2605695,yes,1,equal names,yes
 Jacobian variety,https://ncatlab.org/nlab/show/Jacobian+variety,Q845729,Q845729,yes,1,equal names,yes
-Jacobson radical,https://ncatlab.org/nlab/show/Jacobson+radical,Q1677769,Q1677769,yes,2,equal names,yes
+Jacobson radical,https://ncatlab.org/nlab/show/Jacobson+radical,Q1677769,Q1677769,yes,1,equal names,yes
 Jacobson ring,https://ncatlab.org/nlab/show/Jacobson+ring,Q2620920,Q2620920,yes,1,equal names,yes
 jet bundle,https://ncatlab.org/nlab/show/jet+bundle,Q6188933,Q6188933,yes,2,equal names,yes
 jet group,https://ncatlab.org/nlab/show/jet+group,Q17098315,Q17098315,yes,1,title lookup,yes
 join,https://ncatlab.org/nlab/show/join,Q11061460,Q11061460,yes,1,equal names,yes
 join of topological spaces,https://ncatlab.org/nlab/show/join+of+topological+spaces,Q3183033,,,,,
 Jones polynomial,https://ncatlab.org/nlab/show/Jones+polynomial,Q1528291,Q1528291,yes,1,equal names,yes
-Jordan algebra,https://ncatlab.org/nlab/show/Jordan+algebra,Q649977,Q649977,yes,2,equal names,yes
+Jordan algebra,https://ncatlab.org/nlab/show/Jordan+algebra,Q649977,Q649977,yes,1,equal names,yes
 Jordan curve theorem,https://ncatlab.org/nlab/show/Jordan+curve+theorem,Q260928,Q260928,yes,1,equal names,yes
 Josephson effect,https://ncatlab.org/nlab/show/Josephson+effect,Q764228,Q764228,yes,1,title lookup,yes
 Journal of Homotopy and Related Structures,https://ncatlab.org/nlab/show/Journal+of+Homotopy+and+Related+Structures,Q15428801,,,,,
@@ -1457,7 +1457,7 @@ Kan fibration,https://ncatlab.org/nlab/show/Kan+fibration,Q3915873,Q3915873,yes,
 Kan-Thurston theorem,https://ncatlab.org/nlab/show/Kan-Thurston+theorem,Q96385278,Q96385278,yes,1,equal names,yes
 Kantor-Koecher-Tits construction,https://ncatlab.org/nlab/show/Kantor-Koecher-Tits+construction,Q6365576,Q6365576,yes,1,equal names,yes
 kaon,https://ncatlab.org/nlab/show/kaon,Q843503,Q843503,yes,1,title lookup,yes
-Karoubi envelope,https://ncatlab.org/nlab/show/Karoubi+envelope,Q3055409,Q3055409,yes,2,title lookup,yes
+Karoubi envelope,https://ncatlab.org/nlab/show/Karoubi+envelope,Q3055409,Q3055409,yes,1,title lookup,yes
 Karoubian category,https://ncatlab.org/nlab/show/Karoubian+category,Q7254426,Q7254426,yes,1,title lookup,yes
 kernel,https://ncatlab.org/nlab/show/kernel,Q2920416,Q2920416,yes,1,corrected,yes
 Kervaire invariant,https://ncatlab.org/nlab/show/Kervaire+invariant,Q6394805,Q6394805,yes,1,title lookup,yes
@@ -1469,7 +1469,7 @@ Killing vector field,https://ncatlab.org/nlab/show/Killing+vector+field,Q1200279
 kilogram,https://ncatlab.org/nlab/show/kilogram,Q11570,Q11570,yes,1,title lookup,yes
 Kirby calculus,https://ncatlab.org/nlab/show/Kirby+calculus,Q5956316,Q5956316,yes,1,title lookup,yes
 Kirchhoff's laws,https://ncatlab.org/nlab/show/Kirchhoff%27s+laws,Q187672,Q11046107,no,1,title lookup,no
-KK-theory,https://ncatlab.org/nlab/show/KK-theory,Q6331703,Q6331703,yes,2,title lookup,yes
+KK-theory,https://ncatlab.org/nlab/show/KK-theory,Q6331703,Q6331703,yes,1,title lookup,yes
 Kleene algebra,https://ncatlab.org/nlab/show/Kleene+algebra,Q2634506,Q2634506,yes,1,equal names,yes
 Klein bottle,https://ncatlab.org/nlab/show/Klein+bottle,Q23638,Q23638,yes,1,equal names,yes
 Klein four-group,https://ncatlab.org/nlab/show/Klein+four-group,Q550593,Q550593,yes,1,equal names,yes
@@ -1478,7 +1478,7 @@ Klein quadric,https://ncatlab.org/nlab/show/Klein+quadric,Q6420195,Q6420195,yes,
 Kleinian group,https://ncatlab.org/nlab/show/Kleinian+group,Q4116484,Q4116484,yes,1,equal names,yes
 Kleisli category,https://ncatlab.org/nlab/show/Kleisli+category,Q1773982,Q1773982,yes,2,equal names,yes
 KMS state,https://ncatlab.org/nlab/show/KMS+state,Q3591812,Q3591812,yes,1,equal names,yes
-Knizhnik-Zamolodchikov equation,https://ncatlab.org/nlab/show/Knizhnik-Zamolodchikov+equation,Q6422663,Q6422663,yes,2,title lookup,yes
+Knizhnik-Zamolodchikov equation,https://ncatlab.org/nlab/show/Knizhnik-Zamolodchikov+equation,Q6422663,Q6422663,yes,1,title lookup,yes
 knot complement,https://ncatlab.org/nlab/show/knot+complement,Q2017498,Q2017498,yes,1,equal names,yes
 knot group,https://ncatlab.org/nlab/show/knot+group,Q1777486,Q1777486,yes,1,equal names,yes
 knot invariant,https://ncatlab.org/nlab/show/knot+invariant,Q1862434,Q1862434,yes,1,equal names,yes
@@ -1486,7 +1486,7 @@ Kobayashi-Hitchin correspondence,https://ncatlab.org/nlab/show/Kobayashi-Hitchin
 Kochen-Specker theorem,https://ncatlab.org/nlab/show/Kochen-Specker+theorem,Q528955,Q528955,yes,1,equal names,yes
 Kodaira embedding theorem,https://ncatlab.org/nlab/show/Kodaira+embedding+theorem,Q6425088,Q6425088,yes,1,equal names,yes
 Kodaira vanishing theorem,https://ncatlab.org/nlab/show/Kodaira+vanishing+theorem,Q2518048,Q2518048,yes,1,equal names,yes
-Kolmogorov complexity,https://ncatlab.org/nlab/show/Kolmogorov+complexity,Q1456811,Q1456811,yes,2,equal names,yes
+Kolmogorov complexity,https://ncatlab.org/nlab/show/Kolmogorov+complexity,Q1456811,Q1456811,yes,1,equal names,yes
 Koszul algebra,https://ncatlab.org/nlab/show/Koszul+algebra,Q6433697,Q6433697,yes,1,equal names,yes
 Koszul complex,https://ncatlab.org/nlab/show/Koszul+complex,Q6433699,Q6433699,yes,1,equal names,yes
 Koszul duality,https://ncatlab.org/nlab/show/Koszul+duality,Q16981474,Q16981474,yes,1,equal names,yes
@@ -1498,7 +1498,7 @@ Kruskal–Szekeres coordinates,https://ncatlab.org/nlab/show/Kruskal%E2%80%93Sze
 Kuiper's theorem,https://ncatlab.org/nlab/show/Kuiper%27s+theorem,Q6442276,Q6442276,yes,1,equal names,yes
 Kummer theory,https://ncatlab.org/nlab/show/Kummer+theory,Q1548483,Q1548483,yes,1,equal names,no
 Kähler differential,https://ncatlab.org/nlab/show/K%C3%A4hler+differential,Q1609490,Q1609490,yes,1,equal names,yes
-Kähler manifold,https://ncatlab.org/nlab/show/K%C3%A4hler+manifold,Q1353916,Q1353916,yes,4,equal names,yes
+Kähler manifold,https://ncatlab.org/nlab/show/K%C3%A4hler+manifold,Q1353916,Q1353916,yes,1,equal names,yes
 Kähler-Einstein manifold,https://ncatlab.org/nlab/show/K%C3%A4hler-Einstein+manifold,Q6453393,Q6453393,yes,1,equal names,yes
 Künneth theorem,https://ncatlab.org/nlab/show/K%C3%BCnneth+theorem,Q1307676,Q1307676,yes,1,equal names,yes
 L-function,https://ncatlab.org/nlab/show/L-function,Q1789063,Q1789063,yes,1,equal names,yes
@@ -1518,7 +1518,7 @@ Langevin equation,https://ncatlab.org/nlab/show/Langevin+equation,Q584537,Q58453
 Langlands dual group,https://ncatlab.org/nlab/show/Langlands+dual+group,Q6486188,Q6486188,yes,2,title lookup,yes
 Langlands program,https://ncatlab.org/nlab/show/Langlands+program,Q1393253,Q1393253,yes,2,title lookup,yes
 Laplace operator,https://ncatlab.org/nlab/show/Laplace+operator,Q203484,Q203484,yes,1,equal names,yes
-Laplace transform,https://ncatlab.org/nlab/show/Laplace+transform,Q199691,Q199691,yes,2,equal names,yes
+Laplace transform,https://ncatlab.org/nlab/show/Laplace+transform,Q199691,Q199691,yes,1,equal names,yes
 large cardinal,https://ncatlab.org/nlab/show/large+cardinal,Q1548262,Q1548262,yes,1,equal names,yes
 large gauge transformation,https://ncatlab.org/nlab/show/large+gauge+transformation,Q6489148,Q6489148,yes,1,title lookup,yes
 large set,https://ncatlab.org/nlab/show/large+set,Q6489176,,,,,
@@ -1530,7 +1530,7 @@ lattice of subgroups,https://ncatlab.org/nlab/show/lattice+of+subgroups,Q3538331
 Laurent polynomial,https://ncatlab.org/nlab/show/Laurent+polynomial,Q1701125,Q1701125,yes,1,equal names,yes
 Laurent series,https://ncatlab.org/nlab/show/Laurent+series,Q425432,Q425432,yes,1,equal names,yes
 Law of Cosines,https://ncatlab.org/nlab/show/Law+of+Cosines,Q164321,Q164321,yes,1,equal names,yes
-Lawvere theory,https://ncatlab.org/nlab/show/Lawvere+theory,Q6505076,Q6505076,yes,2,equal names,yes
+Lawvere theory,https://ncatlab.org/nlab/show/Lawvere+theory,Q6505076,Q6505076,yes,1,equal names,yes
 Lawvere's fixed point theorem,https://ncatlab.org/nlab/show/Lawvere%27s+fixed+point+theorem,Q15809744,Q15809744,yes,1,equal names,yes
 Lawvere-Tierney topology,https://ncatlab.org/nlab/show/Lawvere-Tierney+topology,Q30704544,Q30704544,yes,1,equal names,yes
 lax functor,https://ncatlab.org/nlab/show/lax+functor,Q18345526,Q18345526,yes,1,equal names,yes
@@ -1548,11 +1548,11 @@ Legendre transformation,https://ncatlab.org/nlab/show/Legendre+transformation,Q9
 Leibniz algebra,https://ncatlab.org/nlab/show/Leibniz+algebra,Q844980,Q844980,yes,1,equal names,yes
 length scale,https://ncatlab.org/nlab/show/length+scale,Q2477027,Q2477027,yes,1,title lookup,yes
 lens space,https://ncatlab.org/nlab/show/lens+space,Q2470499,Q2470499,yes,1,equal names,yes
-lepton,https://ncatlab.org/nlab/show/lepton,Q82586,Q82586,yes,2,title lookup,yes
+lepton,https://ncatlab.org/nlab/show/lepton,Q82586,Q82586,yes,1,title lookup,yes
 leptoquark,https://ncatlab.org/nlab/show/leptoquark,Q1758767,Q1758767,yes,1,title lookup,yes
 Leray spectral sequence,https://ncatlab.org/nlab/show/Leray+spectral+sequence,Q6528749,Q6528749,yes,1,equal names,yes
 Levi-Civita connection,https://ncatlab.org/nlab/show/Levi-Civita+connection,Q548675,Q548675,yes,1,equal names,yes
-Levi-Civita symbol,https://ncatlab.org/nlab/show/Levi-Civita+symbol,Q623761,Q623761,yes,2,equal names,yes
+Levi-Civita symbol,https://ncatlab.org/nlab/show/Levi-Civita+symbol,Q623761,Q623761,yes,1,equal names,yes
 lexicographic order,https://ncatlab.org/nlab/show/lexicographic+order,Q1144915,Q1144915,yes,1,title lookup,yes
 LHC,https://ncatlab.org/nlab/show/LHC,Q40605,Q40605,yes,1,title lookup,yes
 liar paradox,https://ncatlab.org/nlab/show/liar+paradox,Q33387,Q33387,yes,1,title lookup,yes
@@ -1566,7 +1566,7 @@ Lie bialgebra,https://ncatlab.org/nlab/show/Lie+bialgebra,Q6543812,Q6543812,yes,
 Lie bialgebroid,https://ncatlab.org/nlab/show/Lie+bialgebroid,Q25303680,Q25303680,yes,1,title lookup,yes
 Lie coalgebra,https://ncatlab.org/nlab/show/Lie+coalgebra,Q6543816,Q6543816,yes,1,equal names,yes
 Lie derivative,https://ncatlab.org/nlab/show/Lie+derivative,Q579267,Q579267,yes,2,equal names,yes
-Lie group,https://ncatlab.org/nlab/show/Lie+group,Q622679,Q622679,yes,3,equal names,yes
+Lie group,https://ncatlab.org/nlab/show/Lie+group,Q622679,Q622679,yes,1,equal names,yes
 Lie groupoid,https://ncatlab.org/nlab/show/Lie+groupoid,Q6543824,Q6543824,yes,1,equal names,yes
 Lie ideal,https://ncatlab.org/nlab/show/Lie+ideal,Q25488798,Q25488798,yes,1,shared words,yes
 Lie operad,https://ncatlab.org/nlab/show/Lie+operad,Q60792519,Q60792519,yes,1,equal names,yes
@@ -1574,21 +1574,21 @@ Lie theory,https://ncatlab.org/nlab/show/Lie+theory,Q357300,Q357300,yes,1,equal 
 lifted limit,https://ncatlab.org/nlab/show/lifted+limit,Q141066060,,,,,
 light,https://ncatlab.org/nlab/show/light,Q9128,Q9128,yes,1,corrected,yes
 light cone,https://ncatlab.org/nlab/show/light+cone,Q1137903,Q1137903,yes,1,equal names,yes
-limit,https://ncatlab.org/nlab/show/limit,Q1322614,Q1322614,yes,3,corrected,yes
+limit,https://ncatlab.org/nlab/show/limit,Q1322614,Q1322614,yes,1,corrected,yes
 limit of a function,https://ncatlab.org/nlab/show/limit+of+a+function,Q33540,Q33540,yes,1,equal names,yes
 limit point,https://ncatlab.org/nlab/show/limit+point,Q858223,Q858223,yes,1,corrected,yes
 Lindelöf topological space,https://ncatlab.org/nlab/show/Lindel%C3%B6f+topological+space,Q936155,Q936155,yes,1,title lookup,yes
 Lindström's theorem,https://ncatlab.org/nlab/show/Lindstr%C3%B6m%27s+theorem,Q2379128,Q2379128,yes,1,equal names,yes
-line bundle,https://ncatlab.org/nlab/show/line+bundle,Q1509762,Q1509762,yes,2,equal names,yes
+line bundle,https://ncatlab.org/nlab/show/line+bundle,Q1509762,Q1509762,yes,1,equal names,yes
 line integral,https://ncatlab.org/nlab/show/line+integral,Q467699,Q467699,yes,1,equal names,yes
 linear algebra,https://ncatlab.org/nlab/show/linear+algebra,Q82571,Q114728146,no,1,equal names,yes
-linear code,https://ncatlab.org/nlab/show/linear+code,Q1752667,Q1752667,yes,2,title lookup,yes
+linear code,https://ncatlab.org/nlab/show/linear+code,Q1752667,Q1752667,yes,1,title lookup,yes
 linear combination,https://ncatlab.org/nlab/show/linear+combination,Q27628,Q27628,yes,1,equal names,yes
 linear differential equation,https://ncatlab.org/nlab/show/linear+differential+equation,Q1129902,Q1129902,yes,1,equal names,yes
 linear equation,https://ncatlab.org/nlab/show/linear+equation,Q484637,Q484637,yes,1,corrected,yes
 linear functional,https://ncatlab.org/nlab/show/linear+functional,Q261527,Q261527,yes,1,equal names,yes
 linear isomorphism,https://ncatlab.org/nlab/show/linear+isomorphism,Q77873528,Q77873528,yes,1,equal names,yes
-linear logic,https://ncatlab.org/nlab/show/linear+logic,Q841728,Q841728,yes,2,title lookup,yes
+linear logic,https://ncatlab.org/nlab/show/linear+logic,Q841728,Q841728,yes,1,title lookup,yes
 linear representation,https://ncatlab.org/nlab/show/linear+representation,Q77978698,Q77978698,yes,1,equal names,yes
 linear subspace,https://ncatlab.org/nlab/show/linear+subspace,Q728435,Q728435,yes,1,equal names,yes
 link invariant,https://ncatlab.org/nlab/show/link+invariant,Q117195469,Q117195469,yes,1,equal names,yes
@@ -1602,7 +1602,7 @@ local diffeomorphism,https://ncatlab.org/nlab/show/local+diffeomorphism,Q2276721
 local field,https://ncatlab.org/nlab/show/local+field,Q1868517,Q1868517,yes,1,equal names,yes
 local homeomorphism,https://ncatlab.org/nlab/show/local+homeomorphism,Q1052761,Q1052761,yes,1,equal names,yes
 local quantum field theory,https://ncatlab.org/nlab/show/local+quantum+field+theory,Q602011,Q602011,yes,3,title lookup,yes
-local ring,https://ncatlab.org/nlab/show/local+ring,Q1142704,Q1142704,yes,2,equal names,yes
+local ring,https://ncatlab.org/nlab/show/local+ring,Q1142704,Q1142704,yes,1,equal names,yes
 local system,https://ncatlab.org/nlab/show/local+system,Q6664565,Q6664565,yes,1,equal names,yes
 local trivialization,https://ncatlab.org/nlab/show/local+trivialization,Q123472470,Q123472470,yes,1,equal names,yes
 localization of a module,https://ncatlab.org/nlab/show/localization+of+a+module,Q6664609,Q6664609,yes,1,equal names,yes
@@ -1617,17 +1617,17 @@ locally presentable category,https://ncatlab.org/nlab/show/locally+presentable+c
 locally ringed topological space,https://ncatlab.org/nlab/show/locally+ringed+topological+space,Q91438488,Q91438488,yes,1,shared words,yes
 logarithm,https://ncatlab.org/nlab/show/logarithm,Q11197,Q11197,yes,1,equal names,yes
 logarithmic integral function,https://ncatlab.org/nlab/show/logarithmic+integral+function,Q1350206,Q1350206,yes,1,shared words,yes
-logic gate,https://ncatlab.org/nlab/show/logic+gate,Q170451,Q170451,yes,2,corrected,yes
+logic gate,https://ncatlab.org/nlab/show/logic+gate,Q170451,Q170451,yes,1,corrected,yes
 logical conjunction,https://ncatlab.org/nlab/show/logical+conjunction,Q191081,Q191081,yes,1,equal names,yes
 logical connective,https://ncatlab.org/nlab/show/logical+connective,Q211790,Q211790,yes,1,title lookup,yes
 logical equivalence,https://ncatlab.org/nlab/show/logical+equivalence,Q220433,Q220433,yes,1,equal names,yes
 logical framework,https://ncatlab.org/nlab/show/logical+framework,Q6667502,Q6667502,yes,1,title lookup,yes
-logical graph,https://ncatlab.org/nlab/show/logical+graph,Q6667503,Q1383836,no,1,title lookup,yes
-logical topology,https://ncatlab.org/nlab/show/logical+topology,Q6667507,Q145490,no,1,title lookup,yes
+logical graph,https://ncatlab.org/nlab/show/logical+graph,Q6667503,Q6667503,yes,1,corrected,yes
+logical topology,https://ncatlab.org/nlab/show/logical+topology,Q6667507,,,,,
 logos (in philosophy),https://ncatlab.org/nlab/show/logos+%28in+philosophy%29,Q180832,,,,,
 long line,https://ncatlab.org/nlab/show/long+line,Q1804923,Q1804923,yes,1,equal names,yes
 loop group,https://ncatlab.org/nlab/show/loop+group,Q6675827,Q6675827,yes,1,equal names,yes
-loop space,https://ncatlab.org/nlab/show/loop+space,Q2066070,Q2066070,yes,2,equal names,yes
+loop space,https://ncatlab.org/nlab/show/loop+space,Q2066070,Q2066070,yes,1,equal names,yes
 Lorentz force,https://ncatlab.org/nlab/show/Lorentz+force,Q172137,Q172137,yes,1,title lookup,yes
 Lorentz group,https://ncatlab.org/nlab/show/Lorentz+group,Q1334417,Q1334417,yes,1,title lookup,yes
 Lorenz gauge,https://ncatlab.org/nlab/show/Lorenz+gauge,Q1203816,Q1203816,yes,1,title lookup,yes
@@ -1636,7 +1636,7 @@ LSZ reduction formula,https://ncatlab.org/nlab/show/LSZ+reduction+formula,Q26744
 Luc Illusie,https://ncatlab.org/nlab/show/Luc+Illusie,Q370871,Q370871,yes,1,title lookup,no
 Lévy hierarchy,https://ncatlab.org/nlab/show/L%C3%A9vy+hierarchy,Q6711217,Q6711217,yes,1,title lookup,yes
 Löb's theorem,https://ncatlab.org/nlab/show/L%C3%B6b%27s+theorem,Q204884,Q204884,yes,1,equal names,yes
-M-theory,https://ncatlab.org/nlab/show/M-theory,Q232184,Q232184,yes,2,title lookup,yes
+M-theory,https://ncatlab.org/nlab/show/M-theory,Q232184,Q232184,yes,1,title lookup,yes
 M2-brane,https://ncatlab.org/nlab/show/M2-brane,Q15579580,Q15579580,yes,1,title lookup,yes
 M5-brane,https://ncatlab.org/nlab/show/M5-brane,Q28649150,Q28649150,yes,1,title lookup,yes
 M9-brane,https://ncatlab.org/nlab/show/M9-brane,Q135484876,,,,,
@@ -1649,9 +1649,9 @@ Majorana spinor,https://ncatlab.org/nlab/show/Majorana+spinor,Q21086905,Q2108690
 Malament–Hogarth spacetime,https://ncatlab.org/nlab/show/Malament%E2%80%93Hogarth+spacetime,Q6741225,Q6741225,yes,1,equal names,yes
 Mandelbrot set,https://ncatlab.org/nlab/show/Mandelbrot+set,Q257,Q257,yes,1,equal names,yes
 manifold with boundary,https://ncatlab.org/nlab/show/manifold+with+boundary,Q1333611,Q1333611,yes,1,equal names,yes
-mapping class group,https://ncatlab.org/nlab/show/mapping+class+group,Q3845212,Q3845212,yes,2,equal names,yes
-mapping cone,https://ncatlab.org/nlab/show/mapping+cone,Q306560,Q306560,yes,2,equal names,yes
-mapping cylinder,https://ncatlab.org/nlab/show/mapping+cylinder,Q1014869,Q1014869,yes,2,equal names,yes
+mapping class group,https://ncatlab.org/nlab/show/mapping+class+group,Q3845212,Q3845212,yes,1,equal names,yes
+mapping cone,https://ncatlab.org/nlab/show/mapping+cone,Q306560,Q306560,yes,1,equal names,yes
+mapping cylinder,https://ncatlab.org/nlab/show/mapping+cylinder,Q1014869,Q1014869,yes,1,equal names,yes
 Markov chain,https://ncatlab.org/nlab/show/Markov+chain,Q176645,Q176645,yes,1,equal names,yes
 Markov's principle,https://ncatlab.org/nlab/show/Markov%27s+principle,Q3922074,Q3922074,yes,1,equal names,yes
 Maschke's theorem,https://ncatlab.org/nlab/show/Maschke%27s+theorem,Q656198,Q656198,yes,1,equal names,yes
@@ -1686,12 +1686,12 @@ Meaning and Necessity,https://ncatlab.org/nlab/show/Meaning+and+Necessity,Q68036
 measurable cardinal,https://ncatlab.org/nlab/show/measurable+cardinal,Q925445,Q925445,yes,1,equal names,yes
 measurable function,https://ncatlab.org/nlab/show/measurable+function,Q516776,Q516776,yes,1,equal names,yes
 measurable space,https://ncatlab.org/nlab/show/measurable+space,Q3058218,Q3058218,yes,1,equal names,yes
-measurable subset,https://ncatlab.org/nlab/show/measurable+subset,Q3054889,Q192276,no,1,title lookup,yes
+measurable subset,https://ncatlab.org/nlab/show/measurable+subset,Q3054889,Q3054889,yes,1,corrected,yes
 measure space,https://ncatlab.org/nlab/show/measure+space,Q3058212,Q3058212,yes,1,equal names,yes
 measure theory,https://ncatlab.org/nlab/show/measure+theory,Q15614122,Q15614122,yes,2,equal names,no
-measurement,https://ncatlab.org/nlab/show/measurement,Q12453,Q12453,yes,2,title lookup,yes
+measurement,https://ncatlab.org/nlab/show/measurement,Q12453,Q12453,yes,1,title lookup,yes
 measuring coalgebra,https://ncatlab.org/nlab/show/measuring+coalgebra,Q17098815,Q17098815,yes,1,title lookup,yes
-mechanical system,https://ncatlab.org/nlab/show/mechanical+system,Q15297198,Q11019,no,1,title lookup,yes
+mechanical system,https://ncatlab.org/nlab/show/mechanical+system,Q15297198,Q15297198,yes,1,corrected,yes
 meet,https://ncatlab.org/nlab/show/meet,Q117713552,Q117713552,yes,1,equal names,yes
 Mellin transform,https://ncatlab.org/nlab/show/Mellin+transform,Q606934,Q606934,yes,1,equal names,yes
 mereology,https://ncatlab.org/nlab/show/mereology,Q1194916,Q1194916,yes,1,title lookup,yes
@@ -1706,8 +1706,8 @@ metaphysics,https://ncatlab.org/nlab/show/metaphysics,Q35277,Q35277,yes,1,title 
 metaplectic group,https://ncatlab.org/nlab/show/metaplectic+group,Q17098877,Q17098877,yes,1,equal names,yes
 metaplectic structure,https://ncatlab.org/nlab/show/metaplectic+structure,Q6823154,Q6823154,yes,1,equal names,yes
 metric Lie algebra,https://ncatlab.org/nlab/show/metric+Lie+algebra,Q7268353,Q7268353,yes,1,corrected,yes
-metric space,https://ncatlab.org/nlab/show/metric+space,Q180953,Q180953,yes,3,equal names,yes
-MeV,https://ncatlab.org/nlab/show/MeV,Q72081071,Q83327,no,4,title lookup,yes
+metric space,https://ncatlab.org/nlab/show/metric+space,Q180953,Q180953,yes,1,equal names,yes
+MeV,https://ncatlab.org/nlab/show/MeV,Q72081071,Q83327,no,3,title lookup,yes
 Michelson-Morley experiment,https://ncatlab.org/nlab/show/Michelson-Morley+experiment,Q154844,Q154844,yes,1,title lookup,yes
 microbundle,https://ncatlab.org/nlab/show/microbundle,Q6839294,Q6839294,yes,1,title lookup,yes
 microlocal analysis,https://ncatlab.org/nlab/show/microlocal+analysis,Q430450,Q430450,yes,1,equal names,no
@@ -1720,9 +1720,9 @@ Minkowski metric,https://ncatlab.org/nlab/show/Minkowski+metric,Q3333766,Q333376
 mirror symmetry,https://ncatlab.org/nlab/show/mirror+symmetry,Q5914418,Q5914418,yes,1,equal names,yes
 Mod,https://ncatlab.org/nlab/show/Mod,Q5051857,,,,,
 modal logic,https://ncatlab.org/nlab/show/modal+logic,Q210841,Q210841,yes,1,equal names,yes
-model category,https://ncatlab.org/nlab/show/model+category,Q1941896,Q1941896,yes,2,equal names,yes
+model category,https://ncatlab.org/nlab/show/model+category,Q1941896,Q1941896,yes,1,equal names,yes
 model complete theory,https://ncatlab.org/nlab/show/model+complete+theory,Q6888319,Q6888319,yes,1,corrected,yes
-model theory,https://ncatlab.org/nlab/show/model+theory,Q467606,Q467606,yes,2,equal names,yes
+model theory,https://ncatlab.org/nlab/show/model+theory,Q467606,Q467606,yes,1,equal names,yes
 modular arithmetic,https://ncatlab.org/nlab/show/modular+arithmetic,Q319400,Q319400,yes,2,equal names,no
 modular curve,https://ncatlab.org/nlab/show/modular+curve,Q3001220,Q3001220,yes,1,equal names,yes
 modular form,https://ncatlab.org/nlab/show/modular+form,Q870797,Q870797,yes,1,equal names,yes
@@ -1731,7 +1731,7 @@ modular lattice,https://ncatlab.org/nlab/show/modular+lattice,Q1538614,Q1538614,
 modular theory,https://ncatlab.org/nlab/show/modular+theory,Q7818977,,,,,
 module,https://ncatlab.org/nlab/show/module,Q18848,Q18848,yes,1,equal names,yes
 module spectrum,https://ncatlab.org/nlab/show/module+spectrum,Q85786018,Q85786018,yes,1,title lookup,yes
-moduli space,https://ncatlab.org/nlab/show/moduli+space,Q845677,Q845677,yes,3,equal names,yes
+moduli space,https://ncatlab.org/nlab/show/moduli+space,Q845677,Q845677,yes,1,equal names,yes
 moduli stack of elliptic curves,https://ncatlab.org/nlab/show/moduli+stack+of+elliptic+curves,Q25305078,Q25305078,yes,1,equal names,yes
 moduli stack of formal groups,https://ncatlab.org/nlab/show/moduli+stack+of+formal+groups,Q17126469,,,,,
 modus ponens,https://ncatlab.org/nlab/show/modus+ponens,Q655742,Q655742,yes,1,title lookup,yes
@@ -1741,22 +1741,22 @@ molecule,https://ncatlab.org/nlab/show/molecule,Q11369,Q11369,yes,1,title lookup
 moment,https://ncatlab.org/nlab/show/moment,Q638982,Q638982,yes,1,corrected,yes
 moment of inertia,https://ncatlab.org/nlab/show/moment+of+inertia,Q165618,Q165618,yes,1,equal names,yes
 momentum,https://ncatlab.org/nlab/show/momentum,Q41273,Q41273,yes,1,corrected,yes
-monad,https://ncatlab.org/nlab/show/monad,Q1630568,Q1630568,yes,5,corrected,yes
+monad,https://ncatlab.org/nlab/show/monad,Q1630568,Q1630568,yes,1,corrected,yes
 monad (in computer science),https://ncatlab.org/nlab/show/monad+%28in+computer+science%29,Q1579914,,,,,
 monad transformer,https://ncatlab.org/nlab/show/monad+transformer,Q6897853,Q6897853,yes,1,title lookup,yes
-monadic functor,https://ncatlab.org/nlab/show/monadic+functor,Q140914670,Q1630568,no,5,title lookup,yes
+monadic functor,https://ncatlab.org/nlab/show/monadic+functor,Q140914670,Q140914670,yes,1,corrected,yes
 monadicity theorem,https://ncatlab.org/nlab/show/monadicity+theorem,Q4878586,,,,,
 monic polynomial,https://ncatlab.org/nlab/show/monic+polynomial,Q3099696,Q3099696,yes,1,equal names,yes
 monodromy,https://ncatlab.org/nlab/show/monodromy,Q543956,Q543956,yes,1,equal names,yes
 monoid,https://ncatlab.org/nlab/show/monoid,Q208237,Q208237,yes,1,equal names,yes
 monoid in a monoidal category,https://ncatlab.org/nlab/show/monoid+in+a+monoidal+category,Q2785361,,,,,
 monoidal adjunction,https://ncatlab.org/nlab/show/monoidal+adjunction,Q6901641,Q6901641,yes,1,title lookup,yes
-monoidal category,https://ncatlab.org/nlab/show/monoidal+category,Q1945014,Q1945014,yes,3,equal names,yes
+monoidal category,https://ncatlab.org/nlab/show/monoidal+category,Q1945014,Q1945014,yes,1,equal names,yes
 monoidal functor,https://ncatlab.org/nlab/show/monoidal+functor,Q6901642,Q6901642,yes,1,equal names,yes
 monoidal monad,https://ncatlab.org/nlab/show/monoidal+monad,Q6901645,Q6901645,yes,1,title lookup,yes
-monoidal natural transformation,https://ncatlab.org/nlab/show/monoidal+natural+transformation,Q6901644,Q6901644,yes,2,corrected,yes
+monoidal natural transformation,https://ncatlab.org/nlab/show/monoidal+natural+transformation,Q6901644,Q6901644,yes,1,corrected,yes
 monomial,https://ncatlab.org/nlab/show/monomial,Q243723,Q243723,yes,1,equal names,yes
-monomorphism,https://ncatlab.org/nlab/show/monomorphism,Q1945067,Q1945067,yes,4,equal names,yes
+monomorphism,https://ncatlab.org/nlab/show/monomorphism,Q1945067,Q1945067,yes,1,equal names,yes
 Monsky-Washnitzer cohomology,https://ncatlab.org/nlab/show/Monsky-Washnitzer+cohomology,Q6902593,Q6902593,yes,1,title lookup,yes
 Monster group,https://ncatlab.org/nlab/show/Monster+group,Q392663,Q392663,yes,1,equal names,yes
 Monster vertex operator algebra,https://ncatlab.org/nlab/show/Monster+vertex+operator+algebra,Q6902858,,,,,
@@ -1766,7 +1766,7 @@ Morava K-theory,https://ncatlab.org/nlab/show/Morava+K-theory,Q6909307,Q6909307,
 Morita equivalence,https://ncatlab.org/nlab/show/Morita+equivalence,Q6912366,Q6912366,yes,1,title lookup,yes
 morphism,https://ncatlab.org/nlab/show/morphism,Q1948412,Q1948412,yes,2,equal names,yes
 morphism of finite type,https://ncatlab.org/nlab/show/morphism+of+finite+type,Q112108702,Q112108702,yes,1,equal names,yes
-morphism of schemes,https://ncatlab.org/nlab/show/morphism+of+schemes,Q25303616,Q25303616,yes,2,equal names,yes
+morphism of schemes,https://ncatlab.org/nlab/show/morphism+of+schemes,Q25303616,Q25303616,yes,1,equal names,yes
 Morse function,https://ncatlab.org/nlab/show/Morse+function,Q4493451,Q4493451,yes,1,equal names,yes
 Morse homology,https://ncatlab.org/nlab/show/Morse+homology,Q3139850,Q3139850,yes,1,equal names,yes
 Morse potential,https://ncatlab.org/nlab/show/Morse+potential,Q1783557,Q1783557,yes,1,equal names,yes
@@ -1799,12 +1799,12 @@ Nash embedding theorem,https://ncatlab.org/nlab/show/Nash+embedding+theorem,Q130
 Nash equilibrium,https://ncatlab.org/nlab/show/Nash+equilibrium,Q23389,Q23389,yes,1,equal names,yes
 natural bundle,https://ncatlab.org/nlab/show/natural+bundle,Q36775500,Q36775500,yes,1,title lookup,yes
 natural deduction,https://ncatlab.org/nlab/show/natural+deduction,Q1572108,Q1572108,yes,1,title lookup,yes
-natural isomorphism,https://ncatlab.org/nlab/show/natural+isomorphism,Q110535030,Q110535030,yes,1,equal names,yes
+natural isomorphism,https://ncatlab.org/nlab/show/natural+isomorphism,Q110535030,Q110535030,yes,2,equal names,yes
 natural numbers object,https://ncatlab.org/nlab/show/natural+numbers+object,Q6980740,Q6980740,yes,1,title lookup,yes
-natural transformation,https://ncatlab.org/nlab/show/natural+transformation,Q1442189,Q1442189,yes,6,equal names,yes
+natural transformation,https://ncatlab.org/nlab/show/natural+transformation,Q1442189,Q1442189,yes,1,equal names,yes
 Navier-Stokes equation,https://ncatlab.org/nlab/show/Navier-Stokes+equation,Q201321,Q201321,yes,1,title lookup,yes
-neighborhood,https://ncatlab.org/nlab/show/neighborhood,Q2478475,Q2478475,yes,2,equal names,yes
-nerve,https://ncatlab.org/nlab/show/nerve,Q17099363,Q17099363,yes,3,corrected,yes
+neighborhood,https://ncatlab.org/nlab/show/neighborhood,Q2478475,Q2478475,yes,1,equal names,yes
+nerve,https://ncatlab.org/nlab/show/nerve,Q17099363,Q17099363,yes,1,corrected,yes
 nerve theorem,https://ncatlab.org/nlab/show/nerve+theorem,Q78344221,Q78344221,yes,1,equal names,yes
 neutrino,https://ncatlab.org/nlab/show/neutrino,Q2126,Q2126,yes,1,title lookup,yes
 neutron,https://ncatlab.org/nlab/show/neutron,Q2348,Q2348,yes,1,title lookup,yes
@@ -1822,17 +1822,17 @@ no-cloning theorem,https://ncatlab.org/nlab/show/no-cloning+theorem,Q1751823,Q17
 no-go theorem,https://ncatlab.org/nlab/show/no-go+theorem,Q2914432,Q2914432,yes,1,equal names,yes
 no-hair theorem,https://ncatlab.org/nlab/show/no-hair+theorem,Q1376515,Q1376515,yes,1,equal names,yes
 Noether's theorem,https://ncatlab.org/nlab/show/Noether%27s+theorem,Q578555,Q578555,yes,1,corrected,yes
-Noetherian module,https://ncatlab.org/nlab/show/Noetherian+module,Q2444982,Q2444982,yes,2,equal names,yes
+Noetherian module,https://ncatlab.org/nlab/show/Noetherian+module,Q2444982,Q2444982,yes,1,equal names,yes
 noetherian ring,https://ncatlab.org/nlab/show/noetherian+ring,Q582271,Q582271,yes,1,equal names,yes
 noetherian scheme,https://ncatlab.org/nlab/show/noetherian+scheme,Q3475675,Q3475675,yes,1,equal names,yes
 noetherian topological space,https://ncatlab.org/nlab/show/noetherian+topological+space,Q590554,Q590554,yes,1,equal names,yes
 non-abelian group,https://ncatlab.org/nlab/show/non-abelian+group,Q592651,Q592651,yes,1,equal names,yes
-non-Hausdorff manifold,https://ncatlab.org/nlab/show/non-Hausdorff+manifold,Q7048762,Q7048762,yes,2,equal names,yes
-nonabelian cohomology,https://ncatlab.org/nlab/show/nonabelian+cohomology,Q16937600,Q16937600,yes,2,equal names,yes
+non-Hausdorff manifold,https://ncatlab.org/nlab/show/non-Hausdorff+manifold,Q7048762,Q7048762,yes,1,equal names,yes
+nonabelian cohomology,https://ncatlab.org/nlab/show/nonabelian+cohomology,Q16937600,Q16937600,yes,1,equal names,yes
 nonassociative algebra,https://ncatlab.org/nlab/show/nonassociative+algebra,Q4391941,Q4391941,yes,1,equal names,yes
 nonassociative ring,https://ncatlab.org/nlab/show/nonassociative+ring,Q13512116,Q13512116,yes,1,equal names,yes
 noncommutative algebra,https://ncatlab.org/nlab/show/noncommutative+algebra,Q61793851,Q61793851,yes,2,corrected,yes
-noncommutative algebraic geometry,https://ncatlab.org/nlab/show/noncommutative+algebraic+geometry,Q7049219,Q7049219,yes,2,title lookup,yes
+noncommutative algebraic geometry,https://ncatlab.org/nlab/show/noncommutative+algebraic+geometry,Q7049219,Q7049219,yes,1,title lookup,yes
 noncommutative geometry,https://ncatlab.org/nlab/show/noncommutative+geometry,Q2746792,Q2746792,yes,1,title lookup,no
 noncommutative projective geometry,https://ncatlab.org/nlab/show/noncommutative+projective+geometry,Q18354167,Q18354167,yes,1,title lookup,no
 noncommutative residue,https://ncatlab.org/nlab/show/noncommutative+residue,Q7049226,Q7049226,yes,1,title lookup,yes
@@ -1843,11 +1843,11 @@ nonstandard analysis in topology,https://ncatlab.org/nlab/show/nonstandard+analy
 nonstandard model of arithmetic,https://ncatlab.org/nlab/show/nonstandard+model+of+arithmetic,Q3318130,Q3318130,yes,1,title lookup,yes
 nonunital ring,https://ncatlab.org/nlab/show/nonunital+ring,Q17102802,Q17102802,yes,2,title lookup,yes
 norm residue isomorphism theorem,https://ncatlab.org/nlab/show/norm+residue+isomorphism+theorem,Q7051622,Q7051622,yes,1,equal names,yes
-normal bundle,https://ncatlab.org/nlab/show/normal+bundle,Q2370925,Q2370925,yes,2,equal names,yes
+normal bundle,https://ncatlab.org/nlab/show/normal+bundle,Q2370925,Q2370925,yes,1,equal names,yes
 normal field extension,https://ncatlab.org/nlab/show/normal+field+extension,Q2331395,Q2331395,yes,1,title lookup,yes
 normal modal logic,https://ncatlab.org/nlab/show/normal+modal+logic,Q840226,Q840226,yes,1,equal names,yes
 normal operator,https://ncatlab.org/nlab/show/normal+operator,Q854946,Q854946,yes,1,equal names,yes
-normal space,https://ncatlab.org/nlab/show/normal+space,Q1071795,Q1071795,yes,2,equal names,yes
+normal space,https://ncatlab.org/nlab/show/normal+space,Q1071795,Q1071795,yes,1,equal names,yes
 normal subgroup,https://ncatlab.org/nlab/show/normal+subgroup,Q743179,Q743179,yes,1,equal names,yes
 normal vector,https://ncatlab.org/nlab/show/normal+vector,Q56353263,Q56353263,yes,1,equal names,yes
 normalizer,https://ncatlab.org/nlab/show/normalizer,Q1761121,Q1761121,yes,1,equal names,yes
@@ -1867,7 +1867,7 @@ null hypothesis,https://ncatlab.org/nlab/show/null+hypothesis,Q628374,Q628374,ye
 null result,https://ncatlab.org/nlab/show/null+result,Q3457924,Q3457924,yes,1,title lookup,yes
 numerical analysis,https://ncatlab.org/nlab/show/numerical+analysis,Q11216,Q11216,yes,1,title lookup,no
 NuPRL,https://ncatlab.org/nlab/show/NuPRL,Q22907407,Q22907407,yes,1,title lookup,yes
-object,https://ncatlab.org/nlab/show/object,Q10340026,Q719395,no,3,title lookup,yes
+object,https://ncatlab.org/nlab/show/object,Q10340026,,,,,
 objective idealism,https://ncatlab.org/nlab/show/objective+idealism,Q2011812,Q2011812,yes,1,title lookup,yes
 octahedral group,https://ncatlab.org/nlab/show/octahedral+group,Q10686891;Q2017567,Q2017567,yes,1,corrected,yes
 octahedron,https://ncatlab.org/nlab/show/octahedron,Q188884,Q188884,yes,1,equal names,yes
@@ -1880,7 +1880,7 @@ Open Logic Project,https://ncatlab.org/nlab/show/Open+Logic+Project,Q99732303,,,
 open map,https://ncatlab.org/nlab/show/open+map,Q56653513,Q56653513,yes,1,equal names,yes
 open quantum system,https://ncatlab.org/nlab/show/open+quantum+system,Q2495111,Q2495111,yes,1,title lookup,yes
 open subscheme,https://ncatlab.org/nlab/show/open+subscheme,Q123172161,Q123172161,yes,1,equal names,yes
-operad,https://ncatlab.org/nlab/show/operad,Q842072,Q842072,yes,7,equal names,yes
+operad,https://ncatlab.org/nlab/show/operad,Q842072,Q842072,yes,2,equal names,yes
 operational semantics,https://ncatlab.org/nlab/show/operational+semantics,Q1930895,Q1930895,yes,1,title lookup,yes
 operator algebra,https://ncatlab.org/nlab/show/operator+algebra,Q1892554,Q1892554,yes,1,equal names,yes
 operator K-theory,https://ncatlab.org/nlab/show/operator+K-theory,Q7097836,Q7097836,yes,1,corrected,yes
@@ -1889,7 +1889,7 @@ operator topology,https://ncatlab.org/nlab/show/operator+topology,Q2026614,Q2026
 opetope,https://ncatlab.org/nlab/show/opetope,Q48970630,Q48970630,yes,1,title lookup,yes
 opposite category,https://ncatlab.org/nlab/show/opposite+category,Q7098616,Q7098616,yes,1,equal names,yes
 optics,https://ncatlab.org/nlab/show/optics,Q14620,Q14620,yes,1,title lookup,yes
-orbifold,https://ncatlab.org/nlab/show/orbifold,Q40460,Q40460,yes,3,equal names,yes
+orbifold,https://ncatlab.org/nlab/show/orbifold,Q40460,Q40460,yes,1,equal names,yes
 orbit,https://ncatlab.org/nlab/show/orbit,Q17859776,Q17859776,yes,1,corrected,yes
 orbit method,https://ncatlab.org/nlab/show/orbit+method,Q7100049,Q7100049,yes,1,equal names,yes
 order of a group,https://ncatlab.org/nlab/show/order+of+a+group,Q589491,Q18408315,no,1,turned around of,yes
@@ -1899,8 +1899,8 @@ ordered field,https://ncatlab.org/nlab/show/ordered+field,Q909412,Q909412,yes,1,
 ordered group,https://ncatlab.org/nlab/show/ordered+group,Q2715875,Q2715875,yes,1,equal names,yes
 ordered pair,https://ncatlab.org/nlab/show/ordered+pair,Q191290,Q191290,yes,2,equal names,yes
 ordinal analysis,https://ncatlab.org/nlab/show/ordinal+analysis,Q7100782,Q7100782,yes,1,title lookup,no
-ordinal arithmetic,https://ncatlab.org/nlab/show/ordinal+arithmetic,Q1142215,Q1142215,yes,2,title lookup,yes
-Ore condition,https://ncatlab.org/nlab/show/Ore+condition,Q986499,Q986499,yes,2,equal names,yes
+ordinal arithmetic,https://ncatlab.org/nlab/show/ordinal+arithmetic,Q1142215,Q1142215,yes,1,title lookup,yes
+Ore condition,https://ncatlab.org/nlab/show/Ore+condition,Q986499,Q986499,yes,1,equal names,yes
 Ore extension,https://ncatlab.org/nlab/show/Ore+extension,Q7100975,Q7100975,yes,1,equal names,yes
 oriented graph,https://ncatlab.org/nlab/show/oriented+graph,Q94250127,Q94250127,yes,1,equal names,yes
 orientifold,https://ncatlab.org/nlab/show/orientifold,Q3356307,Q3356307,yes,1,title lookup,yes
@@ -1920,7 +1920,7 @@ parabolic geometry,https://ncatlab.org/nlab/show/parabolic+geometry,Q7133733,Q71
 paraconsistent logic,https://ncatlab.org/nlab/show/paraconsistent+logic,Q426592,Q426592,yes,1,equal names,yes
 parallel postulate,https://ncatlab.org/nlab/show/parallel+postulate,Q207014,Q207014,yes,1,equal names,yes
 parallel transport,https://ncatlab.org/nlab/show/parallel+transport,Q1814838,Q1814838,yes,1,equal names,yes
-parastatistics,https://ncatlab.org/nlab/show/parastatistics,Q7136015,Q7136015,yes,2,title lookup,yes
+parastatistics,https://ncatlab.org/nlab/show/parastatistics,Q7136015,Q7136015,yes,1,title lookup,yes
 pariah group,https://ncatlab.org/nlab/show/pariah+group,Q278338,Q278338,yes,1,equal names,yes
 Parseval's theorem,https://ncatlab.org/nlab/show/Parseval%27s+theorem,Q1443036,Q1443036,yes,1,equal names,yes
 partial equivalence relation,https://ncatlab.org/nlab/show/partial+equivalence+relation,Q7140366,Q7140366,yes,1,title lookup,yes
@@ -1934,7 +1934,7 @@ partition of unity,https://ncatlab.org/nlab/show/partition+of+unity,Q191690,Q191
 Pauli exclusion principle,https://ncatlab.org/nlab/show/Pauli+exclusion+principle,Q131594,Q131594,yes,1,title lookup,yes
 PBW theorem,https://ncatlab.org/nlab/show/PBW+theorem,Q2270905,Q2270905,yes,1,title lookup,yes
 PCT theorem,https://ncatlab.org/nlab/show/PCT+theorem,Q260060,Q260060,yes,1,title lookup,yes
-Peano arithmetic,https://ncatlab.org/nlab/show/Peano+arithmetic,Q49938,Q842755,no,1,title lookup,yes
+Peano arithmetic,https://ncatlab.org/nlab/show/Peano+arithmetic,Q49938,Q49938,yes,1,corrected,yes
 Peano curve,https://ncatlab.org/nlab/show/Peano+curve,Q1725409,Q1725409,yes,1,equal names,yes
 Peierls bracket,https://ncatlab.org/nlab/show/Peierls+bracket,Q7160905,Q7160905,yes,1,equal names,yes
 Peirce's law,https://ncatlab.org/nlab/show/Peirce%27s+law,Q2387196,Q2387196,yes,1,equal names,yes
@@ -1960,15 +1960,15 @@ phi-meson,https://ncatlab.org/nlab/show/phi-meson,Q309954,,,,,
 Philip Tanedo,https://ncatlab.org/nlab/show/Philip+Tanedo,Q58374499,,,,,
 Philippe Malbos,https://ncatlab.org/nlab/show/Philippe+Malbos,Q93944821,,,,,
 philosophy,https://ncatlab.org/nlab/show/philosophy,Q5891,Q5891,yes,1,title lookup,yes
-philosophy of mathematics,https://ncatlab.org/nlab/show/philosophy+of+mathematics,Q180536,Q180536,yes,2,title lookup,yes
+philosophy of mathematics,https://ncatlab.org/nlab/show/philosophy+of+mathematics,Q180536,Q180536,yes,1,title lookup,yes
 philosophy of physics,https://ncatlab.org/nlab/show/philosophy+of+physics,Q1165883,Q1165883,yes,1,title lookup,yes
-physical law,https://ncatlab.org/nlab/show/physical+law,Q214070,Q408891,no,1,title lookup,yes
+physical law,https://ncatlab.org/nlab/show/physical+law,Q214070,Q214070,yes,1,corrected,yes
 pi,https://ncatlab.org/nlab/show/pi,Q167,Q167,yes,2,corrected,yes
-Picard group,https://ncatlab.org/nlab/show/Picard+group,Q2042963,Q2042963,yes,2,equal names,yes
+Picard group,https://ncatlab.org/nlab/show/Picard+group,Q2042963,Q2042963,yes,1,equal names,yes
 piecewise-linear manifold,https://ncatlab.org/nlab/show/piecewise-linear+manifold,Q7191425,Q7191425,yes,1,equal names,yes
 pion,https://ncatlab.org/nlab/show/pion,Q4097,Q4097,yes,1,title lookup,yes
 planar algebra,https://ncatlab.org/nlab/show/planar+algebra,Q7200954,Q7200954,yes,1,title lookup,yes
-planar graph,https://ncatlab.org/nlab/show/planar+graph,Q547823,Q547823,yes,2,equal names,yes
+planar graph,https://ncatlab.org/nlab/show/planar+graph,Q547823,Q547823,yes,1,equal names,yes
 Planck length,https://ncatlab.org/nlab/show/Planck+length,Q207387,Q207387,yes,1,equal names,yes
 Planck mass,https://ncatlab.org/nlab/show/Planck+mass,Q592634,Q592634,yes,1,equal names,yes
 Planck's constant,https://ncatlab.org/nlab/show/Planck%27s+constant,Q122894,Q122894,yes,1,title lookup,yes
@@ -1991,12 +1991,12 @@ pointed set,https://ncatlab.org/nlab/show/pointed+set,Q3054915,Q3054915,yes,1,eq
 pointed space,https://ncatlab.org/nlab/show/pointed+space,Q1419329,Q1419329,yes,2,equal names,yes
 pointed topological space,https://ncatlab.org/nlab/show/pointed+topological+space,Q1419329,Q1419329,yes,2,title lookup,yes
 pointwise convergence,https://ncatlab.org/nlab/show/pointwise+convergence,Q1778098,Q1778098,yes,1,equal names,yes
-pointwise order,https://ncatlab.org/nlab/show/pointwise+order,Q122390492,Q122391649,no,1,title lookup,yes
+pointwise order,https://ncatlab.org/nlab/show/pointwise+order,Q122390492,Q122390492,yes,1,corrected,yes
 Poisson algebra,https://ncatlab.org/nlab/show/Poisson+algebra,Q11143305,Q11143305,yes,1,equal names,yes
 Poisson cohomology,https://ncatlab.org/nlab/show/Poisson+cohomology,Q59539876,Q59539876,yes,1,equal names,yes
-Poisson geometry,https://ncatlab.org/nlab/show/Poisson+geometry,Q126597694,Q1464936,no,4,title lookup,yes
+Poisson geometry,https://ncatlab.org/nlab/show/Poisson+geometry,Q126597694,Q1464936,no,2,title lookup,yes
 Poisson Lie group,https://ncatlab.org/nlab/show/Poisson+Lie+group,Q7208511,Q7208511,yes,1,equal names,yes
-Poisson manifold,https://ncatlab.org/nlab/show/Poisson+manifold,Q1464936,Q1464936,yes,4,equal names,yes
+Poisson manifold,https://ncatlab.org/nlab/show/Poisson+manifold,Q1464936,Q1464936,yes,2,equal names,yes
 Poisson summation formula,https://ncatlab.org/nlab/show/Poisson+summation+formula,Q387743,Q387743,yes,1,equal names,yes
 polar coordinates,https://ncatlab.org/nlab/show/polar+coordinates,Q62494,Q62494,yes,1,corrected,yes
 polar decomposition,https://ncatlab.org/nlab/show/polar+decomposition,Q2101158,Q2101158,yes,1,title lookup,yes
@@ -2015,7 +2015,7 @@ positive operator,https://ncatlab.org/nlab/show/positive+operator,Q2627013,Q2627
 positive-operator-valued measure,https://ncatlab.org/nlab/show/positive-operator-valued+measure,Q907206,Q907206,yes,1,equal names,yes
 positivism,https://ncatlab.org/nlab/show/positivism,Q131015,Q131015,yes,1,title lookup,yes
 positron,https://ncatlab.org/nlab/show/positron,Q3229,Q3229,yes,1,title lookup,yes
-Postnikov system,https://ncatlab.org/nlab/show/Postnikov+system,Q6941533,Q6941533,yes,2,equal names,yes
+Postnikov system,https://ncatlab.org/nlab/show/Postnikov+system,Q6941533,Q6941533,yes,1,equal names,yes
 potential energy,https://ncatlab.org/nlab/show/potential+energy,Q155640,Q155640,yes,1,equal names,yes
 potential theory,https://ncatlab.org/nlab/show/potential+theory,Q1154848,Q1154848,yes,1,title lookup,no
 power series,https://ncatlab.org/nlab/show/power+series,Q206925,Q206925,yes,1,equal names,yes
@@ -2031,11 +2031,11 @@ prefix order,https://ncatlab.org/nlab/show/prefix+order,Q17105355,Q17105355,yes,
 pregroup grammar,https://ncatlab.org/nlab/show/pregroup+grammar,Q7239914,Q7239914,yes,1,title lookup,yes
 preimage,https://ncatlab.org/nlab/show/preimage,Q5637899,Q5637899,yes,2,corrected,yes
 preon,https://ncatlab.org/nlab/show/preon,Q1141611,Q1141611,yes,1,title lookup,yes
-preorder,https://ncatlab.org/nlab/show/preorder,Q1425985,Q1425985,yes,2,title lookup,yes
+preorder,https://ncatlab.org/nlab/show/preorder,Q1425985,Q1425985,yes,1,title lookup,yes
 Presburger arithmetic,https://ncatlab.org/nlab/show/Presburger+arithmetic,Q956059,Q956059,yes,1,equal names,yes
 preserved limit,https://ncatlab.org/nlab/show/preserved+limit,Q140156619,,,,,
 preset,https://ncatlab.org/nlab/show/preset,Q4377407,Q4377407,yes,1,title lookup,no
-presheaf,https://ncatlab.org/nlab/show/presheaf,Q7241077,Q7241077,yes,3,equal names,yes
+presheaf,https://ncatlab.org/nlab/show/presheaf,Q7241077,Q7241077,yes,1,equal names,yes
 presheaf with transfer,https://ncatlab.org/nlab/show/presheaf+with+transfer,Q55643322,,,,,
 pressure,https://ncatlab.org/nlab/show/pressure,Q39552,Q39552,yes,1,corrected,yes
 pretopological space,https://ncatlab.org/nlab/show/pretopological+space,Q7242162,Q7242162,yes,1,title lookup,yes
@@ -2068,7 +2068,7 @@ projective bundle,https://ncatlab.org/nlab/show/projective+bundle,Q7249462,Q7249
 projective cover,https://ncatlab.org/nlab/show/projective+cover,Q7249465,Q7249465,yes,1,title lookup,yes
 projective geometry,https://ncatlab.org/nlab/show/projective+geometry,Q177409,Q177409,yes,1,title lookup,yes
 projective line,https://ncatlab.org/nlab/show/projective+line,Q764115,Q764115,yes,1,equal names,yes
-projective module,https://ncatlab.org/nlab/show/projective+module,Q942423,Q942423,yes,2,equal names,yes
+projective module,https://ncatlab.org/nlab/show/projective+module,Q942423,Q942423,yes,1,equal names,yes
 projective object,https://ncatlab.org/nlab/show/projective+object,Q2112502,Q2112502,yes,1,equal names,yes
 projective representation,https://ncatlab.org/nlab/show/projective+representation,Q7249476,Q7249476,yes,1,equal names,yes
 projective set,https://ncatlab.org/nlab/show/projective+set,Q219448,Q219448,yes,1,equal names,yes
@@ -2081,10 +2081,10 @@ promonoidal category,https://ncatlab.org/nlab/show/promonoidal+category,Q1074690
 proof assistant,https://ncatlab.org/nlab/show/proof+assistant,Q11387554,Q11387554,yes,1,title lookup,yes
 proof by contradiction,https://ncatlab.org/nlab/show/proof+by+contradiction,Q184899,Q184899,yes,2,equal names,yes
 proof net,https://ncatlab.org/nlab/show/proof+net,Q3457091,Q3457091,yes,1,title lookup,yes
-proof theory,https://ncatlab.org/nlab/show/proof+theory,Q852732,Q852732,yes,2,equal names,yes
+proof theory,https://ncatlab.org/nlab/show/proof+theory,Q852732,Q852732,yes,1,equal names,yes
 proper action,https://ncatlab.org/nlab/show/proper+action,Q121070525,Q121070525,yes,1,shared words,yes
 proper map,https://ncatlab.org/nlab/show/proper+map,Q1090009,Q1090009,yes,1,equal names,yes
-proper morphism,https://ncatlab.org/nlab/show/proper+morphism,Q7250176,Q7250176,yes,2,equal names,yes
+proper morphism,https://ncatlab.org/nlab/show/proper+morphism,Q7250176,Q7250176,yes,1,equal names,yes
 proper subset,https://ncatlab.org/nlab/show/proper+subset,Q59489332,Q59489332,yes,1,equal names,yes
 properly discontinuous action,https://ncatlab.org/nlab/show/properly+discontinuous+action,Q7250192,Q7250192,yes,1,equal names,yes
 proton,https://ncatlab.org/nlab/show/proton,Q2294,Q2294,yes,1,title lookup,yes
@@ -2108,9 +2108,9 @@ pullback bundle,https://ncatlab.org/nlab/show/pullback+bundle,Q4200951,Q4200951,
 pullback in cohomology,https://ncatlab.org/nlab/show/pullback+in+cohomology,Q25345330,,,,,
 pullback of a differential form,https://ncatlab.org/nlab/show/pullback+of+a+differential+form,Q978505,,,,,
 pure spinor,https://ncatlab.org/nlab/show/pure+spinor,Q7261160,Q7261160,yes,1,equal names,yes
-pure state,https://ncatlab.org/nlab/show/pure+state,Q456782,Q230883,no,2,title lookup,yes
+pure state,https://ncatlab.org/nlab/show/pure+state,Q456782,Q456782,yes,1,corrected,yes
 pure type system,https://ncatlab.org/nlab/show/pure+type+system,Q7261163,Q7261163,yes,1,equal names,yes
-Pursuing Stacks,https://ncatlab.org/nlab/show/Pursuing+Stacks,Q16966343,Q16966343,yes,2,title lookup,yes
+Pursuing Stacks,https://ncatlab.org/nlab/show/Pursuing+Stacks,Q16966343,Q16966343,yes,1,title lookup,yes
 pushforward measure,https://ncatlab.org/nlab/show/pushforward+measure,Q860929,Q860929,yes,1,equal names,yes
 pushout,https://ncatlab.org/nlab/show/pushout,Q1633079,Q1633079,yes,1,equal names,yes
 Pythagorean theorem,https://ncatlab.org/nlab/show/Pythagorean+theorem,Q11518,Q11518,yes,1,corrected,yes
@@ -2127,10 +2127,10 @@ quantale,https://ncatlab.org/nlab/show/quantale,Q7268888,Q7268888,yes,1,equal na
 quantaloid,https://ncatlab.org/nlab/show/quantaloid,Q7268889,Q7268889,yes,1,title lookup,yes
 quantization,https://ncatlab.org/nlab/show/quantization,Q636027,Q398075,no,1,title lookup,no
 quantum affine algebra,https://ncatlab.org/nlab/show/quantum+affine+algebra,Q7269007,Q7269007,yes,1,equal names,yes
-quantum anomaly,https://ncatlab.org/nlab/show/quantum+anomaly,Q567560,Q567560,yes,3,title lookup,yes
+quantum anomaly,https://ncatlab.org/nlab/show/quantum+anomaly,Q567560,Q567560,yes,1,title lookup,yes
 quantum biology,https://ncatlab.org/nlab/show/quantum+biology,Q1429339,Q1429339,yes,1,title lookup,yes
 quantum chemistry,https://ncatlab.org/nlab/show/quantum+chemistry,Q188403,Q188403,yes,1,title lookup,yes
-quantum computation,https://ncatlab.org/nlab/show/quantum+computation,Q17995793,Q17995793,yes,2,title lookup,yes
+quantum computation,https://ncatlab.org/nlab/show/quantum+computation,Q17995793,Q17995793,yes,1,title lookup,yes
 quantum decoherence,https://ncatlab.org/nlab/show/quantum+decoherence,Q578430,Q578430,yes,1,title lookup,yes
 quantum dilogarithm,https://ncatlab.org/nlab/show/quantum+dilogarithm,Q7269036,Q7269036,yes,1,title lookup,yes
 quantum electrodynamics,https://ncatlab.org/nlab/show/quantum+electrodynamics,Q234881,Q234881,yes,1,title lookup,yes
@@ -2146,15 +2146,15 @@ quantum information,https://ncatlab.org/nlab/show/quantum+information,Q2122243,Q
 quantum logic,https://ncatlab.org/nlab/show/quantum+logic,Q1206311,Q1206311,yes,1,equal names,yes
 quantum master equation,https://ncatlab.org/nlab/show/quantum+master+equation,Q18389871,Q18389871,yes,1,title lookup,yes
 quantum measurement,https://ncatlab.org/nlab/show/quantum+measurement,Q907385,Q907385,yes,1,title lookup,yes
-quantum mechanics,https://ncatlab.org/nlab/show/quantum+mechanics,Q944,Q944,yes,2,title lookup,yes
+quantum mechanics,https://ncatlab.org/nlab/show/quantum+mechanics,Q944,Q944,yes,1,title lookup,yes
 quantum optics,https://ncatlab.org/nlab/show/quantum+optics,Q735602,Q735602,yes,1,title lookup,yes
 quantum propagator,https://ncatlab.org/nlab/show/quantum+propagator,Q302518,,,,,
-quantum state,https://ncatlab.org/nlab/show/quantum+state,Q230883,Q230883,yes,2,title lookup,yes
+quantum state,https://ncatlab.org/nlab/show/quantum+state,Q230883,Q230883,yes,1,title lookup,yes
 quantum statistical mechanics,https://ncatlab.org/nlab/show/quantum+statistical+mechanics,Q845260,Q845260,yes,1,title lookup,yes
 quantum superposition,https://ncatlab.org/nlab/show/quantum+superposition,Q830791,Q830791,yes,1,equal names,yes
 quantum tunneling,https://ncatlab.org/nlab/show/quantum+tunneling,Q175751,Q175751,yes,1,title lookup,yes
 quark,https://ncatlab.org/nlab/show/quark,Q6718,Q30678451,no,1,equal names,yes
-quarkonium,https://ncatlab.org/nlab/show/quarkonium,Q1540413,Q1540413,yes,2,title lookup,yes
+quarkonium,https://ncatlab.org/nlab/show/quarkonium,Q1540413,Q1540413,yes,1,title lookup,yes
 quasi-abelian category,https://ncatlab.org/nlab/show/quasi-abelian+category,Q30715306,Q30715306,yes,1,title lookup,yes
 quasi-category,https://ncatlab.org/nlab/show/quasi-category,Q7269442,Q7269442,yes,4,equal names,yes
 quasi-Hopf algebra,https://ncatlab.org/nlab/show/quasi-Hopf+algebra,Q2835962,Q2835962,yes,1,equal names,yes
@@ -2162,7 +2162,7 @@ quasi-isomorphism,https://ncatlab.org/nlab/show/quasi-isomorphism,Q3413378,Q3413
 quasicoherent sheaf,https://ncatlab.org/nlab/show/quasicoherent+sheaf,Q61040808,Q61040808,yes,1,equal names,yes
 quasideterminant,https://ncatlab.org/nlab/show/quasideterminant,Q7269494,Q7269494,yes,1,title lookup,yes
 quasifield,https://ncatlab.org/nlab/show/quasifield,Q1553741,Q1553741,yes,1,equal names,yes
-quasigroup,https://ncatlab.org/nlab/show/quasigroup,Q1503423,Q1503423,yes,2,equal names,yes
+quasigroup,https://ncatlab.org/nlab/show/quasigroup,Q1503423,Q1503423,yes,1,equal names,yes
 quasinormal mode,https://ncatlab.org/nlab/show/quasinormal+mode,Q48937708,Q48937708,yes,1,title lookup,yes
 quasisimple group,https://ncatlab.org/nlab/show/quasisimple+group,Q7269527,Q7269527,yes,1,equal names,yes
 quasitopos,https://ncatlab.org/nlab/show/quasitopos,Q30590669,Q30590669,yes,1,equal names,yes
@@ -2172,7 +2172,7 @@ quaternion-Kähler manifold,https://ncatlab.org/nlab/show/quaternion-K%C3%A4hler
 quaternionic manifold,https://ncatlab.org/nlab/show/quaternionic+manifold,Q48816073,Q48816073,yes,1,equal names,yes
 quaternionic projective space,https://ncatlab.org/nlab/show/quaternionic+projective+space,Q2724480,Q2724480,yes,1,equal names,yes
 Quillen adjunction,https://ncatlab.org/nlab/show/Quillen+adjunction,Q7271995,Q7271995,yes,1,title lookup,yes
-quiver,https://ncatlab.org/nlab/show/quiver,Q493980,Q493980,yes,4,equal names,yes
+quiver,https://ncatlab.org/nlab/show/quiver,Q493980,Q493980,yes,1,equal names,yes
 quiver gauge theory,https://ncatlab.org/nlab/show/quiver+gauge+theory,Q7272681,,,,,
 Quot scheme,https://ncatlab.org/nlab/show/Quot+scheme,Q19960391,Q19960391,yes,1,equal names,yes
 quotient category,https://ncatlab.org/nlab/show/quotient+category,Q7272896,Q7272896,yes,1,equal names,yes
@@ -2199,7 +2199,7 @@ rational 2d conformal field theory,https://ncatlab.org/nlab/show/rational+2d+con
 rational function,https://ncatlab.org/nlab/show/rational+function,Q41237,Q41237,yes,1,equal names,yes
 rational point,https://ncatlab.org/nlab/show/rational+point,Q3393476,Q3393476,yes,1,equal names,yes
 rational thermodynamics,https://ncatlab.org/nlab/show/rational+thermodynamics,Q55631208,Q55631208,yes,1,title lookup,yes
-rational variety,https://ncatlab.org/nlab/show/rational+variety,Q3554829,Q3554829,yes,2,title lookup,yes
+rational variety,https://ncatlab.org/nlab/show/rational+variety,Q3554829,Q3554829,yes,1,title lookup,yes
 real closed field,https://ncatlab.org/nlab/show/real+closed+field,Q2068227,Q2068227,yes,1,equal names,yes
 real form,https://ncatlab.org/nlab/show/real+form,Q7301156,Q7301156,yes,1,title lookup,yes
 real number,https://ncatlab.org/nlab/show/real+number,Q12916,Q12916,yes,1,equal names,yes
@@ -2223,11 +2223,11 @@ Reeb sphere theorem,https://ncatlab.org/nlab/show/Reeb+sphere+theorem,Q4455016,Q
 Rees matrix semigroup,https://ncatlab.org/nlab/show/Rees+matrix+semigroup,Q17099723,Q17099723,yes,1,equal names,yes
 reflected limit,https://ncatlab.org/nlab/show/reflected+limit,Q141066057,,,,,
 reflection principle,https://ncatlab.org/nlab/show/reflection+principle,Q7307249,Q7307249,yes,1,equal names,yes
-reflective subcategory,https://ncatlab.org/nlab/show/reflective+subcategory,Q6101219,Q6101219,yes,2,equal names,yes
+reflective subcategory,https://ncatlab.org/nlab/show/reflective+subcategory,Q6101219,Q6101219,yes,1,equal names,yes
 reflexive Banach space,https://ncatlab.org/nlab/show/reflexive+Banach+space,Q2032198,Q2032198,yes,1,title lookup,yes
 regular and exact completions,https://ncatlab.org/nlab/show/regular+and+exact+completions,Q28403300,,,,,
 regular cardinal,https://ncatlab.org/nlab/show/regular+cardinal,Q1193137,Q1193137,yes,1,equal names,yes
-regular category,https://ncatlab.org/nlab/show/regular+category,Q2844249,Q2844249,yes,2,equal names,yes
+regular category,https://ncatlab.org/nlab/show/regular+category,Q2844249,Q2844249,yes,1,equal names,yes
 regular field extension,https://ncatlab.org/nlab/show/regular+field+extension,Q7309599,,,,,
 regular homotopy,https://ncatlab.org/nlab/show/regular+homotopy,Q7309601,Q7309601,yes,1,equal names,yes
 regular local ring,https://ncatlab.org/nlab/show/regular+local+ring,Q2138875,Q2138875,yes,1,equal names,yes
@@ -2235,10 +2235,10 @@ regular polyhedron,https://ncatlab.org/nlab/show/regular+polyhedron,Q735071,Q735
 regular representation,https://ncatlab.org/nlab/show/regular+representation,Q1555242,Q1555242,yes,1,equal names,yes
 regular scheme,https://ncatlab.org/nlab/show/regular+scheme,Q18393924,Q18393924,yes,1,title lookup,yes
 regular sequence,https://ncatlab.org/nlab/show/regular+sequence,Q7309617,Q7309617,yes,1,equal names,yes
-regular singular point,https://ncatlab.org/nlab/show/regular+singular+point,Q3925845,Q3925845,yes,2,equal names,yes
+regular singular point,https://ncatlab.org/nlab/show/regular+singular+point,Q3925845,Q3925845,yes,1,equal names,yes
 regular space,https://ncatlab.org/nlab/show/regular+space,Q1193403,Q1193403,yes,1,equal names,yes
 regular value,https://ncatlab.org/nlab/show/regular+value,Q77880977,Q77880977,yes,1,equal names,yes
-regulator of a number field,https://ncatlab.org/nlab/show/regulator+of+a+number+field,Q17591375,Q1227702,no,3,title lookup,yes
+regulator of a number field,https://ncatlab.org/nlab/show/regulator+of+a+number+field,Q17591375,,,,,
 Reidemeister move,https://ncatlab.org/nlab/show/Reidemeister+move,Q1636327,Q1636327,yes,1,equal names,yes
 relational calculus,https://ncatlab.org/nlab/show/relational+calculus,Q1722436,Q1722436,yes,1,title lookup,yes
 relational structure,https://ncatlab.org/nlab/show/relational+structure,Q134487654,Q134487654,yes,1,equal names,yes
@@ -2247,21 +2247,21 @@ relative homology,https://ncatlab.org/nlab/show/relative+homology,Q1959911,Q1959
 relatively compact subspace,https://ncatlab.org/nlab/show/relatively+compact+subspace,Q610232,Q610232,yes,1,equal names,yes
 relativistic particle,https://ncatlab.org/nlab/show/relativistic+particle,Q2022629,Q2022629,yes,1,title lookup,yes
 relevance logic,https://ncatlab.org/nlab/show/relevance+logic,Q176630,Q176630,yes,1,equal names,yes
-renormalization,https://ncatlab.org/nlab/show/renormalization,Q1047702,Q1047702,yes,3,title lookup,yes
+renormalization,https://ncatlab.org/nlab/show/renormalization,Q1047702,Q1047702,yes,1,title lookup,yes
 renormalization group,https://ncatlab.org/nlab/show/renormalization+group,Q1203669,Q1203669,yes,2,title lookup,yes
-representable functor,https://ncatlab.org/nlab/show/representable+functor,Q386320,Q386320,yes,3,equal names,yes
+representable functor,https://ncatlab.org/nlab/show/representable+functor,Q386320,Q386320,yes,2,equal names,yes
 representation ring,https://ncatlab.org/nlab/show/representation+ring,Q7314220,Q7314220,yes,1,equal names,yes
-representative function,https://ncatlab.org/nlab/show/representative+function,Q7314250,Q4356506,no,1,title lookup,yes
+representative function,https://ncatlab.org/nlab/show/representative+function,Q7314250,Q7314250,yes,1,corrected,yes
 residue,https://ncatlab.org/nlab/show/residue,Q753375,Q753375,yes,1,corrected,yes
 residue field,https://ncatlab.org/nlab/show/residue+field,Q7315530,Q7315530,yes,1,equal names,yes
 restricted Lie algebra,https://ncatlab.org/nlab/show/restricted+Lie+algebra,Q7316293,Q7316293,yes,1,equal names,yes
 restricted product,https://ncatlab.org/nlab/show/restricted+product,Q7316304,Q7316304,yes,1,equal names,yes
 restricted representation,https://ncatlab.org/nlab/show/restricted+representation,Q7316307,Q7316307,yes,1,title lookup,yes
 restriction,https://ncatlab.org/nlab/show/restriction,Q1308999,Q1308999,yes,1,equal names,yes
-restriction of scalars,https://ncatlab.org/nlab/show/restriction+of+scalars,Q7316320,Q16858946,no,3,title lookup,yes
+restriction of scalars,https://ncatlab.org/nlab/show/restriction+of+scalars,Q7316320,,,,,
 resultant,https://ncatlab.org/nlab/show/resultant,Q1168321,Q1168321,yes,1,equal names,yes
 resummation,https://ncatlab.org/nlab/show/resummation,Q17105514,Q17105514,yes,1,title lookup,yes
-retract,https://ncatlab.org/nlab/show/retract,Q2141963,Q2141963,yes,3,equal names,yes
+retract,https://ncatlab.org/nlab/show/retract,Q2141963,Q2141963,yes,1,equal names,yes
 reverse mathematics,https://ncatlab.org/nlab/show/reverse+mathematics,Q2005236,Q2005236,yes,1,title lookup,no
 reversible computation,https://ncatlab.org/nlab/show/reversible+computation,Q185410,Q185410,yes,1,title lookup,yes
 rewriting,https://ncatlab.org/nlab/show/rewriting,Q1668499,Q1668499,yes,1,title lookup,yes
@@ -2286,9 +2286,9 @@ right adjoint,https://ncatlab.org/nlab/show/right+adjoint,Q121546687,Q121546687,
 rigid body dynamics,https://ncatlab.org/nlab/show/rigid+body+dynamics,Q2037529,Q2037529,yes,1,corrected,yes
 rigid cohomology,https://ncatlab.org/nlab/show/rigid+cohomology,Q7333805,Q7333805,yes,1,title lookup,yes
 rigid monoidal category,https://ncatlab.org/nlab/show/rigid+monoidal+category,Q7333804,Q7333804,yes,1,title lookup,yes
-Ring,https://ncatlab.org/nlab/show/Ring,Q5051859,Q161172,no,3,equal names,yes
-ring,https://ncatlab.org/nlab/show/ring,Q161172,Q161172,yes,3,equal names,yes
-ring extension,https://ncatlab.org/nlab/show/ring+extension,Q1166643,Q929536,no,2,title lookup,yes
+Ring,https://ncatlab.org/nlab/show/Ring,Q5051859,Q161172,no,2,equal names,yes
+ring,https://ncatlab.org/nlab/show/ring,Q161172,Q161172,yes,2,equal names,yes
+ring extension,https://ncatlab.org/nlab/show/ring+extension,Q1166643,,,,,
 ring of integers,https://ncatlab.org/nlab/show/ring+of+integers,Q1358313,Q1358313,yes,1,title lookup,yes
 ring spectrum,https://ncatlab.org/nlab/show/ring+spectrum,Q7334821,Q7334821,yes,1,equal names,yes
 ring theory,https://ncatlab.org/nlab/show/ring+theory,Q1208658,Q1208658,yes,1,equal names,no
@@ -2343,8 +2343,8 @@ section conjecture,https://ncatlab.org/nlab/show/section+conjecture,Q7444680,Q74
 sectional curvature,https://ncatlab.org/nlab/show/sectional+curvature,Q855622,Q855622,yes,1,equal names,yes
 sedenion,https://ncatlab.org/nlab/show/sedenion,Q79188,Q79188,yes,1,equal names,yes
 seesaw mechanism,https://ncatlab.org/nlab/show/seesaw+mechanism,Q1094257,Q1094257,yes,1,title lookup,yes
-Segal category,https://ncatlab.org/nlab/show/Segal+category,Q7446188,Q7446188,yes,3,title lookup,yes
-Segal space,https://ncatlab.org/nlab/show/Segal+space,Q7446190,Q7446190,yes,2,corrected,yes
+Segal category,https://ncatlab.org/nlab/show/Segal+category,Q7446188,Q7446188,yes,1,title lookup,yes
+Segal space,https://ncatlab.org/nlab/show/Segal+space,Q7446190,Q7446190,yes,1,corrected,yes
 Seiberg duality,https://ncatlab.org/nlab/show/Seiberg+duality,Q7446564,Q7446564,yes,1,title lookup,yes
 Seifert surface,https://ncatlab.org/nlab/show/Seifert+surface,Q1554293,Q1554293,yes,1,equal names,yes
 Selberg integral,https://ncatlab.org/nlab/show/Selberg+integral,Q7447525,Q7447525,yes,1,equal names,yes
@@ -2368,7 +2368,7 @@ semisimple Lie group,https://ncatlab.org/nlab/show/semisimple+Lie+group,Q1581903
 semisimple ring,https://ncatlab.org/nlab/show/semisimple+ring,Q18192466,Q18192466,yes,1,equal names,yes
 separable closure,https://ncatlab.org/nlab/show/separable+closure,Q526205,Q526205,yes,1,equal names,yes
 separable field extension,https://ncatlab.org/nlab/show/separable+field+extension,Q2264756,Q2264756,yes,1,title lookup,yes
-separable space,https://ncatlab.org/nlab/show/separable+space,Q680081,Q680081,yes,2,equal names,yes
+separable space,https://ncatlab.org/nlab/show/separable+space,Q680081,Q680081,yes,1,equal names,yes
 separated morphism,https://ncatlab.org/nlab/show/separated+morphism,Q17131030,Q17131030,yes,1,corrected,yes
 separating vector,https://ncatlab.org/nlab/show/separating+vector,Q121142028,Q121142028,yes,1,equal names,yes
 separation axioms,https://ncatlab.org/nlab/show/separation+axioms,Q1140985,Q1140985,yes,2,title lookup,yes
@@ -2384,15 +2384,15 @@ set,https://ncatlab.org/nlab/show/set,Q36161,Q36161,yes,2,corrected,yes
 set theory,https://ncatlab.org/nlab/show/set+theory,Q12482,Q12482,yes,1,equal names,no
 setoid,https://ncatlab.org/nlab/show/setoid,Q7456758,Q7456758,yes,2,equal names,yes
 Sets for Mathematics,https://ncatlab.org/nlab/show/Sets+for+Mathematics,Q94449649,,,,,
-several complex variables,https://ncatlab.org/nlab/show/several+complex+variables,Q114728138,Q2052951,no,1,title lookup,yes
-sfermion,https://ncatlab.org/nlab/show/sfermion,Q2347008,Q2347008,yes,3,title lookup,yes
+several complex variables,https://ncatlab.org/nlab/show/several+complex+variables,Q114728138,Q114728138,yes,1,corrected,yes
+sfermion,https://ncatlab.org/nlab/show/sfermion,Q2347008,Q2347008,yes,1,title lookup,yes
 shape theory,https://ncatlab.org/nlab/show/shape+theory,Q7489245,Q7489245,yes,1,equal names,no
-sharp map,https://ncatlab.org/nlab/show/sharp+map,Q7490358,Q2915448,no,1,title lookup,yes
-sheaf,https://ncatlab.org/nlab/show/sheaf,Q595298,Q595298,yes,5,equal names,yes
+sharp map,https://ncatlab.org/nlab/show/sharp+map,Q7490358,Q7490358,yes,1,corrected,yes
+sheaf,https://ncatlab.org/nlab/show/sheaf,Q595298,Q595298,yes,2,equal names,yes
 sheaf and topos theory,https://ncatlab.org/nlab/show/sheaf+and+topos+theory,Q113355041,,,,,
 sheaf cohomology,https://ncatlab.org/nlab/show/sheaf+cohomology,Q1493952,Q1493952,yes,1,equal names,yes
-sheaf of modules,https://ncatlab.org/nlab/show/sheaf+of+modules,Q18695611,Q18695611,yes,2,equal names,yes
-sheaf of spectra,https://ncatlab.org/nlab/show/sheaf+of+spectra,Q16924916,Q16924916,yes,2,title lookup,yes
+sheaf of modules,https://ncatlab.org/nlab/show/sheaf+of+modules,Q18695611,Q18695611,yes,1,equal names,yes
+sheaf of spectra,https://ncatlab.org/nlab/show/sheaf+of+spectra,Q16924916,Q16924916,yes,1,title lookup,yes
 sheafification,https://ncatlab.org/nlab/show/sheafification,Q124131888,Q124131888,yes,1,equal names,yes
 Shimura variety,https://ncatlab.org/nlab/show/Shimura+variety,Q7497063,Q7497063,yes,1,equal names,yes
 Siegel modular form,https://ncatlab.org/nlab/show/Siegel+modular+form,Q7510567,Q7510567,yes,1,equal names,yes
@@ -2406,20 +2406,20 @@ signal processing,https://ncatlab.org/nlab/show/signal+processing,Q208163,Q20816
 simple algebra,https://ncatlab.org/nlab/show/simple+algebra,Q1405695,Q1405695,yes,1,equal names,yes
 simple function,https://ncatlab.org/nlab/show/simple+function,Q913022,Q913022,yes,1,equal names,yes
 simple group,https://ncatlab.org/nlab/show/simple+group,Q571124,Q571124,yes,1,equal names,yes
-simple Lie group,https://ncatlab.org/nlab/show/simple+Lie+group,Q1003162,Q1003162,yes,2,equal names,yes
+simple Lie group,https://ncatlab.org/nlab/show/simple+Lie+group,Q1003162,Q1003162,yes,1,equal names,yes
 simple ring,https://ncatlab.org/nlab/show/simple+ring,Q2326800,Q2326800,yes,1,equal names,yes
 simplex category,https://ncatlab.org/nlab/show/simplex+category,Q10906333,Q10906333,yes,1,equal names,yes
 simplicial approximation theorem,https://ncatlab.org/nlab/show/simplicial+approximation+theorem,Q3983972,Q3983972,yes,1,equal names,yes
 simplicial complex,https://ncatlab.org/nlab/show/simplicial+complex,Q994399,Q994399,yes,1,equal names,yes
-simplicial group,https://ncatlab.org/nlab/show/simplicial+group,Q16976808,Q16976808,yes,3,equal names,yes
+simplicial group,https://ncatlab.org/nlab/show/simplicial+group,Q16976808,Q16976808,yes,1,equal names,yes
 simplicial homology,https://ncatlab.org/nlab/show/simplicial+homology,Q7520902,Q7520902,yes,1,equal names,yes
 simplicial homotopy,https://ncatlab.org/nlab/show/simplicial+homotopy,Q25098928,Q25098928,yes,1,equal names,yes
 simplicial Lie algebra,https://ncatlab.org/nlab/show/simplicial+Lie+algebra,Q16896378,Q16896378,yes,1,equal names,yes
 simplicial localization,https://ncatlab.org/nlab/show/simplicial+localization,Q16935521,Q16935521,yes,1,title lookup,yes
 simplicial manifold,https://ncatlab.org/nlab/show/simplicial+manifold,Q7520904,Q7520904,yes,1,equal names,yes
 simplicial map,https://ncatlab.org/nlab/show/simplicial+map,Q17057096,Q17057096,yes,1,equal names,yes
-simplicial presheaf,https://ncatlab.org/nlab/show/simplicial+presheaf,Q17103298,Q17103298,yes,3,title lookup,yes
-simplicial set,https://ncatlab.org/nlab/show/simplicial+set,Q1467124,Q1467124,yes,2,equal names,yes
+simplicial presheaf,https://ncatlab.org/nlab/show/simplicial+presheaf,Q17103298,Q17103298,yes,1,title lookup,yes
+simplicial set,https://ncatlab.org/nlab/show/simplicial+set,Q1467124,Q1467124,yes,1,equal names,yes
 simplicial space,https://ncatlab.org/nlab/show/simplicial+space,Q16872732,Q16872732,yes,1,equal names,yes
 simplicially enriched category,https://ncatlab.org/nlab/show/simplicially+enriched+category,Q7520909,Q7520909,yes,1,corrected,yes
 simply connected space,https://ncatlab.org/nlab/show/simply+connected+space,Q912058,Q912058,yes,1,equal names,yes
@@ -2433,8 +2433,8 @@ sketch,https://ncatlab.org/nlab/show/sketch,Q7534724,Q7534724,yes,1,corrected,ye
 skew-symmetric matrix,https://ncatlab.org/nlab/show/skew-symmetric+matrix,Q526790,Q526790,yes,1,equal names,yes
 Skolem's paradox,https://ncatlab.org/nlab/show/Skolem%27s+paradox,Q1096353,Q1096353,yes,1,equal names,yes
 skyrmion,https://ncatlab.org/nlab/show/skyrmion,Q1041630,Q1041630,yes,1,title lookup,yes
-slant product,https://ncatlab.org/nlab/show/slant+product,Q140532065,Q5034459,no,2,title lookup,yes
-slepton,https://ncatlab.org/nlab/show/slepton,Q6130374,Q2347008,no,3,title lookup,yes
+slant product,https://ncatlab.org/nlab/show/slant+product,Q140532065,Q140532065,yes,1,corrected,yes
+slepton,https://ncatlab.org/nlab/show/slepton,Q6130374,Q6130374,yes,1,corrected,yes
 small category,https://ncatlab.org/nlab/show/small+category,Q10567583,Q10567583,yes,1,equal names,yes
 small set,https://ncatlab.org/nlab/show/small+set,Q7543576,Q13581127,no,1,equal names,yes
 smart contract,https://ncatlab.org/nlab/show/smart+contract,Q7544035,Q7544035,yes,1,equal names,yes
@@ -2444,7 +2444,7 @@ Smith-Minkowski-Siegel mass formula,https://ncatlab.org/nlab/show/Smith-Minkowsk
 smooth manifold,https://ncatlab.org/nlab/show/smooth+manifold,Q78338964,Q78338964,yes,1,equal names,yes
 smooth morphism,https://ncatlab.org/nlab/show/smooth+morphism,Q7546425,Q7546425,yes,1,equal names,yes
 smooth morphism of schemes,https://ncatlab.org/nlab/show/smooth+morphism+of+schemes,Q7546425,,,,,
-smooth scheme,https://ncatlab.org/nlab/show/smooth+scheme,Q7546431,Q7546431,yes,2,title lookup,yes
+smooth scheme,https://ncatlab.org/nlab/show/smooth+scheme,Q7546431,Q7546431,yes,1,title lookup,yes
 smooth structure,https://ncatlab.org/nlab/show/smooth+structure,Q7546440,Q7546440,yes,1,equal names,yes
 Snaith theorem,https://ncatlab.org/nlab/show/Snaith+theorem,Q17103402,Q17103402,yes,1,shared words,yes
 snake lemma,https://ncatlab.org/nlab/show/snake+lemma,Q1064342,Q1064342,yes,2,equal names,yes
@@ -2468,8 +2468,8 @@ special linear group,https://ncatlab.org/nlab/show/special+linear+group,Q2140900
 special linear Lie algebra,https://ncatlab.org/nlab/show/special+linear+Lie+algebra,Q7574831,Q7574831,yes,1,equal names,yes
 special orthogonal group,https://ncatlab.org/nlab/show/special+orthogonal+group,Q3117934,Q3117934,yes,1,equal names,yes
 special relativity,https://ncatlab.org/nlab/show/special+relativity,Q11455,Q11455,yes,1,title lookup,yes
-special unitary group,https://ncatlab.org/nlab/show/special+unitary+group,Q684363,Q684363,yes,3,equal names,yes
-special values of L-functions,https://ncatlab.org/nlab/show/special+values+of+L-functions,Q7574878,Q7574878,yes,2,title lookup,yes
+special unitary group,https://ncatlab.org/nlab/show/special+unitary+group,Q684363,Q684363,yes,1,equal names,yes
+special values of L-functions,https://ncatlab.org/nlab/show/special+values+of+L-functions,Q7574878,Q7574878,yes,1,title lookup,yes
 specialization order,https://ncatlab.org/nlab/show/specialization+order,Q5569420,Q5569420,yes,1,title lookup,yes
 species,https://ncatlab.org/nlab/show/species,Q4457949,,,,,
 Specker sequence,https://ncatlab.org/nlab/show/Specker+sequence,Q2308311,Q2308311,yes,1,equal names,yes
@@ -2478,7 +2478,7 @@ spectral sequence,https://ncatlab.org/nlab/show/spectral+sequence,Q3503315,Q3503
 spectral theorem,https://ncatlab.org/nlab/show/spectral+theorem,Q1425077,Q1425077,yes,1,equal names,yes
 spectral theory,https://ncatlab.org/nlab/show/spectral+theory,Q2409122,Q2409122,yes,1,title lookup,no
 spectral triple,https://ncatlab.org/nlab/show/spectral+triple,Q17103517,Q17103517,yes,1,title lookup,yes
-spectrum,https://ncatlab.org/nlab/show/spectrum,Q7575269,Q7575269,yes,3,corrected,yes
+spectrum,https://ncatlab.org/nlab/show/spectrum,Q7575269,Q7575269,yes,2,corrected,yes
 spectrum of a commutative ring,https://ncatlab.org/nlab/show/spectrum+of+a+commutative+ring,Q1154351,Q16950624,no,1,turned around of,yes
 speed,https://ncatlab.org/nlab/show/speed,Q3711325,Q3711325,yes,1,corrected,yes
 speed of light,https://ncatlab.org/nlab/show/speed+of+light,Q2111,Q7575582,no,1,equal names,yes
@@ -2493,11 +2493,11 @@ spin chain,https://ncatlab.org/nlab/show/spin+chain,Q116233307,Q116233307,yes,1,
 spin connection,https://ncatlab.org/nlab/show/spin+connection,Q3687052,Q3687052,yes,1,equal names,yes
 spin foam,https://ncatlab.org/nlab/show/spin+foam,Q914299,Q914299,yes,1,title lookup,yes
 spin geometry,https://ncatlab.org/nlab/show/spin+geometry,Q7577406,Q7577406,yes,2,equal names,no
-spin group,https://ncatlab.org/nlab/show/spin+group,Q2031467,Q2031467,yes,5,equal names,yes
+spin group,https://ncatlab.org/nlab/show/spin+group,Q2031467,Q2031467,yes,1,equal names,yes
 spin structure,https://ncatlab.org/nlab/show/spin+structure,Q7577418,Q7577418,yes,1,equal names,yes
 spin-statistics theorem,https://ncatlab.org/nlab/show/spin-statistics+theorem,Q523876,Q523876,yes,1,equal names,yes
-spinor bundle,https://ncatlab.org/nlab/show/spinor+bundle,Q1049915,Q1049915,yes,2,equal names,yes
-split coequalizer,https://ncatlab.org/nlab/show/split+coequalizer,Q141189893,Q5140810,no,3,title lookup,yes
+spinor bundle,https://ncatlab.org/nlab/show/spinor+bundle,Q1049915,Q1049915,yes,1,equal names,yes
+split coequalizer,https://ncatlab.org/nlab/show/split+coequalizer,Q141189893,Q141189893,yes,1,corrected,yes
 split epimorphism,https://ncatlab.org/nlab/show/split+epimorphism,Q121773569,Q121773569,yes,1,equal names,yes
 split exact sequence,https://ncatlab.org/nlab/show/split+exact+sequence,Q65122157,Q65122157,yes,1,equal names,yes
 split monomorphism,https://ncatlab.org/nlab/show/split+monomorphism,Q121773562,Q121773562,yes,1,equal names,yes
@@ -2507,15 +2507,15 @@ splitting principle,https://ncatlab.org/nlab/show/splitting+principle,Q7578745,Q
 Springer correspondence,https://ncatlab.org/nlab/show/Springer+correspondence,Q7580874,Q7580874,yes,1,title lookup,yes
 square integrable function,https://ncatlab.org/nlab/show/square+integrable+function,Q1530791,Q1530791,yes,1,equal names,yes
 square matrix,https://ncatlab.org/nlab/show/square+matrix,Q2739329,Q2739329,yes,1,equal names,yes
-squark,https://ncatlab.org/nlab/show/squark,Q3107191,Q2347008,no,3,title lookup,yes
+squark,https://ncatlab.org/nlab/show/squark,Q3107191,,,,,
 stability theory,https://ncatlab.org/nlab/show/stability+theory,Q1756677,Q1756677,yes,2,title lookup,no
 stabilization hypothesis,https://ncatlab.org/nlab/show/stabilization+hypothesis,Q60792692,Q60792692,yes,1,title lookup,yes
 stabilizer group,https://ncatlab.org/nlab/show/stabilizer+group,Q10452359,,,,,
 stable homotopy theory,https://ncatlab.org/nlab/show/stable+homotopy+theory,Q7595767,Q7595767,yes,1,title lookup,no
 stable map,https://ncatlab.org/nlab/show/stable+map,Q7595769,Q7595769,yes,1,title lookup,yes
 stable model category,https://ncatlab.org/nlab/show/stable+model+category,Q16928125,Q16928125,yes,1,corrected,yes
-stable vector bundle,https://ncatlab.org/nlab/show/stable+vector+bundle,Q2325488,Q2325488,yes,2,corrected,yes
-stack,https://ncatlab.org/nlab/show/stack,Q7595945,Q7595945,yes,3,corrected,yes
+stable vector bundle,https://ncatlab.org/nlab/show/stable+vector+bundle,Q2325488,Q2325488,yes,1,corrected,yes
+stack,https://ncatlab.org/nlab/show/stack,Q7595945,Q7595945,yes,2,corrected,yes
 stalk,https://ncatlab.org/nlab/show/stalk,Q17103642,Q17103642,yes,1,corrected,yes
 Standard Conjectures on Algebraic Cycles,https://ncatlab.org/nlab/show/Standard+Conjectures+on+Algebraic+Cycles,Q7598336,Q7598336,yes,1,equal names,yes
 standard model of cosmology,https://ncatlab.org/nlab/show/standard+model+of+cosmology,Q692197,Q692197,yes,1,title lookup,yes
@@ -2525,7 +2525,7 @@ static spacetime,https://ncatlab.org/nlab/show/static+spacetime,Q3966116,Q396611
 stationary spacetime,https://ncatlab.org/nlab/show/stationary+spacetime,Q3966119,Q3966119,yes,1,equal names,yes
 statistical ensemble,https://ncatlab.org/nlab/show/statistical+ensemble,Q898535,Q898535,yes,1,equal names,yes
 statistical significance,https://ncatlab.org/nlab/show/statistical+significance,Q425265,Q425265,yes,1,equal names,yes
-Steenrod algebra,https://ncatlab.org/nlab/show/Steenrod+algebra,Q7605884,Q7605884,yes,2,equal names,yes
+Steenrod algebra,https://ncatlab.org/nlab/show/Steenrod+algebra,Q7605884,Q7605884,yes,1,equal names,yes
 Steenrod homology,https://ncatlab.org/nlab/show/Steenrod+homology,Q7605885,Q7605885,yes,2,equal names,yes
 Stein manifold,https://ncatlab.org/nlab/show/Stein+manifold,Q931187,Q931187,yes,1,equal names,yes
 Steiner system,https://ncatlab.org/nlab/show/Steiner+system,Q4420916,Q4420916,yes,1,equal names,yes
@@ -2542,20 +2542,20 @@ strain tensor,https://ncatlab.org/nlab/show/strain+tensor,Q3083131,Q3083131,yes,
 strange quark,https://ncatlab.org/nlab/show/strange+quark,Q6763,Q6763,yes,1,title lookup,yes
 stratifold,https://ncatlab.org/nlab/show/stratifold,Q7622195,Q7622195,yes,1,equal names,yes
 stress-energy tensor,https://ncatlab.org/nlab/show/stress-energy+tensor,Q876346,Q876346,yes,1,title lookup,yes
-strict 2-category,https://ncatlab.org/nlab/show/strict+2-category,Q4596935,Q4596935,yes,4,equal names,yes
+strict 2-category,https://ncatlab.org/nlab/show/strict+2-category,Q4596935,Q4596935,yes,3,equal names,yes
 strict initial object,https://ncatlab.org/nlab/show/strict+initial+object,Q25098887,Q25098887,yes,1,equal names,yes
 strict n-category,https://ncatlab.org/nlab/show/strict+n-category,Q10851797,Q10851797,yes,1,equal names,yes
 string diagram,https://ncatlab.org/nlab/show/string+diagram,Q7623974,Q7623974,yes,1,title lookup,yes
 string field theory,https://ncatlab.org/nlab/show/string+field+theory,Q1051921,Q1051921,yes,1,corrected,yes
-string group,https://ncatlab.org/nlab/show/string+group,Q7623979,Q7623979,yes,2,equal names,yes
+string group,https://ncatlab.org/nlab/show/string+group,Q7623979,Q7623979,yes,1,equal names,yes
 string phenomenology,https://ncatlab.org/nlab/show/string+phenomenology,Q15427360,Q15427360,yes,1,title lookup,yes
-string theory,https://ncatlab.org/nlab/show/string+theory,Q33198,Q33198,yes,3,corrected,yes
+string theory,https://ncatlab.org/nlab/show/string+theory,Q33198,Q33198,yes,2,corrected,yes
 string topology,https://ncatlab.org/nlab/show/string+topology,Q7623999,Q7623999,yes,1,title lookup,yes
-strong epimorphism,https://ncatlab.org/nlab/show/strong+epimorphism,Q49000648,Q1347208,no,4,title lookup,yes
-strong monad,https://ncatlab.org/nlab/show/strong+monad,Q7624569,Q7624569,yes,3,title lookup,yes
-strong monomorphism,https://ncatlab.org/nlab/show/strong+monomorphism,Q48971638,Q1945067,no,4,title lookup,yes
+strong epimorphism,https://ncatlab.org/nlab/show/strong+epimorphism,Q49000648,Q49000648,yes,1,corrected,yes
+strong monad,https://ncatlab.org/nlab/show/strong+monad,Q7624569,Q7624569,yes,2,title lookup,yes
+strong monomorphism,https://ncatlab.org/nlab/show/strong+monomorphism,Q48971638,Q48971638,yes,1,corrected,yes
 strongly compact cardinal,https://ncatlab.org/nlab/show/strongly+compact+cardinal,Q7624677,Q7624677,yes,1,title lookup,yes
-structural rule,https://ncatlab.org/nlab/show/structural+rule,Q4548693,Q4548693,yes,2,title lookup,yes
+structural rule,https://ncatlab.org/nlab/show/structural+rule,Q4548693,Q4548693,yes,1,title lookup,yes
 structuralism,https://ncatlab.org/nlab/show/structuralism,Q179168,Q7625074,no,1,title lookup,yes
 structure,https://ncatlab.org/nlab/show/structure,Q748349,Q1851710,no,2,equal names,yes
 structure formation,https://ncatlab.org/nlab/show/structure+formation,Q2914363,Q2914363,yes,1,title lookup,yes
@@ -2574,11 +2574,11 @@ subobject,https://ncatlab.org/nlab/show/subobject,Q2547089,Q2547089,yes,1,equal 
 subobject classifier,https://ncatlab.org/nlab/show/subobject+classifier,Q7631737,Q7631737,yes,1,equal names,yes
 subquotient,https://ncatlab.org/nlab/show/subquotient,Q2133887,Q2133887,yes,1,equal names,yes
 subrepresentation,https://ncatlab.org/nlab/show/subrepresentation,Q55648664,Q55648664,yes,1,equal names,yes
-subring,https://ncatlab.org/nlab/show/subring,Q929536,Q929536,yes,2,equal names,yes
+subring,https://ncatlab.org/nlab/show/subring,Q929536,Q929536,yes,1,equal names,yes
 subset,https://ncatlab.org/nlab/show/subset,Q177646,Q177646,yes,1,equal names,yes
-subspace topology,https://ncatlab.org/nlab/show/subspace+topology,Q660730,Q660730,yes,3,equal names,yes
+subspace topology,https://ncatlab.org/nlab/show/subspace+topology,Q660730,Q660730,yes,1,equal names,yes
 substitution,https://ncatlab.org/nlab/show/substitution,Q1522579,Q28458126,no,1,equal names,yes
-subsystem,https://ncatlab.org/nlab/show/subsystem,Q2362312,Q58778,no,1,title lookup,yes
+subsystem,https://ncatlab.org/nlab/show/subsystem,Q2362312,Q2362312,yes,1,corrected,yes
 subterminal object,https://ncatlab.org/nlab/show/subterminal+object,Q25103668,Q25103668,yes,1,title lookup,yes
 successor,https://ncatlab.org/nlab/show/successor,Q1191286,,,,,
 Sullivan conjecture,https://ncatlab.org/nlab/show/Sullivan+conjecture,Q17089125,Q17089125,yes,1,equal names,yes
@@ -2591,27 +2591,27 @@ supercommutative algebra,https://ncatlab.org/nlab/show/supercommutative+algebra,
 supercompact cardinal,https://ncatlab.org/nlab/show/supercompact+cardinal,Q7643154,Q7643154,yes,1,equal names,yes
 superconductivity,https://ncatlab.org/nlab/show/superconductivity,Q124131,Q124131,yes,1,title lookup,yes
 superdeterminant,https://ncatlab.org/nlab/show/superdeterminant,Q3638518,Q3638518,yes,1,title lookup,yes
-superfield,https://ncatlab.org/nlab/show/superfield,Q716221,Q3977994,no,1,title lookup,yes
+superfield,https://ncatlab.org/nlab/show/superfield,Q716221,Q716221,yes,1,corrected,yes
 supergeometry,https://ncatlab.org/nlab/show/supergeometry,Q7643393,Q7643393,yes,1,title lookup,no
 supergravity,https://ncatlab.org/nlab/show/supergravity,Q958871,Q958871,yes,1,title lookup,yes
 supergroup,https://ncatlab.org/nlab/show/supergroup,Q7643409,Q7643409,yes,1,equal names,yes
 supermanifold,https://ncatlab.org/nlab/show/supermanifold,Q3978062,Q3978062,yes,1,equal names,yes
 supernova,https://ncatlab.org/nlab/show/supernova,Q3937,Q3937,yes,1,corrected,yes
 superoperator,https://ncatlab.org/nlab/show/superoperator,Q4446297,Q4446297,yes,1,title lookup,yes
-superparticle,https://ncatlab.org/nlab/show/superparticle,Q47690787,Q1051902,no,1,title lookup,yes
+superparticle,https://ncatlab.org/nlab/show/superparticle,Q47690787,Q47690787,yes,1,corrected,yes
 supersingular elliptic curve,https://ncatlab.org/nlab/show/supersingular+elliptic+curve,Q7644139,Q7644139,yes,1,equal names,yes
 superspace,https://ncatlab.org/nlab/show/superspace,Q6501705,Q6501705,yes,1,equal names,yes
 supersymmetric quantum mechanics,https://ncatlab.org/nlab/show/supersymmetric+quantum+mechanics,Q587607,Q587607,yes,1,title lookup,yes
 supersymmetry,https://ncatlab.org/nlab/show/supersymmetry,Q193442,Q193442,yes,1,equal names,yes
 supersymmetry breaking,https://ncatlab.org/nlab/show/supersymmetry+breaking,Q3941838,Q3941838,yes,1,title lookup,yes
 supertrace,https://ncatlab.org/nlab/show/supertrace,Q3978058,Q3978058,yes,1,title lookup,yes
-support,https://ncatlab.org/nlab/show/support,Q1136376,Q1136376,yes,4,equal names,yes
+support,https://ncatlab.org/nlab/show/support,Q1136376,Q1136376,yes,2,equal names,yes
 surgery theory,https://ncatlab.org/nlab/show/surgery+theory,Q2963975,Q2963975,yes,1,equal names,no
 suspension,https://ncatlab.org/nlab/show/suspension,Q1307987,Q1307987,yes,1,equal names,yes
 swampland,https://ncatlab.org/nlab/show/swampland,Q7653378,Q7653378,yes,1,title lookup,yes
-Sweedler notation,https://ncatlab.org/nlab/show/Sweedler+notation,Q91592841,Q1777803,no,4,title lookup,yes
+Sweedler notation,https://ncatlab.org/nlab/show/Sweedler+notation,Q91592841,Q91592841,yes,1,corrected,yes
 Sylow p-subgroup,https://ncatlab.org/nlab/show/Sylow+p-subgroup,Q10686808,Q10686808,yes,1,shared words,yes
-symbol of a differential operator,https://ncatlab.org/nlab/show/symbol+of+a+differential+operator,Q4555178,Q1058681,no,3,title lookup,yes
+symbol of a differential operator,https://ncatlab.org/nlab/show/symbol+of+a+differential+operator,Q4555178,Q4555178,yes,1,corrected,yes
 symmetric algebra,https://ncatlab.org/nlab/show/symmetric+algebra,Q1052674,Q1052674,yes,1,equal names,yes
 symmetric function,https://ncatlab.org/nlab/show/symmetric+function,Q981351,Q981351,yes,1,equal names,yes
 symmetric group,https://ncatlab.org/nlab/show/symmetric+group,Q849512,Q849512,yes,1,equal names,yes
@@ -2624,9 +2624,9 @@ symplectic geometry,https://ncatlab.org/nlab/show/symplectic+geometry,Q2190991,Q
 symplectic group,https://ncatlab.org/nlab/show/symplectic+group,Q936434,Q936434,yes,1,equal names,yes
 symplectic integrator,https://ncatlab.org/nlab/show/symplectic+integrator,Q7661847,Q7661847,yes,1,equal names,yes
 symplectic Lie algebra,https://ncatlab.org/nlab/show/symplectic+Lie+algebra,Q52241637,Q52241637,yes,1,equal names,yes
-symplectic manifold,https://ncatlab.org/nlab/show/symplectic+manifold,Q1064500,Q1064500,yes,2,equal names,yes
+symplectic manifold,https://ncatlab.org/nlab/show/symplectic+manifold,Q1064500,Q1064500,yes,1,equal names,yes
 symplectic vector field,https://ncatlab.org/nlab/show/symplectic+vector+field,Q7661853,Q7661853,yes,1,equal names,yes
-symplectic vector space,https://ncatlab.org/nlab/show/symplectic+vector+space,Q766774,Q766774,yes,2,equal names,yes
+symplectic vector space,https://ncatlab.org/nlab/show/symplectic+vector+space,Q766774,Q766774,yes,1,equal names,yes
 symplectomorphism,https://ncatlab.org/nlab/show/symplectomorphism,Q1049064,Q1049064,yes,2,equal names,yes
 syntactic category,https://ncatlab.org/nlab/show/syntactic+category,Q5253026,Q5253026,yes,1,title lookup,yes
 synthetic differential geometry,https://ncatlab.org/nlab/show/synthetic+differential+geometry,Q7662747,Q7662747,yes,1,corrected,no
@@ -2651,30 +2651,30 @@ Tate twist,https://ncatlab.org/nlab/show/Tate+twist,Q7687984,Q7687984,yes,1,titl
 Tate–Shafarevich group,https://ncatlab.org/nlab/show/Tate%E2%80%93Shafarevich+group,Q7688027,Q7688027,yes,1,equal names,yes
 tau-function,https://ncatlab.org/nlab/show/tau-function,Q104869809,Q3535240,no,1,equal names,yes
 Taub-NUT space,https://ncatlab.org/nlab/show/Taub-NUT+space,Q4016655,Q4016655,yes,1,equal names,yes
-tautological line bundle,https://ncatlab.org/nlab/show/tautological+line+bundle,Q2397465,Q2397465,yes,2,title lookup,yes
+tautological line bundle,https://ncatlab.org/nlab/show/tautological+line+bundle,Q2397465,Q2397465,yes,1,title lookup,yes
 Taylor series,https://ncatlab.org/nlab/show/Taylor+series,Q131187,Q131187,yes,1,equal names,yes
-technicolor,https://ncatlab.org/nlab/show/technicolor,Q1045880,Q674564,no,1,title lookup,yes
+technicolor,https://ncatlab.org/nlab/show/technicolor,Q1045880,,,,,
 Telegram Open Network,https://ncatlab.org/nlab/show/Telegram+Open+Network,Q53252126,Q53252126,yes,1,title lookup,yes
-teleparallel gravity,https://ncatlab.org/nlab/show/teleparallel+gravity,Q4454070,Q4454070,yes,2,title lookup,yes
+teleparallel gravity,https://ncatlab.org/nlab/show/teleparallel+gravity,Q4454070,Q4454070,yes,1,title lookup,yes
 temperature,https://ncatlab.org/nlab/show/temperature,Q11466,Q11466,yes,1,equal names,yes
 tempered distribution,https://ncatlab.org/nlab/show/tempered+distribution,Q3030799,Q3030799,yes,1,equal names,yes
 temporal logic,https://ncatlab.org/nlab/show/temporal+logic,Q781833,Q781833,yes,1,equal names,yes
 tensor calculus,https://ncatlab.org/nlab/show/tensor+calculus,Q4454681,Q7322955,no,1,title lookup,yes
 tensor power,https://ncatlab.org/nlab/show/tensor+power,Q77977447,Q77977447,yes,1,equal names,yes
-tensor product,https://ncatlab.org/nlab/show/tensor+product,Q1163016,Q1163016,yes,2,equal names,yes
+tensor product,https://ncatlab.org/nlab/show/tensor+product,Q1163016,Q1163016,yes,1,equal names,yes
 tensor product of commutative monoids,https://ncatlab.org/nlab/show/tensor+product+of+commutative+monoids,Q139546703,,,,,
-tensor product of modules,https://ncatlab.org/nlab/show/tensor+product+of+modules,Q3406761,Q3406761,yes,2,equal names,yes
+tensor product of modules,https://ncatlab.org/nlab/show/tensor+product+of+modules,Q3406761,Q3406761,yes,1,equal names,yes
 tensor product of representations,https://ncatlab.org/nlab/show/tensor+product+of+representations,Q48995828,Q48995828,yes,1,equal names,yes
 terminal object,https://ncatlab.org/nlab/show/terminal+object,Q91432273,Q91432273,yes,1,equal names,yes
 ternary relation,https://ncatlab.org/nlab/show/ternary+relation,Q3756532,Q3756532,yes,1,equal names,yes
 tetracategory,https://ncatlab.org/nlab/show/tetracategory,Q7706224,Q7706224,yes,1,equal names,yes
 tetrahedral group,https://ncatlab.org/nlab/show/tetrahedral+group,Q45034192,Q45034192,yes,1,equal names,yes
 tetraquark,https://ncatlab.org/nlab/show/tetraquark,Q606387,Q606387,yes,1,title lookup,yes
-TeV,https://ncatlab.org/nlab/show/TeV,Q3984193,Q83327,no,4,title lookup,yes
+TeV,https://ncatlab.org/nlab/show/TeV,Q3984193,Q83327,no,3,title lookup,yes
 The Stacks Project,https://ncatlab.org/nlab/show/The+Stacks+Project,Q25099801,Q25099801,yes,1,title lookup,yes
 Theory and Applications of Categories,https://ncatlab.org/nlab/show/Theory+and+Applications+of+Categories,Q15755584,,,,,
 theory of everything,https://ncatlab.org/nlab/show/theory+of+everything,Q18359,Q18359,yes,1,title lookup,yes
-theta angle,https://ncatlab.org/nlab/show/theta+angle,Q7624462,Q11352,no,2,title lookup,yes
+theta angle,https://ncatlab.org/nlab/show/theta+angle,Q7624462,,,,,
 Theta characteristic,https://ncatlab.org/nlab/show/Theta+characteristic,Q7783545,Q7783545,yes,1,equal names,yes
 theta divisor,https://ncatlab.org/nlab/show/theta+divisor,Q17104025,Q17104025,yes,1,title lookup,yes
 thin category,https://ncatlab.org/nlab/show/thin+category,Q7233031,Q121224584,no,1,equal names,yes
@@ -2691,7 +2691,7 @@ Top,https://ncatlab.org/nlab/show/Top,Q2000555,,,,,
 top quark,https://ncatlab.org/nlab/show/top+quark,Q6778,Q6778,yes,1,title lookup,yes
 topological abelian group,https://ncatlab.org/nlab/show/topological+abelian+group,Q7825020,Q7825020,yes,1,shared words,yes
 topological concrete category,https://ncatlab.org/nlab/show/topological+concrete+category,Q131071939,Q131071939,yes,1,equal names,yes
-topological defect,https://ncatlab.org/nlab/show/topological+defect,Q1770567,Q1770567,yes,2,title lookup,yes
+topological defect,https://ncatlab.org/nlab/show/topological+defect,Q1770567,Q1770567,yes,1,title lookup,yes
 topological dynamics,https://ncatlab.org/nlab/show/topological+dynamics,Q7825032,Q7825032,yes,1,title lookup,yes
 topological field,https://ncatlab.org/nlab/show/topological+field,Q10260753,Q10260753,yes,1,equal names,yes
 topological group,https://ncatlab.org/nlab/show/topological+group,Q1046291,Q1046291,yes,1,equal names,yes
@@ -2746,17 +2746,17 @@ trefoil knot,https://ncatlab.org/nlab/show/trefoil+knot,Q168620,Q168620,yes,1,eq
 triality,https://ncatlab.org/nlab/show/triality,Q17104294,Q17104294,yes,1,title lookup,yes
 triangle inequality,https://ncatlab.org/nlab/show/triangle+inequality,Q208216,Q208216,yes,1,shared words,yes
 triangular matrix,https://ncatlab.org/nlab/show/triangular+matrix,Q506265,Q506265,yes,1,equal names,yes
-triangulated category,https://ncatlab.org/nlab/show/triangulated+category,Q7840150,Q7840150,yes,3,equal names,yes
+triangulated category,https://ncatlab.org/nlab/show/triangulated+category,Q7840150,Q7840150,yes,1,equal names,yes
 tricategory,https://ncatlab.org/nlab/show/tricategory,Q16958581,Q16958581,yes,1,equal names,yes
-trigonometric function,https://ncatlab.org/nlab/show/trigonometric+function,Q93344,Q93344,yes,3,equal names,yes
+trigonometric function,https://ncatlab.org/nlab/show/trigonometric+function,Q93344,Q93344,yes,1,equal names,yes
 trigonometric identity,https://ncatlab.org/nlab/show/trigonometric+identity,Q58437145,Q58437145,yes,1,equal names,yes
 trivial fiber bundle,https://ncatlab.org/nlab/show/trivial+fiber+bundle,Q123472440,Q123472440,yes,1,equal names,yes
-trivial group,https://ncatlab.org/nlab/show/trivial+group,Q568687,Q568687,yes,2,equal names,yes
+trivial group,https://ncatlab.org/nlab/show/trivial+group,Q568687,Q568687,yes,1,equal names,yes
 trivial representation,https://ncatlab.org/nlab/show/trivial+representation,Q7844662,Q7844662,yes,1,equal names,yes
 trivial ring,https://ncatlab.org/nlab/show/trivial+ring,Q1652969,Q1652969,yes,1,equal names,yes
 trivial topology,https://ncatlab.org/nlab/show/trivial+topology,Q1418327,Q1418327,yes,1,equal names,yes
 tropical geometry,https://ncatlab.org/nlab/show/tropical+geometry,Q2982669,Q2982669,yes,1,title lookup,no
-tropical semiring,https://ncatlab.org/nlab/show/tropical+semiring,Q60790098,Q60790098,yes,3,equal names,yes
+tropical semiring,https://ncatlab.org/nlab/show/tropical+semiring,Q60790098,Q60790098,yes,2,equal names,yes
 truth value,https://ncatlab.org/nlab/show/truth+value,Q185521,Q185521,yes,1,equal names,yes
 tube lemma,https://ncatlab.org/nlab/show/tube+lemma,Q3830116,Q3830116,yes,1,equal names,yes
 tubular neighborhood,https://ncatlab.org/nlab/show/tubular+neighborhood,Q1141920,Q1141920,yes,2,equal names,yes
@@ -2777,14 +2777,14 @@ ultraviolet catastrophe,https://ncatlab.org/nlab/show/ultraviolet+catastrophe,Q1
 ultraviolet divergence,https://ncatlab.org/nlab/show/ultraviolet+divergence,Q3032228,Q3032228,yes,1,equal names,yes
 ultraweak topology,https://ncatlab.org/nlab/show/ultraweak+topology,Q7880722,Q7880722,yes,1,title lookup,yes
 umbral calculus,https://ncatlab.org/nlab/show/umbral+calculus,Q1055314,Q1055314,yes,1,title lookup,yes
-umbral moonshine,https://ncatlab.org/nlab/show/umbral+moonshine,Q7881385,Q7881385,yes,2,equal names,yes
+umbral moonshine,https://ncatlab.org/nlab/show/umbral+moonshine,Q7881385,Q7881385,yes,1,equal names,yes
 unbounded operator,https://ncatlab.org/nlab/show/unbounded+operator,Q5108738,Q5108738,yes,1,equal names,yes
 uncertainty principle,https://ncatlab.org/nlab/show/uncertainty+principle,Q44746,Q44746,yes,1,corrected,yes
 underlying set,https://ncatlab.org/nlab/show/underlying+set,Q2456981,Q2456981,yes,1,equal names,yes
 uniform convergence,https://ncatlab.org/nlab/show/uniform+convergence,Q1411887,Q1411887,yes,1,equal names,yes
 uniform module,https://ncatlab.org/nlab/show/uniform+module,Q7885110,Q7885110,yes,1,equal names,yes
 uniform property,https://ncatlab.org/nlab/show/uniform+property,Q2281389,Q2281389,yes,1,equal names,yes
-uniform space,https://ncatlab.org/nlab/show/uniform+space,Q652446,Q652446,yes,3,equal names,yes
+uniform space,https://ncatlab.org/nlab/show/uniform+space,Q652446,Q652446,yes,1,equal names,yes
 uniformly hyperfinite algebra,https://ncatlab.org/nlab/show/uniformly+hyperfinite+algebra,Q2467095,Q2467095,yes,1,title lookup,yes
 uniqueness quantifier,https://ncatlab.org/nlab/show/uniqueness+quantifier,Q2502253,Q2502253,yes,1,title lookup,yes
 unit,https://ncatlab.org/nlab/show/unit,Q118084,Q118084,yes,1,equal names,yes
@@ -2798,7 +2798,7 @@ unitary representation,https://ncatlab.org/nlab/show/unitary+representation,Q103
 universal bundle,https://ncatlab.org/nlab/show/universal+bundle,Q7894108,Q7894108,yes,2,equal names,yes
 universal central extension,https://ncatlab.org/nlab/show/universal+central+extension,Q114145346,Q114145346,yes,1,equal names,yes
 universal coefficient theorem,https://ncatlab.org/nlab/show/universal+coefficient+theorem,Q2495664,Q2495664,yes,1,equal names,yes
-universal covering space,https://ncatlab.org/nlab/show/universal+covering+space,Q4475749,Q332648,no,3,title lookup,yes
+universal covering space,https://ncatlab.org/nlab/show/universal+covering+space,Q4475749,Q4475749,yes,1,corrected,yes
 universal enveloping algebra,https://ncatlab.org/nlab/show/universal+enveloping+algebra,Q1673406,Q1673406,yes,1,equal names,yes
 universal quantifier,https://ncatlab.org/nlab/show/universal+quantifier,Q126695,Q126695,yes,1,title lookup,yes
 universality class,https://ncatlab.org/nlab/show/universality+class,Q25098515,Q25098515,yes,1,equal names,yes
@@ -2807,10 +2807,10 @@ unknotting number,https://ncatlab.org/nlab/show/unknotting+number,Q7896949,Q7896
 unordered pair,https://ncatlab.org/nlab/show/unordered+pair,Q1477744,Q1477744,yes,1,equal names,yes
 unramified morphism,https://ncatlab.org/nlab/show/unramified+morphism,Q85812355,Q85812355,yes,1,title lookup,yes
 up quark,https://ncatlab.org/nlab/show/up+quark,Q6732,Q6732,yes,1,title lookup,yes
-upper bound,https://ncatlab.org/nlab/show/upper+bound,Q42866132,Q13222579,no,1,title lookup,yes
+upper bound,https://ncatlab.org/nlab/show/upper+bound,Q42866132,Q42866132,yes,1,corrected,yes
 upper half-plane,https://ncatlab.org/nlab/show/upper+half-plane,Q3258885,Q3258885,yes,1,equal names,yes
-upper set,https://ncatlab.org/nlab/show/upper+set,Q2528262,Q2528262,yes,2,equal names,yes
-urelement,https://ncatlab.org/nlab/show/urelement,Q1896657,Q1896657,yes,2,title lookup,yes
+upper set,https://ncatlab.org/nlab/show/upper+set,Q2528262,Q2528262,yes,1,equal names,yes
+urelement,https://ncatlab.org/nlab/show/urelement,Q1896657,Q1896657,yes,1,title lookup,yes
 Urysohn's lemma,https://ncatlab.org/nlab/show/Urysohn%27s+lemma,Q1816967,Q1816967,yes,1,equal names,yes
 vacuum energy,https://ncatlab.org/nlab/show/vacuum+energy,Q1143773,Q1143773,yes,1,title lookup,yes
 vacuum expectation value,https://ncatlab.org/nlab/show/vacuum+expectation+value,Q1137397,Q1137397,yes,1,corrected,yes
@@ -2820,18 +2820,18 @@ valuation ring,https://ncatlab.org/nlab/show/valuation+ring,Q12013681,Q12013681,
 van Kampen theorem,https://ncatlab.org/nlab/show/van+Kampen+theorem,Q372037,Q372037,yes,1,shared words,yes
 vanishing cycle,https://ncatlab.org/nlab/show/vanishing+cycle,Q4205180,Q4205180,yes,1,title lookup,yes
 variational bicomplex,https://ncatlab.org/nlab/show/variational+bicomplex,Q7915796,Q7915796,yes,1,title lookup,yes
-variety of algebras,https://ncatlab.org/nlab/show/variety+of+algebras,Q3502010,Q3502010,yes,3,title lookup,yes
+variety of algebras,https://ncatlab.org/nlab/show/variety+of+algebras,Q3502010,Q3502010,yes,2,title lookup,yes
 vector,https://ncatlab.org/nlab/show/vector,Q13471665,Q13471665,yes,1,corrected,yes
 vector boson,https://ncatlab.org/nlab/show/vector+boson,Q2563571,Q2563571,yes,1,title lookup,yes
-vector bundle,https://ncatlab.org/nlab/show/vector+bundle,Q658429,Q658429,yes,4,equal names,yes
-vector field,https://ncatlab.org/nlab/show/vector+field,Q186247,Q186247,yes,2,equal names,yes
+vector bundle,https://ncatlab.org/nlab/show/vector+bundle,Q658429,Q658429,yes,1,equal names,yes
+vector field,https://ncatlab.org/nlab/show/vector+field,Q186247,Q186247,yes,1,equal names,yes
 vector meson,https://ncatlab.org/nlab/show/vector+meson,Q2748910,Q2748910,yes,1,title lookup,yes
 vector meson dominance,https://ncatlab.org/nlab/show/vector+meson+dominance,Q4299340,Q4299340,yes,1,title lookup,yes
 vector space,https://ncatlab.org/nlab/show/vector+space,Q125977,Q125977,yes,1,equal names,yes
 velocity,https://ncatlab.org/nlab/show/velocity,Q11465,Q11465,yes,1,equal names,yes
 Veneziano amplitude,https://ncatlab.org/nlab/show/Veneziano+amplitude,Q3614673,Q3614673,yes,1,title lookup,yes
 Verdier duality,https://ncatlab.org/nlab/show/Verdier+duality,Q7921124,Q7921124,yes,1,equal names,yes
-Verma module,https://ncatlab.org/nlab/show/Verma+module,Q7921510,Q7921510,yes,2,equal names,yes
+Verma module,https://ncatlab.org/nlab/show/Verma+module,Q7921510,Q7921510,yes,1,equal names,yes
 vertex operator algebra,https://ncatlab.org/nlab/show/vertex+operator+algebra,Q28509,Q28509,yes,1,equal names,yes
 vertical vector field,https://ncatlab.org/nlab/show/vertical+vector+field,Q17037964,Q17037964,yes,1,corrected,yes
 Victor Snaith,https://ncatlab.org/nlab/show/Victor+Snaith,Q15455462,,,,,
@@ -2845,12 +2845,12 @@ Vojta's conjecture,https://ncatlab.org/nlab/show/Vojta%27s+conjecture,Q7939859,Q
 Volodin space,https://ncatlab.org/nlab/show/Volodin+space,Q17083684,Q17083684,yes,1,title lookup,yes
 volume conjecture,https://ncatlab.org/nlab/show/volume+conjecture,Q7940887,Q7940887,yes,1,title lookup,yes
 volume form,https://ncatlab.org/nlab/show/volume+form,Q781415,Q781415,yes,1,title lookup,yes
-von Neumann algebra,https://ncatlab.org/nlab/show/von+Neumann+algebra,Q1970172,Q1970172,yes,2,equal names,yes
+von Neumann algebra,https://ncatlab.org/nlab/show/von+Neumann+algebra,Q1970172,Q1970172,yes,1,equal names,yes
 von Neumann algebra factor,https://ncatlab.org/nlab/show/von+Neumann+algebra+factor,Q116838634,Q116838634,yes,1,equal names,yes
 Vopěnka's principle,https://ncatlab.org/nlab/show/Vop%C4%9Bnka%27s+principle,Q7941745,Q7941745,yes,1,equal names,yes
 W algebra,https://ncatlab.org/nlab/show/W+algebra,Q7945091,Q7945091,yes,1,equal names,yes
-W-boson,https://ncatlab.org/nlab/show/W-boson,Q1029485,Q211922,no,1,title lookup,yes
-Waldhausen category,https://ncatlab.org/nlab/show/Waldhausen+category,Q7961511,Q7961511,yes,2,title lookup,yes
+W-boson,https://ncatlab.org/nlab/show/W-boson,Q1029485,Q1029485,yes,1,corrected,yes
+Waldhausen category,https://ncatlab.org/nlab/show/Waldhausen+category,Q7961511,Q7961511,yes,1,title lookup,yes
 wall crossing,https://ncatlab.org/nlab/show/wall+crossing,Q5049716,,,,,
 Wall's finiteness obstruction,https://ncatlab.org/nlab/show/Wall%27s+finiteness+obstruction,Q7962581,Q7962581,yes,1,title lookup,yes
 Wallman compactification,https://ncatlab.org/nlab/show/Wallman+compactification,Q7963169,Q7963169,yes,1,equal names,yes
@@ -2887,7 +2887,7 @@ well-powered category,https://ncatlab.org/nlab/show/well-powered+category,Q12295
 Weyl algebra,https://ncatlab.org/nlab/show/Weyl+algebra,Q1069378,Q1069378,yes,1,equal names,yes
 Weyl character formula,https://ncatlab.org/nlab/show/Weyl+character+formula,Q7990328,Q7990328,yes,1,equal names,yes
 Weyl group,https://ncatlab.org/nlab/show/Weyl+group,Q768074,Q768074,yes,1,equal names,yes
-Weyl spinor,https://ncatlab.org/nlab/show/Weyl+spinor,Q2566340,Q2566340,yes,1,title lookup,yes
+Weyl spinor,https://ncatlab.org/nlab/show/Weyl+spinor,Q2566340,,,,,
 Weyl tensor,https://ncatlab.org/nlab/show/Weyl+tensor,Q869108,Q869108,yes,1,equal names,yes
 wheeled graph,https://ncatlab.org/nlab/show/wheeled+graph,Q948887,,,,,
 white noise,https://ncatlab.org/nlab/show/white+noise,Q381287,Q381287,yes,1,corrected,yes
@@ -2899,8 +2899,8 @@ Whitney embedding theorem,https://ncatlab.org/nlab/show/Whitney+embedding+theore
 Whitney extension theorem,https://ncatlab.org/nlab/show/Whitney+extension+theorem,Q7996766,Q7996766,yes,1,equal names,yes
 Whittaker function,https://ncatlab.org/nlab/show/Whittaker+function,Q3754618,Q3754618,yes,1,equal names,yes
 Wick rotation,https://ncatlab.org/nlab/show/Wick+rotation,Q1807879,Q1807879,yes,1,equal names,yes
-Wiener measure,https://ncatlab.org/nlab/show/Wiener+measure,Q124251629,Q1056809,no,1,title lookup,yes
-Wightman axioms,https://ncatlab.org/nlab/show/Wightman+axioms,Q2874804,Q2874804,yes,3,title lookup,yes
+Wiener measure,https://ncatlab.org/nlab/show/Wiener+measure,Q124251629,Q124251629,yes,1,corrected,yes
+Wightman axioms,https://ncatlab.org/nlab/show/Wightman+axioms,Q2874804,Q2874804,yes,1,title lookup,yes
 Wilson loop,https://ncatlab.org/nlab/show/Wilson+loop,Q206552,Q206552,yes,1,equal names,yes
 winding number,https://ncatlab.org/nlab/show/winding+number,Q576728,Q120755990,no,1,equal names,yes
 Witten conjecture,https://ncatlab.org/nlab/show/Witten+conjecture,Q8028565,Q8028565,yes,1,equal names,yes
@@ -2911,21 +2911,21 @@ wormhole,https://ncatlab.org/nlab/show/wormhole,Q7544,Q7544,yes,1,title lookup,y
 wreath product of groups,https://ncatlab.org/nlab/show/wreath+product+of+groups,Q1786640,,,,,
 Wronskian,https://ncatlab.org/nlab/show/Wronskian,Q124743,Q124743,yes,1,equal names,yes
 XYZ particle,https://ncatlab.org/nlab/show/XYZ+particle,Q30672672,Q30672672,yes,1,title lookup,yes
-Yang-Mills instanton,https://ncatlab.org/nlab/show/Yang-Mills+instanton,Q55982727,Q1192916,no,2,title lookup,yes
+Yang-Mills instanton,https://ncatlab.org/nlab/show/Yang-Mills+instanton,Q55982727,,,,,
 Yang-Mills theory,https://ncatlab.org/nlab/show/Yang-Mills+theory,Q1192873,Q1192873,yes,2,title lookup,yes
 Yangian,https://ncatlab.org/nlab/show/Yangian,Q8048582,Q8048582,yes,1,equal names,yes
 year,https://ncatlab.org/nlab/show/year,Q577,Q577,yes,1,corrected,yes
 Yetter-Drinfeld module,https://ncatlab.org/nlab/show/Yetter-Drinfeld+module,Q8053054,,,,,
-Yoneda lemma,https://ncatlab.org/nlab/show/Yoneda+lemma,Q320577,Q320577,yes,2,equal names,yes
-Young diagram,https://ncatlab.org/nlab/show/Young+diagram,Q2166280,Q2166280,yes,1,title lookup,yes
+Yoneda lemma,https://ncatlab.org/nlab/show/Yoneda+lemma,Q320577,Q320577,yes,1,equal names,yes
+Young diagram,https://ncatlab.org/nlab/show/Young+diagram,Q2166280,,,,,
 Young measure,https://ncatlab.org/nlab/show/Young+measure,Q8058552,Q8058552,yes,1,equal names,yes
 Young–Fibonacci lattice,https://ncatlab.org/nlab/show/Young%E2%80%93Fibonacci+lattice,Q8058685,Q8058685,yes,1,title lookup,yes
 Yukawa coupling,https://ncatlab.org/nlab/show/Yukawa+coupling,Q31387,Q31387,yes,1,title lookup,yes
 Zariski geometry,https://ncatlab.org/nlab/show/Zariski+geometry,Q8066797,Q8066797,yes,1,equal names,yes
-Zariski topology,https://ncatlab.org/nlab/show/Zariski+topology,Q147978,Q147978,yes,2,equal names,yes
+Zariski topology,https://ncatlab.org/nlab/show/Zariski+topology,Q147978,Q147978,yes,1,equal names,yes
 zero function,https://ncatlab.org/nlab/show/zero+function,Q682353,Q682353,yes,1,equal names,yes
 zero morphism,https://ncatlab.org/nlab/show/zero+morphism,Q2905069,Q2905069,yes,1,equal names,yes
-zero object,https://ncatlab.org/nlab/show/zero+object,Q91432807,Q16089841,no,2,equal names,yes
+zero object,https://ncatlab.org/nlab/show/zero+object,Q91432807,Q16089841,no,1,equal names,yes
 zeta function regularization,https://ncatlab.org/nlab/show/zeta+function+regularization,Q1048264,Q1048264,yes,1,equal names,yes
 Ziegler spectrum,https://ncatlab.org/nlab/show/Ziegler+spectrum,Q48996495,Q48996495,yes,1,title lookup,yes
 Zinbiel algebra,https://ncatlab.org/nlab/show/Zinbiel+algebra,Q2835946,Q2835946,yes,1,equal names,yes

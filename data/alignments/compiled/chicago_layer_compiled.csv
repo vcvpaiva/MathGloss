@@ -304,17 +304,14 @@ Q35059,width,https://mathgloss.github.io/MathGloss/chicago/width,width,layer5.cs
 Q120755990,winding number,https://mathgloss.github.io/MathGloss/chicago/winding_number,winding number,layer4.csv,1.000,exact_letters,Q576728 (1.000; exact_letters) winding number [layer3.csv],layer_match
 Q828111,zero divisor,https://mathgloss.github.io/MathGloss/chicago/zero_divisor,zero divisor,layer3.csv,1.000,exact_letters,Q55638229 (0.867; token_jaccard=0.67) zero-divisor graph [layer4.csv],layer_match
 Q3532117,Alexandroff space,https://mathgloss.github.io/MathGloss/chicago/Alexandroff_space,Alexandrov topology,,,,,wikimapper
-Q803935,Baire class,https://mathgloss.github.io/MathGloss/chicago/Baire_class,Baire function,,,,,wikimapper
+Q2976036,Baire class,https://mathgloss.github.io/MathGloss/chicago/Baire_class,Baire class,,,,,title_lookup_correction
 Q176244,Frattini subgroup,https://mathgloss.github.io/MathGloss/chicago/Frattini_subgroup,Frattini subgroup,,,,,wikimapper
-Q92552,Galois group of a polynomial,https://mathgloss.github.io/MathGloss/chicago/Galois_group_of_a_polynomial,Galois theory,,,,,wikimapper
 Q724975,Gaussian integers,https://mathgloss.github.io/MathGloss/chicago/Gaussian_integers,Gaussian integer,,,,,wikimapper
-Q1162676,Haar integral,https://mathgloss.github.io/MathGloss/chicago/Haar_integral,Haar measure,,,,,wikimapper
 Q417130,Hausdorff,https://mathgloss.github.io/MathGloss/chicago/Hausdorff,Hausdorff,,,,,wikimapper
-Q214159,Hermitian inner product,https://mathgloss.github.io/MathGloss/chicago/Hermitian_inner_product,Inner product space,,,,,wikimapper
+Q77583424,Hermitian inner product,https://mathgloss.github.io/MathGloss/chicago/Hermitian_inner_product,Hermitian inner product,,,,,title_lookup_correction
 Q203484,Laplacian,https://mathgloss.github.io/MathGloss/chicago/Laplacian,Laplacian,,,,,wikimapper
 Q853831,Lebesgue integral,https://mathgloss.github.io/MathGloss/chicago/Lebesgue_integral,Lebesgue-integrable,,,,,wikimapper
 Q516776,Lebesgue measurable function,https://mathgloss.github.io/MathGloss/chicago/Lebesgue_measurable_function,Measurable function,,,,,wikimapper
-Q664495,Lie algebra homomorphism,https://mathgloss.github.io/MathGloss/chicago/Lie_algebra_homomorphism,Lie Algebra,,,,,wikimapper
 Q18353697,Lie correspondence,https://mathgloss.github.io/MathGloss/chicago/Lie_correspondence,Lie correspondence,,,,,wikimapper
 Q1334417,Lorentz group,https://mathgloss.github.io/MathGloss/chicago/Lorentz_group,Lorentz group,,,,,wikimapper
 Q1632419,Pontryagin dual,https://mathgloss.github.io/MathGloss/chicago/Pontryagin_dual,Pontryagin duality,,,,,wikimapper
@@ -328,78 +325,60 @@ Q225107,adjugate,https://mathgloss.github.io/MathGloss/chicago/adjugate,Adjugate
 Q382497,affine transformations,https://mathgloss.github.io/MathGloss/chicago/affine_transformations,Affine transformation,,,,,wikimapper
 Q177251,associative,https://mathgloss.github.io/MathGloss/chicago/associative,Associative property,,,,,wikimapper
 Q180907,bijective,https://mathgloss.github.io/MathGloss/chicago/bijective,Bijection,,,,,wikimapper
-Q310647,bounded,https://mathgloss.github.io/MathGloss/chicago/bounded,Club set,,,,,wikimapper
 Q829653,bounded variation,https://mathgloss.github.io/MathGloss/chicago/bounded_variation,Bounded variation,,,,,wikimapper
 Q1195852,center of a group,https://mathgloss.github.io/MathGloss/chicago/center_of_a_group,Center (group theory),,,,,wikimapper
-Q30603786,center of an algebra,https://mathgloss.github.io/MathGloss/chicago/center_of_an_algebra,Center of an algebra,,,,,wikimapper
 Q600043,character of a representation,https://mathgloss.github.io/MathGloss/chicago/character_of_a_representation,Character theory,,,,,wikimapper
 Q11498021,character table,https://mathgloss.github.io/MathGloss/chicago/character_table,Character tables,,,,,wikimapper
 Q836088,characteristic of a field,https://mathgloss.github.io/MathGloss/chicago/characteristic_of_a_field,Characteristic (algebra),,,,,wikimapper
 Q747027,characteristic subgroup,https://mathgloss.github.io/MathGloss/chicago/characteristic_subgroup,Characteristic subgroup,,,,,wikimapper
 Q105356493,circle group,https://mathgloss.github.io/MathGloss/chicago/circle_group,Circle group,,,,,wikimapper
 Q320357,closed,https://mathgloss.github.io/MathGloss/chicago/closed,Closed set,,,,,wikimapper
-Q1747745,comeager,https://mathgloss.github.io/MathGloss/chicago/comeager,Second category,,,,,wikimapper
 Q165474,commutative,https://mathgloss.github.io/MathGloss/chicago/commutative,Commutative,,,,,wikimapper
 Q522216,commutator subgroup,https://mathgloss.github.io/MathGloss/chicago/commutator_subgroup,Commutator subgroup,,,,,wikimapper
 Q381892,compact,https://mathgloss.github.io/MathGloss/chicago/compact,Compact space,,,,,wikimapper
-Q1136376,compact support,https://mathgloss.github.io/MathGloss/chicago/compact_support,Support (mathematics),,,,,wikimapper
 Q106323967,complete reducibility,https://mathgloss.github.io/MathGloss/chicago/complete_reducibility,Semisimple,,,,,wikimapper
 Q207476,complex differentiability,https://mathgloss.github.io/MathGloss/chicago/complex_differentiability,Holomorphic function,,,,,wikimapper
-Q168698,complex exponential,https://mathgloss.github.io/MathGloss/chicago/complex_exponential,Exponential function,,,,,wikimapper
-Q467699,complex integral,https://mathgloss.github.io/MathGloss/chicago/complex_integral,Curve integral,,,,,wikimapper
+Q2160418,complex integral,https://mathgloss.github.io/MathGloss/chicago/complex_integral,complex integral,,,,,title_lookup_correction
 Q11567,complex numbers,https://mathgloss.github.io/MathGloss/chicago/complex_numbers,Complex numbers,,,,,wikimapper
 Q1353233,conjugacy classes,https://mathgloss.github.io/MathGloss/chicago/conjugacy_classes,Conjugacy class,,,,,wikimapper
-Q1353233,conjugate subgroups,https://mathgloss.github.io/MathGloss/chicago/conjugate_subgroups,Conjugacy class,,,,,wikimapper
 Q2051983,conjugate transpose,https://mathgloss.github.io/MathGloss/chicago/conjugate_transpose,Adjoint matrix,,,,,wikimapper
 Q5165409,continuous,https://mathgloss.github.io/MathGloss/chicago/continuous,List of continuity-related mathematical topics,,,,,wikimapper
 Q230689,contractible,https://mathgloss.github.io/MathGloss/chicago/contractible,Contractible,,,,,wikimapper
 Q104752,coprime,https://mathgloss.github.io/MathGloss/chicago/coprime,Coprime integers,,,,,wikimapper
 Q66707394,countable,https://mathgloss.github.io/MathGloss/chicago/countable,Countably infinite,,,,,wikimapper
-Q161519,cycle type,https://mathgloss.github.io/MathGloss/chicago/cycle_type,Permutation,,,,,wikimapper
 Q483525,dense,https://mathgloss.github.io/MathGloss/chicago/dense,Dense (mathematics),,,,,wikimapper
 Q1201165,determined,https://mathgloss.github.io/MathGloss/chicago/determined,Winning strategy,,,,,wikimapper
 Q131598137,diameter of a set,https://mathgloss.github.io/MathGloss/chicago/diameter_of_a_set,Diameter of a set,,,,,wikimapper
 Q783507,differentiable,https://mathgloss.github.io/MathGloss/chicago/differentiable,Differentiability,,,,,wikimapper
-Q1142861,direct sum of Lie algebras,https://mathgloss.github.io/MathGloss/chicago/direct_sum_of_Lie_algebras,Direct sum of modules,,,,,wikimapper
 Q2235316,elementary symmetric polynomials,https://mathgloss.github.io/MathGloss/chicago/elementary_symmetric_polynomials,Elementary symmetric function,,,,,wikimapper
 Q3055094,entire,https://mathgloss.github.io/MathGloss/chicago/entire,Entire,,,,,wikimapper
 Q130998,equivalence relation,https://mathgloss.github.io/MathGloss/chicago/equivalence_relation,EquivalenceRelation,,,,,wikimapper
 Q5384710,equivalent metrics,https://mathgloss.github.io/MathGloss/chicago/equivalent_metrics,Equivalence of metrics,,,,,wikimapper
-Q980509,field embedding,https://mathgloss.github.io/MathGloss/chicago/field_embedding,Embedding,,,,,wikimapper
 Q21018636,fixed field,https://mathgloss.github.io/MathGloss/chicago/fixed_field,Fixed field,,,,,wikimapper
 Q774579,fraction ring,https://mathgloss.github.io/MathGloss/chicago/fraction_ring,Field of fractions,,,,,wikimapper
 Q207476,holomorphic,https://mathgloss.github.io/MathGloss/chicago/holomorphic,Holomorphic function,,,,,wikimapper
 Q54938846,homogeneous relation,https://mathgloss.github.io/MathGloss/chicago/homogeneous_relation,Endorelation,,,,,wikimapper
 Q2243424,idempotent,https://mathgloss.github.io/MathGloss/chicago/idempotent,Idempotent (ring theory),,,,,wikimapper
 Q1319773,inconsistent,https://mathgloss.github.io/MathGloss/chicago/inconsistent,Consistency,,,,,wikimapper
-Q17502105,infimum,https://mathgloss.github.io/MathGloss/chicago/infimum,Infimum and supremum,,,,,wikimapper
+Q1199948,infimum,https://mathgloss.github.io/MathGloss/chicago/infimum,infimum,,,,,title_lookup_correction
 Q182003,injective,https://mathgloss.github.io/MathGloss/chicago/injective,Injective function,,,,,wikimapper
-Q214159,inner product,https://mathgloss.github.io/MathGloss/chicago/inner_product,Inner product space,,,,,wikimapper
-Q81376506,isotypic component,https://mathgloss.github.io/MathGloss/chicago/isotypic_component,Isotypic component,,,,,wikimapper
+Q23924662,inner product,https://mathgloss.github.io/MathGloss/chicago/inner_product,inner product,,,,,title_lookup_correction
 Q751969,left coset,https://mathgloss.github.io/MathGloss/chicago/left_coset,Coset,,,,,wikimapper
 Q207643,linear transformation,https://mathgloss.github.io/MathGloss/chicago/linear_transformation,Linear map,,,,,wikimapper
 Q27670,linearly dependent,https://mathgloss.github.io/MathGloss/chicago/linearly_dependent,Linear Algebra/Linearly Independent Vectors,,,,,wikimapper
 Q27670,linearly independent,https://mathgloss.github.io/MathGloss/chicago/linearly_independent,Linear Algebra/Linearly Independent Vectors,,,,,wikimapper
-Q845060,local maximum,https://mathgloss.github.io/MathGloss/chicago/local_maximum,Relative extrema,,,,,wikimapper
-Q845060,local minimum,https://mathgloss.github.io/MathGloss/chicago/local_minimum,Relative extrema,,,,,wikimapper
+Q91052280,local maximum,https://mathgloss.github.io/MathGloss/chicago/local_maximum,local maximum,,,,,title_lookup_correction
+Q91052291,local minimum,https://mathgloss.github.io/MathGloss/chicago/local_minimum,local minimum,,,,,title_lookup_correction
 Q2147620,locally compact group,https://mathgloss.github.io/MathGloss/chicago/locally_compact_group,Locally compact topological group,,,,,wikimapper
-Q13222579,lower bound,https://mathgloss.github.io/MathGloss/chicago/lower_bound,Upper and lower bounds,,,,,wikimapper
-Q1156903,lower sum,https://mathgloss.github.io/MathGloss/chicago/lower_sum,Riemann sum,,,,,wikimapper
-Q622679,matrix Lie group,https://mathgloss.github.io/MathGloss/chicago/matrix_Lie_group,LieGroup,,,,,wikimapper
+Q12254923,lower bound,https://mathgloss.github.io/MathGloss/chicago/lower_bound,lower bound,,,,,title_lookup_correction
 Q902017,matrix logarithm,https://mathgloss.github.io/MathGloss/chicago/matrix_logarithm,Logarithm of a matrix,,,,,wikimapper
 Q6803482,meager,https://mathgloss.github.io/MathGloss/chicago/meager,Meager,,,,,wikimapper
-Q599027,mean value property,https://mathgloss.github.io/MathGloss/chicago/mean_value_property,Harmonic function,,,,,wikimapper
-Q192276,measurable,https://mathgloss.github.io/MathGloss/chicago/measurable,Measure theory,,,,,wikimapper
 Q1201815,measure zero,https://mathgloss.github.io/MathGloss/chicago/measure_zero,Null set,,,,,wikimapper
 Q2344169,mesh,https://mathgloss.github.io/MathGloss/chicago/mesh,Partition of an interval,,,,,wikimapper
-Q848569,metric completion,https://mathgloss.github.io/MathGloss/chicago/metric_completion,Complete metric space,,,,,wikimapper
 Q18848,module over a ring,https://mathgloss.github.io/MathGloss/chicago/module_over_a_ring,Module (algebra),,,,,wikimapper
 Q6899873,monic,https://mathgloss.github.io/MathGloss/chicago/monic,Monic,,,,,wikimapper
 Q97303181,multilinear,https://mathgloss.github.io/MathGloss/chicago/multilinear,Multilinear,,,,,wikimapper
-Q1764371,negative variation,https://mathgloss.github.io/MathGloss/chicago/negative_variation,Signed measure,,,,,wikimapper
 Q840023,nilpotent,https://mathgloss.github.io/MathGloss/chicago/nilpotent,Nilpotent,,,,,wikimapper
-Q1747745,nonmeager,https://mathgloss.github.io/MathGloss/chicago/nonmeager,Second category,,,,,wikimapper
-Q360830,normal series,https://mathgloss.github.io/MathGloss/chicago/normal_series,Subgroup series,,,,,wikimapper
 Q860609,ordinary generating function,https://mathgloss.github.io/MathGloss/chicago/ordinary_generating_function,Generating function,,,,,wikimapper
 Q2748415,orientable,https://mathgloss.github.io/MathGloss/chicago/orientable,Orientability,,,,,wikimapper
 Q2748415,oriented manifold,https://mathgloss.github.io/MathGloss/chicago/oriented_manifold,Orientability,,,,,wikimapper
@@ -407,10 +386,8 @@ Q114044192,orthogonal,https://mathgloss.github.io/MathGloss/chicago/orthogonal,O
 Q1411166,orthonormal,https://mathgloss.github.io/MathGloss/chicago/orthonormal,Orthonormality,,,,,wikimapper
 Q1082910,partition of an integer,https://mathgloss.github.io/MathGloss/chicago/partition_of_an_integer,Integer partition,,,,,wikimapper
 Q7233276,positive definite,https://mathgloss.github.io/MathGloss/chicago/positive_definite,Positive-definite,,,,,wikimapper
-Q1764371,positive variation,https://mathgloss.github.io/MathGloss/chicago/positive_variation,Signed measure,,,,,wikimapper
-Q836088,prime subfield,https://mathgloss.github.io/MathGloss/chicago/prime_subfield,Characteristic (algebra),,,,,wikimapper
-Q756747,primitive root of unity,https://mathgloss.github.io/MathGloss/chicago/primitive_root_of_unity,Root of unity,,,,,wikimapper
-Q577835,quadratic field extension,https://mathgloss.github.io/MathGloss/chicago/quadratic_field_extension,Field extension,,,,,wikimapper
+Q4349566,primitive root of unity,https://mathgloss.github.io/MathGloss/chicago/primitive_root_of_unity,primitive nth root of unity,,,,,title_lookup_correction
+Q91615321,quadratic field extension,https://mathgloss.github.io/MathGloss/chicago/quadratic_field_extension,quadratic extension,,,,,title_lookup_correction
 Q803531,quadratic integers,https://mathgloss.github.io/MathGloss/chicago/quadratic_integers,Quadratic integer,,,,,wikimapper
 Q1393796,quotient vector space,https://mathgloss.github.io/MathGloss/chicago/quotient_vector_space,Quotient space (linear algebra),,,,,wikimapper
 Q423113,rectifiable,https://mathgloss.github.io/MathGloss/chicago/rectifiable,Rectification,,,,,wikimapper
@@ -418,23 +395,17 @@ Q2136742,reflexive,https://mathgloss.github.io/MathGloss/chicago/reflexive,Refle
 Q408620,regular,https://mathgloss.github.io/MathGloss/chicago/regular,Regular,,,,,wikimapper
 Q751969,right coset,https://mathgloss.github.io/MathGloss/chicago/right_coset,Coset,,,,,wikimapper
 Q609566,row operations,https://mathgloss.github.io/MathGloss/chicago/row_operations,Elementary matrix transformations,,,,,wikimapper
-Q680081,separable metric space,https://mathgloss.github.io/MathGloss/chicago/separable_metric_space,Separable space,,,,,wikimapper
 Q2628674,simple field extension,https://mathgloss.github.io/MathGloss/chicago/simple_field_extension,Primitive element (field theory),,,,,wikimapper
 Q15847822,smooth,https://mathgloss.github.io/MathGloss/chicago/smooth,Smooth,,,,,wikimapper
-Q92552,solvability by radicals,https://mathgloss.github.io/MathGloss/chicago/solvability_by_radicals,Galois theory,,,,,wikimapper
 Q7574831,special linear algebra,https://mathgloss.github.io/MathGloss/chicago/special_linear_algebra,Special linear Lie algebra,,,,,wikimapper
 Q2739990,subbasis,https://mathgloss.github.io/MathGloss/chicago/subbasis,Subbase,,,,,wikimapper
 Q185148,subinterval,https://mathgloss.github.io/MathGloss/chicago/subinterval,Interval on the real line,,,,,wikimapper
-Q360830,subnormal series,https://mathgloss.github.io/MathGloss/chicago/subnormal_series,Subgroup series,,,,,wikimapper
 Q229102,surjective,https://mathgloss.github.io/MathGloss/chicago/surjective,Surjective function,,,,,wikimapper
 Q12485,symmetric,https://mathgloss.github.io/MathGloss/chicago/symmetric,Symmetry,,,,,wikimapper
-Q1163016,tensor product of vector spaces,https://mathgloss.github.io/MathGloss/chicago/tensor_product_of_vector_spaces,Tensor product,,,,,wikimapper
 Q810214,topological basis,https://mathgloss.github.io/MathGloss/chicago/topological_basis,Topological base,,,,,wikimapper
 Q173091,transcendental,https://mathgloss.github.io/MathGloss/chicago/transcendental,Transcendental number,,,,,wikimapper
 Q7834418,transition function,https://mathgloss.github.io/MathGloss/chicago/transition_function,Transition function,,,,,wikimapper
-Q671944,transitive,https://mathgloss.github.io/MathGloss/chicago/transitive,Transitive set,,,,,wikimapper
 Q26905729,typical,https://mathgloss.github.io/MathGloss/chicago/typical,Typical,,,,,wikimapper
 Q1128796,uncountable,https://mathgloss.github.io/MathGloss/chicago/uncountable,Uncountable set,,,,,wikimapper
 Q1052579,unique factorization domain,https://mathgloss.github.io/MathGloss/chicago/unique_factorization_domain,Unique factorization domain,,,,,wikimapper
-Q1156903,upper sum,https://mathgloss.github.io/MathGloss/chicago/upper_sum,Riemann sum,,,,,wikimapper
 Q728435,vector subspace,https://mathgloss.github.io/MathGloss/chicago/vector_subspace,Linear Algebra/Subspace,,,,,wikimapper
