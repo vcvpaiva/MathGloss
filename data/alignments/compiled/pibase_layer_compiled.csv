@@ -1,0 +1,141 @@
+Wikidata ID,Title,Link,Label,Layer,Score,Reason,Alternates,Provenance
+Q1148924,T0,https://topology.pi-base.org/properties/P000001,Kolmogorov space,,,,,read_by_model
+Q284347,T1,https://topology.pi-base.org/properties/P000002,T1 space,,,,,read_by_model
+Q326908,T2,https://topology.pi-base.org/properties/P000003,Hausdorff space,,,,,read_by_model
+Q1629844,T_2 ½,https://topology.pi-base.org/properties/P000004,Urysohn space,,,,,read_by_model
+Q1135782,Functionally Hausdorff,https://topology.pi-base.org/properties/P000009,completely Hausdorff space,,,,,read_by_model
+Q1458396,Semiregular,https://topology.pi-base.org/properties/P000010,semiregular space,,,,,read_by_model
+Q1193403,Regular,https://topology.pi-base.org/properties/P000011,regular space,,,,,read_by_model
+Q1191433,Completely regular,https://topology.pi-base.org/properties/P000012,completely regular space,,,,,read_by_model
+Q1071795,Normal,https://topology.pi-base.org/properties/P000013,normal space,,,,,read_by_model
+Q117922447,Perfectly normal,https://topology.pi-base.org/properties/P000015,perfectly normal space,,,,,read_by_model
+Q381892,Compact,https://topology.pi-base.org/properties/P000016,compact space,,,,,read_by_model
+Q290618,σ-compact,https://topology.pi-base.org/properties/P000017,σ-compact space,,,,,read_by_model
+Q936155,Lindelöf,https://topology.pi-base.org/properties/P000018,Lindelöf space,,,,,read_by_model
+Q859275,Countably compact,https://topology.pi-base.org/properties/P000019,countably compact space,,,,,read_by_model
+Q1135427,Sequentially compact,https://topology.pi-base.org/properties/P000020,sequentially compact space,,,,,read_by_model
+Q6549451,Weakly countably compact,https://topology.pi-base.org/properties/P000021,Limit point compact,,,,,read_by_model
+Q5362132,Pseudocompact,https://topology.pi-base.org/properties/P000022,pseudocompact space,,,,,read_by_model
+Q680081,Separable,https://topology.pi-base.org/properties/P000026,separable space,,,,,read_by_model
+Q1363919,Second countable,https://topology.pi-base.org/properties/P000027,second-countable space,,,,,read_by_model
+Q926996,First countable,https://topology.pi-base.org/properties/P000028,first-countable space,,,,,read_by_model
+Q5176824,Countable chain condition,https://topology.pi-base.org/properties/P000029,countable chain condition,,,,,read_by_model
+Q970119,Paracompact,https://topology.pi-base.org/properties/P000030,paracompact space,,,,,read_by_model
+Q6822437,Metacompact,https://topology.pi-base.org/properties/P000031,metacompact space,,,,,read_by_model
+Q128325316,Countably paracompact,https://topology.pi-base.org/properties/P000032,countably paracompact space,,,,,read_by_model
+Q128325445,Countably metacompact,https://topology.pi-base.org/properties/P000033,countably metacompact space,,,,,read_by_model
+Q1491995,Connected,https://topology.pi-base.org/properties/P000036,connected space,,,,,read_by_model
+Q3487687,Path connected,https://topology.pi-base.org/properties/P000037,path-connected space,,,,,read_by_model
+Q1673182,Hyperconnected,https://topology.pi-base.org/properties/P000039,hyperconnected space,,,,,read_by_model
+Q7880520,Ultraconnected,https://topology.pi-base.org/properties/P000040,Ultraconnected space,,,,,read_by_model
+Q865967,Locally connected,https://topology.pi-base.org/properties/P000041,locally connected space,,,,,read_by_model
+Q16671984,Locally path connected,https://topology.pi-base.org/properties/P000042,locally path-connected space,,,,,read_by_model
+Q1544261,Totally disconnected,https://topology.pi-base.org/properties/P000047,totally disconnected space,,,,,read_by_model
+Q1385462,Extremally disconnected,https://topology.pi-base.org/properties/P000049,extremally disconnected space,,,,,read_by_model
+Q1801244,Zero dimensional,https://topology.pi-base.org/properties/P000050,zero-dimensional space,,,,,read_by_model
+Q104841945,Scattered,https://topology.pi-base.org/properties/P000051,Scattered space,,,,,read_by_model
+Q175116,Discrete,https://topology.pi-base.org/properties/P000052,discrete space,,,,,read_by_model
+Q1194053,Metrizable,https://topology.pi-base.org/properties/P000053,metrizable space,,,,,read_by_model
+Q5156532,Completely metrizable,https://topology.pi-base.org/properties/P000055,completely metrizable space,,,,,read_by_model
+Q66707394,Countable,https://topology.pi-base.org/properties/P000057,countable set,,,,,read_by_model
+Q11829200,Čech complete,https://topology.pi-base.org/properties/P000063,Čech-complete space,,,,,read_by_model
+Q1150180,Baire,https://topology.pi-base.org/properties/P000064,Baire space,,,,,read_by_model
+Q28453861,Menger,https://topology.pi-base.org/properties/P000066,Menger space,,,,,read_by_model
+Q28454684,Rothberger,https://topology.pi-base.org/properties/P000068,Rothberger space,,,,,read_by_model
+Q8778429,Sober,https://topology.pi-base.org/properties/P000073,sober space,,,,,read_by_model
+Q5174145,Cosmic,https://topology.pi-base.org/properties/P000074,Cosmic space,,,,,read_by_model
+Q7575210,Spectral,https://topology.pi-base.org/properties/P000075,spectral space,,,,,read_by_model
+Q4352436,Finite,https://topology.pi-base.org/properties/P000078,finite topological space,,,,,read_by_model
+Q2740469,Sequential,https://topology.pi-base.org/properties/P000079,sequential space,,,,,read_by_model
+Q96378800,Fréchet Urysohn,https://topology.pi-base.org/properties/P000080,Fréchet–Urysohn space,,,,,read_by_model
+Q4474437,Countably tight,https://topology.pi-base.org/properties/P000081,countably generated space,,,,,read_by_model
+Q6664659,Locally Hausdorff,https://topology.pi-base.org/properties/P000084,Locally Hausdorff space,,,,,read_by_model
+Q5146123,Collectionwise normal,https://topology.pi-base.org/properties/P000088,collectionwise normal space,,,,,read_by_model
+Q5456331,Fixed point property,https://topology.pi-base.org/properties/P000089,fixed-point property,,,,,read_by_model
+Q3532117,Alexandrov,https://topology.pi-base.org/properties/P000090,Alexandrov topology,,,,,read_by_model
+Q5331817,Eberlein compact,https://topology.pi-base.org/properties/P000091,Eberlein compactum,,,,,read_by_model
+Q121814911,Locally countable,https://topology.pi-base.org/properties/P000093,locally countable space,,,,,read_by_model
+Q16920337,Locally finite,https://topology.pi-base.org/properties/P000094,Locally finite space,,,,,read_by_model
+Q11679929,Arc connected,https://topology.pi-base.org/properties/P000095,arc-connected space,,,,,read_by_model
+Q120838496,Hereditarily collectionwise normal,https://topology.pi-base.org/properties/P000108,completely collectionwise normal space,,,,,read_by_model
+Q6902034,Monotonically normal,https://topology.pi-base.org/properties/P000109,monotonically normal space,,,,,read_by_model
+Q5711485,Hemicompact,https://topology.pi-base.org/properties/P000111,hemicompact space,,,,,read_by_model
+Q6908267,Moore space,https://topology.pi-base.org/properties/P000113,Moore space,,,,,read_by_model
+Q127690367,Subparacompact,https://topology.pi-base.org/properties/P000115,subparacompact space,,,,,read_by_model
+Q1207972,Polish,https://topology.pi-base.org/properties/P000116,Polish space,,,,,read_by_model
+Q121088344,Pseudometrizable,https://topology.pi-base.org/properties/P000121,pseudometrizable space,,,,,read_by_model
+Q142212198,Locally Euclidean,https://topology.pi-base.org/properties/P000122,locally Euclidean space,,,,,read_by_model
+Q2721559,Topological n-manifold,https://topology.pi-base.org/properties/P000124,topological manifold,,,,,read_by_model
+Q5297210,Door,https://topology.pi-base.org/properties/P000126,door space,,,,,read_by_model
+Q5302693,Dowker,https://topology.pi-base.org/properties/P000127,Dowker space,,,,,read_by_model
+Q1418327,Indiscrete,https://topology.pi-base.org/properties/P000129,trivial topology,,,,,read_by_model
+Q583034,Locally compact,https://topology.pi-base.org/properties/P000130,locally compact space,,,,,read_by_model
+Q5627777,Gδ space,https://topology.pi-base.org/properties/P000132,Gδ space,,,,,read_by_model
+Q1321469,LOTS,https://topology.pi-base.org/properties/P000133,order topology,,,,,read_by_model
+Q15841121,R1,https://topology.pi-base.org/properties/P000134,preregular space,,,,,read_by_model
+Q2123884,R0,https://topology.pi-base.org/properties/P000135,R0 space,,,,,read_by_model
+Q140247093,Empty,https://topology.pi-base.org/properties/P000137,empty space,,,,,read_by_model
+Q7977932,Weak Hausdorff,https://topology.pi-base.org/properties/P000143,weak Hausdorff space,,,,,read_by_model
+Q17118682,P-space,https://topology.pi-base.org/properties/P000147,P-space,,,,,read_by_model
+Q7301190,Realcompact,https://topology.pi-base.org/properties/P000162,Realcompact space,,,,,read_by_model
+Q7255183,Pseudonormal,https://topology.pi-base.org/properties/P000165,pseudonormal space,,,,,read_by_model
+Q185478,Countably infinite,https://topology.pi-base.org/properties/P000181,countably infinite set,,,,,read_by_model
+Q17127067,Partition topology,https://topology.pi-base.org/properties/P000185,Partition topology,,,,,read_by_model
+Q7504155,Shrinking,https://topology.pi-base.org/properties/P000193,Shrinking space,,,,,read_by_model
+Q30587585,Stone space,https://topology.pi-base.org/properties/P000195,Stone space,,,,,read_by_model
+Q230689,Contractible,https://topology.pi-base.org/properties/P000199,contractible space,,,,,read_by_model
+Q912058,Simply connected,https://topology.pi-base.org/properties/P000200,simply connected space,,,,,read_by_model
+Q590554,Noetherian,https://topology.pi-base.org/properties/P000208,noetherian topological space,,,,,read_by_model
+Q123247655,Strongly zero-dimensional,https://topology.pi-base.org/properties/P000217,strongly zero-dimensional space,,,,,read_by_model
+Q7826673,Toronto,https://topology.pi-base.org/properties/P000219,Toronto space,,,,,read_by_model
+Q5156537,Dieudonné complete,https://topology.pi-base.org/properties/P000221,Completely uniformizable space,,,,,read_by_model
+Q281212,Has a cofinite topology,https://topology.pi-base.org/properties/P000222,cofinite topology,,,,,read_by_model
+Q7449310,Semilocally simply connected,https://topology.pi-base.org/properties/P000229,semi-locally simply connected space,,,,,read_by_model
+Q6664703,Locally simply connected,https://topology.pi-base.org/properties/P000230,locally simply connected space,,,,,read_by_model
+Q1333611,Topological n-manifold with boundary,https://topology.pi-base.org/properties/P000237,manifold with boundary,,,,,read_by_model
+Q189061,CW complex,https://topology.pi-base.org/properties/P000240,CW complex,,,,,read_by_model
+Q7977980,Weakly contractible,https://topology.pi-base.org/properties/P000242,Weakly contractible,,,,,read_by_model
+Q5146121,Collectionwise Hausdorff,https://topology.pi-base.org/properties/P000246,Collectionwise Hausdorff space,,,,,read_by_model
+Q5282066,"Discrete topology on {0,1}",https://topology.pi-base.org/spaces/S000001,Discrete two-point space,,,,,read_by_model
+Q2119470,Sierpinski space,https://topology.pi-base.org/spaces/S000010,Sierpiński space,,,,,read_by_model
+Q5350023,Either-Or Topology,https://topology.pi-base.org/spaces/S000014,Either–or topology,,,,,read_by_model
+Q5155303,Compact Complement Topology for the Euclidean Real Numbers,https://topology.pi-base.org/spaces/S000019,Compact complement topology,,,,,read_by_model
+Q642105,Arens-Fort Space,https://topology.pi-base.org/spaces/S000023,Arens–Fort space,,,,,read_by_model
+Q29654355,Euclidean real numbers ℝ,https://topology.pi-base.org/spaces/S000025,real line,,,,,read_by_model
+Q616653,Cantor space 2^ω,https://topology.pi-base.org/spaces/S000026,Cantor space,,,,,read_by_model
+Q803936,Irrational numbers ℝ∖ℚ,https://topology.pi-base.org/spaces/S000028,Baire space,,,,,read_by_model
+Q1618171,"Hilbert cube [0,1]^ω",https://topology.pi-base.org/spaces/S000032,Hilbert cube,,,,,read_by_model
+Q6537714,"Lexicographically ordered unit square [0,1]^2",https://topology.pi-base.org/spaces/S000041,Lexicographic order topology on the unit square,,,,,read_by_model
+Q117921997,Sorgenfrey line,https://topology.pi-base.org/spaces/S000043,Sorgenfrey line,,,,,read_by_model
+Q6997817,Nested interval topology,https://topology.pi-base.org/spaces/S000044,Nested interval topology,,,,,read_by_model
+Q7113765,Overlapping interval topology,https://topology.pi-base.org/spaces/S000045,Overlapping interval topology,,,,,read_by_model
+Q17106378,Interlocking interval topology,https://topology.pi-base.org/spaces/S000046,Interlocking interval topology,,,,,read_by_model
+Q5284646,Divisor topology,https://topology.pi-base.org/spaces/S000049,Divisor topology,,,,,read_by_model
+Q6322883,Smirnov's deleted sequence topology,https://topology.pi-base.org/spaces/S000056,K-topology,,,,,read_by_model
+Q7295781,Rational sequence topology,https://topology.pi-base.org/spaces/S000057,Rational sequence topology,,,,,read_by_model
+Q5300077,Double origin plane,https://topology.pi-base.org/spaces/S000066,Double origin topology,,,,,read_by_model
+Q5641600,Half-disc topology,https://topology.pi-base.org/spaces/S000070,half-disk topology,,,,,read_by_model
+Q839999,Niemytzki plane,https://topology.pi-base.org/spaces/S000074,Moore plane,,,,,read_by_model
+Q1570438,Sorgenfrey plane,https://topology.pi-base.org/spaces/S000076,Sorgenfrey plane,,,,,read_by_model
+Q250509,Tychonoff plank,https://topology.pi-base.org/spaces/S000078,Tychonoff plank,,,,,read_by_model
+Q7578693,Double arrow space,https://topology.pi-base.org/spaces/S000093,Split interval,,,,,read_by_model
+Q4781043,Appert space,https://topology.pi-base.org/spaces/S000096,Appert topology,,,,,read_by_model
+Q5709145,Helly space,https://topology.pi-base.org/spaces/S000105,Helly space,,,,,read_by_model
+Q1148367,Topologist's sine curve,https://topology.pi-base.org/spaces/S000113,topologist's sine curve,,,,,read_by_model
+Q6029835,Infinite broom,https://topology.pi-base.org/spaces/S000116,Infinite broom,,,,,read_by_model
+Q6042581,Integer broom,https://topology.pi-base.org/spaces/S000118,Integer broom topology,,,,,read_by_model
+Q4105873,Knaster-Kuratowski fan,https://topology.pi-base.org/spaces/S000125,Knaster–Kuratowski fan,,,,,read_by_model
+Q4382843,Pseudo-arc,https://topology.pi-base.org/spaces/S000127,Pseudo-arc,,,,,read_by_model
+Q5385319,Erdős space,https://topology.pi-base.org/spaces/S000142,Erdős space,,,,,read_by_model
+Q1804923,Two-sided long line,https://topology.pi-base.org/spaces/S000149,long line,,,,,read_by_model
+Q1987578,"Unit interval [0,1]",https://topology.pi-base.org/spaces/S000158,unit interval,,,,,read_by_model
+Q140247031,The Singleton,https://topology.pi-base.org/spaces/S000162,one-point space,,,,,read_by_model
+Q140247093,The Empty Space,https://topology.pi-base.org/spaces/S000163,empty space,,,,,read_by_model
+Q633815,Real projective plane ℝP^2,https://topology.pi-base.org/spaces/S000168,real projective plane,,,,,read_by_model
+Q12507,Sphere S^2,https://topology.pi-base.org/spaces/S000169,sphere,,,,,read_by_model
+Q17278,Circle S^1,https://topology.pi-base.org/spaces/S000170,circle,,,,,read_by_model
+Q17285,Euclidean Plane ℝ^2,https://topology.pi-base.org/spaces/S000176,plane,,,,,read_by_model
+Q5275224,Dieudonné plank,https://topology.pi-base.org/spaces/S000191,Dieudonné plank,,,,,read_by_model
+Q5684591,Infinite earring,https://topology.pi-base.org/spaces/S000201,Hawaiian earring,,,,,read_by_model
+Q7254653,Pseudocircle,https://topology.pi-base.org/spaces/S000213,pseudocircle,,,,,read_by_model
+Q12510,Torus S^1× S^1,https://topology.pi-base.org/spaces/S000224,torus,,,,,read_by_model

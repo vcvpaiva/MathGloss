@@ -1,0 +1,1062 @@
+From,From name,From item,To,To name,To item,Stated in one theorem,Subclass in Wikidata
+P000002,T1,Q284347,P000001,T0,Q1148924,yes,yes
+P000002,T1,Q284347,P000135,R0,Q2123884,yes,no
+P000003,T2,Q326908,P000001,T0,Q1148924,no,yes
+P000003,T2,Q326908,P000002,T1,Q284347,yes,yes
+P000003,T2,Q326908,P000073,Sober,Q8778429,no,yes
+P000003,T2,Q326908,P000084,Locally Hausdorff,Q6664659,yes,no
+P000003,T2,Q326908,P000134,R1,Q15841121,yes,yes
+P000003,T2,Q326908,P000135,R0,Q2123884,no,no
+P000003,T2,Q326908,P000143,Weak Hausdorff,Q7977932,no,yes
+P000004,T_2 ½,Q1629844,P000001,T0,Q1148924,no,yes
+P000004,T_2 ½,Q1629844,P000002,T1,Q284347,no,yes
+P000004,T_2 ½,Q1629844,P000003,T2,Q326908,yes,yes
+P000004,T_2 ½,Q1629844,P000073,Sober,Q8778429,no,yes
+P000004,T_2 ½,Q1629844,P000084,Locally Hausdorff,Q6664659,no,no
+P000004,T_2 ½,Q1629844,P000134,R1,Q15841121,no,yes
+P000004,T_2 ½,Q1629844,P000135,R0,Q2123884,no,no
+P000004,T_2 ½,Q1629844,P000143,Weak Hausdorff,Q7977932,no,yes
+P000009,Functionally Hausdorff,Q1135782,P000001,T0,Q1148924,no,yes
+P000009,Functionally Hausdorff,Q1135782,P000002,T1,Q284347,no,yes
+P000009,Functionally Hausdorff,Q1135782,P000003,T2,Q326908,no,yes
+P000009,Functionally Hausdorff,Q1135782,P000004,T_2 ½,Q1629844,yes,yes
+P000009,Functionally Hausdorff,Q1135782,P000073,Sober,Q8778429,no,yes
+P000009,Functionally Hausdorff,Q1135782,P000084,Locally Hausdorff,Q6664659,no,no
+P000009,Functionally Hausdorff,Q1135782,P000134,R1,Q15841121,no,yes
+P000009,Functionally Hausdorff,Q1135782,P000135,R0,Q2123884,no,no
+P000009,Functionally Hausdorff,Q1135782,P000143,Weak Hausdorff,Q7977932,no,yes
+P000011,Regular,Q1193403,P000010,Semiregular,Q1458396,yes,no
+P000011,Regular,Q1193403,P000134,R1,Q15841121,yes,no
+P000011,Regular,Q1193403,P000135,R0,Q2123884,no,no
+P000012,Completely regular,Q1191433,P000010,Semiregular,Q1458396,no,no
+P000012,Completely regular,Q1191433,P000011,Regular,Q1193403,yes,yes
+P000012,Completely regular,Q1191433,P000134,R1,Q15841121,no,no
+P000012,Completely regular,Q1191433,P000135,R0,Q2123884,no,no
+P000013,Normal,Q1071795,P000165,Pseudonormal,Q7255183,yes,yes
+P000015,Perfectly normal,Q117922447,P000010,Semiregular,Q1458396,no,no
+P000015,Perfectly normal,Q117922447,P000011,Regular,Q1193403,no,yes
+P000015,Perfectly normal,Q117922447,P000012,Completely regular,Q1191433,no,no
+P000015,Perfectly normal,Q117922447,P000013,Normal,Q1071795,no,yes
+P000015,Perfectly normal,Q117922447,P000032,Countably paracompact,Q128325316,no,yes
+P000015,Perfectly normal,Q117922447,P000033,Countably metacompact,Q128325445,no,yes
+P000015,Perfectly normal,Q117922447,P000132,Gδ space,Q5627777,yes,no
+P000015,Perfectly normal,Q117922447,P000134,R1,Q15841121,no,no
+P000015,Perfectly normal,Q117922447,P000135,R0,Q2123884,no,no
+P000015,Perfectly normal,Q117922447,P000165,Pseudonormal,Q7255183,no,yes
+P000016,Compact,Q381892,P000017,σ-compact,Q290618,yes,yes
+P000016,Compact,Q381892,P000018,Lindelöf,Q936155,no,yes
+P000016,Compact,Q381892,P000019,Countably compact,Q859275,yes,yes
+P000016,Compact,Q381892,P000021,Weakly countably compact,Q6549451,no,no
+P000016,Compact,Q381892,P000022,Pseudocompact,Q5362132,no,yes
+P000016,Compact,Q381892,P000030,Paracompact,Q970119,no,yes
+P000016,Compact,Q381892,P000031,Metacompact,Q6822437,no,yes
+P000016,Compact,Q381892,P000032,Countably paracompact,Q128325316,no,no
+P000016,Compact,Q381892,P000033,Countably metacompact,Q128325445,no,no
+P000016,Compact,Q381892,P000066,Menger,Q28453861,no,yes
+P000016,Compact,Q381892,P000111,Hemicompact,Q5711485,no,yes
+P000017,σ-compact,Q290618,P000018,Lindelöf,Q936155,yes,yes
+P000017,σ-compact,Q290618,P000066,Menger,Q28453861,no,yes
+P000019,Countably compact,Q859275,P000021,Weakly countably compact,Q6549451,yes,no
+P000019,Countably compact,Q859275,P000022,Pseudocompact,Q5362132,yes,yes
+P000019,Countably compact,Q859275,P000032,Countably paracompact,Q128325316,yes,no
+P000019,Countably compact,Q859275,P000033,Countably metacompact,Q128325445,no,no
+P000020,Sequentially compact,Q1135427,P000019,Countably compact,Q859275,yes,no
+P000020,Sequentially compact,Q1135427,P000021,Weakly countably compact,Q6549451,no,no
+P000020,Sequentially compact,Q1135427,P000022,Pseudocompact,Q5362132,no,no
+P000020,Sequentially compact,Q1135427,P000032,Countably paracompact,Q128325316,no,no
+P000020,Sequentially compact,Q1135427,P000033,Countably metacompact,Q128325445,no,no
+P000026,Separable,Q680081,P000029,Countable chain condition,Q5176824,yes,no
+P000027,Second countable,Q1363919,P000018,Lindelöf,Q936155,no,yes
+P000027,Second countable,Q1363919,P000026,Separable,Q680081,no,yes
+P000027,Second countable,Q1363919,P000028,First countable,Q926996,yes,yes
+P000027,Second countable,Q1363919,P000029,Countable chain condition,Q5176824,no,no
+P000027,Second countable,Q1363919,P000079,Sequential,Q2740469,no,no
+P000027,Second countable,Q1363919,P000080,Fréchet Urysohn,Q96378800,no,no
+P000027,Second countable,Q1363919,P000081,Countably tight,Q4474437,no,no
+P000028,First countable,Q926996,P000079,Sequential,Q2740469,no,no
+P000028,First countable,Q926996,P000080,Fréchet Urysohn,Q96378800,yes,no
+P000028,First countable,Q926996,P000081,Countably tight,Q4474437,no,no
+P000030,Paracompact,Q970119,P000031,Metacompact,Q6822437,yes,yes
+P000030,Paracompact,Q970119,P000032,Countably paracompact,Q128325316,yes,no
+P000030,Paracompact,Q970119,P000033,Countably metacompact,Q128325445,no,no
+P000031,Metacompact,Q6822437,P000033,Countably metacompact,Q128325445,no,no
+P000032,Countably paracompact,Q128325316,P000033,Countably metacompact,Q128325445,yes,yes
+P000037,Path connected,Q3487687,P000036,Connected,Q1491995,yes,yes
+P000039,Hyperconnected,Q1673182,P000022,Pseudocompact,Q5362132,no,yes
+P000039,Hyperconnected,Q1673182,P000029,Countable chain condition,Q5176824,yes,no
+P000039,Hyperconnected,Q1673182,P000036,Connected,Q1491995,no,yes
+P000039,Hyperconnected,Q1673182,P000041,Locally connected,Q865967,yes,yes
+P000039,Hyperconnected,Q1673182,P000049,Extremally disconnected,Q1385462,yes,yes
+P000039,Hyperconnected,Q1673182,P000217,Strongly zero-dimensional,Q123247655,no,no
+P000040,Ultraconnected,Q7880520,P000013,Normal,Q1071795,no,no
+P000040,Ultraconnected,Q7880520,P000021,Weakly countably compact,Q6549451,no,no
+P000040,Ultraconnected,Q7880520,P000022,Pseudocompact,Q5362132,no,no
+P000040,Ultraconnected,Q7880520,P000036,Connected,Q1491995,no,no
+P000040,Ultraconnected,Q7880520,P000037,Path connected,Q3487687,yes,no
+P000040,Ultraconnected,Q7880520,P000088,Collectionwise normal,Q5146123,yes,no
+P000040,Ultraconnected,Q7880520,P000165,Pseudonormal,Q7255183,no,no
+P000040,Ultraconnected,Q7880520,P000217,Strongly zero-dimensional,Q123247655,no,no
+P000040,Ultraconnected,Q7880520,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000042,Locally path connected,Q16671984,P000041,Locally connected,Q865967,yes,yes
+P000047,Totally disconnected,Q1544261,P000001,T0,Q1148924,no,no
+P000047,Totally disconnected,Q1544261,P000002,T1,Q284347,no,no
+P000047,Totally disconnected,Q1544261,P000073,Sober,Q8778429,yes,no
+P000047,Totally disconnected,Q1544261,P000135,R0,Q2123884,no,no
+P000047,Totally disconnected,Q1544261,P000229,Semilocally simply connected,Q7449310,no,no
+P000049,Extremally disconnected,Q1385462,P000217,Strongly zero-dimensional,Q123247655,no,no
+P000050,Zero dimensional,Q1801244,P000010,Semiregular,Q1458396,no,no
+P000050,Zero dimensional,Q1801244,P000011,Regular,Q1193403,no,yes
+P000050,Zero dimensional,Q1801244,P000012,Completely regular,Q1191433,yes,yes
+P000050,Zero dimensional,Q1801244,P000134,R1,Q15841121,no,no
+P000050,Zero dimensional,Q1801244,P000135,R0,Q2123884,no,no
+P000051,Scattered,Q104841945,P000001,T0,Q1148924,yes,no
+P000051,Scattered,Q104841945,P000064,Baire,Q1150180,no,no
+P000051,Scattered,Q104841945,P000073,Sober,Q8778429,yes,no
+P000052,Discrete,Q175116,P000001,T0,Q1148924,no,yes
+P000052,Discrete,Q175116,P000002,T1,Q284347,yes,yes
+P000052,Discrete,Q175116,P000003,T2,Q326908,no,yes
+P000052,Discrete,Q175116,P000004,T_2 ½,Q1629844,no,no
+P000052,Discrete,Q175116,P000009,Functionally Hausdorff,Q1135782,no,no
+P000052,Discrete,Q175116,P000010,Semiregular,Q1458396,no,no
+P000052,Discrete,Q175116,P000011,Regular,Q1193403,no,yes
+P000052,Discrete,Q175116,P000012,Completely regular,Q1191433,no,yes
+P000052,Discrete,Q175116,P000013,Normal,Q1071795,no,yes
+P000052,Discrete,Q175116,P000015,Perfectly normal,Q117922447,no,yes
+P000052,Discrete,Q175116,P000028,First countable,Q926996,no,yes
+P000052,Discrete,Q175116,P000030,Paracompact,Q970119,no,yes
+P000052,Discrete,Q175116,P000031,Metacompact,Q6822437,no,yes
+P000052,Discrete,Q175116,P000032,Countably paracompact,Q128325316,no,yes
+P000052,Discrete,Q175116,P000033,Countably metacompact,Q128325445,no,yes
+P000052,Discrete,Q175116,P000041,Locally connected,Q865967,no,yes
+P000052,Discrete,Q175116,P000042,Locally path connected,Q16671984,no,no
+P000052,Discrete,Q175116,P000047,Totally disconnected,Q1544261,no,yes
+P000052,Discrete,Q175116,P000049,Extremally disconnected,Q1385462,no,yes
+P000052,Discrete,Q175116,P000050,Zero dimensional,Q1801244,no,yes
+P000052,Discrete,Q175116,P000051,Scattered,Q104841945,no,no
+P000052,Discrete,Q175116,P000053,Metrizable,Q1194053,no,yes
+P000052,Discrete,Q175116,P000055,Completely metrizable,Q5156532,yes,no
+P000052,Discrete,Q175116,P000063,Čech complete,Q11829200,no,no
+P000052,Discrete,Q175116,P000064,Baire,Q1150180,no,no
+P000052,Discrete,Q175116,P000073,Sober,Q8778429,no,yes
+P000052,Discrete,Q175116,P000079,Sequential,Q2740469,no,no
+P000052,Discrete,Q175116,P000080,Fréchet Urysohn,Q96378800,no,no
+P000052,Discrete,Q175116,P000081,Countably tight,Q4474437,no,no
+P000052,Discrete,Q175116,P000084,Locally Hausdorff,Q6664659,no,no
+P000052,Discrete,Q175116,P000088,Collectionwise normal,Q5146123,no,no
+P000052,Discrete,Q175116,P000090,Alexandrov,Q3532117,no,no
+P000052,Discrete,Q175116,P000093,Locally countable,Q121814911,no,no
+P000052,Discrete,Q175116,P000094,Locally finite,Q16920337,yes,no
+P000052,Discrete,Q175116,P000108,Hereditarily collectionwise normal,Q120838496,no,no
+P000052,Discrete,Q175116,P000109,Monotonically normal,Q6902034,no,yes
+P000052,Discrete,Q175116,P000113,Moore space,Q6908267,no,no
+P000052,Discrete,Q175116,P000115,Subparacompact,Q127690367,no,no
+P000052,Discrete,Q175116,P000121,Pseudometrizable,Q121088344,no,no
+P000052,Discrete,Q175116,P000122,Locally Euclidean,Q142212198,no,yes
+P000052,Discrete,Q175116,P000126,Door,Q5297210,yes,yes
+P000052,Discrete,Q175116,P000130,Locally compact,Q583034,no,yes
+P000052,Discrete,Q175116,P000132,Gδ space,Q5627777,no,no
+P000052,Discrete,Q175116,P000133,LOTS,Q1321469,yes,no
+P000052,Discrete,Q175116,P000134,R1,Q15841121,no,yes
+P000052,Discrete,Q175116,P000135,R0,Q2123884,no,no
+P000052,Discrete,Q175116,P000143,Weak Hausdorff,Q7977932,no,yes
+P000052,Discrete,Q175116,P000147,P-space,Q17118682,no,no
+P000052,Discrete,Q175116,P000165,Pseudonormal,Q7255183,no,yes
+P000052,Discrete,Q175116,P000185,Partition topology,Q17127067,no,no
+P000052,Discrete,Q175116,P000193,Shrinking,Q7504155,no,no
+P000052,Discrete,Q175116,P000217,Strongly zero-dimensional,Q123247655,no,no
+P000052,Discrete,Q175116,P000219,Toronto,Q7826673,yes,no
+P000052,Discrete,Q175116,P000221,Dieudonné complete,Q5156537,no,no
+P000052,Discrete,Q175116,P000229,Semilocally simply connected,Q7449310,no,no
+P000052,Discrete,Q175116,P000230,Locally simply connected,Q6664703,no,no
+P000052,Discrete,Q175116,P000240,CW complex,Q189061,yes,no
+P000052,Discrete,Q175116,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000053,Metrizable,Q1194053,P000001,T0,Q1148924,no,yes
+P000053,Metrizable,Q1194053,P000002,T1,Q284347,no,yes
+P000053,Metrizable,Q1194053,P000003,T2,Q326908,no,yes
+P000053,Metrizable,Q1194053,P000004,T_2 ½,Q1629844,no,no
+P000053,Metrizable,Q1194053,P000009,Functionally Hausdorff,Q1135782,no,no
+P000053,Metrizable,Q1194053,P000010,Semiregular,Q1458396,no,no
+P000053,Metrizable,Q1194053,P000011,Regular,Q1193403,no,yes
+P000053,Metrizable,Q1194053,P000012,Completely regular,Q1191433,no,no
+P000053,Metrizable,Q1194053,P000013,Normal,Q1071795,no,yes
+P000053,Metrizable,Q1194053,P000015,Perfectly normal,Q117922447,no,yes
+P000053,Metrizable,Q1194053,P000028,First countable,Q926996,no,yes
+P000053,Metrizable,Q1194053,P000030,Paracompact,Q970119,no,yes
+P000053,Metrizable,Q1194053,P000031,Metacompact,Q6822437,no,yes
+P000053,Metrizable,Q1194053,P000032,Countably paracompact,Q128325316,no,yes
+P000053,Metrizable,Q1194053,P000033,Countably metacompact,Q128325445,no,yes
+P000053,Metrizable,Q1194053,P000073,Sober,Q8778429,no,yes
+P000053,Metrizable,Q1194053,P000079,Sequential,Q2740469,no,no
+P000053,Metrizable,Q1194053,P000080,Fréchet Urysohn,Q96378800,no,no
+P000053,Metrizable,Q1194053,P000081,Countably tight,Q4474437,no,no
+P000053,Metrizable,Q1194053,P000084,Locally Hausdorff,Q6664659,no,no
+P000053,Metrizable,Q1194053,P000088,Collectionwise normal,Q5146123,no,no
+P000053,Metrizable,Q1194053,P000108,Hereditarily collectionwise normal,Q120838496,no,no
+P000053,Metrizable,Q1194053,P000109,Monotonically normal,Q6902034,yes,yes
+P000053,Metrizable,Q1194053,P000113,Moore space,Q6908267,no,no
+P000053,Metrizable,Q1194053,P000115,Subparacompact,Q127690367,no,no
+P000053,Metrizable,Q1194053,P000121,Pseudometrizable,Q121088344,yes,no
+P000053,Metrizable,Q1194053,P000132,Gδ space,Q5627777,no,no
+P000053,Metrizable,Q1194053,P000134,R1,Q15841121,no,yes
+P000053,Metrizable,Q1194053,P000135,R0,Q2123884,no,no
+P000053,Metrizable,Q1194053,P000143,Weak Hausdorff,Q7977932,no,yes
+P000053,Metrizable,Q1194053,P000165,Pseudonormal,Q7255183,no,yes
+P000053,Metrizable,Q1194053,P000193,Shrinking,Q7504155,no,no
+P000053,Metrizable,Q1194053,P000221,Dieudonné complete,Q5156537,no,no
+P000053,Metrizable,Q1194053,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000055,Completely metrizable,Q5156532,P000001,T0,Q1148924,no,yes
+P000055,Completely metrizable,Q5156532,P000002,T1,Q284347,no,yes
+P000055,Completely metrizable,Q5156532,P000003,T2,Q326908,no,yes
+P000055,Completely metrizable,Q5156532,P000004,T_2 ½,Q1629844,no,no
+P000055,Completely metrizable,Q5156532,P000009,Functionally Hausdorff,Q1135782,no,no
+P000055,Completely metrizable,Q5156532,P000010,Semiregular,Q1458396,no,no
+P000055,Completely metrizable,Q5156532,P000011,Regular,Q1193403,no,yes
+P000055,Completely metrizable,Q5156532,P000012,Completely regular,Q1191433,no,no
+P000055,Completely metrizable,Q5156532,P000013,Normal,Q1071795,no,yes
+P000055,Completely metrizable,Q5156532,P000015,Perfectly normal,Q117922447,no,yes
+P000055,Completely metrizable,Q5156532,P000028,First countable,Q926996,no,yes
+P000055,Completely metrizable,Q5156532,P000030,Paracompact,Q970119,no,yes
+P000055,Completely metrizable,Q5156532,P000031,Metacompact,Q6822437,no,yes
+P000055,Completely metrizable,Q5156532,P000032,Countably paracompact,Q128325316,no,yes
+P000055,Completely metrizable,Q5156532,P000033,Countably metacompact,Q128325445,no,yes
+P000055,Completely metrizable,Q5156532,P000053,Metrizable,Q1194053,yes,yes
+P000055,Completely metrizable,Q5156532,P000063,Čech complete,Q11829200,yes,no
+P000055,Completely metrizable,Q5156532,P000064,Baire,Q1150180,no,no
+P000055,Completely metrizable,Q5156532,P000073,Sober,Q8778429,no,yes
+P000055,Completely metrizable,Q5156532,P000079,Sequential,Q2740469,no,no
+P000055,Completely metrizable,Q5156532,P000080,Fréchet Urysohn,Q96378800,no,no
+P000055,Completely metrizable,Q5156532,P000081,Countably tight,Q4474437,no,no
+P000055,Completely metrizable,Q5156532,P000084,Locally Hausdorff,Q6664659,no,no
+P000055,Completely metrizable,Q5156532,P000088,Collectionwise normal,Q5146123,no,no
+P000055,Completely metrizable,Q5156532,P000108,Hereditarily collectionwise normal,Q120838496,no,no
+P000055,Completely metrizable,Q5156532,P000109,Monotonically normal,Q6902034,no,yes
+P000055,Completely metrizable,Q5156532,P000113,Moore space,Q6908267,no,no
+P000055,Completely metrizable,Q5156532,P000115,Subparacompact,Q127690367,no,no
+P000055,Completely metrizable,Q5156532,P000121,Pseudometrizable,Q121088344,no,no
+P000055,Completely metrizable,Q5156532,P000132,Gδ space,Q5627777,no,no
+P000055,Completely metrizable,Q5156532,P000134,R1,Q15841121,no,yes
+P000055,Completely metrizable,Q5156532,P000135,R0,Q2123884,no,no
+P000055,Completely metrizable,Q5156532,P000143,Weak Hausdorff,Q7977932,no,yes
+P000055,Completely metrizable,Q5156532,P000165,Pseudonormal,Q7255183,no,yes
+P000055,Completely metrizable,Q5156532,P000193,Shrinking,Q7504155,no,no
+P000055,Completely metrizable,Q5156532,P000221,Dieudonné complete,Q5156537,no,no
+P000055,Completely metrizable,Q5156532,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000057,Countable,Q66707394,P000017,σ-compact,Q290618,yes,no
+P000057,Countable,Q66707394,P000018,Lindelöf,Q936155,no,no
+P000057,Countable,Q66707394,P000026,Separable,Q680081,no,no
+P000057,Countable,Q66707394,P000029,Countable chain condition,Q5176824,no,no
+P000057,Countable,Q66707394,P000066,Menger,Q28453861,no,no
+P000057,Countable,Q66707394,P000068,Rothberger,Q28454684,no,no
+P000057,Countable,Q66707394,P000081,Countably tight,Q4474437,no,no
+P000057,Countable,Q66707394,P000093,Locally countable,Q121814911,yes,no
+P000057,Countable,Q66707394,P000217,Strongly zero-dimensional,Q123247655,no,no
+P000063,Čech complete,Q11829200,P000001,T0,Q1148924,no,no
+P000063,Čech complete,Q11829200,P000002,T1,Q284347,no,no
+P000063,Čech complete,Q11829200,P000003,T2,Q326908,no,no
+P000063,Čech complete,Q11829200,P000004,T_2 ½,Q1629844,no,no
+P000063,Čech complete,Q11829200,P000009,Functionally Hausdorff,Q1135782,no,no
+P000063,Čech complete,Q11829200,P000010,Semiregular,Q1458396,no,no
+P000063,Čech complete,Q11829200,P000011,Regular,Q1193403,no,yes
+P000063,Čech complete,Q11829200,P000012,Completely regular,Q1191433,no,yes
+P000063,Čech complete,Q11829200,P000064,Baire,Q1150180,no,no
+P000063,Čech complete,Q11829200,P000073,Sober,Q8778429,no,no
+P000063,Čech complete,Q11829200,P000084,Locally Hausdorff,Q6664659,no,no
+P000063,Čech complete,Q11829200,P000134,R1,Q15841121,no,no
+P000063,Čech complete,Q11829200,P000135,R0,Q2123884,no,no
+P000063,Čech complete,Q11829200,P000143,Weak Hausdorff,Q7977932,no,no
+P000066,Menger,Q28453861,P000018,Lindelöf,Q936155,yes,yes
+P000068,Rothberger,Q28454684,P000018,Lindelöf,Q936155,no,no
+P000068,Rothberger,Q28454684,P000066,Menger,Q28453861,yes,no
+P000073,Sober,Q8778429,P000001,T0,Q1148924,yes,yes
+P000074,Cosmic,Q5174145,P000001,T0,Q1148924,no,no
+P000074,Cosmic,Q5174145,P000002,T1,Q284347,no,no
+P000074,Cosmic,Q5174145,P000003,T2,Q326908,no,no
+P000074,Cosmic,Q5174145,P000004,T_2 ½,Q1629844,no,no
+P000074,Cosmic,Q5174145,P000009,Functionally Hausdorff,Q1135782,no,no
+P000074,Cosmic,Q5174145,P000010,Semiregular,Q1458396,no,no
+P000074,Cosmic,Q5174145,P000011,Regular,Q1193403,no,no
+P000074,Cosmic,Q5174145,P000012,Completely regular,Q1191433,no,no
+P000074,Cosmic,Q5174145,P000013,Normal,Q1071795,no,no
+P000074,Cosmic,Q5174145,P000015,Perfectly normal,Q117922447,no,no
+P000074,Cosmic,Q5174145,P000018,Lindelöf,Q936155,no,no
+P000074,Cosmic,Q5174145,P000026,Separable,Q680081,no,no
+P000074,Cosmic,Q5174145,P000029,Countable chain condition,Q5176824,no,no
+P000074,Cosmic,Q5174145,P000030,Paracompact,Q970119,no,no
+P000074,Cosmic,Q5174145,P000031,Metacompact,Q6822437,no,no
+P000074,Cosmic,Q5174145,P000032,Countably paracompact,Q128325316,no,no
+P000074,Cosmic,Q5174145,P000033,Countably metacompact,Q128325445,no,no
+P000074,Cosmic,Q5174145,P000073,Sober,Q8778429,no,no
+P000074,Cosmic,Q5174145,P000081,Countably tight,Q4474437,no,no
+P000074,Cosmic,Q5174145,P000084,Locally Hausdorff,Q6664659,no,no
+P000074,Cosmic,Q5174145,P000088,Collectionwise normal,Q5146123,no,no
+P000074,Cosmic,Q5174145,P000108,Hereditarily collectionwise normal,Q120838496,no,no
+P000074,Cosmic,Q5174145,P000115,Subparacompact,Q127690367,no,no
+P000074,Cosmic,Q5174145,P000132,Gδ space,Q5627777,no,no
+P000074,Cosmic,Q5174145,P000134,R1,Q15841121,no,no
+P000074,Cosmic,Q5174145,P000135,R0,Q2123884,no,no
+P000074,Cosmic,Q5174145,P000143,Weak Hausdorff,Q7977932,no,no
+P000074,Cosmic,Q5174145,P000162,Realcompact,Q7301190,no,no
+P000074,Cosmic,Q5174145,P000165,Pseudonormal,Q7255183,no,no
+P000074,Cosmic,Q5174145,P000193,Shrinking,Q7504155,no,no
+P000074,Cosmic,Q5174145,P000221,Dieudonné complete,Q5156537,no,no
+P000074,Cosmic,Q5174145,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000075,Spectral,Q7575210,P000001,T0,Q1148924,no,yes
+P000075,Spectral,Q7575210,P000016,Compact,Q381892,yes,yes
+P000075,Spectral,Q7575210,P000017,σ-compact,Q290618,no,yes
+P000075,Spectral,Q7575210,P000018,Lindelöf,Q936155,no,yes
+P000075,Spectral,Q7575210,P000019,Countably compact,Q859275,no,yes
+P000075,Spectral,Q7575210,P000021,Weakly countably compact,Q6549451,no,no
+P000075,Spectral,Q7575210,P000022,Pseudocompact,Q5362132,no,yes
+P000075,Spectral,Q7575210,P000030,Paracompact,Q970119,no,yes
+P000075,Spectral,Q7575210,P000031,Metacompact,Q6822437,no,yes
+P000075,Spectral,Q7575210,P000032,Countably paracompact,Q128325316,no,no
+P000075,Spectral,Q7575210,P000033,Countably metacompact,Q128325445,no,no
+P000075,Spectral,Q7575210,P000066,Menger,Q28453861,no,yes
+P000075,Spectral,Q7575210,P000073,Sober,Q8778429,yes,yes
+P000075,Spectral,Q7575210,P000111,Hemicompact,Q5711485,no,yes
+P000075,Spectral,Q7575210,P000130,Locally compact,Q583034,yes,yes
+P000078,Finite,Q4352436,P000016,Compact,Q381892,no,yes
+P000078,Finite,Q4352436,P000017,σ-compact,Q290618,no,yes
+P000078,Finite,Q4352436,P000018,Lindelöf,Q936155,no,yes
+P000078,Finite,Q4352436,P000019,Countably compact,Q859275,no,yes
+P000078,Finite,Q4352436,P000020,Sequentially compact,Q1135427,no,no
+P000078,Finite,Q4352436,P000021,Weakly countably compact,Q6549451,no,no
+P000078,Finite,Q4352436,P000022,Pseudocompact,Q5362132,no,yes
+P000078,Finite,Q4352436,P000026,Separable,Q680081,no,yes
+P000078,Finite,Q4352436,P000027,Second countable,Q1363919,no,yes
+P000078,Finite,Q4352436,P000028,First countable,Q926996,no,yes
+P000078,Finite,Q4352436,P000029,Countable chain condition,Q5176824,no,no
+P000078,Finite,Q4352436,P000030,Paracompact,Q970119,no,yes
+P000078,Finite,Q4352436,P000031,Metacompact,Q6822437,no,yes
+P000078,Finite,Q4352436,P000032,Countably paracompact,Q128325316,no,no
+P000078,Finite,Q4352436,P000033,Countably metacompact,Q128325445,no,no
+P000078,Finite,Q4352436,P000041,Locally connected,Q865967,no,yes
+P000078,Finite,Q4352436,P000042,Locally path connected,Q16671984,no,yes
+P000078,Finite,Q4352436,P000057,Countable,Q66707394,yes,yes
+P000078,Finite,Q4352436,P000064,Baire,Q1150180,no,no
+P000078,Finite,Q4352436,P000066,Menger,Q28453861,no,yes
+P000078,Finite,Q4352436,P000068,Rothberger,Q28454684,no,no
+P000078,Finite,Q4352436,P000079,Sequential,Q2740469,no,no
+P000078,Finite,Q4352436,P000080,Fréchet Urysohn,Q96378800,no,no
+P000078,Finite,Q4352436,P000081,Countably tight,Q4474437,no,no
+P000078,Finite,Q4352436,P000090,Alexandrov,Q3532117,no,no
+P000078,Finite,Q4352436,P000093,Locally countable,Q121814911,no,no
+P000078,Finite,Q4352436,P000094,Locally finite,Q16920337,yes,no
+P000078,Finite,Q4352436,P000111,Hemicompact,Q5711485,no,yes
+P000078,Finite,Q4352436,P000130,Locally compact,Q583034,no,yes
+P000078,Finite,Q4352436,P000147,P-space,Q17118682,no,no
+P000078,Finite,Q4352436,P000208,Noetherian,Q590554,no,no
+P000078,Finite,Q4352436,P000217,Strongly zero-dimensional,Q123247655,no,no
+P000078,Finite,Q4352436,P000219,Toronto,Q7826673,yes,no
+P000078,Finite,Q4352436,P000229,Semilocally simply connected,Q7449310,no,no
+P000078,Finite,Q4352436,P000230,Locally simply connected,Q6664703,no,no
+P000079,Sequential,Q2740469,P000081,Countably tight,Q4474437,yes,yes
+P000080,Fréchet Urysohn,Q96378800,P000079,Sequential,Q2740469,yes,no
+P000080,Fréchet Urysohn,Q96378800,P000081,Countably tight,Q4474437,no,no
+P000084,Locally Hausdorff,Q6664659,P000001,T0,Q1148924,no,no
+P000084,Locally Hausdorff,Q6664659,P000002,T1,Q284347,yes,no
+P000084,Locally Hausdorff,Q6664659,P000073,Sober,Q8778429,yes,no
+P000084,Locally Hausdorff,Q6664659,P000135,R0,Q2123884,no,no
+P000088,Collectionwise normal,Q5146123,P000013,Normal,Q1071795,yes,yes
+P000088,Collectionwise normal,Q5146123,P000165,Pseudonormal,Q7255183,no,yes
+P000088,Collectionwise normal,Q5146123,P000246,Collectionwise Hausdorff,Q5146121,yes,no
+P000089,Fixed point property,Q5456331,P000001,T0,Q1148924,yes,no
+P000089,Fixed point property,Q5456331,P000036,Connected,Q1491995,yes,no
+P000090,Alexandrov,Q3532117,P000028,First countable,Q926996,yes,no
+P000090,Alexandrov,Q3532117,P000041,Locally connected,Q865967,no,no
+P000090,Alexandrov,Q3532117,P000042,Locally path connected,Q16671984,no,no
+P000090,Alexandrov,Q3532117,P000079,Sequential,Q2740469,no,no
+P000090,Alexandrov,Q3532117,P000080,Fréchet Urysohn,Q96378800,no,no
+P000090,Alexandrov,Q3532117,P000081,Countably tight,Q4474437,no,no
+P000090,Alexandrov,Q3532117,P000130,Locally compact,Q583034,yes,no
+P000090,Alexandrov,Q3532117,P000147,P-space,Q17118682,yes,no
+P000090,Alexandrov,Q3532117,P000217,Strongly zero-dimensional,Q123247655,no,no
+P000090,Alexandrov,Q3532117,P000229,Semilocally simply connected,Q7449310,no,no
+P000090,Alexandrov,Q3532117,P000230,Locally simply connected,Q6664703,no,no
+P000091,Eberlein compact,Q5331817,P000001,T0,Q1148924,no,yes
+P000091,Eberlein compact,Q5331817,P000002,T1,Q284347,no,yes
+P000091,Eberlein compact,Q5331817,P000003,T2,Q326908,no,yes
+P000091,Eberlein compact,Q5331817,P000004,T_2 ½,Q1629844,no,no
+P000091,Eberlein compact,Q5331817,P000009,Functionally Hausdorff,Q1135782,no,no
+P000091,Eberlein compact,Q5331817,P000010,Semiregular,Q1458396,no,no
+P000091,Eberlein compact,Q5331817,P000011,Regular,Q1193403,no,no
+P000091,Eberlein compact,Q5331817,P000012,Completely regular,Q1191433,no,no
+P000091,Eberlein compact,Q5331817,P000013,Normal,Q1071795,no,no
+P000091,Eberlein compact,Q5331817,P000016,Compact,Q381892,no,yes
+P000091,Eberlein compact,Q5331817,P000017,σ-compact,Q290618,no,yes
+P000091,Eberlein compact,Q5331817,P000018,Lindelöf,Q936155,no,yes
+P000091,Eberlein compact,Q5331817,P000019,Countably compact,Q859275,no,yes
+P000091,Eberlein compact,Q5331817,P000020,Sequentially compact,Q1135427,no,no
+P000091,Eberlein compact,Q5331817,P000021,Weakly countably compact,Q6549451,no,no
+P000091,Eberlein compact,Q5331817,P000022,Pseudocompact,Q5362132,no,yes
+P000091,Eberlein compact,Q5331817,P000030,Paracompact,Q970119,no,yes
+P000091,Eberlein compact,Q5331817,P000031,Metacompact,Q6822437,no,yes
+P000091,Eberlein compact,Q5331817,P000032,Countably paracompact,Q128325316,no,no
+P000091,Eberlein compact,Q5331817,P000033,Countably metacompact,Q128325445,no,no
+P000091,Eberlein compact,Q5331817,P000063,Čech complete,Q11829200,no,no
+P000091,Eberlein compact,Q5331817,P000064,Baire,Q1150180,no,no
+P000091,Eberlein compact,Q5331817,P000066,Menger,Q28453861,no,yes
+P000091,Eberlein compact,Q5331817,P000073,Sober,Q8778429,no,yes
+P000091,Eberlein compact,Q5331817,P000079,Sequential,Q2740469,no,no
+P000091,Eberlein compact,Q5331817,P000080,Fréchet Urysohn,Q96378800,no,no
+P000091,Eberlein compact,Q5331817,P000081,Countably tight,Q4474437,no,no
+P000091,Eberlein compact,Q5331817,P000084,Locally Hausdorff,Q6664659,no,no
+P000091,Eberlein compact,Q5331817,P000088,Collectionwise normal,Q5146123,no,no
+P000091,Eberlein compact,Q5331817,P000111,Hemicompact,Q5711485,no,yes
+P000091,Eberlein compact,Q5331817,P000115,Subparacompact,Q127690367,no,no
+P000091,Eberlein compact,Q5331817,P000130,Locally compact,Q583034,no,yes
+P000091,Eberlein compact,Q5331817,P000134,R1,Q15841121,no,yes
+P000091,Eberlein compact,Q5331817,P000135,R0,Q2123884,no,no
+P000091,Eberlein compact,Q5331817,P000143,Weak Hausdorff,Q7977932,no,yes
+P000091,Eberlein compact,Q5331817,P000162,Realcompact,Q7301190,no,no
+P000091,Eberlein compact,Q5331817,P000165,Pseudonormal,Q7255183,no,no
+P000091,Eberlein compact,Q5331817,P000193,Shrinking,Q7504155,no,no
+P000091,Eberlein compact,Q5331817,P000221,Dieudonné complete,Q5156537,no,no
+P000091,Eberlein compact,Q5331817,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000093,Locally countable,Q121814911,P000081,Countably tight,Q4474437,yes,yes
+P000094,Locally finite,Q16920337,P000028,First countable,Q926996,no,no
+P000094,Locally finite,Q16920337,P000041,Locally connected,Q865967,no,no
+P000094,Locally finite,Q16920337,P000042,Locally path connected,Q16671984,no,no
+P000094,Locally finite,Q16920337,P000064,Baire,Q1150180,no,no
+P000094,Locally finite,Q16920337,P000079,Sequential,Q2740469,no,no
+P000094,Locally finite,Q16920337,P000080,Fréchet Urysohn,Q96378800,no,no
+P000094,Locally finite,Q16920337,P000081,Countably tight,Q4474437,no,no
+P000094,Locally finite,Q16920337,P000090,Alexandrov,Q3532117,yes,no
+P000094,Locally finite,Q16920337,P000093,Locally countable,Q121814911,yes,no
+P000094,Locally finite,Q16920337,P000130,Locally compact,Q583034,no,no
+P000094,Locally finite,Q16920337,P000147,P-space,Q17118682,no,no
+P000094,Locally finite,Q16920337,P000217,Strongly zero-dimensional,Q123247655,no,no
+P000094,Locally finite,Q16920337,P000229,Semilocally simply connected,Q7449310,no,no
+P000094,Locally finite,Q16920337,P000230,Locally simply connected,Q6664703,no,no
+P000095,Arc connected,Q11679929,P000001,T0,Q1148924,no,no
+P000095,Arc connected,Q11679929,P000002,T1,Q284347,yes,no
+P000095,Arc connected,Q11679929,P000036,Connected,Q1491995,no,yes
+P000095,Arc connected,Q11679929,P000037,Path connected,Q3487687,no,yes
+P000095,Arc connected,Q11679929,P000135,R0,Q2123884,no,no
+P000108,Hereditarily collectionwise normal,Q120838496,P000013,Normal,Q1071795,no,yes
+P000108,Hereditarily collectionwise normal,Q120838496,P000088,Collectionwise normal,Q5146123,yes,yes
+P000108,Hereditarily collectionwise normal,Q120838496,P000165,Pseudonormal,Q7255183,no,yes
+P000108,Hereditarily collectionwise normal,Q120838496,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000109,Monotonically normal,Q6902034,P000001,T0,Q1148924,no,no
+P000109,Monotonically normal,Q6902034,P000002,T1,Q284347,no,no
+P000109,Monotonically normal,Q6902034,P000003,T2,Q326908,no,no
+P000109,Monotonically normal,Q6902034,P000004,T_2 ½,Q1629844,no,no
+P000109,Monotonically normal,Q6902034,P000009,Functionally Hausdorff,Q1135782,no,no
+P000109,Monotonically normal,Q6902034,P000010,Semiregular,Q1458396,no,no
+P000109,Monotonically normal,Q6902034,P000011,Regular,Q1193403,no,yes
+P000109,Monotonically normal,Q6902034,P000012,Completely regular,Q1191433,no,no
+P000109,Monotonically normal,Q6902034,P000013,Normal,Q1071795,no,yes
+P000109,Monotonically normal,Q6902034,P000032,Countably paracompact,Q128325316,yes,no
+P000109,Monotonically normal,Q6902034,P000033,Countably metacompact,Q128325445,no,no
+P000109,Monotonically normal,Q6902034,P000073,Sober,Q8778429,no,no
+P000109,Monotonically normal,Q6902034,P000084,Locally Hausdorff,Q6664659,no,no
+P000109,Monotonically normal,Q6902034,P000088,Collectionwise normal,Q5146123,no,no
+P000109,Monotonically normal,Q6902034,P000108,Hereditarily collectionwise normal,Q120838496,yes,no
+P000109,Monotonically normal,Q6902034,P000134,R1,Q15841121,no,no
+P000109,Monotonically normal,Q6902034,P000135,R0,Q2123884,no,no
+P000109,Monotonically normal,Q6902034,P000143,Weak Hausdorff,Q7977932,no,no
+P000109,Monotonically normal,Q6902034,P000165,Pseudonormal,Q7255183,no,yes
+P000109,Monotonically normal,Q6902034,P000193,Shrinking,Q7504155,yes,no
+P000109,Monotonically normal,Q6902034,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000111,Hemicompact,Q5711485,P000017,σ-compact,Q290618,yes,yes
+P000111,Hemicompact,Q5711485,P000018,Lindelöf,Q936155,no,yes
+P000111,Hemicompact,Q5711485,P000066,Menger,Q28453861,no,yes
+P000113,Moore space,Q6908267,P000001,T0,Q1148924,no,yes
+P000113,Moore space,Q6908267,P000002,T1,Q284347,no,yes
+P000113,Moore space,Q6908267,P000003,T2,Q326908,no,yes
+P000113,Moore space,Q6908267,P000004,T_2 ½,Q1629844,no,no
+P000113,Moore space,Q6908267,P000010,Semiregular,Q1458396,no,no
+P000113,Moore space,Q6908267,P000011,Regular,Q1193403,no,yes
+P000113,Moore space,Q6908267,P000028,First countable,Q926996,no,no
+P000113,Moore space,Q6908267,P000033,Countably metacompact,Q128325445,no,no
+P000113,Moore space,Q6908267,P000073,Sober,Q8778429,no,yes
+P000113,Moore space,Q6908267,P000079,Sequential,Q2740469,no,no
+P000113,Moore space,Q6908267,P000080,Fréchet Urysohn,Q96378800,no,no
+P000113,Moore space,Q6908267,P000081,Countably tight,Q4474437,no,no
+P000113,Moore space,Q6908267,P000084,Locally Hausdorff,Q6664659,no,no
+P000113,Moore space,Q6908267,P000115,Subparacompact,Q127690367,no,no
+P000113,Moore space,Q6908267,P000132,Gδ space,Q5627777,no,no
+P000113,Moore space,Q6908267,P000134,R1,Q15841121,no,yes
+P000113,Moore space,Q6908267,P000135,R0,Q2123884,no,no
+P000113,Moore space,Q6908267,P000143,Weak Hausdorff,Q7977932,no,yes
+P000115,Subparacompact,Q127690367,P000033,Countably metacompact,Q128325445,no,no
+P000116,Polish,Q1207972,P000001,T0,Q1148924,no,yes
+P000116,Polish,Q1207972,P000002,T1,Q284347,no,yes
+P000116,Polish,Q1207972,P000003,T2,Q326908,no,yes
+P000116,Polish,Q1207972,P000004,T_2 ½,Q1629844,no,no
+P000116,Polish,Q1207972,P000009,Functionally Hausdorff,Q1135782,no,no
+P000116,Polish,Q1207972,P000010,Semiregular,Q1458396,no,no
+P000116,Polish,Q1207972,P000011,Regular,Q1193403,no,yes
+P000116,Polish,Q1207972,P000012,Completely regular,Q1191433,no,no
+P000116,Polish,Q1207972,P000013,Normal,Q1071795,no,yes
+P000116,Polish,Q1207972,P000015,Perfectly normal,Q117922447,no,yes
+P000116,Polish,Q1207972,P000018,Lindelöf,Q936155,no,no
+P000116,Polish,Q1207972,P000026,Separable,Q680081,yes,yes
+P000116,Polish,Q1207972,P000027,Second countable,Q1363919,no,no
+P000116,Polish,Q1207972,P000028,First countable,Q926996,no,yes
+P000116,Polish,Q1207972,P000029,Countable chain condition,Q5176824,no,no
+P000116,Polish,Q1207972,P000030,Paracompact,Q970119,no,yes
+P000116,Polish,Q1207972,P000031,Metacompact,Q6822437,no,yes
+P000116,Polish,Q1207972,P000032,Countably paracompact,Q128325316,no,yes
+P000116,Polish,Q1207972,P000033,Countably metacompact,Q128325445,no,yes
+P000116,Polish,Q1207972,P000053,Metrizable,Q1194053,no,yes
+P000116,Polish,Q1207972,P000055,Completely metrizable,Q5156532,yes,yes
+P000116,Polish,Q1207972,P000063,Čech complete,Q11829200,no,no
+P000116,Polish,Q1207972,P000064,Baire,Q1150180,no,no
+P000116,Polish,Q1207972,P000073,Sober,Q8778429,no,yes
+P000116,Polish,Q1207972,P000074,Cosmic,Q5174145,no,no
+P000116,Polish,Q1207972,P000079,Sequential,Q2740469,no,no
+P000116,Polish,Q1207972,P000080,Fréchet Urysohn,Q96378800,no,no
+P000116,Polish,Q1207972,P000081,Countably tight,Q4474437,no,no
+P000116,Polish,Q1207972,P000084,Locally Hausdorff,Q6664659,no,no
+P000116,Polish,Q1207972,P000088,Collectionwise normal,Q5146123,no,no
+P000116,Polish,Q1207972,P000108,Hereditarily collectionwise normal,Q120838496,no,no
+P000116,Polish,Q1207972,P000109,Monotonically normal,Q6902034,no,yes
+P000116,Polish,Q1207972,P000113,Moore space,Q6908267,no,no
+P000116,Polish,Q1207972,P000115,Subparacompact,Q127690367,no,no
+P000116,Polish,Q1207972,P000121,Pseudometrizable,Q121088344,no,no
+P000116,Polish,Q1207972,P000132,Gδ space,Q5627777,no,no
+P000116,Polish,Q1207972,P000134,R1,Q15841121,no,yes
+P000116,Polish,Q1207972,P000135,R0,Q2123884,no,no
+P000116,Polish,Q1207972,P000143,Weak Hausdorff,Q7977932,no,yes
+P000116,Polish,Q1207972,P000162,Realcompact,Q7301190,no,no
+P000116,Polish,Q1207972,P000165,Pseudonormal,Q7255183,no,yes
+P000116,Polish,Q1207972,P000193,Shrinking,Q7504155,no,no
+P000116,Polish,Q1207972,P000221,Dieudonné complete,Q5156537,no,no
+P000116,Polish,Q1207972,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000121,Pseudometrizable,Q121088344,P000010,Semiregular,Q1458396,no,no
+P000121,Pseudometrizable,Q121088344,P000011,Regular,Q1193403,no,yes
+P000121,Pseudometrizable,Q121088344,P000012,Completely regular,Q1191433,no,yes
+P000121,Pseudometrizable,Q121088344,P000013,Normal,Q1071795,no,yes
+P000121,Pseudometrizable,Q121088344,P000015,Perfectly normal,Q117922447,yes,yes
+P000121,Pseudometrizable,Q121088344,P000028,First countable,Q926996,no,yes
+P000121,Pseudometrizable,Q121088344,P000030,Paracompact,Q970119,no,yes
+P000121,Pseudometrizable,Q121088344,P000031,Metacompact,Q6822437,no,yes
+P000121,Pseudometrizable,Q121088344,P000032,Countably paracompact,Q128325316,no,yes
+P000121,Pseudometrizable,Q121088344,P000033,Countably metacompact,Q128325445,no,yes
+P000121,Pseudometrizable,Q121088344,P000079,Sequential,Q2740469,no,no
+P000121,Pseudometrizable,Q121088344,P000080,Fréchet Urysohn,Q96378800,no,no
+P000121,Pseudometrizable,Q121088344,P000081,Countably tight,Q4474437,no,no
+P000121,Pseudometrizable,Q121088344,P000088,Collectionwise normal,Q5146123,no,no
+P000121,Pseudometrizable,Q121088344,P000108,Hereditarily collectionwise normal,Q120838496,no,no
+P000121,Pseudometrizable,Q121088344,P000115,Subparacompact,Q127690367,no,no
+P000121,Pseudometrizable,Q121088344,P000132,Gδ space,Q5627777,no,no
+P000121,Pseudometrizable,Q121088344,P000134,R1,Q15841121,no,no
+P000121,Pseudometrizable,Q121088344,P000135,R0,Q2123884,no,no
+P000121,Pseudometrizable,Q121088344,P000165,Pseudonormal,Q7255183,no,yes
+P000121,Pseudometrizable,Q121088344,P000193,Shrinking,Q7504155,no,no
+P000121,Pseudometrizable,Q121088344,P000221,Dieudonné complete,Q5156537,no,no
+P000121,Pseudometrizable,Q121088344,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000122,Locally Euclidean,Q142212198,P000001,T0,Q1148924,no,yes
+P000122,Locally Euclidean,Q142212198,P000002,T1,Q284347,no,yes
+P000122,Locally Euclidean,Q142212198,P000028,First countable,Q926996,no,yes
+P000122,Locally Euclidean,Q142212198,P000041,Locally connected,Q865967,no,yes
+P000122,Locally Euclidean,Q142212198,P000042,Locally path connected,Q16671984,no,no
+P000122,Locally Euclidean,Q142212198,P000064,Baire,Q1150180,no,no
+P000122,Locally Euclidean,Q142212198,P000073,Sober,Q8778429,no,yes
+P000122,Locally Euclidean,Q142212198,P000079,Sequential,Q2740469,no,no
+P000122,Locally Euclidean,Q142212198,P000080,Fréchet Urysohn,Q96378800,no,no
+P000122,Locally Euclidean,Q142212198,P000081,Countably tight,Q4474437,no,no
+P000122,Locally Euclidean,Q142212198,P000084,Locally Hausdorff,Q6664659,no,no
+P000122,Locally Euclidean,Q142212198,P000130,Locally compact,Q583034,no,yes
+P000122,Locally Euclidean,Q142212198,P000135,R0,Q2123884,no,no
+P000122,Locally Euclidean,Q142212198,P000229,Semilocally simply connected,Q7449310,no,no
+P000122,Locally Euclidean,Q142212198,P000230,Locally simply connected,Q6664703,no,no
+P000124,Topological n-manifold,Q2721559,P000001,T0,Q1148924,no,yes
+P000124,Topological n-manifold,Q2721559,P000002,T1,Q284347,no,yes
+P000124,Topological n-manifold,Q2721559,P000003,T2,Q326908,no,yes
+P000124,Topological n-manifold,Q2721559,P000004,T_2 ½,Q1629844,no,no
+P000124,Topological n-manifold,Q2721559,P000009,Functionally Hausdorff,Q1135782,no,no
+P000124,Topological n-manifold,Q2721559,P000010,Semiregular,Q1458396,no,no
+P000124,Topological n-manifold,Q2721559,P000011,Regular,Q1193403,no,no
+P000124,Topological n-manifold,Q2721559,P000012,Completely regular,Q1191433,no,no
+P000124,Topological n-manifold,Q2721559,P000013,Normal,Q1071795,no,no
+P000124,Topological n-manifold,Q2721559,P000015,Perfectly normal,Q117922447,no,no
+P000124,Topological n-manifold,Q2721559,P000017,σ-compact,Q290618,no,no
+P000124,Topological n-manifold,Q2721559,P000018,Lindelöf,Q936155,no,yes
+P000124,Topological n-manifold,Q2721559,P000026,Separable,Q680081,no,yes
+P000124,Topological n-manifold,Q2721559,P000027,Second countable,Q1363919,no,yes
+P000124,Topological n-manifold,Q2721559,P000028,First countable,Q926996,no,yes
+P000124,Topological n-manifold,Q2721559,P000029,Countable chain condition,Q5176824,no,no
+P000124,Topological n-manifold,Q2721559,P000030,Paracompact,Q970119,no,yes
+P000124,Topological n-manifold,Q2721559,P000031,Metacompact,Q6822437,no,yes
+P000124,Topological n-manifold,Q2721559,P000032,Countably paracompact,Q128325316,no,no
+P000124,Topological n-manifold,Q2721559,P000033,Countably metacompact,Q128325445,no,no
+P000124,Topological n-manifold,Q2721559,P000041,Locally connected,Q865967,no,yes
+P000124,Topological n-manifold,Q2721559,P000042,Locally path connected,Q16671984,no,no
+P000124,Topological n-manifold,Q2721559,P000053,Metrizable,Q1194053,no,no
+P000124,Topological n-manifold,Q2721559,P000055,Completely metrizable,Q5156532,no,no
+P000124,Topological n-manifold,Q2721559,P000063,Čech complete,Q11829200,no,no
+P000124,Topological n-manifold,Q2721559,P000064,Baire,Q1150180,no,no
+P000124,Topological n-manifold,Q2721559,P000066,Menger,Q28453861,no,no
+P000124,Topological n-manifold,Q2721559,P000073,Sober,Q8778429,no,yes
+P000124,Topological n-manifold,Q2721559,P000074,Cosmic,Q5174145,no,no
+P000124,Topological n-manifold,Q2721559,P000079,Sequential,Q2740469,no,no
+P000124,Topological n-manifold,Q2721559,P000080,Fréchet Urysohn,Q96378800,no,no
+P000124,Topological n-manifold,Q2721559,P000081,Countably tight,Q4474437,no,no
+P000124,Topological n-manifold,Q2721559,P000084,Locally Hausdorff,Q6664659,no,no
+P000124,Topological n-manifold,Q2721559,P000088,Collectionwise normal,Q5146123,no,no
+P000124,Topological n-manifold,Q2721559,P000108,Hereditarily collectionwise normal,Q120838496,no,no
+P000124,Topological n-manifold,Q2721559,P000109,Monotonically normal,Q6902034,no,no
+P000124,Topological n-manifold,Q2721559,P000111,Hemicompact,Q5711485,no,no
+P000124,Topological n-manifold,Q2721559,P000113,Moore space,Q6908267,no,no
+P000124,Topological n-manifold,Q2721559,P000115,Subparacompact,Q127690367,no,no
+P000124,Topological n-manifold,Q2721559,P000116,Polish,Q1207972,no,no
+P000124,Topological n-manifold,Q2721559,P000121,Pseudometrizable,Q121088344,no,no
+P000124,Topological n-manifold,Q2721559,P000122,Locally Euclidean,Q142212198,no,yes
+P000124,Topological n-manifold,Q2721559,P000130,Locally compact,Q583034,no,yes
+P000124,Topological n-manifold,Q2721559,P000132,Gδ space,Q5627777,no,no
+P000124,Topological n-manifold,Q2721559,P000134,R1,Q15841121,no,yes
+P000124,Topological n-manifold,Q2721559,P000135,R0,Q2123884,no,no
+P000124,Topological n-manifold,Q2721559,P000143,Weak Hausdorff,Q7977932,no,yes
+P000124,Topological n-manifold,Q2721559,P000162,Realcompact,Q7301190,no,no
+P000124,Topological n-manifold,Q2721559,P000165,Pseudonormal,Q7255183,no,no
+P000124,Topological n-manifold,Q2721559,P000193,Shrinking,Q7504155,no,no
+P000124,Topological n-manifold,Q2721559,P000221,Dieudonné complete,Q5156537,no,no
+P000124,Topological n-manifold,Q2721559,P000229,Semilocally simply connected,Q7449310,no,no
+P000124,Topological n-manifold,Q2721559,P000230,Locally simply connected,Q6664703,no,no
+P000124,Topological n-manifold,Q2721559,P000237,Topological n-manifold with boundary,Q1333611,yes,no
+P000124,Topological n-manifold,Q2721559,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000126,Door,Q5297210,P000001,T0,Q1148924,yes,yes
+P000127,Dowker,Q5302693,P000001,T0,Q1148924,no,no
+P000127,Dowker,Q5302693,P000002,T1,Q284347,no,no
+P000127,Dowker,Q5302693,P000003,T2,Q326908,no,no
+P000127,Dowker,Q5302693,P000004,T_2 ½,Q1629844,no,no
+P000127,Dowker,Q5302693,P000009,Functionally Hausdorff,Q1135782,no,no
+P000127,Dowker,Q5302693,P000010,Semiregular,Q1458396,no,no
+P000127,Dowker,Q5302693,P000011,Regular,Q1193403,no,no
+P000127,Dowker,Q5302693,P000012,Completely regular,Q1191433,no,no
+P000127,Dowker,Q5302693,P000013,Normal,Q1071795,no,no
+P000127,Dowker,Q5302693,P000073,Sober,Q8778429,no,no
+P000127,Dowker,Q5302693,P000084,Locally Hausdorff,Q6664659,no,no
+P000127,Dowker,Q5302693,P000134,R1,Q15841121,no,no
+P000127,Dowker,Q5302693,P000135,R0,Q2123884,no,no
+P000127,Dowker,Q5302693,P000143,Weak Hausdorff,Q7977932,no,no
+P000127,Dowker,Q5302693,P000165,Pseudonormal,Q7255183,no,no
+P000129,Indiscrete,Q1418327,P000010,Semiregular,Q1458396,no,no
+P000129,Indiscrete,Q1418327,P000011,Regular,Q1193403,no,no
+P000129,Indiscrete,Q1418327,P000012,Completely regular,Q1191433,no,no
+P000129,Indiscrete,Q1418327,P000013,Normal,Q1071795,no,no
+P000129,Indiscrete,Q1418327,P000015,Perfectly normal,Q117922447,no,no
+P000129,Indiscrete,Q1418327,P000016,Compact,Q381892,no,no
+P000129,Indiscrete,Q1418327,P000017,σ-compact,Q290618,no,no
+P000129,Indiscrete,Q1418327,P000018,Lindelöf,Q936155,no,no
+P000129,Indiscrete,Q1418327,P000019,Countably compact,Q859275,no,no
+P000129,Indiscrete,Q1418327,P000020,Sequentially compact,Q1135427,no,no
+P000129,Indiscrete,Q1418327,P000021,Weakly countably compact,Q6549451,no,no
+P000129,Indiscrete,Q1418327,P000022,Pseudocompact,Q5362132,no,no
+P000129,Indiscrete,Q1418327,P000026,Separable,Q680081,no,no
+P000129,Indiscrete,Q1418327,P000027,Second countable,Q1363919,no,no
+P000129,Indiscrete,Q1418327,P000028,First countable,Q926996,no,no
+P000129,Indiscrete,Q1418327,P000029,Countable chain condition,Q5176824,no,no
+P000129,Indiscrete,Q1418327,P000030,Paracompact,Q970119,no,no
+P000129,Indiscrete,Q1418327,P000031,Metacompact,Q6822437,no,no
+P000129,Indiscrete,Q1418327,P000032,Countably paracompact,Q128325316,no,no
+P000129,Indiscrete,Q1418327,P000033,Countably metacompact,Q128325445,no,no
+P000129,Indiscrete,Q1418327,P000036,Connected,Q1491995,no,no
+P000129,Indiscrete,Q1418327,P000037,Path connected,Q3487687,no,no
+P000129,Indiscrete,Q1418327,P000039,Hyperconnected,Q1673182,no,no
+P000129,Indiscrete,Q1418327,P000040,Ultraconnected,Q7880520,no,no
+P000129,Indiscrete,Q1418327,P000041,Locally connected,Q865967,no,no
+P000129,Indiscrete,Q1418327,P000042,Locally path connected,Q16671984,no,no
+P000129,Indiscrete,Q1418327,P000049,Extremally disconnected,Q1385462,no,no
+P000129,Indiscrete,Q1418327,P000050,Zero dimensional,Q1801244,no,no
+P000129,Indiscrete,Q1418327,P000064,Baire,Q1150180,no,no
+P000129,Indiscrete,Q1418327,P000066,Menger,Q28453861,no,no
+P000129,Indiscrete,Q1418327,P000068,Rothberger,Q28454684,no,no
+P000129,Indiscrete,Q1418327,P000079,Sequential,Q2740469,no,no
+P000129,Indiscrete,Q1418327,P000080,Fréchet Urysohn,Q96378800,no,no
+P000129,Indiscrete,Q1418327,P000081,Countably tight,Q4474437,no,no
+P000129,Indiscrete,Q1418327,P000088,Collectionwise normal,Q5146123,no,no
+P000129,Indiscrete,Q1418327,P000090,Alexandrov,Q3532117,no,no
+P000129,Indiscrete,Q1418327,P000108,Hereditarily collectionwise normal,Q120838496,no,no
+P000129,Indiscrete,Q1418327,P000111,Hemicompact,Q5711485,no,no
+P000129,Indiscrete,Q1418327,P000115,Subparacompact,Q127690367,no,no
+P000129,Indiscrete,Q1418327,P000121,Pseudometrizable,Q121088344,no,no
+P000129,Indiscrete,Q1418327,P000130,Locally compact,Q583034,no,no
+P000129,Indiscrete,Q1418327,P000132,Gδ space,Q5627777,no,no
+P000129,Indiscrete,Q1418327,P000134,R1,Q15841121,no,no
+P000129,Indiscrete,Q1418327,P000135,R0,Q2123884,no,no
+P000129,Indiscrete,Q1418327,P000147,P-space,Q17118682,no,no
+P000129,Indiscrete,Q1418327,P000165,Pseudonormal,Q7255183,no,no
+P000129,Indiscrete,Q1418327,P000185,Partition topology,Q17127067,yes,no
+P000129,Indiscrete,Q1418327,P000193,Shrinking,Q7504155,no,no
+P000129,Indiscrete,Q1418327,P000200,Simply connected,Q912058,yes,no
+P000129,Indiscrete,Q1418327,P000208,Noetherian,Q590554,no,no
+P000129,Indiscrete,Q1418327,P000217,Strongly zero-dimensional,Q123247655,no,no
+P000129,Indiscrete,Q1418327,P000219,Toronto,Q7826673,yes,no
+P000129,Indiscrete,Q1418327,P000221,Dieudonné complete,Q5156537,no,no
+P000129,Indiscrete,Q1418327,P000229,Semilocally simply connected,Q7449310,no,no
+P000129,Indiscrete,Q1418327,P000230,Locally simply connected,Q6664703,no,no
+P000129,Indiscrete,Q1418327,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000132,Gδ space,Q5627777,P000033,Countably metacompact,Q128325445,yes,no
+P000132,Gδ space,Q5627777,P000135,R0,Q2123884,yes,no
+P000133,LOTS,Q1321469,P000001,T0,Q1148924,no,no
+P000133,LOTS,Q1321469,P000002,T1,Q284347,no,no
+P000133,LOTS,Q1321469,P000003,T2,Q326908,no,no
+P000133,LOTS,Q1321469,P000004,T_2 ½,Q1629844,no,no
+P000133,LOTS,Q1321469,P000009,Functionally Hausdorff,Q1135782,no,no
+P000133,LOTS,Q1321469,P000010,Semiregular,Q1458396,no,no
+P000133,LOTS,Q1321469,P000011,Regular,Q1193403,no,no
+P000133,LOTS,Q1321469,P000012,Completely regular,Q1191433,no,no
+P000133,LOTS,Q1321469,P000013,Normal,Q1071795,no,no
+P000133,LOTS,Q1321469,P000032,Countably paracompact,Q128325316,no,no
+P000133,LOTS,Q1321469,P000033,Countably metacompact,Q128325445,no,no
+P000133,LOTS,Q1321469,P000073,Sober,Q8778429,no,no
+P000133,LOTS,Q1321469,P000084,Locally Hausdorff,Q6664659,no,no
+P000133,LOTS,Q1321469,P000088,Collectionwise normal,Q5146123,no,no
+P000133,LOTS,Q1321469,P000108,Hereditarily collectionwise normal,Q120838496,no,no
+P000133,LOTS,Q1321469,P000109,Monotonically normal,Q6902034,no,no
+P000133,LOTS,Q1321469,P000134,R1,Q15841121,no,no
+P000133,LOTS,Q1321469,P000135,R0,Q2123884,no,no
+P000133,LOTS,Q1321469,P000143,Weak Hausdorff,Q7977932,no,no
+P000133,LOTS,Q1321469,P000165,Pseudonormal,Q7255183,no,no
+P000133,LOTS,Q1321469,P000193,Shrinking,Q7504155,no,no
+P000133,LOTS,Q1321469,P000229,Semilocally simply connected,Q7449310,no,no
+P000133,LOTS,Q1321469,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000134,R1,Q15841121,P000135,R0,Q2123884,yes,no
+P000137,Empty,Q140247093,P000001,T0,Q1148924,no,yes
+P000137,Empty,Q140247093,P000002,T1,Q284347,no,yes
+P000137,Empty,Q140247093,P000003,T2,Q326908,no,yes
+P000137,Empty,Q140247093,P000004,T_2 ½,Q1629844,no,no
+P000137,Empty,Q140247093,P000009,Functionally Hausdorff,Q1135782,no,no
+P000137,Empty,Q140247093,P000010,Semiregular,Q1458396,no,no
+P000137,Empty,Q140247093,P000011,Regular,Q1193403,no,yes
+P000137,Empty,Q140247093,P000012,Completely regular,Q1191433,no,yes
+P000137,Empty,Q140247093,P000013,Normal,Q1071795,no,yes
+P000137,Empty,Q140247093,P000015,Perfectly normal,Q117922447,no,yes
+P000137,Empty,Q140247093,P000016,Compact,Q381892,no,yes
+P000137,Empty,Q140247093,P000017,σ-compact,Q290618,no,yes
+P000137,Empty,Q140247093,P000018,Lindelöf,Q936155,no,yes
+P000137,Empty,Q140247093,P000019,Countably compact,Q859275,no,yes
+P000137,Empty,Q140247093,P000020,Sequentially compact,Q1135427,no,no
+P000137,Empty,Q140247093,P000021,Weakly countably compact,Q6549451,no,no
+P000137,Empty,Q140247093,P000022,Pseudocompact,Q5362132,no,yes
+P000137,Empty,Q140247093,P000026,Separable,Q680081,no,yes
+P000137,Empty,Q140247093,P000027,Second countable,Q1363919,no,yes
+P000137,Empty,Q140247093,P000028,First countable,Q926996,no,yes
+P000137,Empty,Q140247093,P000029,Countable chain condition,Q5176824,no,no
+P000137,Empty,Q140247093,P000030,Paracompact,Q970119,no,yes
+P000137,Empty,Q140247093,P000031,Metacompact,Q6822437,no,yes
+P000137,Empty,Q140247093,P000032,Countably paracompact,Q128325316,no,yes
+P000137,Empty,Q140247093,P000033,Countably metacompact,Q128325445,no,yes
+P000137,Empty,Q140247093,P000036,Connected,Q1491995,no,no
+P000137,Empty,Q140247093,P000037,Path connected,Q3487687,no,no
+P000137,Empty,Q140247093,P000039,Hyperconnected,Q1673182,no,no
+P000137,Empty,Q140247093,P000040,Ultraconnected,Q7880520,no,no
+P000137,Empty,Q140247093,P000041,Locally connected,Q865967,no,yes
+P000137,Empty,Q140247093,P000042,Locally path connected,Q16671984,no,yes
+P000137,Empty,Q140247093,P000047,Totally disconnected,Q1544261,no,yes
+P000137,Empty,Q140247093,P000049,Extremally disconnected,Q1385462,no,yes
+P000137,Empty,Q140247093,P000050,Zero dimensional,Q1801244,no,yes
+P000137,Empty,Q140247093,P000051,Scattered,Q104841945,no,no
+P000137,Empty,Q140247093,P000052,Discrete,Q175116,no,yes
+P000137,Empty,Q140247093,P000053,Metrizable,Q1194053,no,yes
+P000137,Empty,Q140247093,P000055,Completely metrizable,Q5156532,no,no
+P000137,Empty,Q140247093,P000057,Countable,Q66707394,no,yes
+P000137,Empty,Q140247093,P000063,Čech complete,Q11829200,no,no
+P000137,Empty,Q140247093,P000064,Baire,Q1150180,no,no
+P000137,Empty,Q140247093,P000066,Menger,Q28453861,no,yes
+P000137,Empty,Q140247093,P000068,Rothberger,Q28454684,no,no
+P000137,Empty,Q140247093,P000073,Sober,Q8778429,no,yes
+P000137,Empty,Q140247093,P000074,Cosmic,Q5174145,no,no
+P000137,Empty,Q140247093,P000075,Spectral,Q7575210,no,no
+P000137,Empty,Q140247093,P000078,Finite,Q4352436,no,yes
+P000137,Empty,Q140247093,P000079,Sequential,Q2740469,no,no
+P000137,Empty,Q140247093,P000080,Fréchet Urysohn,Q96378800,no,no
+P000137,Empty,Q140247093,P000081,Countably tight,Q4474437,no,no
+P000137,Empty,Q140247093,P000084,Locally Hausdorff,Q6664659,no,no
+P000137,Empty,Q140247093,P000088,Collectionwise normal,Q5146123,no,no
+P000137,Empty,Q140247093,P000090,Alexandrov,Q3532117,no,no
+P000137,Empty,Q140247093,P000091,Eberlein compact,Q5331817,no,no
+P000137,Empty,Q140247093,P000093,Locally countable,Q121814911,no,no
+P000137,Empty,Q140247093,P000094,Locally finite,Q16920337,no,no
+P000137,Empty,Q140247093,P000095,Arc connected,Q11679929,no,no
+P000137,Empty,Q140247093,P000108,Hereditarily collectionwise normal,Q120838496,no,no
+P000137,Empty,Q140247093,P000109,Monotonically normal,Q6902034,no,yes
+P000137,Empty,Q140247093,P000111,Hemicompact,Q5711485,no,yes
+P000137,Empty,Q140247093,P000113,Moore space,Q6908267,no,no
+P000137,Empty,Q140247093,P000115,Subparacompact,Q127690367,no,no
+P000137,Empty,Q140247093,P000116,Polish,Q1207972,no,no
+P000137,Empty,Q140247093,P000121,Pseudometrizable,Q121088344,no,no
+P000137,Empty,Q140247093,P000122,Locally Euclidean,Q142212198,no,yes
+P000137,Empty,Q140247093,P000124,Topological n-manifold,Q2721559,no,no
+P000137,Empty,Q140247093,P000126,Door,Q5297210,no,yes
+P000137,Empty,Q140247093,P000129,Indiscrete,Q1418327,no,no
+P000137,Empty,Q140247093,P000130,Locally compact,Q583034,no,yes
+P000137,Empty,Q140247093,P000132,Gδ space,Q5627777,no,no
+P000137,Empty,Q140247093,P000133,LOTS,Q1321469,no,no
+P000137,Empty,Q140247093,P000134,R1,Q15841121,no,yes
+P000137,Empty,Q140247093,P000135,R0,Q2123884,no,no
+P000137,Empty,Q140247093,P000143,Weak Hausdorff,Q7977932,no,yes
+P000137,Empty,Q140247093,P000147,P-space,Q17118682,no,no
+P000137,Empty,Q140247093,P000162,Realcompact,Q7301190,no,no
+P000137,Empty,Q140247093,P000165,Pseudonormal,Q7255183,no,yes
+P000137,Empty,Q140247093,P000185,Partition topology,Q17127067,no,no
+P000137,Empty,Q140247093,P000193,Shrinking,Q7504155,no,no
+P000137,Empty,Q140247093,P000195,Stone space,Q30587585,no,no
+P000137,Empty,Q140247093,P000200,Simply connected,Q912058,no,no
+P000137,Empty,Q140247093,P000208,Noetherian,Q590554,no,no
+P000137,Empty,Q140247093,P000217,Strongly zero-dimensional,Q123247655,no,no
+P000137,Empty,Q140247093,P000219,Toronto,Q7826673,no,no
+P000137,Empty,Q140247093,P000221,Dieudonné complete,Q5156537,no,no
+P000137,Empty,Q140247093,P000222,Has a cofinite topology,Q281212,no,no
+P000137,Empty,Q140247093,P000229,Semilocally simply connected,Q7449310,no,no
+P000137,Empty,Q140247093,P000230,Locally simply connected,Q6664703,no,no
+P000137,Empty,Q140247093,P000237,Topological n-manifold with boundary,Q1333611,no,no
+P000137,Empty,Q140247093,P000240,CW complex,Q189061,no,no
+P000137,Empty,Q140247093,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000143,Weak Hausdorff,Q7977932,P000001,T0,Q1148924,no,yes
+P000143,Weak Hausdorff,Q7977932,P000002,T1,Q284347,no,yes
+P000143,Weak Hausdorff,Q7977932,P000135,R0,Q2123884,no,no
+P000147,P-space,Q17118682,P000217,Strongly zero-dimensional,Q123247655,no,no
+P000162,Realcompact,Q7301190,P000001,T0,Q1148924,no,no
+P000162,Realcompact,Q7301190,P000002,T1,Q284347,no,no
+P000162,Realcompact,Q7301190,P000003,T2,Q326908,no,no
+P000162,Realcompact,Q7301190,P000004,T_2 ½,Q1629844,no,no
+P000162,Realcompact,Q7301190,P000009,Functionally Hausdorff,Q1135782,no,no
+P000162,Realcompact,Q7301190,P000010,Semiregular,Q1458396,no,no
+P000162,Realcompact,Q7301190,P000011,Regular,Q1193403,no,no
+P000162,Realcompact,Q7301190,P000012,Completely regular,Q1191433,no,no
+P000162,Realcompact,Q7301190,P000073,Sober,Q8778429,no,no
+P000162,Realcompact,Q7301190,P000084,Locally Hausdorff,Q6664659,no,no
+P000162,Realcompact,Q7301190,P000134,R1,Q15841121,no,no
+P000162,Realcompact,Q7301190,P000135,R0,Q2123884,no,no
+P000162,Realcompact,Q7301190,P000143,Weak Hausdorff,Q7977932,no,no
+P000162,Realcompact,Q7301190,P000221,Dieudonné complete,Q5156537,yes,no
+P000181,Countably infinite,Q185478,P000017,σ-compact,Q290618,no,no
+P000181,Countably infinite,Q185478,P000018,Lindelöf,Q936155,no,no
+P000181,Countably infinite,Q185478,P000026,Separable,Q680081,no,no
+P000181,Countably infinite,Q185478,P000029,Countable chain condition,Q5176824,no,no
+P000181,Countably infinite,Q185478,P000057,Countable,Q66707394,yes,yes
+P000181,Countably infinite,Q185478,P000066,Menger,Q28453861,no,no
+P000181,Countably infinite,Q185478,P000068,Rothberger,Q28454684,no,no
+P000181,Countably infinite,Q185478,P000081,Countably tight,Q4474437,no,no
+P000181,Countably infinite,Q185478,P000093,Locally countable,Q121814911,no,no
+P000181,Countably infinite,Q185478,P000217,Strongly zero-dimensional,Q123247655,no,no
+P000185,Partition topology,Q17127067,P000010,Semiregular,Q1458396,no,no
+P000185,Partition topology,Q17127067,P000011,Regular,Q1193403,no,no
+P000185,Partition topology,Q17127067,P000012,Completely regular,Q1191433,no,no
+P000185,Partition topology,Q17127067,P000013,Normal,Q1071795,no,no
+P000185,Partition topology,Q17127067,P000015,Perfectly normal,Q117922447,no,no
+P000185,Partition topology,Q17127067,P000028,First countable,Q926996,no,no
+P000185,Partition topology,Q17127067,P000030,Paracompact,Q970119,no,no
+P000185,Partition topology,Q17127067,P000031,Metacompact,Q6822437,no,no
+P000185,Partition topology,Q17127067,P000032,Countably paracompact,Q128325316,no,no
+P000185,Partition topology,Q17127067,P000033,Countably metacompact,Q128325445,no,no
+P000185,Partition topology,Q17127067,P000041,Locally connected,Q865967,no,no
+P000185,Partition topology,Q17127067,P000042,Locally path connected,Q16671984,no,no
+P000185,Partition topology,Q17127067,P000049,Extremally disconnected,Q1385462,yes,no
+P000185,Partition topology,Q17127067,P000050,Zero dimensional,Q1801244,no,no
+P000185,Partition topology,Q17127067,P000064,Baire,Q1150180,no,no
+P000185,Partition topology,Q17127067,P000079,Sequential,Q2740469,no,no
+P000185,Partition topology,Q17127067,P000080,Fréchet Urysohn,Q96378800,no,no
+P000185,Partition topology,Q17127067,P000081,Countably tight,Q4474437,no,no
+P000185,Partition topology,Q17127067,P000088,Collectionwise normal,Q5146123,no,no
+P000185,Partition topology,Q17127067,P000090,Alexandrov,Q3532117,yes,no
+P000185,Partition topology,Q17127067,P000108,Hereditarily collectionwise normal,Q120838496,no,no
+P000185,Partition topology,Q17127067,P000115,Subparacompact,Q127690367,no,no
+P000185,Partition topology,Q17127067,P000121,Pseudometrizable,Q121088344,yes,no
+P000185,Partition topology,Q17127067,P000130,Locally compact,Q583034,no,no
+P000185,Partition topology,Q17127067,P000132,Gδ space,Q5627777,no,no
+P000185,Partition topology,Q17127067,P000134,R1,Q15841121,no,no
+P000185,Partition topology,Q17127067,P000135,R0,Q2123884,no,no
+P000185,Partition topology,Q17127067,P000147,P-space,Q17118682,no,no
+P000185,Partition topology,Q17127067,P000165,Pseudonormal,Q7255183,no,no
+P000185,Partition topology,Q17127067,P000193,Shrinking,Q7504155,no,no
+P000185,Partition topology,Q17127067,P000217,Strongly zero-dimensional,Q123247655,no,no
+P000185,Partition topology,Q17127067,P000221,Dieudonné complete,Q5156537,no,no
+P000185,Partition topology,Q17127067,P000229,Semilocally simply connected,Q7449310,no,no
+P000185,Partition topology,Q17127067,P000230,Locally simply connected,Q6664703,no,no
+P000185,Partition topology,Q17127067,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000193,Shrinking,Q7504155,P000013,Normal,Q1071795,yes,no
+P000193,Shrinking,Q7504155,P000032,Countably paracompact,Q128325316,yes,no
+P000193,Shrinking,Q7504155,P000033,Countably metacompact,Q128325445,no,no
+P000193,Shrinking,Q7504155,P000165,Pseudonormal,Q7255183,no,no
+P000195,Stone space,Q30587585,P000001,T0,Q1148924,no,no
+P000195,Stone space,Q30587585,P000002,T1,Q284347,no,no
+P000195,Stone space,Q30587585,P000003,T2,Q326908,no,no
+P000195,Stone space,Q30587585,P000004,T_2 ½,Q1629844,no,no
+P000195,Stone space,Q30587585,P000009,Functionally Hausdorff,Q1135782,no,no
+P000195,Stone space,Q30587585,P000010,Semiregular,Q1458396,no,no
+P000195,Stone space,Q30587585,P000011,Regular,Q1193403,no,no
+P000195,Stone space,Q30587585,P000012,Completely regular,Q1191433,no,no
+P000195,Stone space,Q30587585,P000013,Normal,Q1071795,no,no
+P000195,Stone space,Q30587585,P000016,Compact,Q381892,no,no
+P000195,Stone space,Q30587585,P000017,σ-compact,Q290618,no,no
+P000195,Stone space,Q30587585,P000018,Lindelöf,Q936155,no,no
+P000195,Stone space,Q30587585,P000019,Countably compact,Q859275,no,no
+P000195,Stone space,Q30587585,P000021,Weakly countably compact,Q6549451,no,no
+P000195,Stone space,Q30587585,P000022,Pseudocompact,Q5362132,no,no
+P000195,Stone space,Q30587585,P000030,Paracompact,Q970119,no,no
+P000195,Stone space,Q30587585,P000031,Metacompact,Q6822437,no,no
+P000195,Stone space,Q30587585,P000032,Countably paracompact,Q128325316,no,no
+P000195,Stone space,Q30587585,P000033,Countably metacompact,Q128325445,no,no
+P000195,Stone space,Q30587585,P000047,Totally disconnected,Q1544261,no,no
+P000195,Stone space,Q30587585,P000050,Zero dimensional,Q1801244,no,no
+P000195,Stone space,Q30587585,P000063,Čech complete,Q11829200,no,no
+P000195,Stone space,Q30587585,P000064,Baire,Q1150180,no,no
+P000195,Stone space,Q30587585,P000066,Menger,Q28453861,no,no
+P000195,Stone space,Q30587585,P000073,Sober,Q8778429,no,no
+P000195,Stone space,Q30587585,P000075,Spectral,Q7575210,yes,no
+P000195,Stone space,Q30587585,P000084,Locally Hausdorff,Q6664659,no,no
+P000195,Stone space,Q30587585,P000088,Collectionwise normal,Q5146123,no,no
+P000195,Stone space,Q30587585,P000111,Hemicompact,Q5711485,no,no
+P000195,Stone space,Q30587585,P000115,Subparacompact,Q127690367,no,no
+P000195,Stone space,Q30587585,P000130,Locally compact,Q583034,no,no
+P000195,Stone space,Q30587585,P000134,R1,Q15841121,no,no
+P000195,Stone space,Q30587585,P000135,R0,Q2123884,no,no
+P000195,Stone space,Q30587585,P000143,Weak Hausdorff,Q7977932,no,no
+P000195,Stone space,Q30587585,P000162,Realcompact,Q7301190,no,no
+P000195,Stone space,Q30587585,P000165,Pseudonormal,Q7255183,no,no
+P000195,Stone space,Q30587585,P000193,Shrinking,Q7504155,no,no
+P000195,Stone space,Q30587585,P000217,Strongly zero-dimensional,Q123247655,no,no
+P000195,Stone space,Q30587585,P000221,Dieudonné complete,Q5156537,no,no
+P000195,Stone space,Q30587585,P000229,Semilocally simply connected,Q7449310,no,no
+P000195,Stone space,Q30587585,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000199,Contractible,Q230689,P000036,Connected,Q1491995,no,no
+P000199,Contractible,Q230689,P000037,Path connected,Q3487687,no,no
+P000199,Contractible,Q230689,P000200,Simply connected,Q912058,yes,no
+P000199,Contractible,Q230689,P000229,Semilocally simply connected,Q7449310,no,no
+P000199,Contractible,Q230689,P000242,Weakly contractible,Q7977980,yes,no
+P000200,Simply connected,Q912058,P000036,Connected,Q1491995,no,yes
+P000200,Simply connected,Q912058,P000037,Path connected,Q3487687,yes,yes
+P000200,Simply connected,Q912058,P000229,Semilocally simply connected,Q7449310,no,yes
+P000208,Noetherian,Q590554,P000016,Compact,Q381892,yes,yes
+P000208,Noetherian,Q590554,P000017,σ-compact,Q290618,no,yes
+P000208,Noetherian,Q590554,P000018,Lindelöf,Q936155,no,yes
+P000208,Noetherian,Q590554,P000019,Countably compact,Q859275,no,yes
+P000208,Noetherian,Q590554,P000020,Sequentially compact,Q1135427,no,no
+P000208,Noetherian,Q590554,P000021,Weakly countably compact,Q6549451,no,no
+P000208,Noetherian,Q590554,P000022,Pseudocompact,Q5362132,no,yes
+P000208,Noetherian,Q590554,P000029,Countable chain condition,Q5176824,no,no
+P000208,Noetherian,Q590554,P000030,Paracompact,Q970119,no,yes
+P000208,Noetherian,Q590554,P000031,Metacompact,Q6822437,no,yes
+P000208,Noetherian,Q590554,P000032,Countably paracompact,Q128325316,no,no
+P000208,Noetherian,Q590554,P000033,Countably metacompact,Q128325445,no,no
+P000208,Noetherian,Q590554,P000041,Locally connected,Q865967,yes,no
+P000208,Noetherian,Q590554,P000066,Menger,Q28453861,no,yes
+P000208,Noetherian,Q590554,P000111,Hemicompact,Q5711485,no,yes
+P000208,Noetherian,Q590554,P000130,Locally compact,Q583034,yes,yes
+P000221,Dieudonné complete,Q5156537,P000010,Semiregular,Q1458396,no,no
+P000221,Dieudonné complete,Q5156537,P000011,Regular,Q1193403,no,no
+P000221,Dieudonné complete,Q5156537,P000012,Completely regular,Q1191433,yes,no
+P000221,Dieudonné complete,Q5156537,P000134,R1,Q15841121,no,no
+P000221,Dieudonné complete,Q5156537,P000135,R0,Q2123884,no,no
+P000222,Has a cofinite topology,Q281212,P000001,T0,Q1148924,no,yes
+P000222,Has a cofinite topology,Q281212,P000002,T1,Q284347,yes,yes
+P000222,Has a cofinite topology,Q281212,P000016,Compact,Q381892,no,yes
+P000222,Has a cofinite topology,Q281212,P000017,σ-compact,Q290618,no,yes
+P000222,Has a cofinite topology,Q281212,P000018,Lindelöf,Q936155,no,yes
+P000222,Has a cofinite topology,Q281212,P000019,Countably compact,Q859275,no,yes
+P000222,Has a cofinite topology,Q281212,P000020,Sequentially compact,Q1135427,no,yes
+P000222,Has a cofinite topology,Q281212,P000021,Weakly countably compact,Q6549451,no,no
+P000222,Has a cofinite topology,Q281212,P000022,Pseudocompact,Q5362132,no,yes
+P000222,Has a cofinite topology,Q281212,P000029,Countable chain condition,Q5176824,no,no
+P000222,Has a cofinite topology,Q281212,P000030,Paracompact,Q970119,no,yes
+P000222,Has a cofinite topology,Q281212,P000031,Metacompact,Q6822437,no,yes
+P000222,Has a cofinite topology,Q281212,P000032,Countably paracompact,Q128325316,no,no
+P000222,Has a cofinite topology,Q281212,P000033,Countably metacompact,Q128325445,no,no
+P000222,Has a cofinite topology,Q281212,P000041,Locally connected,Q865967,no,no
+P000222,Has a cofinite topology,Q281212,P000066,Menger,Q28453861,no,yes
+P000222,Has a cofinite topology,Q281212,P000079,Sequential,Q2740469,no,no
+P000222,Has a cofinite topology,Q281212,P000080,Fréchet Urysohn,Q96378800,no,no
+P000222,Has a cofinite topology,Q281212,P000081,Countably tight,Q4474437,no,no
+P000222,Has a cofinite topology,Q281212,P000111,Hemicompact,Q5711485,no,yes
+P000222,Has a cofinite topology,Q281212,P000130,Locally compact,Q583034,no,yes
+P000222,Has a cofinite topology,Q281212,P000135,R0,Q2123884,no,no
+P000222,Has a cofinite topology,Q281212,P000208,Noetherian,Q590554,yes,no
+P000222,Has a cofinite topology,Q281212,P000219,Toronto,Q7826673,yes,no
+P000230,Locally simply connected,Q6664703,P000041,Locally connected,Q865967,no,no
+P000230,Locally simply connected,Q6664703,P000042,Locally path connected,Q16671984,no,no
+P000230,Locally simply connected,Q6664703,P000229,Semilocally simply connected,Q7449310,no,yes
+P000237,Topological n-manifold with boundary,Q1333611,P000001,T0,Q1148924,no,yes
+P000237,Topological n-manifold with boundary,Q1333611,P000002,T1,Q284347,no,yes
+P000237,Topological n-manifold with boundary,Q1333611,P000003,T2,Q326908,yes,yes
+P000237,Topological n-manifold with boundary,Q1333611,P000004,T_2 ½,Q1629844,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000009,Functionally Hausdorff,Q1135782,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000010,Semiregular,Q1458396,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000011,Regular,Q1193403,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000012,Completely regular,Q1191433,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000013,Normal,Q1071795,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000015,Perfectly normal,Q117922447,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000017,σ-compact,Q290618,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000018,Lindelöf,Q936155,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000026,Separable,Q680081,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000027,Second countable,Q1363919,yes,no
+P000237,Topological n-manifold with boundary,Q1333611,P000028,First countable,Q926996,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000029,Countable chain condition,Q5176824,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000030,Paracompact,Q970119,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000031,Metacompact,Q6822437,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000032,Countably paracompact,Q128325316,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000033,Countably metacompact,Q128325445,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000041,Locally connected,Q865967,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000042,Locally path connected,Q16671984,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000053,Metrizable,Q1194053,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000055,Completely metrizable,Q5156532,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000063,Čech complete,Q11829200,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000064,Baire,Q1150180,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000066,Menger,Q28453861,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000073,Sober,Q8778429,no,yes
+P000237,Topological n-manifold with boundary,Q1333611,P000074,Cosmic,Q5174145,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000079,Sequential,Q2740469,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000080,Fréchet Urysohn,Q96378800,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000081,Countably tight,Q4474437,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000084,Locally Hausdorff,Q6664659,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000088,Collectionwise normal,Q5146123,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000108,Hereditarily collectionwise normal,Q120838496,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000109,Monotonically normal,Q6902034,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000111,Hemicompact,Q5711485,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000113,Moore space,Q6908267,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000115,Subparacompact,Q127690367,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000116,Polish,Q1207972,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000121,Pseudometrizable,Q121088344,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000130,Locally compact,Q583034,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000132,Gδ space,Q5627777,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000134,R1,Q15841121,no,yes
+P000237,Topological n-manifold with boundary,Q1333611,P000135,R0,Q2123884,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000143,Weak Hausdorff,Q7977932,no,yes
+P000237,Topological n-manifold with boundary,Q1333611,P000162,Realcompact,Q7301190,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000165,Pseudonormal,Q7255183,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000193,Shrinking,Q7504155,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000221,Dieudonné complete,Q5156537,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000229,Semilocally simply connected,Q7449310,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000230,Locally simply connected,Q6664703,no,no
+P000237,Topological n-manifold with boundary,Q1333611,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000240,CW complex,Q189061,P000001,T0,Q1148924,no,no
+P000240,CW complex,Q189061,P000002,T1,Q284347,no,no
+P000240,CW complex,Q189061,P000003,T2,Q326908,no,no
+P000240,CW complex,Q189061,P000004,T_2 ½,Q1629844,no,no
+P000240,CW complex,Q189061,P000009,Functionally Hausdorff,Q1135782,no,no
+P000240,CW complex,Q189061,P000010,Semiregular,Q1458396,no,no
+P000240,CW complex,Q189061,P000011,Regular,Q1193403,no,no
+P000240,CW complex,Q189061,P000012,Completely regular,Q1191433,no,no
+P000240,CW complex,Q189061,P000013,Normal,Q1071795,no,no
+P000240,CW complex,Q189061,P000015,Perfectly normal,Q117922447,no,no
+P000240,CW complex,Q189061,P000030,Paracompact,Q970119,yes,no
+P000240,CW complex,Q189061,P000031,Metacompact,Q6822437,no,no
+P000240,CW complex,Q189061,P000032,Countably paracompact,Q128325316,no,no
+P000240,CW complex,Q189061,P000033,Countably metacompact,Q128325445,no,no
+P000240,CW complex,Q189061,P000041,Locally connected,Q865967,no,no
+P000240,CW complex,Q189061,P000042,Locally path connected,Q16671984,no,no
+P000240,CW complex,Q189061,P000073,Sober,Q8778429,no,no
+P000240,CW complex,Q189061,P000079,Sequential,Q2740469,yes,no
+P000240,CW complex,Q189061,P000081,Countably tight,Q4474437,no,no
+P000240,CW complex,Q189061,P000084,Locally Hausdorff,Q6664659,no,no
+P000240,CW complex,Q189061,P000088,Collectionwise normal,Q5146123,no,no
+P000240,CW complex,Q189061,P000108,Hereditarily collectionwise normal,Q120838496,no,no
+P000240,CW complex,Q189061,P000115,Subparacompact,Q127690367,no,no
+P000240,CW complex,Q189061,P000132,Gδ space,Q5627777,no,no
+P000240,CW complex,Q189061,P000134,R1,Q15841121,no,no
+P000240,CW complex,Q189061,P000135,R0,Q2123884,no,no
+P000240,CW complex,Q189061,P000143,Weak Hausdorff,Q7977932,no,no
+P000240,CW complex,Q189061,P000165,Pseudonormal,Q7255183,no,no
+P000240,CW complex,Q189061,P000193,Shrinking,Q7504155,no,no
+P000240,CW complex,Q189061,P000221,Dieudonné complete,Q5156537,no,no
+P000240,CW complex,Q189061,P000229,Semilocally simply connected,Q7449310,no,no
+P000240,CW complex,Q189061,P000230,Locally simply connected,Q6664703,no,no
+P000240,CW complex,Q189061,P000246,Collectionwise Hausdorff,Q5146121,no,no
+P000242,Weakly contractible,Q7977980,P000036,Connected,Q1491995,no,no
+P000242,Weakly contractible,Q7977980,P000037,Path connected,Q3487687,no,no
+P000242,Weakly contractible,Q7977980,P000200,Simply connected,Q912058,yes,no
+P000242,Weakly contractible,Q7977980,P000229,Semilocally simply connected,Q7449310,no,no

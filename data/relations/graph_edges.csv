@@ -11273,3 +11273,84 @@ Q7848077,truss,P31,instance of,Q40056,computer program
 Q7961511,Waldhausen category,P279,subclass of,Q719395,category
 Q9388290,coimage,P279,subclass of,Q36161,Set (mathematics)
 Q91602659,group of units,P527,has part(s),Q118084,unit
+Q290618,σ-compact space,P279,subclass of,Q28453861,Menger space
+Q326908,Hausdorff space,P279,subclass of,Q15841121,preregular space
+Q17278,Circle,P279,subclass of,Q40112,ellipse
+Q1071795,normal space,P279,subclass of,Q7255183,pseudonormal space
+Q250509,Tychonoff plank,P279,subclass of,Q179899,topological space
+Q17278,Circle,P1552,has characteristic,Q36253,Length
+Q284347,T1 space,P1552,has characteristic,Q1140985,separation axiom
+Q642105,Arens–Fort space,P31,instance of,Q179899,topological space
+Q1135782,completely Hausdorff space,P279,subclass of,Q1629844,Urysohn space
+Q1194053,metrizable space,P279,subclass of,Q6902034,monotonically normal space
+Q2123884,R0 space,P279,subclass of,Q179899,topological space
+Q803936,Baire space,P31,instance of,Q1207972,Polish space
+Q803936,Baire space,P31,instance of,Q1544261,totally disconnected space
+Q5146121,Collectionwise Hausdorff space,P279,subclass of,Q179899,topological space
+Q5156537,Completely uniformizable space,P279,subclass of,Q179899,topological space
+Q5174145,Cosmic space,P279,subclass of,Q179899,topological space
+Q5275224,Dieudonné plank,P279,subclass of,Q179899,topological space
+Q5282066,Discrete two-point space,P31,instance of,Q175116,discrete space
+Q5282066,Discrete two-point space,P31,instance of,Q4352436,finite topological space
+Q5300077,Double origin topology,P31,instance of,Q976981,formula
+Q1458396,semiregular space,P279,subclass of,Q179899,topological space
+Q6664659,Locally Hausdorff space,P279,subclass of,Q179899,topological space
+Q4105873,Knaster–Kuratowski fan,P31,instance of,Q179899,topological space
+Q11829200,Čech-complete space,P279,subclass of,Q1191433,completely regular space
+Q15841121,preregular space,P279,subclass of,Q179899,topological space
+Q5385319,Erdős space,P279,subclass of,Q179899,topological space
+Q5627777,Gδ space,P279,subclass of,Q179899,topological space
+Q6902034,monotonically normal space,P279,subclass of,Q1071795,normal space
+Q6908267,Moore space,P279,subclass of,Q326908,Hausdorff space
+Q6908267,Moore space,P279,subclass of,Q1193403,regular space
+Q28453861,Menger space,P279,subclass of,Q936155,Lindelöf space
+Q6029835,Infinite broom,P31,instance of,Q179899,topological space
+Q1570438,Sorgenfrey plane,P31,instance of,Q326908,Hausdorff space
+Q1570438,Sorgenfrey plane,P31,instance of,Q680081,separable space
+Q1570438,Sorgenfrey plane,P31,instance of,Q926996,first-countable space
+Q1570438,Sorgenfrey plane,P31,instance of,Q1191433,completely regular space
+Q1570438,Sorgenfrey plane,P31,instance of,Q1544261,totally disconnected space
+Q142212198,locally Euclidean space,P279,subclass of,Q583034,locally compact space
+Q142212198,locally Euclidean space,P279,subclass of,Q865967,locally connected space
+Q142212198,locally Euclidean space,P279,subclass of,Q926996,first-countable space
+Q121814911,locally countable space,P279,subclass of,Q4474437,countably generated space
+Q123247655,strongly zero-dimensional space,P279,subclass of,Q179899,topological space
+Q127690367,subparacompact space,P279,subclass of,Q179899,topological space
+Q140247031,one-point space,P279,subclass of,Q175116,discrete space
+Q140247031,one-point space,P279,subclass of,Q3487687,path-connected space
+Q140247031,one-point space,P279,subclass of,Q4352436,finite topological space
+Q140247031,one-point space,P279,subclass of,Q91267747,codiscrete space
+Q140247093,empty space,P279,subclass of,Q175116,discrete space
+Q140247093,empty space,P279,subclass of,Q4352436,finite topological space
+Q140247093,empty space,P279,subclass of,Q91267747,codiscrete space
+Q7255183,pseudonormal space,P279,subclass of,Q1193403,regular space
+Q7301190,Realcompact space,P279,subclass of,Q179899,topological space
+Q1629844,Urysohn space,P279,subclass of,Q326908,Hausdorff space
+Q28454684,Rothberger space,P279,subclass of,Q179899,topological space
+Q29654355,real line,P31,instance of,Q17295,Euclidean space
+Q29654355,real line,P2579,studied by,Q395,mathematics
+Q29654355,real line,P12322,underlying structure(s),Q190056,Hilbert space
+Q29654355,real line,P12322,underlying structure(s),Q622679,Lie group
+Q29654355,real line,P12322,underlying structure(s),Q632814,Riemannian manifold
+Q29654355,real line,P12322,underlying structure(s),Q3058336,finite dimension vector space
+Q29654355,real line,P12322,underlying structure(s),Q4751134,analytic manifold
+Q7578693,Split interval,P279,subclass of,Q179899,topological space
+Q7826673,Toronto space,P279,subclass of,Q179899,topological space
+Q29654355,real line,P12322,underlying structure(s),Q46996054,real vector space
+Q7977980,Weakly contractible,P279,subclass of,Q179899,topological space
+Q96378800,Fréchet–Urysohn space,P279,subclass of,Q179899,topological space
+Q117922447,perfectly normal space,P279,subclass of,Q128325316,countably paracompact space
+Q120838496,completely collectionwise normal space,P279,subclass of,Q5146123,collectionwise normal space
+Q121088344,pseudometrizable space,P279,subclass of,Q926996,first-countable space
+Q121088344,pseudometrizable space,P279,subclass of,Q970119,paracompact space
+Q121088344,pseudometrizable space,P279,subclass of,Q1191433,completely regular space
+Q121088344,pseudometrizable space,P279,subclass of,Q117922447,perfectly normal space
+Q848569,complete metric space,P1889,different from,Q11829200,Čech-complete space
+Q3118090,homotopy group of a sphere,P13044,characteristic of,Q12507,sphere
+Q7048762,non-Hausdorff manifold,P279,subclass of,Q970119,paracompact space
+Q7048762,non-Hausdorff manifold,P279,subclass of,Q142212198,locally Euclidean space
+Q2000555,category of topological spaces,P14615,terminal object,Q140247031,one-point space
+Q2000555,category of topological spaces,P14616,initial object,Q140247093,empty space
+Q12916,real number,P361,part of,Q29654355,real line
+Q1397059,pseudometric space,P12322,underlying structure(s),Q121088344,pseudometrizable space
+Q124499476,locally bounded space,P12322,underlying structure(s),Q121088344,pseudometrizable space

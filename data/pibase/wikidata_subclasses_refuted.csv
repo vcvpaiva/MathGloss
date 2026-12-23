@@ -1,0 +1,48 @@
+From,From name,From item,To,To name,To item,Counterexamples in pi-Base,First,Name of first
+P000013,Normal,Q1071795,P000011,Regular,Q1193403,31,S000010,Sierpinski space
+P000016,Compact,Q381892,P000001,T0,Q1148924,8,S000004,"Indiscrete topology on {0,1}"
+P000016,Compact,Q381892,P000002,T1,Q284347,32,S000004,"Indiscrete topology on {0,1}"
+P000016,Compact,Q381892,P000003,T2,Q326908,48,S000004,"Indiscrete topology on {0,1}"
+P000016,Compact,Q381892,P000073,Sober,Q8778429,18,S000004,"Indiscrete topology on {0,1}"
+P000016,Compact,Q381892,P000130,Locally compact,Q583034,8,S000029,One-point compactification of ℚ
+P000016,Compact,Q381892,P000134,R1,Q15841121,42,S000007,Particular point topology on a three-point set
+P000016,Compact,Q381892,P000143,Weak Hausdorff,Q7977932,43,S000004,"Indiscrete topology on {0,1}"
+P000037,Path connected,Q3487687,P000041,Locally connected,Q865967,6,S000050,ℚ extended by a focal point
+P000037,Path connected,Q3487687,P000042,Locally path connected,Q16671984,7,S000050,ℚ extended by a focal point
+P000075,Spectral,Q7575210,P000002,T1,Q284347,14,S000007,Particular point topology on a three-point set
+P000075,Spectral,Q7575210,P000003,T2,Q326908,14,S000007,Particular point topology on a three-point set
+P000075,Spectral,Q7575210,P000134,R1,Q15841121,14,S000007,Particular point topology on a three-point set
+P000075,Spectral,Q7575210,P000143,Weak Hausdorff,Q7977932,14,S000007,Particular point topology on a three-point set
+P000078,Finite,Q4352436,P000001,T0,Q1148924,6,S000004,"Indiscrete topology on {0,1}"
+P000078,Finite,Q4352436,P000002,T1,Q284347,13,S000004,"Indiscrete topology on {0,1}"
+P000078,Finite,Q4352436,P000003,T2,Q326908,13,S000004,"Indiscrete topology on {0,1}"
+P000078,Finite,Q4352436,P000073,Sober,Q8778429,6,S000004,"Indiscrete topology on {0,1}"
+P000078,Finite,Q4352436,P000134,R1,Q15841121,9,S000007,Particular point topology on a three-point set
+P000078,Finite,Q4352436,P000143,Weak Hausdorff,Q7977932,13,S000004,"Indiscrete topology on {0,1}"
+P000088,Collectionwise normal,Q5146123,P000011,Regular,Q1193403,31,S000010,Sierpinski space
+P000095,Arc connected,Q11679929,P000041,Locally connected,Q865967,4,S000099,Alexandroff square
+P000095,Arc connected,Q11679929,P000042,Locally path connected,Q16671984,5,S000099,Alexandroff square
+P000108,Hereditarily collectionwise normal,Q120838496,P000011,Regular,Q1193403,27,S000010,Sierpinski space
+P000122,Locally Euclidean,Q142212198,P000003,T2,Q326908,5,S000083,Line with two origins
+P000122,Locally Euclidean,Q142212198,P000134,R1,Q15841121,5,S000083,Line with two origins
+P000122,Locally Euclidean,Q142212198,P000143,Weak Hausdorff,Q7977932,5,S000083,Line with two origins
+P000130,Locally compact,Q583034,P000001,T0,Q1148924,13,S000004,"Indiscrete topology on {0,1}"
+P000130,Locally compact,Q583034,P000002,T1,Q284347,45,S000004,"Indiscrete topology on {0,1}"
+P000130,Locally compact,Q583034,P000003,T2,Q326908,57,S000004,"Indiscrete topology on {0,1}"
+P000130,Locally compact,Q583034,P000073,Sober,Q8778429,25,S000004,"Indiscrete topology on {0,1}"
+P000130,Locally compact,Q583034,P000134,R1,Q15841121,48,S000007,Particular point topology on a three-point set
+P000130,Locally compact,Q583034,P000143,Weak Hausdorff,Q7977932,57,S000004,"Indiscrete topology on {0,1}"
+P000165,Pseudonormal,Q7255183,P000011,Regular,Q1193403,32,S000010,Sierpinski space
+P000200,Simply connected,Q912058,P000041,Locally connected,Q865967,4,S000050,ℚ extended by a focal point
+P000200,Simply connected,Q912058,P000042,Locally path connected,Q16671984,4,S000050,ℚ extended by a focal point
+P000200,Simply connected,Q912058,P000230,Locally simply connected,Q6664703,4,S000050,ℚ extended by a focal point
+P000208,Noetherian,Q590554,P000001,T0,Q1148924,8,S000004,"Indiscrete topology on {0,1}"
+P000208,Noetherian,Q590554,P000002,T1,Q284347,20,S000004,"Indiscrete topology on {0,1}"
+P000208,Noetherian,Q590554,P000003,T2,Q326908,23,S000004,"Indiscrete topology on {0,1}"
+P000208,Noetherian,Q590554,P000073,Sober,Q8778429,14,S000004,"Indiscrete topology on {0,1}"
+P000208,Noetherian,Q590554,P000134,R1,Q15841121,17,S000007,Particular point topology on a three-point set
+P000208,Noetherian,Q590554,P000143,Weak Hausdorff,Q7977932,23,S000004,"Indiscrete topology on {0,1}"
+P000222,Has a cofinite topology,Q281212,P000003,T2,Q326908,2,S000015,Cofinite topology on ω
+P000222,Has a cofinite topology,Q281212,P000073,Sober,Q8778429,2,S000015,Cofinite topology on ω
+P000222,Has a cofinite topology,Q281212,P000134,R1,Q15841121,2,S000015,Cofinite topology on ω
+P000222,Has a cofinite topology,Q281212,P000143,Weak Hausdorff,Q7977932,2,S000015,Cofinite topology on ω

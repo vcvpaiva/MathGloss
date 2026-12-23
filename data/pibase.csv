@@ -1,0 +1,479 @@
+title,link
+T0,https://topology.pi-base.org/properties/P000001
+T1,https://topology.pi-base.org/properties/P000002
+T2,https://topology.pi-base.org/properties/P000003
+T_2 ½,https://topology.pi-base.org/properties/P000004
+T3,https://topology.pi-base.org/properties/P000005
+T_3 ½,https://topology.pi-base.org/properties/P000006
+T4,https://topology.pi-base.org/properties/P000007
+T5,https://topology.pi-base.org/properties/P000008
+Functionally Hausdorff,https://topology.pi-base.org/properties/P000009
+Semiregular,https://topology.pi-base.org/properties/P000010
+Regular,https://topology.pi-base.org/properties/P000011
+Completely regular,https://topology.pi-base.org/properties/P000012
+Normal,https://topology.pi-base.org/properties/P000013
+Completely normal,https://topology.pi-base.org/properties/P000014
+Perfectly normal,https://topology.pi-base.org/properties/P000015
+Compact,https://topology.pi-base.org/properties/P000016
+σ-compact,https://topology.pi-base.org/properties/P000017
+Lindelöf,https://topology.pi-base.org/properties/P000018
+Countably compact,https://topology.pi-base.org/properties/P000019
+Sequentially compact,https://topology.pi-base.org/properties/P000020
+Weakly countably compact,https://topology.pi-base.org/properties/P000021
+Pseudocompact,https://topology.pi-base.org/properties/P000022
+Weakly locally compact,https://topology.pi-base.org/properties/P000023
+Locally relatively compact,https://topology.pi-base.org/properties/P000024
+Exhaustible by compacts,https://topology.pi-base.org/properties/P000025
+Separable,https://topology.pi-base.org/properties/P000026
+Second countable,https://topology.pi-base.org/properties/P000027
+First countable,https://topology.pi-base.org/properties/P000028
+Countable chain condition,https://topology.pi-base.org/properties/P000029
+Paracompact,https://topology.pi-base.org/properties/P000030
+Metacompact,https://topology.pi-base.org/properties/P000031
+Countably paracompact,https://topology.pi-base.org/properties/P000032
+Countably metacompact,https://topology.pi-base.org/properties/P000033
+Fully normal,https://topology.pi-base.org/properties/P000034
+Fully T4,https://topology.pi-base.org/properties/P000035
+Connected,https://topology.pi-base.org/properties/P000036
+Path connected,https://topology.pi-base.org/properties/P000037
+Injectively path connected,https://topology.pi-base.org/properties/P000038
+Hyperconnected,https://topology.pi-base.org/properties/P000039
+Ultraconnected,https://topology.pi-base.org/properties/P000040
+Locally connected,https://topology.pi-base.org/properties/P000041
+Locally path connected,https://topology.pi-base.org/properties/P000042
+Locally injectively path connected,https://topology.pi-base.org/properties/P000043
+Biconnected,https://topology.pi-base.org/properties/P000044
+Has a dispersion point,https://topology.pi-base.org/properties/P000045
+Totally path disconnected,https://topology.pi-base.org/properties/P000046
+Totally disconnected,https://topology.pi-base.org/properties/P000047
+Totally separated,https://topology.pi-base.org/properties/P000048
+Extremally disconnected,https://topology.pi-base.org/properties/P000049
+Zero dimensional,https://topology.pi-base.org/properties/P000050
+Scattered,https://topology.pi-base.org/properties/P000051
+Discrete,https://topology.pi-base.org/properties/P000052
+Metrizable,https://topology.pi-base.org/properties/P000053
+Has a σ-locally finite base,https://topology.pi-base.org/properties/P000054
+Completely metrizable,https://topology.pi-base.org/properties/P000055
+Meager,https://topology.pi-base.org/properties/P000056
+Countable,https://topology.pi-base.org/properties/P000057
+Cardinality <𝔠,https://topology.pi-base.org/properties/P000058
+Cardinality ≤ 2^𝔠,https://topology.pi-base.org/properties/P000059
+Strongly connected,https://topology.pi-base.org/properties/P000060
+Cozero complemented,https://topology.pi-base.org/properties/P000061
+Weakly Lindelöf,https://topology.pi-base.org/properties/P000062
+Čech complete,https://topology.pi-base.org/properties/P000063
+Baire,https://topology.pi-base.org/properties/P000064
+Cardinality =𝔠,https://topology.pi-base.org/properties/P000065
+Menger,https://topology.pi-base.org/properties/P000066
+T6,https://topology.pi-base.org/properties/P000067
+Rothberger,https://topology.pi-base.org/properties/P000068
+Strategic Menger,https://topology.pi-base.org/properties/P000069
+Markov Menger,https://topology.pi-base.org/properties/P000070
+σ-relatively-compact,https://topology.pi-base.org/properties/P000071
+2-Markov Menger,https://topology.pi-base.org/properties/P000072
+Sober,https://topology.pi-base.org/properties/P000073
+Cosmic,https://topology.pi-base.org/properties/P000074
+Spectral,https://topology.pi-base.org/properties/P000075
+Proximal,https://topology.pi-base.org/properties/P000076
+Corson compact,https://topology.pi-base.org/properties/P000077
+Finite,https://topology.pi-base.org/properties/P000078
+Sequential,https://topology.pi-base.org/properties/P000079
+Fréchet Urysohn,https://topology.pi-base.org/properties/P000080
+Countably tight,https://topology.pi-base.org/properties/P000081
+Locally metrizable,https://topology.pi-base.org/properties/P000082
+Meta-Lindelöf,https://topology.pi-base.org/properties/P000083
+Locally Hausdorff,https://topology.pi-base.org/properties/P000084
+Basically disconnected,https://topology.pi-base.org/properties/P000085
+Homogeneous,https://topology.pi-base.org/properties/P000086
+Has a group topology,https://topology.pi-base.org/properties/P000087
+Collectionwise normal,https://topology.pi-base.org/properties/P000088
+Fixed point property,https://topology.pi-base.org/properties/P000089
+Alexandrov,https://topology.pi-base.org/properties/P000090
+Eberlein compact,https://topology.pi-base.org/properties/P000091
+"k_ω,3-space",https://topology.pi-base.org/properties/P000092
+Locally countable,https://topology.pi-base.org/properties/P000093
+Locally finite,https://topology.pi-base.org/properties/P000094
+Arc connected,https://topology.pi-base.org/properties/P000095
+Locally arc connected,https://topology.pi-base.org/properties/P000096
+Embeddable in ℝ,https://topology.pi-base.org/properties/P000097
+"k_ω,1-space",https://topology.pi-base.org/properties/P000098
+US,https://topology.pi-base.org/properties/P000099
+KC,https://topology.pi-base.org/properties/P000100
+Has closed retracts,https://topology.pi-base.org/properties/P000101
+Semimetrizable,https://topology.pi-base.org/properties/P000102
+Strongly KC,https://topology.pi-base.org/properties/P000103
+Symmetrizable,https://topology.pi-base.org/properties/P000104
+Para-Lindelöf,https://topology.pi-base.org/properties/P000105
+Has a Gδ-diagonal,https://topology.pi-base.org/properties/P000106
+Has a closed point,https://topology.pi-base.org/properties/P000107
+Hereditarily collectionwise normal,https://topology.pi-base.org/properties/P000108
+Monotonically normal,https://topology.pi-base.org/properties/P000109
+Developable,https://topology.pi-base.org/properties/P000110
+Hemicompact,https://topology.pi-base.org/properties/P000111
+Submetrizable,https://topology.pi-base.org/properties/P000112
+Moore space,https://topology.pi-base.org/properties/P000113
+Cardinality =ℵ_1,https://topology.pi-base.org/properties/P000114
+Subparacompact,https://topology.pi-base.org/properties/P000115
+Polish,https://topology.pi-base.org/properties/P000116
+Has a σ-locally finite network,https://topology.pi-base.org/properties/P000117
+Has a σ-locally finite k-network,https://topology.pi-base.org/properties/P000118
+Stonean,https://topology.pi-base.org/properties/P000119
+Locally orderable,https://topology.pi-base.org/properties/P000120
+Pseudometrizable,https://topology.pi-base.org/properties/P000121
+Locally Euclidean,https://topology.pi-base.org/properties/P000122
+Locally n-Euclidean,https://topology.pi-base.org/properties/P000123
+Topological n-manifold,https://topology.pi-base.org/properties/P000124
+Has multiple points,https://topology.pi-base.org/properties/P000125
+Door,https://topology.pi-base.org/properties/P000126
+Dowker,https://topology.pi-base.org/properties/P000127
+k-Lindelöf,https://topology.pi-base.org/properties/P000128
+Indiscrete,https://topology.pi-base.org/properties/P000129
+Locally compact,https://topology.pi-base.org/properties/P000130
+Hereditarily Lindelöf,https://topology.pi-base.org/properties/P000131
+Gδ space,https://topology.pi-base.org/properties/P000132
+LOTS,https://topology.pi-base.org/properties/P000133
+R1,https://topology.pi-base.org/properties/P000134
+R0,https://topology.pi-base.org/properties/P000135
+Anticompact,https://topology.pi-base.org/properties/P000136
+Empty,https://topology.pi-base.org/properties/P000137
+Countably-many continuous self-maps,https://topology.pi-base.org/properties/P000138
+Has an isolated point,https://topology.pi-base.org/properties/P000139
+k_1-space,https://topology.pi-base.org/properties/P000140
+k_2-space,https://topology.pi-base.org/properties/P000141
+k_3-space,https://topology.pi-base.org/properties/P000142
+Weak Hausdorff,https://topology.pi-base.org/properties/P000143
+Locally pseudometrizable,https://topology.pi-base.org/properties/P000144
+Strongly paracompact,https://topology.pi-base.org/properties/P000145
+Ultraparacompact,https://topology.pi-base.org/properties/P000146
+P-space,https://topology.pi-base.org/properties/P000147
+CGWH,https://topology.pi-base.org/properties/P000148
+ω-Lindelöf,https://topology.pi-base.org/properties/P000149
+ω-Rothberger,https://topology.pi-base.org/properties/P000150
+Strategically Rothberger,https://topology.pi-base.org/properties/P000151
+Markov Rothberger,https://topology.pi-base.org/properties/P000152
+ω-Menger,https://topology.pi-base.org/properties/P000153
+GO-space,https://topology.pi-base.org/properties/P000154
+Locally 1-Euclidean,https://topology.pi-base.org/properties/P000155
+k-Rothberger,https://topology.pi-base.org/properties/P000156
+Strategically k-Rothberger,https://topology.pi-base.org/properties/P000157
+Markov k-Rothberger,https://topology.pi-base.org/properties/P000158
+k-Menger,https://topology.pi-base.org/properties/P000159
+Strategically k-Menger,https://topology.pi-base.org/properties/P000160
+Markov k-Menger,https://topology.pi-base.org/properties/P000161
+Realcompact,https://topology.pi-base.org/properties/P000162
+Cardinality ≤𝔠,https://topology.pi-base.org/properties/P000163
+Cardinality less than every measurable cardinal,https://topology.pi-base.org/properties/P000164
+Pseudonormal,https://topology.pi-base.org/properties/P000165
+Has a coarser separable metrizable topology,https://topology.pi-base.org/properties/P000166
+Sequentially discrete,https://topology.pi-base.org/properties/P000167
+Countable sets are discrete,https://topology.pi-base.org/properties/P000168
+Semi-Hausdorff,https://topology.pi-base.org/properties/P000169
+k_1-Hausdorff,https://topology.pi-base.org/properties/P000170
+k_2-Hausdorff,https://topology.pi-base.org/properties/P000171
+Radial,https://topology.pi-base.org/properties/P000172
+Pseudoradial,https://topology.pi-base.org/properties/P000173
+Well-based,https://topology.pi-base.org/properties/P000174
+Cardinality ≥ 3,https://topology.pi-base.org/properties/P000175
+Cardinality ≥ 4,https://topology.pi-base.org/properties/P000176
+σ-space,https://topology.pi-base.org/properties/P000177
+ℵ-space,https://topology.pi-base.org/properties/P000178
+ℵ_0-space,https://topology.pi-base.org/properties/P000179
+Hereditarily separable,https://topology.pi-base.org/properties/P000180
+Countably infinite,https://topology.pi-base.org/properties/P000181
+Has a countable network,https://topology.pi-base.org/properties/P000182
+Has a countable k-network,https://topology.pi-base.org/properties/P000183
+Embeddable into Euclidean space,https://topology.pi-base.org/properties/P000184
+Partition topology,https://topology.pi-base.org/properties/P000185
+Embeds in a topological W-group,https://topology.pi-base.org/properties/P000186
+W-space,https://topology.pi-base.org/properties/P000187
+Continuum,https://topology.pi-base.org/properties/P000188
+σ-connected,https://topology.pi-base.org/properties/P000189
+Ordinal space,https://topology.pi-base.org/properties/P000190
+Has points Gδ,https://topology.pi-base.org/properties/P000191
+Quasi-sober,https://topology.pi-base.org/properties/P000192
+Shrinking,https://topology.pi-base.org/properties/P000193
+Submetacompact,https://topology.pi-base.org/properties/P000194
+Stone space,https://topology.pi-base.org/properties/P000195
+Hereditarily connected,https://topology.pi-base.org/properties/P000196
+Has countable spread,https://topology.pi-base.org/properties/P000197
+Has countable extent,https://topology.pi-base.org/properties/P000198
+Contractible,https://topology.pi-base.org/properties/P000199
+Simply connected,https://topology.pi-base.org/properties/P000200
+Has a generic point,https://topology.pi-base.org/properties/P000201
+Has a point with a unique neighborhood,https://topology.pi-base.org/properties/P000202
+Almost discrete,https://topology.pi-base.org/properties/P000203
+Has a cut point,https://topology.pi-base.org/properties/P000204
+Cut point space,https://topology.pi-base.org/properties/P000205
+Strongly Choquet,https://topology.pi-base.org/properties/P000206
+Strongly collectionwise normal,https://topology.pi-base.org/properties/P000207
+Noetherian,https://topology.pi-base.org/properties/P000208
+Density ≤𝔠,https://topology.pi-base.org/properties/P000209
+α1,https://topology.pi-base.org/properties/P000210
+α_1.5,https://topology.pi-base.org/properties/P000211
+α2,https://topology.pi-base.org/properties/P000212
+α3,https://topology.pi-base.org/properties/P000213
+α4,https://topology.pi-base.org/properties/P000214
+Hereditarily realcompact,https://topology.pi-base.org/properties/P000215
+Hereditarily paracompact,https://topology.pi-base.org/properties/P000216
+Strongly zero-dimensional,https://topology.pi-base.org/properties/P000217
+Ultranormal,https://topology.pi-base.org/properties/P000218
+Toronto,https://topology.pi-base.org/properties/P000219
+Ultrametrizable,https://topology.pi-base.org/properties/P000220
+Dieudonné complete,https://topology.pi-base.org/properties/P000221
+Has a cofinite topology,https://topology.pi-base.org/properties/P000222
+Locally contractible,https://topology.pi-base.org/properties/P000223
+Weakly locally contractible,https://topology.pi-base.org/properties/P000224
+LC,https://topology.pi-base.org/properties/P000225
+Artinian,https://topology.pi-base.org/properties/P000226
+Has a discrete closed subset of size 𝔠,https://topology.pi-base.org/properties/P000227
+Weakly first countable,https://topology.pi-base.org/properties/P000228
+Semilocally simply connected,https://topology.pi-base.org/properties/P000229
+Locally simply connected,https://topology.pi-base.org/properties/P000230
+Weakly locally simply connected,https://topology.pi-base.org/properties/P000231
+LC^1,https://topology.pi-base.org/properties/P000232
+Has open path components,https://topology.pi-base.org/properties/P000233
+Has open connected components,https://topology.pi-base.org/properties/P000234
+Locally a Euclidean half-space,https://topology.pi-base.org/properties/P000235
+Locally an n-Euclidean half-space,https://topology.pi-base.org/properties/P000236
+Topological n-manifold with boundary,https://topology.pi-base.org/properties/P000237
+Has a real TVS topology,https://topology.pi-base.org/properties/P000238
+Semilocally contractible,https://topology.pi-base.org/properties/P000239
+CW complex,https://topology.pi-base.org/properties/P000240
+Locally a Euclidean half-line,https://topology.pi-base.org/properties/P000241
+Weakly contractible,https://topology.pi-base.org/properties/P000242
+Has countable π-weight,https://topology.pi-base.org/properties/P000243
+Has countable π-character,https://topology.pi-base.org/properties/P000244
+Has finitely many open sets,https://topology.pi-base.org/properties/P000245
+Collectionwise Hausdorff,https://topology.pi-base.org/properties/P000246
+Has connected quasicomponents,https://topology.pi-base.org/properties/P000247
+F-space,https://topology.pi-base.org/properties/P000248
+F'-space,https://topology.pi-base.org/properties/P000249
+Cardinality =2^𝔠,https://topology.pi-base.org/properties/P000250
+Cardinality < 2^𝔠,https://topology.pi-base.org/properties/P000251
+"Discrete topology on {0,1}",https://topology.pi-base.org/spaces/S000001
+Discrete topology on ω,https://topology.pi-base.org/spaces/S000002
+Discrete topology on ℝ,https://topology.pi-base.org/spaces/S000003
+"Indiscrete topology on {0,1}",https://topology.pi-base.org/spaces/S000004
+Odd-Even Topology,https://topology.pi-base.org/spaces/S000005
+Deleted integer topology on ℝ∖ℤ,https://topology.pi-base.org/spaces/S000006
+Particular point topology on a three-point set,https://topology.pi-base.org/spaces/S000007
+Particular point topology on a countably infinite set,https://topology.pi-base.org/spaces/S000008
+Particular point topology on ℝ,https://topology.pi-base.org/spaces/S000009
+Sierpinski space,https://topology.pi-base.org/spaces/S000010
+Excluded Point Topology on a Three-Point Set,https://topology.pi-base.org/spaces/S000011
+Excluded Point Topology on a Countably Infinite Set,https://topology.pi-base.org/spaces/S000012
+Excluded point topology on ℝ,https://topology.pi-base.org/spaces/S000013
+Either-Or Topology,https://topology.pi-base.org/spaces/S000014
+Cofinite topology on ω,https://topology.pi-base.org/spaces/S000015
+Cofinite topology on ℝ,https://topology.pi-base.org/spaces/S000016
+Cocountable topology on ℝ,https://topology.pi-base.org/spaces/S000017
+Double pointed cocountable topology on ℝ,https://topology.pi-base.org/spaces/S000018
+Compact Complement Topology for the Euclidean Real Numbers,https://topology.pi-base.org/spaces/S000019
+Fort space on a countably infinite set,https://topology.pi-base.org/spaces/S000020
+Weak topology on separable Hilbert space,https://topology.pi-base.org/spaces/S000021
+Fortissimo space on ℝ,https://topology.pi-base.org/spaces/S000022
+Arens-Fort Space,https://topology.pi-base.org/spaces/S000023
+Modified Fort space on ℝ,https://topology.pi-base.org/spaces/S000024
+Euclidean real numbers ℝ,https://topology.pi-base.org/spaces/S000025
+Cantor space 2^ω,https://topology.pi-base.org/spaces/S000026
+Rational numbers ℚ,https://topology.pi-base.org/spaces/S000027
+Irrational numbers ℝ∖ℚ,https://topology.pi-base.org/spaces/S000028
+One-point compactification of ℚ,https://topology.pi-base.org/spaces/S000029
+Countable product of reals ℝ^ω,https://topology.pi-base.org/spaces/S000030
+Square of one-point compactification of ℚ,https://topology.pi-base.org/spaces/S000031
+"Hilbert cube [0,1]^ω",https://topology.pi-base.org/spaces/S000032
+Ordinal space ω+ω,https://topology.pi-base.org/spaces/S000033
+Ordinal space ω+ω+1,https://topology.pi-base.org/spaces/S000034
+Ordinal space ω_1,https://topology.pi-base.org/spaces/S000035
+Ordinal space ω_1+1,https://topology.pi-base.org/spaces/S000036
+ω_1+1 with endpoint doubled,https://topology.pi-base.org/spaces/S000037
+Long ray,https://topology.pi-base.org/spaces/S000038
+Closed long ray,https://topology.pi-base.org/spaces/S000039
+Altered long ray,https://topology.pi-base.org/spaces/S000040
+"Lexicographically ordered unit square [0,1]^2",https://topology.pi-base.org/spaces/S000041
+Right ray topology on the reals,https://topology.pi-base.org/spaces/S000042
+Sorgenfrey line,https://topology.pi-base.org/spaces/S000043
+Nested interval topology,https://topology.pi-base.org/spaces/S000044
+Overlapping interval topology,https://topology.pi-base.org/spaces/S000045
+Interlocking interval topology,https://topology.pi-base.org/spaces/S000046
+Countable sum of Sierpinski spaces,https://topology.pi-base.org/spaces/S000047
+Cofinite topology on ω extended by a non-open generic point,https://topology.pi-base.org/spaces/S000048
+Divisor topology,https://topology.pi-base.org/spaces/S000049
+ℚ extended by a focal point,https://topology.pi-base.org/spaces/S000050
+Khalimsky line,https://topology.pi-base.org/spaces/S000051
+Relatively prime integer topology,https://topology.pi-base.org/spaces/S000052
+Prime integer topology,https://topology.pi-base.org/spaces/S000053
+Double pointed reals,https://topology.pi-base.org/spaces/S000054
+Countable complement extension topology on the real numbers,https://topology.pi-base.org/spaces/S000055
+Smirnov's deleted sequence topology,https://topology.pi-base.org/spaces/S000056
+Rational sequence topology,https://topology.pi-base.org/spaces/S000057
+Indiscrete rational extension of ℝ,https://topology.pi-base.org/spaces/S000058
+Indiscrete irrational extension of ℝ,https://topology.pi-base.org/spaces/S000059
+Pointed rational extension of ℝ,https://topology.pi-base.org/spaces/S000060
+Pointed irrational extension of ℝ,https://topology.pi-base.org/spaces/S000061
+Discrete rational extension of ℝ,https://topology.pi-base.org/spaces/S000062
+Michael line,https://topology.pi-base.org/spaces/S000063
+Rational extension of the plane,https://topology.pi-base.org/spaces/S000064
+Telophase topology,https://topology.pi-base.org/spaces/S000065
+Double origin plane,https://topology.pi-base.org/spaces/S000066
+Irrational slope topology,https://topology.pi-base.org/spaces/S000067
+Deleted diameter topology,https://topology.pi-base.org/spaces/S000068
+Deleted radius topology,https://topology.pi-base.org/spaces/S000069
+Half-disc topology,https://topology.pi-base.org/spaces/S000070
+Irregular lattice topology,https://topology.pi-base.org/spaces/S000071
+Arens square,https://topology.pi-base.org/spaces/S000072
+Simplified arens square,https://topology.pi-base.org/spaces/S000073
+Niemytzki plane,https://topology.pi-base.org/spaces/S000074
+Rational tangent disc topology,https://topology.pi-base.org/spaces/S000075
+Sorgenfrey plane,https://topology.pi-base.org/spaces/S000076
+Product of Michael line and irrational numbers,https://topology.pi-base.org/spaces/S000077
+Tychonoff plank,https://topology.pi-base.org/spaces/S000078
+Deleted Tychonoff plank,https://topology.pi-base.org/spaces/S000079
+B. Scott's modified Arens square,https://topology.pi-base.org/spaces/S000080
+Alexandroff plank,https://topology.pi-base.org/spaces/S000081
+Sum of continuum-many Right Ray Topology on the Reals,https://topology.pi-base.org/spaces/S000082
+Line with two origins,https://topology.pi-base.org/spaces/S000083
+Line with countably many origins,https://topology.pi-base.org/spaces/S000084
+Line with uncountably many origins,https://topology.pi-base.org/spaces/S000085
+Everywhere doubled line,https://topology.pi-base.org/spaces/S000086
+Deleted Dieudonné plank,https://topology.pi-base.org/spaces/S000087
+Tychonoff corkscrew,https://topology.pi-base.org/spaces/S000088
+Deleted Tychonoff corkscrew,https://topology.pi-base.org/spaces/S000089
+Hewitt's condensed corkscrew,https://topology.pi-base.org/spaces/S000090
+Thomas plank,https://topology.pi-base.org/spaces/S000091
+Thomas corkscrew,https://topology.pi-base.org/spaces/S000092
+Double arrow space,https://topology.pi-base.org/spaces/S000093
+Strong parallel line topology,https://topology.pi-base.org/spaces/S000094
+Concentric circles,https://topology.pi-base.org/spaces/S000095
+Appert space,https://topology.pi-base.org/spaces/S000096
+One-point compactification of the sequential fan Sω,https://topology.pi-base.org/spaces/S000097
+Minimal Hausdorff topology,https://topology.pi-base.org/spaces/S000098
+Alexandroff square,https://topology.pi-base.org/spaces/S000099
+David Gao's ultraconnected non-contractible space,https://topology.pi-base.org/spaces/S000100
+Product space ω^𝔠,https://topology.pi-base.org/spaces/S000101
+Baire space of weight continuum B(𝔠),https://topology.pi-base.org/spaces/S000102
+"Continuum power of [0,1]",https://topology.pi-base.org/spaces/S000103
+Product of the first-uncountable ordinal with the continuum-power of,https://topology.pi-base.org/spaces/S000104
+Helly space,https://topology.pi-base.org/spaces/S000105
+Countable box product of reals,https://topology.pi-base.org/spaces/S000107
+Stone-Čech compactification βω of the integers,https://topology.pi-base.org/spaces/S000108
+Novak space,https://topology.pi-base.org/spaces/S000109
+Strong ultrafilter topology,https://topology.pi-base.org/spaces/S000110
+Single ultrafilter subspace of βω,https://topology.pi-base.org/spaces/S000111
+Nested rectangles in the real plane,https://topology.pi-base.org/spaces/S000112
+Topologist's sine curve,https://topology.pi-base.org/spaces/S000113
+Closed Topologist's Sine Curve,https://topology.pi-base.org/spaces/S000114
+Extended topologist's sine curve,https://topology.pi-base.org/spaces/S000115
+Infinite broom,https://topology.pi-base.org/spaces/S000116
+Closed infinite broom,https://topology.pi-base.org/spaces/S000117
+Integer broom,https://topology.pi-base.org/spaces/S000118
+Nested angles in the real plane,https://topology.pi-base.org/spaces/S000119
+Infinite cage,https://topology.pi-base.org/spaces/S000120
+Bernstein's connected set,https://topology.pi-base.org/spaces/S000121
+Gustin's sequence space,https://topology.pi-base.org/spaces/S000122
+Roy's lattice space,https://topology.pi-base.org/spaces/S000123
+Roy's lattice subspace,https://topology.pi-base.org/spaces/S000124
+Knaster-Kuratowski fan,https://topology.pi-base.org/spaces/S000125
+Punctured Knaster-Kuratowski fan,https://topology.pi-base.org/spaces/S000126
+Pseudo-arc,https://topology.pi-base.org/spaces/S000127
+Miller's biconnected set,https://topology.pi-base.org/spaces/S000128
+Wheel without its hub,https://topology.pi-base.org/spaces/S000129
+Tangora's connected space,https://topology.pi-base.org/spaces/S000130
+Sequential fan with ω-many spines,https://topology.pi-base.org/spaces/S000131
+Duncan's space,https://topology.pi-base.org/spaces/S000132
+Real line with post office metric,https://topology.pi-base.org/spaces/S000133
+Radial metric on the plane,https://topology.pi-base.org/spaces/S000134
+Radial interval topology on ℝ^2,https://topology.pi-base.org/spaces/S000135
+Bing's Example G,https://topology.pi-base.org/spaces/S000136
+Michael's subspace of Bing's Example G,https://topology.pi-base.org/spaces/S000137
+Rudin's Dowker space,https://topology.pi-base.org/spaces/S000138
+Countable bouquet of circles,https://topology.pi-base.org/spaces/S000139
+ℝ extended by a point with co-countable open neighborhoods,https://topology.pi-base.org/spaces/S000140
+Ordered space ω_1+1+ω^*,https://topology.pi-base.org/spaces/S000141
+Erdős space,https://topology.pi-base.org/spaces/S000142
+Butterfly space,https://topology.pi-base.org/spaces/S000143
+Diamond poset 2× 2 with Alexandrov topology,https://topology.pi-base.org/spaces/S000144
+Free ultrafilter topology on ω,https://topology.pi-base.org/spaces/S000145
+Countable product of rationals ℚ^ω,https://topology.pi-base.org/spaces/S000146
+(CH) A Luzin subset of the reals (The special Lusin set L),https://topology.pi-base.org/spaces/S000147
+(CH) A Luzin subset of the reals (The generic Lusin set H),https://topology.pi-base.org/spaces/S000148
+Two-sided long line,https://topology.pi-base.org/spaces/S000149
+"Right ""closed-ray"" topology on [0,1]∩ℚ",https://topology.pi-base.org/spaces/S000150
+"Right ""open-ray"" topology on [0,1]∩ℚ",https://topology.pi-base.org/spaces/S000151
+"Poset {-1,0_a,0_b}∪{1/n}_n=1^\infty with Alexandrov topology",https://topology.pi-base.org/spaces/S000152
+Open long ray,https://topology.pi-base.org/spaces/S000153
+Fort space on the real numbers,https://topology.pi-base.org/spaces/S000154
+Fortissimo space of size ℵ_1,https://topology.pi-base.org/spaces/S000155
+Arens space,https://topology.pi-base.org/spaces/S000156
+Fortissimo space of size ℵ_2,https://topology.pi-base.org/spaces/S000157
+"Unit interval [0,1]",https://topology.pi-base.org/spaces/S000158
+"Right ""open-ray"" topology on [0,1]",https://topology.pi-base.org/spaces/S000159
+"Right ""open-ray"" topology on ω+1",https://topology.pi-base.org/spaces/S000160
+Van Douwen's anti-Hausdorff Fréchet space,https://topology.pi-base.org/spaces/S000161
+The Singleton,https://topology.pi-base.org/spaces/S000162
+The Empty Space,https://topology.pi-base.org/spaces/S000163
+Sum of singleton and two-point indiscrete space,https://topology.pi-base.org/spaces/S000164
+One-point compactification of the Arens-Fort space,https://topology.pi-base.org/spaces/S000165
+Left ray topology on ω+1,https://topology.pi-base.org/spaces/S000166
+"Right ""open-ray"" topology on ω+1+ω^*",https://topology.pi-base.org/spaces/S000167
+Real projective plane ℝP^2,https://topology.pi-base.org/spaces/S000168
+Sphere S^2,https://topology.pi-base.org/spaces/S000169
+Circle S^1,https://topology.pi-base.org/spaces/S000170
+Brian's stack of Bernstein sets,https://topology.pi-base.org/spaces/S000171
+Kannan-Rajagopalan-Hart Space,https://topology.pi-base.org/spaces/S000172
+Product of long ray and continuum power of a closed interval,https://topology.pi-base.org/spaces/S000173
+Pol's T6 non-paracompact space,https://topology.pi-base.org/spaces/S000174
+Radial plane,https://topology.pi-base.org/spaces/S000175
+Euclidean Plane ℝ^2,https://topology.pi-base.org/spaces/S000176
+Misra's space E0,https://topology.pi-base.org/spaces/S000177
+Misra's subspace of E0,https://topology.pi-base.org/spaces/S000178
+The Peng-Wu Group,https://topology.pi-base.org/spaces/S000179
+Solomon's scattered space,https://topology.pi-base.org/spaces/S000180
+Countable σ-product σ(ω_1+1)^ω,https://topology.pi-base.org/spaces/S000181
+Disjoint union of continuum many copies of ℚ,https://topology.pi-base.org/spaces/S000182
+KP Hart's non-sequentially discrete modified cocountable topology,https://topology.pi-base.org/spaces/S000183
+Sum of a pair of two-point indiscrete spaces,https://topology.pi-base.org/spaces/S000184
+One-point compactification of the metric fan,https://topology.pi-base.org/spaces/S000185
+Converging sequence of non-Hausdorff spaces,https://topology.pi-base.org/spaces/S000186
+Right ray topology on a three-point set,https://topology.pi-base.org/spaces/S000187
+Sum of singleton and Sierpinski space,https://topology.pi-base.org/spaces/S000188
+"Discrete topology on {0,1,2}",https://topology.pi-base.org/spaces/S000189
+"Indiscrete topology on {0,1,2}",https://topology.pi-base.org/spaces/S000190
+Dieudonné plank,https://topology.pi-base.org/spaces/S000191
+Modified telophase topology,https://topology.pi-base.org/spaces/S000192
+Indiscrete topology on ω,https://topology.pi-base.org/spaces/S000193
+Indiscrete topology on ℝ,https://topology.pi-base.org/spaces/S000194
+Join of cofinite and left-ray topologies on ω_1,https://topology.pi-base.org/spaces/S000195
+Long circle,https://topology.pi-base.org/spaces/S000196
+Rudin's nonmetrizable manifold,https://topology.pi-base.org/spaces/S000197
+Disjoint union of the reals and a singleton,https://topology.pi-base.org/spaces/S000198
+Left ray topology on ω,https://topology.pi-base.org/spaces/S000199
+Right ray topology on ω,https://topology.pi-base.org/spaces/S000200
+Infinite earring,https://topology.pi-base.org/spaces/S000201
+Metric fan with ω-many spines,https://topology.pi-base.org/spaces/S000202
+"Three-point set with the basis {{0},X}",https://topology.pi-base.org/spaces/S000203
+"Three-point set with the basis {{0,1},X}",https://topology.pi-base.org/spaces/S000204
+Warsaw circle,https://topology.pi-base.org/spaces/S000205
+Deleted Sequence of Intervals Topology,https://topology.pi-base.org/spaces/S000206
+Cohen's modification of ω_1×(ω_1+1),https://topology.pi-base.org/spaces/S000207
+Hewitt realcompactification of Rudin's Dowker space,https://topology.pi-base.org/spaces/S000208
+Circle with two origins,https://topology.pi-base.org/spaces/S000209
+"Interval [0,1)",https://topology.pi-base.org/spaces/S000210
+"Join of cofinite and modified right ""closed-ray"" topologies on ω_1+1",https://topology.pi-base.org/spaces/S000211
+"Lexicographically ordered Hilbert cube [0,1]^ω",https://topology.pi-base.org/spaces/S000212
+Pseudocircle,https://topology.pi-base.org/spaces/S000213
+Lexicographically ordered ℤ^ω_1,https://topology.pi-base.org/spaces/S000214
+Mysior plane,https://topology.pi-base.org/spaces/S000215
+Katětov's non-normal subspace of βℕ,https://topology.pi-base.org/spaces/S000216
+Left ray topology on ω_1,https://topology.pi-base.org/spaces/S000217
+Product ω_1×(ω_1+1),https://topology.pi-base.org/spaces/S000218
+Discrete space of size 2^𝔠,https://topology.pi-base.org/spaces/S000219
+"Right ""closed-ray"" topology on ω_1",https://topology.pi-base.org/spaces/S000220
+"Right ""open-ray"" topology on ω_1",https://topology.pi-base.org/spaces/S000221
+Product space ω^2^𝔠,https://topology.pi-base.org/spaces/S000222
+Ellentuck topology on [ω]^ω,https://topology.pi-base.org/spaces/S000223
+Torus S^1× S^1,https://topology.pi-base.org/spaces/S000224
+Closed upper half-plane ℝ^2_+,https://topology.pi-base.org/spaces/S000225
+Fortissimo space of size ℵ_1 and Sierpinski space glued at their limit points,https://topology.pi-base.org/spaces/S000226
+Product ℝ×ω,https://topology.pi-base.org/spaces/S000227
+Wheel with detached spokes,https://topology.pi-base.org/spaces/S000228

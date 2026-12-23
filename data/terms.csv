@@ -132,6 +132,7 @@ Q104841440,Selection theorem,nLab,selection theorem,https://ncatlab.org/nlab/sho
 Q104841721,Jacobson–Morozov theorem,nLab,Jacobson-Morozov theorem,https://ncatlab.org/nlab/show/Jacobson-Morozov+theorem,yes
 Q104841945,Scattered space,nLab,scattered space,https://ncatlab.org/nlab/show/scattered+space,yes
 Q104841945,Scattered space,PlanetMath,scattered space,http://planetmath.org/scatteredspace,yes
+Q104841945,Scattered space,π-Base,Scattered,https://topology.pi-base.org/properties/P000051,yes
 Q104842536,Complete topological vector space,nLab,complete topological vector space,https://ncatlab.org/nlab/show/complete+topological+vector+space,yes
 Q1048447,Multiplicative function,PlanetMath,multiplicative function,http://planetmath.org/multiplicativefunction,yes
 Q104853026,Focused proof,nLab,focusing,https://ncatlab.org/nlab/show/focusing,yes
@@ -335,6 +336,7 @@ Q1071203,free space,Context,free space,https://emilyriehl.github.io/files/contex
 Q1071270,Inverse chain rule method,Mathlib,change of variables formula,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/Jacobian.html#MeasureTheory.integral_image_eq_integral_abs_det_fderiv_smul,yes
 Q1071270,Inverse chain rule method,PlanetMath,substitution for integration,http://planetmath.org/substitutionforintegration,yes
 Q1071795,normal space,nLab,normal space,https://ncatlab.org/nlab/show/normal+space,yes
+Q1071795,normal space,π-Base,Normal,https://topology.pi-base.org/properties/P000013,yes
 Q107223533,Relation (mathematics),Clowder,relations,https://www.clowderproject.com/tag/00HG.html,yes
 Q1072412,Weierstrass M-test,PlanetMath,Weierstrass M-test,http://planetmath.org/weierstrassmtest,yes
 Q1072771,Möbius inversion formula,nLab,Möbius inversion,https://ncatlab.org/nlab/show/M%C3%B6bius+inversion,yes
@@ -560,11 +562,13 @@ Q1135332,Quantum teleportation,nLab,quantum teleportation,https://ncatlab.org/nl
 Q1135427,sequentially compact space,Chicago,sequentially compact,https://mathgloss.github.io/MathGloss/chicago/sequentially_compact,yes
 Q1135427,sequentially compact space,nLab,sequentially compact topological space,https://ncatlab.org/nlab/show/sequentially+compact+topological+space,yes
 Q1135427,sequentially compact space,PlanetMath,sequentially compact,http://planetmath.org/sequentiallycompact,yes
+Q1135427,sequentially compact space,π-Base,Sequentially compact,https://topology.pi-base.org/properties/P000020,yes
 Q113560775,Approximate fibration,nLab,approximate fibration,https://ncatlab.org/nlab/show/approximate+fibration,yes
 Q1135677,Randall–Sundrum model,nLab,Randall-Sundrum model,https://ncatlab.org/nlab/show/Randall-Sundrum+model,yes
 Q1135706,Harnack's principle,PlanetMath,Harnack’s principle,http://planetmath.org/harnacksprinciple,yes
 Q1135706,Harnack's principle,PlanetMath,Harnack theorem,http://planetmath.org/harnacktheorem,no
 Q1135782,Urysohn and completely Hausdorff spaces,PlanetMath,completely Hausdorff,http://planetmath.org/completelyhausdorff,yes
+Q1135782,Urysohn and completely Hausdorff spaces,π-Base,Functionally Hausdorff,https://topology.pi-base.org/properties/P000009,yes
 Q11358307,Triple system,nLab,Lie triple system,https://ncatlab.org/nlab/show/Lie+triple+system,yes
 Q1136043,Hurwitz's theorem (complex analysis),PlanetMath,Hurwitz’s theorem,http://planetmath.org/hurwitzstheorem,yes
 Q1136176,Pseudoprime,PlanetMath,pseudoprime,http://planetmath.org/pseudoprime,yes
@@ -717,11 +721,13 @@ Q1148098,harmonic,nLab,harmonic,https://ncatlab.org/nlab/show/harmonic,yes
 Q1148215,Mitchell's embedding theorem,Mathlib,Mitchell's embedding theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Abelian/FreydMitchell.html#CategoryTheory.Abelian.freyd_mitchell,yes
 Q1148215,Mitchell's embedding theorem,nLab,Freyd-Mitchell embedding theorem,https://ncatlab.org/nlab/show/Freyd-Mitchell+embedding+theorem,yes
 Q1148367,topologist's sine curve,nLab,topologist's sine curve,https://ncatlab.org/nlab/show/topologist%27s+sine+curve,yes
+Q1148367,topologist's sine curve,π-Base,Topologist's sine curve,https://topology.pi-base.org/spaces/S000113,yes
 Q1148456,computable function,Mathlib,computable function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/Partrec.html#Computable,yes
 Q1148456,computable function,nLab,computable function,https://ncatlab.org/nlab/show/computable+function,yes
 Q1148456,computable function,PlanetMath,Turing computable,http://planetmath.org/turingcomputable,yes
 Q1148924,Kolmogorov axiom,Chicago,T0 space,https://mathgloss.github.io/MathGloss/chicago/T0_space,yes
 Q1148924,Kolmogorov axiom,PlanetMath,T0 space,http://planetmath.org/t0space,yes
+Q1148924,Kolmogorov axiom,π-Base,T0,https://topology.pi-base.org/properties/P000001,yes
 Q1149000,Multivariate normal distribution,PlanetMath,joint normal distribution,http://planetmath.org/jointnormaldistribution,yes
 Q1149022,Fubini's theorem,BCT,Fubini's theorem,https://arxiv.org/pdf/1612.09375#page=159,yes
 Q1149022,Fubini's theorem,Mathlib,Fubini's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/Prod.html#MeasureTheory.integral_prod,yes
@@ -745,6 +751,7 @@ Q1150180,Baire space,Mathlib,Baire space,https://leanprover-community.github.io/
 Q1150180,Baire space,nLab,Baire space,https://ncatlab.org/nlab/show/Baire+space,yes
 Q1150180,Baire space,PlanetMath,Baire space,http://planetmath.org/bairespace1,yes
 Q1150180,Baire space,PlanetMath,Baire space,http://planetmath.org/bairespace,no
+Q1150180,Baire space,π-Base,Baire,https://topology.pi-base.org/properties/P000064,yes
 Q1150815,Square root of 3,PlanetMath,square root of 3,http://planetmath.org/squarerootof3,yes
 Q115089,Indeterminate form,PlanetMath,indeterminate form,http://planetmath.org/indeterminateform,yes
 Q1151098,L-system,PlanetMath,Lindenmayer system,http://planetmath.org/lindenmayersystem,yes
@@ -825,6 +832,7 @@ Q1165839,range,nLab,range,https://ncatlab.org/nlab/show/range,yes
 Q1165839,range,PlanetMath,range,http://planetmath.org/range,yes
 Q1165883,Philosophy of physics,nLab,philosophy of physics,https://ncatlab.org/nlab/show/philosophy+of+physics,yes
 Q1166643,algebra extension,nLab,algebra extension,https://ncatlab.org/nlab/show/algebra+extension,yes
+Q11679929,Arc-connected space,π-Base,Arc connected,https://topology.pi-base.org/properties/P000095,yes
 Q11681459,pairing,nLab,pairing,https://ncatlab.org/nlab/show/pairing,yes
 Q1168321,resultant,nLab,resultant,https://ncatlab.org/nlab/show/resultant,yes
 Q1168321,resultant,PlanetMath,resultant,http://planetmath.org/resultant,yes
@@ -854,7 +862,9 @@ Q117713552,meet,PlanetMath,meet,http://planetmath.org/meet,yes
 Q11774485,De Rham differential,nLab,de Rham differential,https://ncatlab.org/nlab/show/de+Rham+differential,yes
 Q117921997,Sorgenfrey line,nLab,Sorgenfrey line,https://ncatlab.org/nlab/show/Sorgenfrey+line,yes
 Q117921997,Sorgenfrey line,PlanetMath,Sorgenfrey line,http://planetmath.org/sorgenfreyline,yes
+Q117921997,Sorgenfrey line,π-Base,Sorgenfrey line,https://topology.pi-base.org/spaces/S000043,yes
 Q117922447,Perfectly normal space,nLab,perfectly normal space,https://ncatlab.org/nlab/show/perfectly+normal+space,yes
+Q117922447,Perfectly normal space,π-Base,Perfectly normal,https://topology.pi-base.org/properties/P000015,yes
 Q117927,Amicable numbers,PlanetMath,amicable numbers,http://planetmath.org/amicablenumbers,yes
 Q1179446,De Rham cohomology,nLab,de Rham complex,https://ncatlab.org/nlab/show/de+Rham+complex,yes
 Q1179446,De Rham cohomology,PlanetMath,de Rham cohomology,http://planetmath.org/derhamcohomology,yes
@@ -872,6 +882,7 @@ Q1182249,deduction theorem,nLab,deduction theorem,https://ncatlab.org/nlab/show/
 Q1182249,deduction theorem,PlanetMath,deduction theorem,http://planetmath.org/deductiontheorem,yes
 Q1182685,Definite quadratic form,PlanetMath,positive definite form,http://planetmath.org/positivedefiniteform,yes
 Q11827313,Counting process,PlanetMath,counting process,http://planetmath.org/countingprocess,yes
+Q11829200,Čech-complete space,π-Base,Čech complete,https://topology.pi-base.org/properties/P000063,yes
 Q118574724,pseudograph,nLab,pseudograph,https://ncatlab.org/nlab/show/pseudograph,yes
 Q118574724,pseudograph,PlanetMath,pseudograph,http://planetmath.org/pseudograph,yes
 Q1186007,Hartogs number,nLab,Hartogs number,https://ncatlab.org/nlab/show/Hartogs+number,yes
@@ -914,6 +925,7 @@ Q1191319,Radon–Nikodym theorem,nLab,Radon–Nikodym derivative,https://ncatlab
 Q1191319,Radon–Nikodym theorem,PlanetMath,Radon-Nikodym theorem,http://planetmath.org/radonnikodymtheorem,yes
 Q1191433,Tychonov space,nLab,Tychonoff space,https://ncatlab.org/nlab/show/Tychonoff+space,yes
 Q1191433,Tychonov space,PlanetMath,Tychonoff space,http://planetmath.org/tychonoffspace,yes
+Q1191433,Tychonov space,π-Base,Completely regular,https://topology.pi-base.org/properties/P000012,yes
 Q11917068,matrix diagonalization,PlanetMath,diagonalization,http://planetmath.org/diagonalization,yes
 Q1191709,Egorov's theorem,Mathlib,Egorov's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/Egorov.html#MeasureTheory.tendstoUniformlyOn_of_ae_tendsto,yes
 Q1191709,Egorov's theorem,PlanetMath,Egorov’s theorem,http://planetmath.org/egorovstheorem,yes
@@ -939,10 +951,12 @@ Q1193188,Gravitino,nLab,gravitino,https://ncatlab.org/nlab/show/gravitino,yes
 Q1193403,Regular space,nLab,regular space,https://ncatlab.org/nlab/show/regular+space,yes
 Q1193403,Regular space,PlanetMath,regular space,http://planetmath.org/regularspace,yes
 Q1193403,Regular space,PlanetMath,T3 space,http://planetmath.org/t3space,no
+Q1193403,Regular space,π-Base,Regular,https://topology.pi-base.org/properties/P000011,yes
 Q1193504,Untouchable number,PlanetMath,untouchable number,http://planetmath.org/untouchablenumber,yes
 Q1193821,Quantum fluctuation,nLab,quantum fluctuation,https://ncatlab.org/nlab/show/quantum+fluctuation,yes
 Q1194002,hypercharge,nLab,hypercharge,https://ncatlab.org/nlab/show/hypercharge,yes
 Q1194053,Metrizable space,PlanetMath,metrizable,http://planetmath.org/metrizable,yes
+Q1194053,Metrizable space,π-Base,Metrizable,https://topology.pi-base.org/properties/P000053,yes
 Q1194115,Isosceles trapezoid,PlanetMath,isosceles trapezoid,http://planetmath.org/isoscelestrapezoid,yes
 Q1194212,ring homomorphism,Chicago,ring homomorphism,https://mathgloss.github.io/MathGloss/chicago/ring_homomorphism,yes
 Q1194212,ring homomorphism,Mathlib,ring morphism,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Hom/Defs.html#RingHom,yes
@@ -1017,12 +1031,14 @@ Q120721906,fully faithful functor,Clowder,fully-faithful-functors,https://www.cl
 Q1207920,Derangement,PlanetMath,derangement,http://planetmath.org/derangement,yes
 Q1207972,Polish space,nLab,Polish space,https://ncatlab.org/nlab/show/Polish+space,yes
 Q1207972,Polish space,PlanetMath,Polish space,http://planetmath.org/polishspace,yes
+Q1207972,Polish space,π-Base,Polish,https://topology.pi-base.org/properties/P000116,yes
 Q120812,absolute value,Chicago,absolute value,https://mathgloss.github.io/MathGloss/chicago/absolute_value,yes
 Q120812,absolute value,nLab,absolute value,https://ncatlab.org/nlab/show/absolute+value,yes
 Q120812,absolute value,PlanetMath,absolute value,http://planetmath.org/absolutevalue,yes
 Q120812,absolute value,PlanetMath,modulus of complex number,http://planetmath.org/modulusofcomplexnumber,no
 Q1208187,diagonal functor,BCT,diagonal functor,https://arxiv.org/pdf/1612.09375#page=58,yes
 Q1208187,diagonal functor,nLab,diagonal functor,https://ncatlab.org/nlab/show/diagonal+functor,yes
+Q120838496,completely collectionwise normal space,π-Base,Hereditarily collectionwise normal,https://topology.pi-base.org/properties/P000108,yes
 Q120868055,cofiltered category,nLab,cofiltered category,https://ncatlab.org/nlab/show/cofiltered+category,yes
 Q120868099,lower set,nLab,lower set,https://ncatlab.org/nlab/show/lower+set,yes
 Q1208706,Newman's lemma,nLab,Newman's lemma,https://ncatlab.org/nlab/show/Newman%27s+lemma,yes
@@ -1045,6 +1061,7 @@ Q121074938,transitive group action,Chicago,transitive group action,https://mathg
 Q121074938,transitive group action,Context,transitive group action,https://emilyriehl.github.io/files/context.pdf#page=81,yes
 Q121074938,transitive group action,nLab,transitive action,https://ncatlab.org/nlab/show/transitive+action,yes
 Q121088275,basepoint,Context,basepoint,https://emilyriehl.github.io/files/context.pdf#page=22,yes
+Q121088344,Pseudometrizable space,π-Base,Pseudometrizable,https://topology.pi-base.org/properties/P000121,yes
 Q1210941,Lectures on the Philosophy of World History,nLab,Lectures on the Philosophy of History,https://ncatlab.org/nlab/show/Lectures+on+the+Philosophy+of+History,yes
 Q1211057,Convergent series,PlanetMath,convergent series,http://planetmath.org/convergentseries,yes
 Q1211071,equivalence class,Chicago,equivalence class,https://mathgloss.github.io/MathGloss/chicago/equivalence_class,yes
@@ -1085,6 +1102,7 @@ Q121773562,split monomorphism,Context,split monomorphism,https://emilyriehl.gith
 Q121773562,split monomorphism,nLab,split monomorphism,https://ncatlab.org/nlab/show/split+monomorphism,yes
 Q121773569,split epimorphism,Context,split epimorphism,https://emilyriehl.github.io/files/context.pdf#page=30,yes
 Q121773569,split epimorphism,nLab,split epimorphism,https://ncatlab.org/nlab/show/split+epimorphism,yes
+Q121814911,locally countable space,π-Base,Locally countable,https://topology.pi-base.org/properties/P000093,yes
 Q12202238,Transformation (function),PlanetMath,transformation,http://planetmath.org/transformation,yes
 Q12204658,Albert algebra,nLab,Albert algebra,https://ncatlab.org/nlab/show/Albert+algebra,yes
 Q1220611,canonical basis,nLab,canonical basis,https://ncatlab.org/nlab/show/canonical+basis,yes
@@ -1143,6 +1161,7 @@ Q1231309,division algebra,nLab,division algebra,https://ncatlab.org/nlab/show/di
 Q1231309,division algebra,PlanetMath,division algebra,http://planetmath.org/divisionalgebra,yes
 Q123172161,open subscheme,nLab,open subscheme,https://ncatlab.org/nlab/show/open+subscheme,yes
 Q123172485,closed subscheme,nLab,closed subscheme,https://ncatlab.org/nlab/show/closed+subscheme,yes
+Q123247655,strongly zero-dimensional space,π-Base,Strongly zero-dimensional,https://topology.pi-base.org/properties/P000217,yes
 Q123362177,liquid vector space,nLab,liquid vector space,https://ncatlab.org/nlab/show/liquid+vector+space,yes
 Q123375197,Topological transitivity,PlanetMath,topologically transitive,http://planetmath.org/topologicallytransitive,yes
 Q12346647,Icositetrahedron,PlanetMath,icositetrahedron,http://planetmath.org/icositetrahedron,yes
@@ -1214,10 +1233,12 @@ Q12507,sphere,BCT,sphere,https://arxiv.org/pdf/1612.09375#page=140,yes
 Q12507,sphere,Mathlib,sphere,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/Instances/Sphere.html#EuclideanSpace.instIsManifoldSphere,yes
 Q12507,sphere,nLab,SPHERE,https://ncatlab.org/nlab/show/SPHERE,yes
 Q12507,sphere,nLab,2-sphere,https://ncatlab.org/nlab/show/2-sphere,no
+Q12507,sphere,π-Base,Sphere S^2,https://topology.pi-base.org/spaces/S000169,yes
 Q12510,torus,Context,torus,https://emilyriehl.github.io/files/context.pdf#page=99,yes
 Q12510,torus,nLab,torus,https://ncatlab.org/nlab/show/torus,yes
 Q12510,torus,PlanetMath,torus,http://planetmath.org/torus,yes
 Q12510,torus,PlanetMath,n-torus,http://planetmath.org/ntorus,no
+Q12510,torus,π-Base,Torus S^1× S^1,https://topology.pi-base.org/spaces/S000224,yes
 Q12525525,Computation,nLab,computation,https://ncatlab.org/nlab/show/computation,yes
 Q1253682,hyperbolic cosine,nLab,hyperbolic cosine,https://ncatlab.org/nlab/show/hyperbolic+cosine,yes
 Q125379340,differential graded-commutative algebra,nLab,differential graded-commutative algebra,https://ncatlab.org/nlab/show/differential+graded-commutative+algebra,yes
@@ -1265,6 +1286,7 @@ Q127244,Gδ set,Mathlib,Gδ set,https://leanprover-community.github.io/mathlib4_
 Q1272852,D'Alembert's equation,PlanetMath,d’Alembert’s equation,http://planetmath.org/dalembertsequation,yes
 Q127380,abstract syntax tree,nLab,abstract syntax tree,https://ncatlab.org/nlab/show/abstract+syntax+tree,yes
 Q1274703,hyperbolic tangent,nLab,hyperbolic tangent,https://ncatlab.org/nlab/show/hyperbolic+tangent,yes
+Q127690367,subparacompact space,π-Base,Subparacompact,https://topology.pi-base.org/properties/P000115,yes
 Q127797869,Balanced Category,nLab,balanced category,https://ncatlab.org/nlab/show/balanced+category,yes
 Q127798049,Pyknotic set,nLab,pyknotic set,https://ncatlab.org/nlab/show/pyknotic+set,yes
 Q127840,Pentagon,nLab,pentagon,https://ncatlab.org/nlab/show/pentagon,yes
@@ -1279,6 +1301,8 @@ Q128032193,identity functor,BCT,of functor identity,https://arxiv.org/pdf/1612.0
 Q128032193,identity functor,nLab,identity functor,https://ncatlab.org/nlab/show/identity+functor,yes
 Q12806,Abacus,PlanetMath,abacus,http://planetmath.org/abacus,yes
 Q12811862,Neural networks,nLab,neural network,https://ncatlab.org/nlab/show/neural+network,yes
+Q128325316,countably paracompact space,π-Base,Countably paracompact,https://topology.pi-base.org/properties/P000032,yes
+Q128325445,countably metacompact space,π-Base,Countably metacompact,https://topology.pi-base.org/properties/P000033,yes
 Q1283623,cofinality,Mathlib,cofinality,https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/Cofinality/Basic.html#Order.cof,yes
 Q1283623,cofinality,nLab,cofinality,https://ncatlab.org/nlab/show/cofinality,yes
 Q1283623,cofinality,PlanetMath,cofinality,http://planetmath.org/cofinality,yes
@@ -1424,6 +1448,7 @@ Q132132984,one-parameter semigroup,nLab,one-parameter semigroup,https://ncatlab.
 Q1321469,order topology,Mathlib,order topology,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Order/Basic.html#OrderTopology,yes
 Q1321469,order topology,nLab,order topology,https://ncatlab.org/nlab/show/order+topology,yes
 Q1321469,order topology,PlanetMath,order topology,http://planetmath.org/ordertopology,yes
+Q1321469,order topology,π-Base,LOTS,https://topology.pi-base.org/properties/P000133,yes
 Q1321906,Open problem,PlanetMath,Open problems,http://planetmath.org/openproblems,yes
 Q1321906,Open problem,PlanetMath,open question,http://planetmath.org/openquestion,no
 Q1321926,constructible number,nLab,constructible number,https://ncatlab.org/nlab/show/constructible+number,yes
@@ -1478,6 +1503,7 @@ Q1333055,semiring,PlanetMath,semiring,http://planetmath.org/semiring,yes
 Q1333055,semiring,PlanetMath,rig,http://planetmath.org/rig,no
 Q133327,spacetime,nLab,spacetime,https://ncatlab.org/nlab/show/spacetime,yes
 Q1333611,manifold with boundary,nLab,manifold with boundary,https://ncatlab.org/nlab/show/manifold+with+boundary,yes
+Q1333611,manifold with boundary,π-Base,Topological n-manifold with boundary,https://topology.pi-base.org/properties/P000237,yes
 Q1333681,Trial division,PlanetMath,trial division,http://planetmath.org/trialdivision,yes
 Q1333956,Carry (arithmetic),nLab,carrying,https://ncatlab.org/nlab/show/carrying,yes
 Q1334417,Lorentz group,Chicago,Lorentz group,https://mathgloss.github.io/MathGloss/chicago/Lorentz_group,yes
@@ -1612,6 +1638,7 @@ Q13636406,Hole argument,nLab,hole argument,https://ncatlab.org/nlab/show/hole+ar
 Q1363919,second-countable space,Chicago,second countable,https://mathgloss.github.io/MathGloss/chicago/second-countable,yes
 Q1363919,second-countable space,nLab,second-countable space,https://ncatlab.org/nlab/show/second-countable+space,yes
 Q1363919,second-countable space,PlanetMath,second countable,http://planetmath.org/secondcountable,yes
+Q1363919,second-countable space,π-Base,Second countable,https://topology.pi-base.org/properties/P000027,yes
 Q13650324,Hermite normal form,nLab,Hermite normal form,https://ncatlab.org/nlab/show/Hermite+normal+form,yes
 Q1365087,Hadamard's inequality,PlanetMath,Hadamard’s inequality,http://planetmath.org/hadamardsinequality,yes
 Q1365197,field strength,nLab,field strength,https://ncatlab.org/nlab/show/field+strength,yes
@@ -1674,6 +1701,7 @@ Q1384998,Extension (semantics),nLab,extension (semantics),https://ncatlab.org/nl
 Q1385462,extremally disconnected space,nLab,Stonean space,https://ncatlab.org/nlab/show/Stonean+space,yes
 Q1385462,extremally disconnected space,nLab,extremally disconnected topological space,https://ncatlab.org/nlab/show/extremally+disconnected+topological+space,no
 Q1385462,extremally disconnected space,PlanetMath,extremally disconnected,http://planetmath.org/extremallydisconnected,yes
+Q1385462,extremally disconnected space,π-Base,Extremally disconnected,https://topology.pi-base.org/properties/P000049,yes
 Q1385465,extreme point,nLab,extreme point,https://ncatlab.org/nlab/show/extreme+point,yes
 Q1385465,extreme point,PlanetMath,extreme point,http://planetmath.org/extremepoint,yes
 Q1386213,F-algebra,Context,algebra for an endofunctor,https://emilyriehl.github.io/files/context.pdf#page=62,yes
@@ -1719,6 +1747,9 @@ Q140159449,Cocontinuous functor,nLab,cocontinuous functor,https://ncatlab.org/nl
 Q140167529,Left exact functor,Context,left exact functor,https://emilyriehl.github.io/files/context.pdf#page=159,yes
 Q140181357,nonlinear wave equation,PlanetMath,Nonlinear wave equation,http://planetmath.org/nonlinearwaveequation1,yes
 Q1402176,Fejér kernel,PlanetMath,Fejer kernel,http://planetmath.org/fejerkernel,yes
+Q140247031,one-point space,π-Base,The Singleton,https://topology.pi-base.org/spaces/S000162,yes
+Q140247093,empty space,π-Base,The Empty Space,https://topology.pi-base.org/spaces/S000163,yes
+Q140247093,empty space,π-Base,Empty,https://topology.pi-base.org/properties/P000137,no
 Q140247173,direct product of modules,PlanetMath,direct product of modules,http://planetmath.org/directproductofmodules,yes
 Q140247451,regular monomorphism,nLab,regular monomorphism,https://ncatlab.org/nlab/show/regular+monomorphism,yes
 Q140247459,regular epimorphism,nLab,regular epimorphism,https://ncatlab.org/nlab/show/regular+epimorphism,yes
@@ -1773,6 +1804,7 @@ Q1418132,Smith number,PlanetMath,Smith number,http://planetmath.org/smithnumber,
 Q1418327,Indiscrete topology,BCT,indiscrete space,https://arxiv.org/pdf/1612.09375#page=15,yes
 Q1418327,Indiscrete topology,nLab,trivial topology,https://ncatlab.org/nlab/show/trivial+topology,yes
 Q1418327,Indiscrete topology,PlanetMath,indiscrete topology,http://planetmath.org/indiscretetopology,yes
+Q1418327,Indiscrete topology,π-Base,Indiscrete,https://topology.pi-base.org/properties/P000129,yes
 Q1418543,Giuga number,PlanetMath,Giuga number,http://planetmath.org/giuganumber,yes
 Q1419329,pointed space,nLab,pointed space,https://ncatlab.org/nlab/show/pointed+space,yes
 Q1419329,pointed space,nLab,pointed topological space,https://ncatlab.org/nlab/show/pointed+topological+space,no
@@ -1787,6 +1819,7 @@ Q1420204,Perpendicular bisector,PlanetMath,perpendicular bisector,http://planetm
 Q142026977,quasimetric space,PlanetMath,quasimetric space,http://planetmath.org/quasimetricspace,yes
 Q1420905,Hilbert's Theorem 90,nLab,Hilbert's Theorem 90,https://ncatlab.org/nlab/show/Hilbert%27s+Theorem+90,yes
 Q1420905,Hilbert's Theorem 90,PlanetMath,Hilbert Theorem 90,http://planetmath.org/hilberttheorem90,yes
+Q142212198,locally Euclidean space,π-Base,Locally Euclidean,https://topology.pi-base.org/properties/P000122,yes
 Q1422356,Reciprocal polynomial,PlanetMath,reciprocal polynomial,http://planetmath.org/reciprocalpolynomial,yes
 Q1422682,Hadamard matrix,PlanetMath,Hadamard matrix,http://planetmath.org/hadamardmatrix,yes
 Q142270,T-symmetry,nLab,time-reversal symmetry,https://ncatlab.org/nlab/show/time-reversal+symmetry,yes
@@ -1877,6 +1910,7 @@ Q1456811,Kolmogorov complexity,PlanetMath,Kolmogorov complexity,http://planetmat
 Q1457052,well-ordering theorem,Mathlib,Well-ordering theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/Order.html#exists_wellFoundedLT,yes
 Q1457052,well-ordering theorem,nLab,well-ordering theorem,https://ncatlab.org/nlab/show/well-ordering+theorem,yes
 Q1457165,Frobenius group,PlanetMath,Frobenius group,http://planetmath.org/frobeniusgroup,yes
+Q1458396,Semiregular space,π-Base,Semiregular,https://topology.pi-base.org/properties/P000010,yes
 Q14620,Optics,nLab,optics,https://ncatlab.org/nlab/show/optics,yes
 Q1462591,Taxicab number,PlanetMath,taxicab numbers,http://planetmath.org/taxicabnumbers,yes
 Q1464168,index of a subgroup,Chicago,index of a subgroup,https://mathgloss.github.io/MathGloss/chicago/index_of_a_subgroup,yes
@@ -1947,6 +1981,7 @@ Q1491995,Connected space,Mathlib,connectedness,https://leanprover-community.gith
 Q1491995,Connected space,nLab,connected space,https://ncatlab.org/nlab/show/connected+space,yes
 Q1491995,Connected space,PlanetMath,connected space,http://planetmath.org/connectedspace,yes
 Q1491995,Connected space,PlanetMath,connected set in a topological space,http://planetmath.org/connectedsetinatopologicalspace,no
+Q1491995,Connected space,π-Base,Connected,https://topology.pi-base.org/properties/P000036,yes
 Q14928243,amplituhedron,nLab,amplituhedron,https://ncatlab.org/nlab/show/amplituhedron,yes
 Q1493740,Integral element,PlanetMath,integral element,http://planetmath.org/integralelement,yes
 Q1493952,sheaf cohomology,nLab,sheaf cohomology,https://ncatlab.org/nlab/show/sheaf+cohomology,yes
@@ -2043,6 +2078,7 @@ Q15427770,Binomial Formula,PlanetMath,binomial formula,http://planetmath.org/bin
 Q1544261,totally disconnected space,Chicago,totally disconnected,https://mathgloss.github.io/MathGloss/chicago/totally_disconnected,yes
 Q1544261,totally disconnected space,nLab,totally disconnected space,https://ncatlab.org/nlab/show/totally+disconnected+space,yes
 Q1544261,totally disconnected space,PlanetMath,totally disconnected space,http://planetmath.org/totallydisconnectedspace,yes
+Q1544261,totally disconnected space,π-Base,Totally disconnected,https://topology.pi-base.org/properties/P000047,yes
 Q1545397,minimal surface,nLab,minimal surface,https://ncatlab.org/nlab/show/minimal+surface,yes
 Q1545397,minimal surface,PlanetMath,minimal surface,http://planetmath.org/minimalsurface,yes
 Q1545585,Stochastic differential equation,PlanetMath,stochastic differential equation,http://planetmath.org/stochasticdifferentialequation,yes
@@ -2098,6 +2134,7 @@ Q1568811,Hahn decomposition theorem,PlanetMath,Hahn decomposition theorem,http:/
 Q157002,Equilateral triangle,PlanetMath,equilateral triangle,http://planetmath.org/equilateraltriangle,yes
 Q157002,Equilateral triangle,PlanetMath,equiangular triangle,http://planetmath.org/equiangulartriangle,no
 Q157002,Equilateral triangle,PlanetMath,regular triangle,http://planetmath.org/regulartriangle,no
+Q1570438,Sorgenfrey plane,π-Base,Sorgenfrey plane,https://topology.pi-base.org/spaces/S000076,yes
 Q1570472,primitive recursive function,Mathlib,primitive recursive function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/Primrec.html#Primrec,yes
 Q1570472,primitive recursive function,PlanetMath,primitive recursive function,http://planetmath.org/primitiverecursivefunction,yes
 Q1570979,Spin-orbit coupling,nLab,spin-orbit coupling,https://ncatlab.org/nlab/show/spin-orbit+coupling,yes
@@ -2137,6 +2174,7 @@ Q15832668,locally contractible space,nLab,locally contractible space,https://nca
 Q15838309,simple graph,Mathlib,simple graph,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Basic.html#SimpleGraph,yes
 Q15838314,Null graph,nLab,empty graph,https://ncatlab.org/nlab/show/empty+graph,yes
 Q15838314,Null graph,PlanetMath,null graph,http://planetmath.org/nullgraph,yes
+Q15841121,preregular space,π-Base,R1,https://topology.pi-base.org/properties/P000134,yes
 Q15844090,Steiner conic,PlanetMath,Steiner’s theorem,http://planetmath.org/steinerstheorem,yes
 Q15846551,partition function,nLab,partition function (number theory),https://ncatlab.org/nlab/show/partition+function+%28number+theory%29,yes
 Q15846551,partition function,PlanetMath,partition function,http://planetmath.org/partitionfunction,yes
@@ -2185,6 +2223,7 @@ Q1617044,Heyting algebra,nLab,Heyting algebra,https://ncatlab.org/nlab/show/Heyt
 Q1617044,Heyting algebra,PlanetMath,Heyting algebra,http://planetmath.org/heytingalgebra,yes
 Q1617700,Higgsino,nLab,higgsino,https://ncatlab.org/nlab/show/higgsino,yes
 Q1618171,Hilbert cube,nLab,Hilbert cube,https://ncatlab.org/nlab/show/Hilbert+cube,yes
+Q1618171,Hilbert cube,π-Base,"Hilbert cube [0,1]^ω",https://topology.pi-base.org/spaces/S000032,yes
 Q161973,curve,nLab,curve,https://ncatlab.org/nlab/show/curve,yes
 Q161973,curve,PlanetMath,curve,http://planetmath.org/curve,yes
 Q1621273,Particle,nLab,particle,https://ncatlab.org/nlab/show/particle,yes
@@ -2209,6 +2248,7 @@ Q1627597,Hopf algebra,nLab,Hopf algebra,https://ncatlab.org/nlab/show/Hopf+algeb
 Q1627597,Hopf algebra,PlanetMath,Hopf algebra,http://planetmath.org/hopfalgebra,yes
 Q1627604,Hopf fibration,nLab,Hopf fibration,https://ncatlab.org/nlab/show/Hopf+fibration,yes
 Q1627604,Hopf fibration,PlanetMath,Hopf bundle,http://planetmath.org/hopfbundle,yes
+Q1629844,Urysohn space,π-Base,T_2 ½,https://topology.pi-base.org/properties/P000004,yes
 Q1630320,Unconditional convergence,PlanetMath,unconditional convergence,http://planetmath.org/unconditionalconvergence,yes
 Q1630568,Monad (category theory),Context,monad,https://emilyriehl.github.io/files/context.pdf#page=174,yes
 Q1630568,Monad (category theory),Mathlib,monad,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Monad/Basic.html#CategoryTheory.Monad,yes
@@ -2292,6 +2332,7 @@ Q1666284,internal set theory,nLab,internal set theory,https://ncatlab.org/nlab/s
 Q16667694,cubic function,nLab,cubic function,https://ncatlab.org/nlab/show/cubic+function,yes
 Q16671984,locally path-connected space,Chicago,locally path connected,https://mathgloss.github.io/MathGloss/chicago/locally_path-connected,yes
 Q16671984,locally path-connected space,nLab,locally path-connected space,https://ncatlab.org/nlab/show/locally+path-connected+space,yes
+Q16671984,locally path-connected space,π-Base,Locally path connected,https://topology.pi-base.org/properties/P000042,yes
 Q1667469,prime power,Mathlib,prime power,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/IsPrimePow.html#IsPrimePow,yes
 Q1667469,prime power,nLab,prime power,https://ncatlab.org/nlab/show/prime+power,yes
 Q1668499,Q (equational programming language),nLab,rewriting,https://ncatlab.org/nlab/show/rewriting,yes
@@ -2307,6 +2348,7 @@ Q16705451,Tarski–Seidenberg theorem,PlanetMath,Tarski-Seidenberg theorem,http:
 Q1671453,Interval arithmetic,nLab,interval arithmetic,https://ncatlab.org/nlab/show/interval+arithmetic,yes
 Q1673182,Hyperconnected space,PlanetMath,hyperconnected space,http://planetmath.org/hyperconnectedspace,yes
 Q1673182,Hyperconnected space,PlanetMath,irreducible,http://planetmath.org/irreducible1,no
+Q1673182,Hyperconnected space,π-Base,Hyperconnected,https://topology.pi-base.org/properties/P000039,yes
 Q1673406,universal enveloping algebra,nLab,universal enveloping algebra,https://ncatlab.org/nlab/show/universal+enveloping+algebra,yes
 Q1673406,universal enveloping algebra,PlanetMath,universal enveloping algebra,http://planetmath.org/universalenvelopingalgebra,yes
 Q1674414,isogeny,nLab,isogeny,https://ncatlab.org/nlab/show/isogeny,yes
@@ -2352,6 +2394,7 @@ Q16910990,cobordism hypothesis,nLab,cobordism hypothesis,https://ncatlab.org/nla
 Q16911578,∞-groupoid,nLab,infinity-groupoid,https://ncatlab.org/nlab/show/infinity-groupoid,yes
 Q16919007,pseudofunctor,nLab,pseudofunctor,https://ncatlab.org/nlab/show/pseudofunctor,yes
 Q16919810,hidden sector,nLab,hidden sector,https://ncatlab.org/nlab/show/hidden+sector,yes
+Q16920337,Locally finite space,π-Base,Locally finite,https://topology.pi-base.org/properties/P000094,yes
 Q16924916,Sheaf of spectra,nLab,sheaf of spectra,https://ncatlab.org/nlab/show/sheaf+of+spectra,yes
 Q16928028,Name binding,nLab,name binding,https://ncatlab.org/nlab/show/name+binding,yes
 Q16928125,Stable model category,nLab,stable model category,https://ncatlab.org/nlab/show/stable+model+category,yes
@@ -2529,13 +2572,16 @@ Q17105355,Prefix order,nLab,prefix order,https://ncatlab.org/nlab/show/prefix+or
 Q17105415,quantum inverse scattering method,nLab,quantum inverse scattering method,https://ncatlab.org/nlab/show/quantum+inverse+scattering+method,yes
 Q17105423,Quantum sensing,nLab,quantum sensing,https://ncatlab.org/nlab/show/quantum+sensing,yes
 Q17105514,Resummation,nLab,resummation,https://ncatlab.org/nlab/show/resummation,yes
+Q17106378,Interlocking interval topology,π-Base,Interlocking interval topology,https://topology.pi-base.org/spaces/S000046,yes
 Q17118682,P-space,nLab,P-space,https://ncatlab.org/nlab/show/P-space,yes
 Q17118682,P-space,PlanetMath,P-space,http://planetmath.org/pspace,yes
+Q17118682,P-space,π-Base,P-space,https://topology.pi-base.org/properties/P000147,yes
 Q17119376,Wigner quasiprobability distribution,nLab,Wigner function,https://ncatlab.org/nlab/show/Wigner+function,yes
 Q17123743,inverse matrix,Chicago,inverse matrix,https://mathgloss.github.io/MathGloss/chicago/inverse_matrix,yes
 Q17123743,inverse matrix,nLab,inverse matrix,https://ncatlab.org/nlab/show/inverse+matrix,yes
 Q17123743,inverse matrix,PlanetMath,matrix inverse,http://planetmath.org/matrixinverse,yes
 Q17126077,Quillen's theorems A and B,nLab,Quillen's theorem,https://ncatlab.org/nlab/show/Quillen%27s+theorem,yes
+Q17127067,Partition topology,π-Base,Partition topology,https://topology.pi-base.org/properties/P000185,yes
 Q17130880,induced topology,Mathlib,induced topology,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Induced.html#TopologicalSpace.induced,yes
 Q17131030,Separated morphism,nLab,separated morphism,https://ncatlab.org/nlab/show/separated+morphism,yes
 Q17144166,Ran space,nLab,Ran space,https://ncatlab.org/nlab/show/Ran+space,yes
@@ -2570,7 +2616,9 @@ Q1725874,cartesian closed category,nLab,cartesian closed category,https://ncatla
 Q1727461,Intersecting secants theorem,Mathlib,Intersecting secants theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Euclidean/Sphere/Power.html#EuclideanGeometry.mul_dist_eq_mul_dist_of_cospherical_of_angle_eq_zero,yes
 Q17278,Circle,nLab,circle,https://ncatlab.org/nlab/show/circle,yes
 Q17278,Circle,PlanetMath,circle,http://planetmath.org/circle,yes
+Q17278,Circle,π-Base,Circle S^1,https://topology.pi-base.org/spaces/S000170,yes
 Q17285,Euclidean plane,nLab,plane,https://ncatlab.org/nlab/show/plane,yes
+Q17285,Euclidean plane,π-Base,Euclidean Plane ℝ^2,https://topology.pi-base.org/spaces/S000176,yes
 Q172891,Euclid's Elements,nLab,Elements,https://ncatlab.org/nlab/show/Elements,yes
 Q1729107,cardinal arithmetic,BCT,cardinal arithmetic,https://arxiv.org/pdf/1612.09375#page=171,yes
 Q1729107,cardinal arithmetic,Context,cardinal arithmetic,https://emilyriehl.github.io/files/context.pdf#page=158,yes
@@ -2624,6 +2672,7 @@ Q175022,Digital signal,nLab,digital signal,https://ncatlab.org/nlab/show/digital
 Q175116,Discrete space,BCT,discrete topological space,https://arxiv.org/pdf/1612.09375#page=12,yes
 Q175116,Discrete space,PlanetMath,discrete space,http://planetmath.org/discretespace,yes
 Q175116,Discrete space,PlanetMath,discrete,http://planetmath.org/discrete,no
+Q175116,Discrete space,π-Base,Discrete,https://topology.pi-base.org/properties/P000052,yes
 Q1751577,Gergonne point,PlanetMath,Gergonne point,http://planetmath.org/gergonnepoint,yes
 Q1751685,solution set,Context,solution set,https://emilyriehl.github.io/files/context.pdf#page=165,yes
 Q1751823,no-cloning theorem,Context,no cloning theorem,https://emilyriehl.github.io/files/context.pdf#page=44,yes
@@ -2820,6 +2869,7 @@ Q179976,recursion,nLab,recursion,https://ncatlab.org/nlab/show/recursion,yes
 Q18002772,Belgian number,PlanetMath,Belgian number,http://planetmath.org/belgiannumber,yes
 Q18011235,Hamiltonian graph,PlanetMath,Hamiltonian graph,http://planetmath.org/hamiltoniangraph,yes
 Q1801244,Zero-dimensional space,PlanetMath,zero dimensional,http://planetmath.org/zerodimensional,yes
+Q1801244,Zero-dimensional space,π-Base,Zero dimensional,https://topology.pi-base.org/properties/P000050,yes
 Q18030315,compactness,PlanetMath,compactness,http://planetmath.org/compactness,yes
 Q180345,Rational root theorem,Mathlib,Rational root theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Polynomial/RationalRoot.html#den_dvd_of_is_root,yes
 Q180345,Rational root theorem,Mathlib,Integral root theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Polynomial/RationalRoot.html#isInteger_of_is_root_of_monic,no
@@ -2828,6 +2878,7 @@ Q180345,Rational root theorem,nLab,rational zero theorem,https://ncatlab.org/nla
 Q180345,Rational root theorem,PlanetMath,rational root theorem,http://planetmath.org/rationalroottheorem,yes
 Q1804923,long line,nLab,long line,https://ncatlab.org/nlab/show/long+line,yes
 Q1804923,long line,PlanetMath,long line,http://planetmath.org/longline,yes
+Q1804923,long line,π-Base,Two-sided long line,https://topology.pi-base.org/spaces/S000149,yes
 Q180536,Philosophy of mathematics,nLab,philosophy of mathematics,https://ncatlab.org/nlab/show/philosophy+of+mathematics,yes
 Q180544,Prism (geometry),nLab,prism,https://ncatlab.org/nlab/show/prism,yes
 Q180634,Distributed programming,nLab,distributed computing,https://ncatlab.org/nlab/show/distributed+computing,yes
@@ -2978,6 +3029,7 @@ Q185359,Union (set theory),PlanetMath,union,http://planetmath.org/union,yes
 Q185410,Reversible computing,nLab,reversible computation,https://ncatlab.org/nlab/show/reversible+computation,yes
 Q1854385,Long division,PlanetMath,long division,http://planetmath.org/longdivision,yes
 Q185478,countably infinite set,PlanetMath,countably infinite,http://planetmath.org/countablyinfinite,yes
+Q185478,countably infinite set,π-Base,Countably infinite,https://topology.pi-base.org/properties/P000181,yes
 Q185521,truth value,nLab,truth value,https://ncatlab.org/nlab/show/truth+value,yes
 Q185547,Binomial distribution,PlanetMath,binomial distribution,http://planetmath.org/binomialdistribution,yes
 Q185612,Regular expression,Mathlib,regular expression,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/RegularExpressions.html#RegularExpression,yes
@@ -3071,6 +3123,7 @@ Q189061,CW complex,Context,cell complex,https://emilyriehl.github.io/files/conte
 Q189061,CW complex,nLab,CW complex,https://ncatlab.org/nlab/show/CW+complex,yes
 Q189061,CW complex,nLab,cell complex,https://ncatlab.org/nlab/show/cell+complex,no
 Q189061,CW complex,PlanetMath,CW complex,http://planetmath.org/cwcomplex,yes
+Q189061,CW complex,π-Base,CW complex,https://topology.pi-base.org/properties/P000240,yes
 Q1890692,Schrödinger operator,PlanetMath,Schrödinger operator,http://planetmath.org/schrodingeroperator,yes
 Q189112,Isomorphism class,BCT,isomorphism,https://arxiv.org/pdf/1612.09375#page=20,yes
 Q189112,Isomorphism class,Clowder,isomorphisms,https://www.clowderproject.com/tag/00Z3.html,yes
@@ -3321,6 +3374,7 @@ Q1980541,Jacobi's theorem (geometry),PlanetMath,Jacobi’s theorem,http://planet
 Q19821,Triangle,nLab,triangle,https://ncatlab.org/nlab/show/triangle,yes
 Q19821,Triangle,PlanetMath,triangle,http://planetmath.org/triangle,yes
 Q1987578,unit interval,Context,unit interval,https://emilyriehl.github.io/files/context.pdf#page=240,yes
+Q1987578,unit interval,π-Base,"Unit interval [0,1]",https://topology.pi-base.org/spaces/S000158,yes
 Q1987722,axiom of union,nLab,axiom of union,https://ncatlab.org/nlab/show/axiom+of+union,yes
 Q1987722,axiom of union,PlanetMath,axiom of union,http://planetmath.org/axiomofunion,yes
 Q1988917,Data Analysis,nLab,data analysis,https://ncatlab.org/nlab/show/data+analysis,yes
@@ -3656,6 +3710,7 @@ Q2119470,Sierpiński space,BCT,Sierpi\'nski space,https://arxiv.org/pdf/1612.093
 Q2119470,Sierpiński space,Context,Sierpinski space,https://emilyriehl.github.io/files/context.pdf#page=72,yes
 Q2119470,Sierpiński space,nLab,Sierpinski space,https://ncatlab.org/nlab/show/Sierpinski+space,yes
 Q2119470,Sierpiński space,PlanetMath,Sierpinski space,http://planetmath.org/sierpinskispace,yes
+Q2119470,Sierpiński space,π-Base,Sierpinski space,https://topology.pi-base.org/spaces/S000010,yes
 Q21198,Computer science,BCT,computer science,https://arxiv.org/pdf/1612.09375#page=17,yes
 Q21198,Computer science,nLab,computer science,https://ncatlab.org/nlab/show/computer+science,yes
 Q211981,Hartman–Grobman theorem,PlanetMath,Hartman-Grobman theorem,http://planetmath.org/hartmangrobmantheorem1,yes
@@ -3675,6 +3730,7 @@ Q2122176,quantum channel,nLab,quantum channel,https://ncatlab.org/nlab/show/quan
 Q2122223,quantum group,nLab,quantum group,https://ncatlab.org/nlab/show/quantum+group,yes
 Q2122223,quantum group,PlanetMath,quantum groups,http://planetmath.org/quantumgroups,yes
 Q2122243,quantum information,nLab,quantum information,https://ncatlab.org/nlab/show/quantum+information,yes
+Q2123884,R0 space,π-Base,R0,https://topology.pi-base.org/properties/P000135,yes
 Q2126,Neutrino,nLab,neutrino,https://ncatlab.org/nlab/show/neutrino,yes
 Q21263958,S-duality,nLab,S-duality,https://ncatlab.org/nlab/show/S-duality,yes
 Q2126650,Radon measure,Chicago,Radon measure,https://mathgloss.github.io/MathGloss/chicago/Radon_measure,yes
@@ -3965,6 +4021,7 @@ Q230655,connected graph,PlanetMath,connected graph,http://planetmath.org/connect
 Q230689,Contractible,Chicago,contractible,https://mathgloss.github.io/MathGloss/chicago/contractible,yes
 Q230689,Contractible,nLab,contractible space,https://ncatlab.org/nlab/show/contractible+space,yes
 Q230689,Contractible,PlanetMath,contractible,http://planetmath.org/contractible,yes
+Q230689,Contractible,π-Base,Contractible,https://topology.pi-base.org/properties/P000199,yes
 Q2306943,Vampire number,PlanetMath,vampire number,http://planetmath.org/vampirenumber,yes
 Q2308311,Specker sequence,nLab,Specker sequence,https://ncatlab.org/nlab/show/Specker+sequence,yes
 Q230883,Eigenstate,nLab,quantum state,https://ncatlab.org/nlab/show/quantum+state,yes
@@ -4198,6 +4255,7 @@ Q2500406,Liénard equation,PlanetMath,Lienard system,http://planetmath.org/liena
 Q2500758,Stationary point,PlanetMath,stationary point,http://planetmath.org/stationarypoint,yes
 Q2502253,Uniqueness quantification,nLab,uniqueness quantifier,https://ncatlab.org/nlab/show/uniqueness+quantifier,yes
 Q2503280,Lucas number,PlanetMath,Lucas numbers,http://planetmath.org/lucasnumbers,yes
+Q250509,Tychonoff plank,π-Base,Tychonoff plank,https://topology.pi-base.org/spaces/S000078,yes
 Q2509291,square-free element,nLab,square-free element,https://ncatlab.org/nlab/show/square-free+element,yes
 Q2509291,square-free element,nLab,square-free,https://ncatlab.org/nlab/show/square-free,no
 Q2509489,Hilbert's sixteenth problem,PlanetMath,Hilbert’s sixteenth problem,http://planetmath.org/hilbertssixteenthproblem,yes
@@ -4501,6 +4559,7 @@ Q2719767,antilinear map,nLab,antilinear map,https://ncatlab.org/nlab/show/antili
 Q2721559,topological manifold,nLab,topological manifold,https://ncatlab.org/nlab/show/topological+manifold,yes
 Q2721559,topological manifold,PlanetMath,topological manifold,http://planetmath.org/topologicalmanifold,yes
 Q2721559,topological manifold,PlanetMath,locally Euclidean,http://planetmath.org/locallyeuclidean,no
+Q2721559,topological manifold,π-Base,Topological n-manifold,https://topology.pi-base.org/properties/P000124,yes
 Q272172,Hamming distance,PlanetMath,Hamming distance,http://planetmath.org/hammingdistance,yes
 Q272172,Hamming distance,PlanetMath,Hamming metric,http://planetmath.org/hammingmetric,no
 Q272404,finite set,Mathlib,finite set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Finset/Defs.html#Finset,yes
@@ -4536,6 +4595,7 @@ Q2739990,Subbase,Chicago,subbasis,https://mathgloss.github.io/MathGloss/chicago/
 Q2739990,Subbase,PlanetMath,subbasis,http://planetmath.org/subbasis,yes
 Q2740469,sequential space,Mathlib,sequential space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Sequences.html#SequentialSpace,yes
 Q2740469,sequential space,PlanetMath,sequentially continuous,http://planetmath.org/sequentiallycontinuous,yes
+Q2740469,sequential space,π-Base,Sequential,https://topology.pi-base.org/properties/P000079,yes
 Q274089,Heap (data structure),PlanetMath,heap,http://planetmath.org/heap,yes
 Q2742711,graph distance,nLab,distance (graph theory),https://ncatlab.org/nlab/show/distance+%28graph+theory%29,yes
 Q274502,Degrees of freedom (physics and chemistry),nLab,degree of freedom,https://ncatlab.org/nlab/show/degree+of+freedom,yes
@@ -4584,6 +4644,7 @@ Q28092803,Complete quadrilateral,PlanetMath,complete quadrilateral,http://planet
 Q28113351,inequality,nLab,inequality,https://ncatlab.org/nlab/show/inequality,yes
 Q281212,cofinite topology,nLab,cofinite topology,https://ncatlab.org/nlab/show/cofinite+topology,yes
 Q281212,cofinite topology,PlanetMath,finite complement topology,http://planetmath.org/finitecomplementtopology,yes
+Q281212,cofinite topology,π-Base,Has a cofinite topology,https://topology.pi-base.org/properties/P000222,yes
 Q28148561,Simons Fellow in Theoretical Physics,nLab,Simons Foundation,https://ncatlab.org/nlab/show/Simons+Foundation,yes
 Q281854,Prenex normal form,PlanetMath,prenex form,http://planetmath.org/prenexform,yes
 Q281995,Wagstaff prime,PlanetMath,Wagstaff prime,http://planetmath.org/wagstaffprime,yes
@@ -4616,8 +4677,11 @@ Q284164,General recursive function,PlanetMath,recursive function,http://planetma
 Q2842304,Pillai prime,PlanetMath,Pillai prime,http://planetmath.org/pillaiprime,yes
 Q284347,T1 space,Chicago,T1 space,https://mathgloss.github.io/MathGloss/chicago/T1_space,yes
 Q284347,T1 space,PlanetMath,T1 space,http://planetmath.org/t1space,yes
+Q284347,T1 space,π-Base,T1,https://topology.pi-base.org/properties/P000002,yes
 Q2844249,Regular category,nLab,regular category,https://ncatlab.org/nlab/show/regular+category,yes
 Q28453807,Quantum hadrodynamics,nLab,quantum hadrodynamics,https://ncatlab.org/nlab/show/quantum+hadrodynamics,yes
+Q28453861,Menger space,π-Base,Menger,https://topology.pi-base.org/properties/P000066,yes
+Q28454684,Rothberger space,π-Base,Rothberger,https://topology.pi-base.org/properties/P000068,yes
 Q28455048,magic triangle,nLab,magic triangle,https://ncatlab.org/nlab/show/magic+triangle,yes
 Q28455141,Cartier duality,nLab,Cartier duality,https://ncatlab.org/nlab/show/Cartier+duality,yes
 Q28456143,Topological recursion,nLab,topological recursion,https://ncatlab.org/nlab/show/topological+recursion,yes
@@ -4711,6 +4775,7 @@ Q2905392,Weakly compact cardinal,PlanetMath,weakly compact cardinal,http://plane
 Q2905654,Representation (mathematics),nLab,representation,https://ncatlab.org/nlab/show/representation,yes
 Q290618,Sigma-compact,nLab,sigma-compact topological space,https://ncatlab.org/nlab/show/sigma-compact+topological+space,yes
 Q290618,Sigma-compact,PlanetMath,σ-compact,http://planetmath.org/sigmacompact,yes
+Q290618,Sigma-compact,π-Base,σ-compact,https://topology.pi-base.org/properties/P000017,yes
 Q290810,Zorn's lemma,nLab,Zorn's lemma,https://ncatlab.org/nlab/show/Zorn%27s+lemma,yes
 Q290810,Zorn's lemma,PlanetMath,Zorn’s lemma,http://planetmath.org/zornslemma,yes
 Q291126,semidirect product,Chicago,semidirect product,https://mathgloss.github.io/MathGloss/chicago/semidirect_product,yes
@@ -4762,6 +4827,7 @@ Q2940480,combinatorial map,nLab,combinatorial map,https://ncatlab.org/nlab/show/
 Q2943034,braided monoidal category,nLab,braided monoidal category,https://ncatlab.org/nlab/show/braided+monoidal+category,yes
 Q2945123,Center of mass,PlanetMath,centre of mass,http://planetmath.org/centreofmass,yes
 Q2946481,Lemoine circle,PlanetMath,Lemoine circle,http://planetmath.org/lemoinecircle,yes
+Q29654355,Real line,π-Base,Euclidean real numbers ℝ,https://topology.pi-base.org/spaces/S000025,yes
 Q2976036,Baire class,Chicago,Baire class,https://mathgloss.github.io/MathGloss/chicago/Baire_class,yes
 Q2976255,fixed-point combinator,nLab,fixed-point combinator,https://ncatlab.org/nlab/show/fixed-point+combinator,yes
 Q2976517,ADE classification,nLab,ADE classification,https://ncatlab.org/nlab/show/ADE+classification,yes
@@ -4876,6 +4942,7 @@ Q3058336,finite dimension vector space,nLab,finite-dimensional vector space,http
 Q30587585,Stone space,nLab,Stone space,https://ncatlab.org/nlab/show/Stone+space,yes
 Q30587585,Stone space,nLab,profinite space,https://ncatlab.org/nlab/show/profinite+space,no
 Q30587585,Stone space,PlanetMath,Stone space,http://planetmath.org/stonespace,yes
+Q30587585,Stone space,π-Base,Stone space,https://topology.pi-base.org/properties/P000195,yes
 Q30587593,Legendre transform (integral transform),PlanetMath,Legendre Transform,http://planetmath.org/legendretransform,yes
 Q30590144,Brown–Gitler spectrum,nLab,Brown-Gitler spectrum,https://ncatlab.org/nlab/show/Brown-Gitler+spectrum,yes
 Q30590669,quasitopos,nLab,quasitopos,https://ncatlab.org/nlab/show/quasitopos,yes
@@ -5090,6 +5157,7 @@ Q326908,Hausdorff space,Chicago,Hausdorff,https://mathgloss.github.io/MathGloss/
 Q326908,Hausdorff space,Mathlib,Hausdorff space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Separation/Hausdorff.html#T2Space,yes
 Q326908,Hausdorff space,nLab,Hausdorff space,https://ncatlab.org/nlab/show/Hausdorff+space,yes
 Q326908,Hausdorff space,PlanetMath,Hausdorff space,http://planetmath.org/hausdorffspace,yes
+Q326908,Hausdorff space,π-Base,T2,https://topology.pi-base.org/properties/P000003,yes
 Q3269411,Notation for differentiation,PlanetMath,derivative notation,http://planetmath.org/derivativenotation,yes
 Q3269441,side effect,nLab,side effect,https://ncatlab.org/nlab/show/side+effect,yes
 Q32695981,Qudit,nLab,qudit,https://ncatlab.org/nlab/show/qudit,yes
@@ -5262,6 +5330,7 @@ Q3478415,Semi-simplicity,nLab,semisimple category,https://ncatlab.org/nlab/show/
 Q3478415,Semi-simplicity,PlanetMath,completely reducible,http://planetmath.org/completelyreducible,yes
 Q3481047,ratio,nLab,ratio,https://ncatlab.org/nlab/show/ratio,yes
 Q3487687,path-connected space,Chicago,path connected,https://mathgloss.github.io/MathGloss/chicago/path-connected,yes
+Q3487687,path-connected space,π-Base,Path connected,https://topology.pi-base.org/properties/P000037,yes
 Q3489713,Solenoid (mathematics),nLab,solenoid,https://ncatlab.org/nlab/show/solenoid,yes
 Q3489869,Sumset,PlanetMath,sumset,http://planetmath.org/sumset,yes
 Q3490369,Morse–Kelley set theory,nLab,Morse-Kelley set theory,https://ncatlab.org/nlab/show/Morse-Kelley+set+theory,yes
@@ -5333,6 +5402,7 @@ Q35277,MetaPhysics,nLab,metaphysics,https://ncatlab.org/nlab/show/metaphysics,ye
 Q353202,Ward–Takahashi identity,nLab,Ward identity,https://ncatlab.org/nlab/show/Ward+identity,yes
 Q3532117,Alexandrov topology,Chicago,Alexandroff space,https://mathgloss.github.io/MathGloss/chicago/Alexandroff_space,yes
 Q3532117,Alexandrov topology,PlanetMath,Alexandroff space,http://planetmath.org/alexandroffspace,yes
+Q3532117,Alexandrov topology,π-Base,Alexandrov,https://topology.pi-base.org/properties/P000090,yes
 Q3532264,noncommutative torus,nLab,noncommutative torus,https://ncatlab.org/nlab/show/noncommutative+torus,yes
 Q353285,additive functor,Context,additive functor,https://emilyriehl.github.io/files/context.pdf#page=160,yes
 Q353285,additive functor,nLab,additive functor,https://ncatlab.org/nlab/show/additive+functor,yes
@@ -5523,6 +5593,7 @@ Q381892,Compact space,Chicago,compact,https://mathgloss.github.io/MathGloss/chic
 Q381892,Compact space,Mathlib,Compact space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Filter.html#CompactSpace,yes
 Q381892,Compact space,nLab,compact space,https://ncatlab.org/nlab/show/compact+space,yes
 Q381892,Compact space,PlanetMath,compact,http://planetmath.org/compact,yes
+Q381892,Compact space,π-Base,Compact,https://topology.pi-base.org/properties/P000016,yes
 Q3822213,Loop theorem,PlanetMath,Loop theorem,http://planetmath.org/looptheorem12,yes
 Q3822213,Loop theorem,PlanetMath,loop theorem,http://planetmath.org/looptheorem,no
 Q382497,Affine transformation,Chicago,affine transformations,https://mathgloss.github.io/MathGloss/chicago/affine_transformations,yes
@@ -5702,6 +5773,7 @@ Q40754,Subtraction,nLab,subtraction,https://ncatlab.org/nlab/show/subtraction,ye
 Q40754,Subtraction,PlanetMath,subtraction,http://planetmath.org/subtraction,yes
 Q409415,Airy function,nLab,Airy function,https://ncatlab.org/nlab/show/Airy+function,yes
 Q4097,Pion,nLab,pion,https://ncatlab.org/nlab/show/pion,yes
+Q4105873,Knaster–Kuratowski fan,π-Base,Knaster-Kuratowski fan,https://topology.pi-base.org/spaces/S000125,yes
 Q4115391,Charged current,nLab,charged current,https://ncatlab.org/nlab/show/charged+current,yes
 Q4115573,Sophomore's dream,PlanetMath,Sophomore’s dream,http://planetmath.org/sophomoresdream,yes
 Q4115724,Continued fraction,Mathlib,generalized continued fraction,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/ContinuedFractions/Basic.html#GenContFract,yes
@@ -5833,6 +5905,7 @@ Q4346700,Knödel number,PlanetMath,Knödel number,http://planetmath.org/knodelnu
 Q4349566,Primitive nth root of unity,Chicago,primitive root of unity,https://mathgloss.github.io/MathGloss/chicago/primitive_root_of_unity,yes
 Q4350572,Mixing (mathematics),PlanetMath,mixing,http://planetmath.org/mixing,yes
 Q4352436,finite topological space,nLab,finite topological space,https://ncatlab.org/nlab/show/finite+topological+space,yes
+Q4352436,finite topological space,π-Base,Finite,https://topology.pi-base.org/properties/P000078,yes
 Q4357614,Trimorphic number,PlanetMath,trimorphic number,http://planetmath.org/trimorphicnumber,yes
 Q4365897,Pluriharmonic function,PlanetMath,pluriharmonic function,http://planetmath.org/pluriharmonicfunction,yes
 Q4367122,Movable singularity,nLab,movable singularity,https://ncatlab.org/nlab/show/movable+singularity,yes
@@ -5849,6 +5922,7 @@ Q4381562,Moore space,nLab,Moore space,https://ncatlab.org/nlab/show/Moore+space,
 Q4381562,Moore space,PlanetMath,Moore space,http://planetmath.org/moorespace,yes
 Q4382744,Newton line,PlanetMath,Newton’s line,http://planetmath.org/newtonsline,yes
 Q4382744,Newton line,PlanetMath,Newton-Gauss line,http://planetmath.org/newtongaussline,no
+Q4382843,Pseudo-arc,π-Base,Pseudo-arc,https://topology.pi-base.org/spaces/S000127,yes
 Q4382845,pseudogroup,nLab,pseudogroup,https://ncatlab.org/nlab/show/pseudogroup,yes
 Q438814,alternating group,Chicago,alternating group,https://mathgloss.github.io/MathGloss/chicago/alternating_group,yes
 Q438814,alternating group,Mathlib,alternating group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/SpecificGroups/Alternating.html#alternatingGroup,yes
@@ -5910,6 +5984,7 @@ Q44649,Ideal (ring theory),nLab,ideal,https://ncatlab.org/nlab/show/ideal,yes
 Q44649,Ideal (ring theory),PlanetMath,ideal,http://planetmath.org/ideal1,yes
 Q44649,Ideal (ring theory),PlanetMath,ideal,http://planetmath.org/ideal,no
 Q4474437,Countably generated space,nLab,countably tight space,https://ncatlab.org/nlab/show/countably+tight+space,yes
+Q4474437,Countably generated space,π-Base,Countably tight,https://topology.pi-base.org/properties/P000081,yes
 Q44746,Uncertainty principle,nLab,uncertainty principle,https://ncatlab.org/nlab/show/uncertainty+principle,yes
 Q44746,Uncertainty principle,PlanetMath,uncertainty principle,http://planetmath.org/uncertaintyprinciple,yes
 Q4475749,universal cover,nLab,universal covering space,https://ncatlab.org/nlab/show/universal+covering+space,yes
@@ -6108,6 +6183,7 @@ Q477645,Skewes's number,PlanetMath,Skewes’ number,http://planetmath.org/skewes
 Q4779193,apartness relation,nLab,apartness relation,https://ncatlab.org/nlab/show/apartness+relation,yes
 Q4779193,apartness relation,PlanetMath,apartness relation,http://planetmath.org/apartnessrelation,yes
 Q477921,Hamiltonian mechanics,nLab,Hamiltonian mechanics,https://ncatlab.org/nlab/show/Hamiltonian+mechanics,yes
+Q4781043,Appert topology,π-Base,Appert space,https://topology.pi-base.org/spaces/S000096,yes
 Q4781718,approach space,nLab,approach space,https://ncatlab.org/nlab/show/approach+space,yes
 Q4786884,Archimedean group,nLab,archimedean group,https://ncatlab.org/nlab/show/archimedean+group,yes
 Q478728,Pedal triangle,PlanetMath,pedal triangle,http://planetmath.org/pedaltriangle,yes
@@ -6404,7 +6480,9 @@ Q5141396,cohomological dimension,nLab,cohomological dimension,https://ncatlab.or
 Q5141397,cohomology operation,nLab,cohomology operation,https://ncatlab.org/nlab/show/cohomology+operation,yes
 Q5141399,Cohomology ring,nLab,cohomology ring,https://ncatlab.org/nlab/show/cohomology+ring,yes
 Q5141401,Cohomotopy,nLab,cohomotopy,https://ncatlab.org/nlab/show/cohomotopy,yes
+Q5146121,Collectionwise Hausdorff space,π-Base,Collectionwise Hausdorff,https://topology.pi-base.org/properties/P000246,yes
 Q5146123,Collectionwise normal space,PlanetMath,collectionwise normal,http://planetmath.org/collectionwisenormal,yes
+Q5146123,Collectionwise normal space,π-Base,Collectionwise normal,https://topology.pi-base.org/properties/P000088,yes
 Q5147828,Colocalization,nLab,colocalization,https://ncatlab.org/nlab/show/colocalization,yes
 Q5147873,Colombeau algebra,nLab,Colombeau algebra,https://ncatlab.org/nlab/show/Colombeau+algebra,yes
 Q51501,Maxwell's equations,nLab,Maxwell's equations,https://ncatlab.org/nlab/show/Maxwell%27s+equations,yes
@@ -6419,6 +6497,7 @@ Q5155179,comodule,nLab,corepresentation,https://ncatlab.org/nlab/show/corepresen
 Q5155179,comodule,PlanetMath,comodule,http://planetmath.org/comodule,yes
 Q5155287,compact Lie algebra,nLab,compact Lie algebra,https://ncatlab.org/nlab/show/compact+Lie+algebra,yes
 Q5155301,compact closed category,nLab,compact closed category,https://ncatlab.org/nlab/show/compact+closed+category,yes
+Q5155303,Compact complement topology,π-Base,Compact Complement Topology for the Euclidean Real Numbers,https://topology.pi-base.org/spaces/S000019,yes
 Q5155306,Compact element,nLab,compact element,https://ncatlab.org/nlab/show/compact+element,yes
 Q5155306,Compact element,PlanetMath,compact element,http://planetmath.org/compactelement,yes
 Q5155316,Compact quantum group,PlanetMath,compact quantum group,http://planetmath.org/compactquantumgroup,yes
@@ -6438,6 +6517,8 @@ Q5156529,completely distributive lattice,nLab,completely distributive lattice,ht
 Q5156529,completely distributive lattice,PlanetMath,complete distributivity,http://planetmath.org/completedistributivity,yes
 Q5156532,Topologically complete,nLab,topologically complete space,https://ncatlab.org/nlab/show/topologically+complete+space,yes
 Q5156532,Topologically complete,PlanetMath,completely metrizable,http://planetmath.org/completelymetrizable,yes
+Q5156532,Topologically complete,π-Base,Completely metrizable,https://topology.pi-base.org/properties/P000055,yes
+Q5156537,Completely uniformizable space,π-Base,Dieudonné complete,https://topology.pi-base.org/properties/P000221,yes
 Q5156554,complex Lie group,Chicago,complex Lie group,https://mathgloss.github.io/MathGloss/chicago/complex_Lie_group,yes
 Q5156554,complex Lie group,nLab,complex Lie group,https://ncatlab.org/nlab/show/complex+Lie+group,yes
 Q5156582,Complex lamellar vector field,PlanetMath,lamellar field,http://planetmath.org/lamellarfield,yes
@@ -6488,9 +6569,11 @@ Q5170558,Coring,nLab,coring,https://ncatlab.org/nlab/show/coring,yes
 Q5171652,corners theorem,Mathlib,Corners theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/Corner/Roth.html#corners_theorem_nat,yes
 Q517269,Witch of Agnesi,PlanetMath,curve of Agnesi,http://planetmath.org/curveofagnesi,yes
 Q517378,Boole's inequality,PlanetMath,Boole inequality,http://planetmath.org/booleinequality,yes
+Q5174145,Cosmic space,π-Base,Cosmic,https://topology.pi-base.org/properties/P000074,yes
 Q5174667,Cosocle,nLab,cosocle,https://ncatlab.org/nlab/show/cosocle,yes
 Q5175289,Cotangent complex,nLab,cotangent complex,https://ncatlab.org/nlab/show/cotangent+complex,yes
 Q5176824,Countable chain condition,nLab,countable chain condition,https://ncatlab.org/nlab/show/countable+chain+condition,yes
+Q5176824,Countable chain condition,π-Base,Countable chain condition,https://topology.pi-base.org/properties/P000029,yes
 Q5176952,Counterexamples in Topology,nLab,Counterexamples in Topology,https://ncatlab.org/nlab/show/Counterexamples+in+Topology,yes
 Q5177154,Counting problem (complexity),PlanetMath,counting problem,http://planetmath.org/countingproblem,yes
 Q5177156,Counting quantification,nLab,counting quantifier,https://ncatlab.org/nlab/show/counting+quantifier,yes
@@ -6563,6 +6646,7 @@ Q526901,3-manifold,nLab,3-manifold,https://ncatlab.org/nlab/show/3-manifold,yes
 Q5270518,Dialectica interpretation,nLab,Dialectica interpretation,https://ncatlab.org/nlab/show/Dialectica+interpretation,yes
 Q527101,Complete measure,PlanetMath,complete measure,http://planetmath.org/completemeasure,yes
 Q527101,Complete measure,PlanetMath,completion of a measure space,http://planetmath.org/completionofameasurespace,no
+Q5275224,Dieudonné plank,π-Base,Dieudonné plank,https://topology.pi-base.org/spaces/S000191,yes
 Q5275225,Dieudonné module,nLab,Dieudonne module,https://ncatlab.org/nlab/show/Dieudonne+module,yes
 Q5275226,Dieudonné determinant,nLab,Dieudonné determinant,https://ncatlab.org/nlab/show/Dieudonn%C3%A9+determinant,yes
 Q5275263,Diffeology,nLab,diffeological space,https://ncatlab.org/nlab/show/diffeological+space,yes
@@ -6585,6 +6669,7 @@ Q5280341,direct image with compact support,nLab,direct image with compact suppor
 Q5280404,Directed algebraic topology,nLab,Directed Algebraic Topology,https://ncatlab.org/nlab/show/Directed+Algebraic+Topology,yes
 Q528053,Digital Identity,nLab,digital identity,https://ncatlab.org/nlab/show/digital+identity,yes
 Q5282039,Discrete Morse theory,nLab,discrete Morse theory,https://ncatlab.org/nlab/show/discrete+Morse+theory,yes
+Q5282066,Discrete two-point space,π-Base,"Discrete topology on {0,1}",https://topology.pi-base.org/spaces/S000001,yes
 Q5282068,discrete valuation,nLab,discrete valuation,https://ncatlab.org/nlab/show/discrete+valuation,yes
 Q5282068,discrete valuation,PlanetMath,discrete valuation,http://planetmath.org/discretevaluation,yes
 Q5282264,Disjunction and existence properties,PlanetMath,disjunction property,http://planetmath.org/disjunctionproperty,yes
@@ -6595,6 +6680,7 @@ Q5283210,Distributive category,nLab,distributive category,https://ncatlab.org/nl
 Q5283215,Distributive law between monads,nLab,distributive law,https://ncatlab.org/nlab/show/distributive+law,yes
 Q5283219,Distributivity (order theory),PlanetMath,distributivity,http://planetmath.org/distributivity,yes
 Q5284415,Divisibility (ring theory),PlanetMath,divisibility,http://planetmath.org/divisibility,yes
+Q5284646,Divisor topology,π-Base,Divisor topology,https://topology.pi-base.org/spaces/S000049,yes
 Q528955,Kochen–Specker theorem,nLab,Kochen-Specker theorem,https://ncatlab.org/nlab/show/Kochen-Specker+theorem,yes
 Q5289836,Domain wall (string theory),nLab,domain wall,https://ncatlab.org/nlab/show/domain+wall,yes
 Q528987,Von Neumann bicommutant theorem,PlanetMath,von Neumann double commutant theorem,http://planetmath.org/vonneumanndoublecommutanttheorem,yes
@@ -6605,6 +6691,7 @@ Q5295351,Donaldson's theorem,PlanetMath,Donaldson’s theorem,http://planetmath.
 Q5295371,Donaldson theory,nLab,Donaldson theory,https://ncatlab.org/nlab/show/Donaldson+theory,yes
 Q5295377,Donaldson–Thomas theory,nLab,Donaldson-Thomas invariant,https://ncatlab.org/nlab/show/Donaldson-Thomas+invariant,yes
 Q5297210,Door space,PlanetMath,door space,http://planetmath.org/doorspace,yes
+Q5297210,Door space,π-Base,Door,https://topology.pi-base.org/properties/P000126,yes
 Q529909,Multi-agent system,nLab,multiagent system,https://ncatlab.org/nlab/show/multiagent+system,yes
 Q5299605,Double-negation translation,PlanetMath,negative translation,http://planetmath.org/negativetranslation,yes
 Q5299963,double affine Hecke algebra,nLab,double affine Hecke algebra,https://ncatlab.org/nlab/show/double+affine+Hecke+algebra,yes
@@ -6612,9 +6699,11 @@ Q5299992,Double coset,nLab,double coset,https://ncatlab.org/nlab/show/double+cos
 Q5299992,Double coset,PlanetMath,double coset,http://planetmath.org/doublecoset,yes
 Q5300067,double negation,nLab,double negation,https://ncatlab.org/nlab/show/double+negation,yes
 Q5300067,double negation,nLab,law of double negation,https://ncatlab.org/nlab/show/law+of+double+negation,no
+Q5300077,Double origin topology,π-Base,Double origin plane,https://topology.pi-base.org/spaces/S000066,yes
 Q5300166,Doublet–triplet splitting problem,nLab,doublet-triplet splitting problem,https://ncatlab.org/nlab/show/doublet-triplet+splitting+problem,yes
 Q530152,Picard–Lindelöf theorem,Mathlib,Picard–Lindelöf theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/ODE/ExistUnique.html#IsPicardLindelof.exists_eq_forall_mem_Icc_hasDerivWithinAt,yes
 Q5302693,Dowker space,nLab,Dowker space,https://ncatlab.org/nlab/show/Dowker+space,yes
+Q5302693,Dowker space,π-Base,Dowker,https://topology.pi-base.org/properties/P000127,yes
 Q53067086,Cauchy–Davenport theorem,Mathlib,Cauchy-Davenport theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Additive/CauchyDavenport.html#ZMod.cauchy_davenport,yes
 Q53067086,Cauchy–Davenport theorem,PlanetMath,Cauchy-Davenport theorem,http://planetmath.org/cauchydavenporttheorem,yes
 Q5310186,Dual bundle,nLab,dual vector bundle,https://ncatlab.org/nlab/show/dual+vector+bundle,yes
@@ -6634,6 +6723,7 @@ Q5323100,EHP spectral sequence,nLab,EHP spectral sequence,https://ncatlab.org/nl
 Q532389,Cullen number,PlanetMath,Cullen number,http://planetmath.org/cullennumber,yes
 Q53252126,TON (blockchain),nLab,Telegram Open Network,https://ncatlab.org/nlab/show/Telegram+Open+Network,yes
 Q5331817,Eberlein compactum,nLab,Eberlein compactum,https://ncatlab.org/nlab/show/Eberlein+compactum,yes
+Q5331817,Eberlein compactum,π-Base,Eberlein compact,https://topology.pi-base.org/properties/P000091,yes
 Q5332931,Eckmann–Hilton duality,nLab,Eckmann-Hilton duality,https://ncatlab.org/nlab/show/Eckmann-Hilton+duality,yes
 Q5332932,Eckmann–Hilton argument,nLab,Eckmann-Hilton argument,https://ncatlab.org/nlab/show/Eckmann-Hilton+argument,yes
 Q534112,martingale,Mathlib,martingale,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Martingale/Basic.html#MeasureTheory.Martingale,yes
@@ -6649,12 +6739,14 @@ Q5349490,Eilenberg–MacLane space,PlanetMath,Eilenberg-MacLane space,http://pla
 Q5349491,Eilenberg–Mazur swindle,nLab,Eilenberg swindle,https://ncatlab.org/nlab/show/Eilenberg+swindle,yes
 Q5349492,Eilenberg–Moore spectral sequence,nLab,Eilenberg–Moore spectral sequence,https://ncatlab.org/nlab/show/Eilenberg%E2%80%93Moore+spectral+sequence,yes
 Q5349809,Hermitian–Einstein metric,nLab,Hermite-Einstein connection,https://ncatlab.org/nlab/show/Hermite-Einstein+connection,yes
+Q5350023,Either–or topology,π-Base,Either-Or Topology,https://topology.pi-base.org/spaces/S000014,yes
 Q535366,Montel's theorem,PlanetMath,Montel’s theorem,http://planetmath.org/montelstheorem,yes
 Q535587,Moment generating function,PlanetMath,moment generating function,http://planetmath.org/momentgeneratingfunction,yes
 Q5358906,Elementary function arithmetic,nLab,elementary function arithmetic,https://ncatlab.org/nlab/show/elementary+function+arithmetic,yes
 Q5358907,elementary group,nLab,elementary group,https://ncatlab.org/nlab/show/elementary+group,yes
 Q5361532,Euler's continued fraction formula,Mathlib,Euler's continued fraction formula,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/ContinuedFractions/Euler.html#GenContFract.convs_euler,yes
 Q5362132,Pseudocompact space,PlanetMath,pseudocompact space,http://planetmath.org/pseudocompactspace,yes
+Q5362132,Pseudocompact space,π-Base,Pseudocompact,https://topology.pi-base.org/properties/P000022,yes
 Q5365789,elliptic cohomology,nLab,elliptic cohomology,https://ncatlab.org/nlab/show/elliptic+cohomology,yes
 Q536640,Hall's marriage theorem,Mathlib,Hall's marriage theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/Hall/Basic.html#Finset.all_card_le_biUnion_card_iff_exists_injective,yes
 Q536640,Hall's marriage theorem,PlanetMath,Hall’s marriage theorem,http://planetmath.org/hallsmarriagetheorem,yes
@@ -6672,6 +6764,7 @@ Q5380808,entropy of entanglement,nLab,entanglement entropy,https://ncatlab.org/n
 Q5380924,Enveloping von Neumann algebra,nLab,enveloping von Neumann algebra,https://ncatlab.org/nlab/show/enveloping+von+Neumann+algebra,yes
 Q5384710,Equivalence of metrics,Chicago,equivalent metrics,https://mathgloss.github.io/MathGloss/chicago/equivalent_metrics,yes
 Q5384738,Equivariant cohomology,nLab,equivariant cohomology,https://ncatlab.org/nlab/show/equivariant+cohomology,yes
+Q5385319,Erdős space,π-Base,Erdős space,https://topology.pi-base.org/spaces/S000142,yes
 Q53875,Parallel (geometry),Mathlib,parallelism,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/AffineSpace/AffineSubspace/Basic.html#AffineSubspace.Parallel,yes
 Q539008,24-cell,nLab,24-cell,https://ncatlab.org/nlab/show/24-cell,yes
 Q5399266,Esquisse d'un Programme,nLab,Esquisse d’un programme,https://ncatlab.org/nlab/show/Esquisse+d%E2%80%99un+programme,yes
@@ -6751,6 +6844,7 @@ Q54555759,order of a group element,Chicago,order of a group element,https://math
 Q54561312,Well-ordered set,PlanetMath,well ordered set,http://planetmath.org/wellorderedset,yes
 Q5456325,fixed-point space,nLab,fixed point space,https://ncatlab.org/nlab/show/fixed+point+space,yes
 Q5456331,Fixed-point property,PlanetMath,fixed point property,http://planetmath.org/fixedpointproperty,yes
+Q5456331,Fixed-point property,π-Base,Fixed point property,https://topology.pi-base.org/properties/P000089,yes
 Q5457856,flat vector bundle,nLab,flat vector bundle,https://ncatlab.org/nlab/show/flat+vector+bundle,yes
 Q5457856,flat vector bundle,nLab,flat bundle,https://ncatlab.org/nlab/show/flat+bundle,no
 Q546145,compactification,nLab,compactification,https://ncatlab.org/nlab/show/compactification,yes
@@ -6905,6 +6999,7 @@ Q5611270,group scheme,nLab,group scheme,https://ncatlab.org/nlab/show/group+sche
 Q5611270,group scheme,PlanetMath,group scheme,http://planetmath.org/groupscheme,yes
 Q56232424,dependent typing,nLab,dependent type theory,https://ncatlab.org/nlab/show/dependent+type+theory,yes
 Q5626454,Gödel's β function,PlanetMath,Gödel’s beta function,http://planetmath.org/godelsbetafunction,yes
+Q5627777,Gδ space,π-Base,Gδ space,https://topology.pi-base.org/properties/P000132,yes
 Q56292378,Transseries,nLab,transseries,https://ncatlab.org/nlab/show/transseries,yes
 Q56296592,Coulomb gauge,nLab,Coulomb gauge,https://ncatlab.org/nlab/show/Coulomb+gauge,yes
 Q56296629,Modular discriminant,PlanetMath,modular discriminant,http://planetmath.org/modulardiscriminant,yes
@@ -6929,6 +7024,7 @@ Q5638112,Hadwiger's theorem,nLab,Hadwiger's theorem,https://ncatlab.org/nlab/sho
 Q5638159,Haefliger structure,nLab,Haefliger structure,https://ncatlab.org/nlab/show/Haefliger+structure,yes
 Q5638886,Hahn embedding theorem,Mathlib,Hahn embedding theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/HahnSeries/HahnEmbedding.html#hahnEmbedding_isOrderedAddMonoid,yes
 Q5638887,Hahn series,nLab,Hahn series,https://ncatlab.org/nlab/show/Hahn+series,yes
+Q5641600,Half-disk topology,π-Base,Half-disc topology,https://topology.pi-base.org/spaces/S000070,yes
 Q5642657,Hall algebra,nLab,Hall algebra,https://ncatlab.org/nlab/show/Hall+algebra,yes
 Q5645293,Hamiltonian,nLab,Hamiltonian,https://ncatlab.org/nlab/show/Hamiltonian,yes
 Q564835,Distribution (differential geometry),PlanetMath,distribution,http://planetmath.org/distribution1,yes
@@ -6948,6 +7044,7 @@ Q567083,Annihilator (ring theory),PlanetMath,annihilator,http://planetmath.org/a
 Q567544,Anomalous diffusion,nLab,anomalous diffusion,https://ncatlab.org/nlab/show/anomalous+diffusion,yes
 Q567560,Anomaly (physics),nLab,quantum anomaly,https://ncatlab.org/nlab/show/quantum+anomaly,yes
 Q5684591,Hawaiian earring,nLab,Hawaiian earring space,https://ncatlab.org/nlab/show/Hawaiian+earring+space,yes
+Q5684591,Hawaiian earring,π-Base,Infinite earring,https://topology.pi-base.org/spaces/S000201,yes
 Q568683,age,nLab,age,https://ncatlab.org/nlab/show/age,yes
 Q568687,trivial group,nLab,trivial group,https://ncatlab.org/nlab/show/trivial+group,yes
 Q568855,helicity,nLab,helicity,https://ncatlab.org/nlab/show/helicity,yes
@@ -6961,6 +7058,7 @@ Q5695923,Ring of fractions,PlanetMath,total ring of fractions,http://planetmath.
 Q5697095,anticommutator,nLab,anti-commutator,https://ncatlab.org/nlab/show/anti-commutator,yes
 Q5699084,Height of a polynomial,PlanetMath,height of a polynomial,http://planetmath.org/heightofapolynomial,yes
 Q570779,Vieta's formulas,Mathlib,Vieta's formulas,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Polynomial/Vieta.html#Multiset.prod_X_add_C_eq_sum_esymm,yes
+Q5709145,Helly space,π-Base,Helly space,https://topology.pi-base.org/spaces/S000105,yes
 Q5709171,Helly–Bray theorem,PlanetMath,Helly-Bray theorem,http://planetmath.org/hellybraytheorem,yes
 Q571124,simple group,Chicago,simple group,https://mathgloss.github.io/MathGloss/chicago/simple_group,yes
 Q571124,simple group,Mathlib,simple group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Subgroup/Simple.html#IsSimpleGroup,yes
@@ -6968,6 +7066,7 @@ Q571124,simple group,nLab,simple group,https://ncatlab.org/nlab/show/simple+grou
 Q571124,simple group,PlanetMath,simple group,http://planetmath.org/simplegroup,yes
 Q5711485,hemicompact space,nLab,hemicompact space,https://ncatlab.org/nlab/show/hemicompact+space,yes
 Q5711485,hemicompact space,PlanetMath,hemicompact space,http://planetmath.org/hemicompactspace,yes
+Q5711485,hemicompact space,π-Base,Hemicompact,https://topology.pi-base.org/properties/P000111,yes
 Q571787,near-field,nLab,near-field,https://ncatlab.org/nlab/show/near-field,yes
 Q572090,Toda lattice,nLab,Toda lattice,https://ncatlab.org/nlab/show/Toda+lattice,yes
 Q573509,Taxicab geometry,PlanetMath,city-block metric,http://planetmath.org/cityblockmetric,yes
@@ -7036,6 +7135,7 @@ Q582271,noetherian ring,nLab,noetherian ring,https://ncatlab.org/nlab/show/noeth
 Q582271,noetherian ring,PlanetMath,noetherian ring,http://planetmath.org/noetherianring,yes
 Q583034,locally compact space,nLab,locally compact topological space,https://ncatlab.org/nlab/show/locally+compact+topological+space,yes
 Q583034,locally compact space,PlanetMath,locally compact,http://planetmath.org/locallycompact,yes
+Q583034,locally compact space,π-Base,Locally compact,https://topology.pi-base.org/properties/P000130,yes
 Q583147,Sard's theorem,nLab,Sard's theorem,https://ncatlab.org/nlab/show/Sard%27s+theorem,yes
 Q583147,Sard's theorem,PlanetMath,Sard’s theorem,http://planetmath.org/sardstheorem1,yes
 Q583147,Sard's theorem,PlanetMath,Sard’s theorem,http://planetmath.org/sardstheorem,no
@@ -7075,6 +7175,7 @@ Q5900529,Hopfian group,nLab,Hopfian group,https://ncatlab.org/nlab/show/Hopfian+
 Q5900529,Hopfian group,PlanetMath,Hopfian group,http://planetmath.org/hopfiangroup,yes
 Q590554,noetherian topological space,nLab,noetherian topological space,https://ncatlab.org/nlab/show/noetherian+topological+space,yes
 Q590554,noetherian topological space,PlanetMath,Noetherian topological space,http://planetmath.org/noetheriantopologicalspace,yes
+Q590554,noetherian topological space,π-Base,Noetherian,https://topology.pi-base.org/properties/P000208,yes
 Q5906080,horseshoe lemma,nLab,horseshoe lemma,https://ncatlab.org/nlab/show/horseshoe+lemma,yes
 Q59090,Bra–ket notation,nLab,bra-ket,https://ncatlab.org/nlab/show/bra-ket,yes
 Q59115,Philosophy of science,nLab,philosophy of science,https://ncatlab.org/nlab/show/philosophy+of+science,yes
@@ -7179,6 +7280,7 @@ Q602136,coding theory,nLab,coding theory,https://ncatlab.org/nlab/show/coding+th
 Q602556,D meson,nLab,D-meson,https://ncatlab.org/nlab/show/D-meson,yes
 Q602886,Π-calculus,nLab,pi-calculus,https://ncatlab.org/nlab/show/pi-calculus,yes
 Q6029713,Infinitary logic,nLab,infinitary logic,https://ncatlab.org/nlab/show/infinitary+logic,yes
+Q6029835,Infinite broom,π-Base,Infinite broom,https://topology.pi-base.org/spaces/S000116,yes
 Q60301,Grassmann number,PlanetMath,supernumber,http://planetmath.org/supernumber,yes
 Q6031458,Infraparticle,nLab,infraparticle,https://ncatlab.org/nlab/show/infraparticle,yes
 Q603198,Matrix mechanics,nLab,matrix mechanics,https://ncatlab.org/nlab/show/matrix+mechanics,yes
@@ -7192,6 +7294,7 @@ Q6034324,Injective hull,PlanetMath,injective hull,http://planetmath.org/injectiv
 Q60367,modular invariance,nLab,modular invariance,https://ncatlab.org/nlab/show/modular+invariance,yes
 Q603880,finite field,nLab,finite field,https://ncatlab.org/nlab/show/finite+field,yes
 Q603880,finite field,PlanetMath,finite field,http://planetmath.org/finitefield,yes
+Q6042581,Integer broom topology,π-Base,Integer broom,https://topology.pi-base.org/spaces/S000118,yes
 Q6046889,Interleave sequence,PlanetMath,interleave sequence,http://planetmath.org/interleavesequence,yes
 Q6047782,internal category,Context,internal category,https://emilyriehl.github.io/files/context.pdf#page=107,yes
 Q6047782,internal category,nLab,internal category,https://ncatlab.org/nlab/show/internal+category,yes
@@ -7269,6 +7372,7 @@ Q616608,Number field,nLab,number field,https://ncatlab.org/nlab/show/number+fiel
 Q616608,Number field,PlanetMath,number field,http://planetmath.org/numberfield,yes
 Q616653,Cantor space,nLab,Cantor space,https://ncatlab.org/nlab/show/Cantor+space,yes
 Q616653,Cantor space,PlanetMath,Cantor space,http://planetmath.org/cantorspace,yes
+Q616653,Cantor space,π-Base,Cantor space 2^ω,https://topology.pi-base.org/spaces/S000026,yes
 Q617295,nondeterministic finite automaton,Mathlib,NFA,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/NFA.html#NFA,yes
 Q617295,nondeterministic finite automaton,PlanetMath,non-deterministic finite automaton,http://planetmath.org/nondeterministicfiniteautomaton,yes
 Q617417,Isoperimetric inequality,PlanetMath,isoperimetric inequality,http://planetmath.org/isoperimetricinequality,yes
@@ -7374,6 +7478,7 @@ Q630426,Geometric quantization,nLab,geometric quantization,https://ncatlab.org/n
 Q631614,Lamb shift,nLab,Lamb shift,https://ncatlab.org/nlab/show/Lamb+shift,yes
 Q63197244,6-sphere,nLab,6-sphere,https://ncatlab.org/nlab/show/6-sphere,yes
 Q6322883,K-topology,nLab,K-topology,https://ncatlab.org/nlab/show/K-topology,yes
+Q6322883,K-topology,π-Base,Smirnov's deleted sequence topology,https://topology.pi-base.org/spaces/S000056,yes
 Q632521,affine Lie algebra,nLab,affine Lie algebra,https://ncatlab.org/nlab/show/affine+Lie+algebra,yes
 Q632546,Bertrand's postulate,Mathlib,Bertrand's postulate,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Bertrand.html#Nat.bertrand,yes
 Q632546,Bertrand's postulate,nLab,Bertrand's postulate,https://ncatlab.org/nlab/show/Bertrand%27s+postulate,yes
@@ -7382,6 +7487,7 @@ Q632814,Riemannian manifold,PlanetMath,Riemannian manifold,http://planetmath.org
 Q6331703,KK-theory,nLab,KK-theory,https://ncatlab.org/nlab/show/KK-theory,yes
 Q6332335,KK thesis,nLab,KK principle,https://ncatlab.org/nlab/show/KK+principle,yes
 Q633815,real projective plane,nLab,real projective plane,https://ncatlab.org/nlab/show/real+projective+plane,yes
+Q633815,real projective plane,π-Base,Real projective plane ℝP^2,https://topology.pi-base.org/spaces/S000168,yes
 Q633824,Born-Oppenheimer approximation,nLab,Born-Oppenheimer approximation,https://ncatlab.org/nlab/show/Born-Oppenheimer+approximation,yes
 Q63385842,topological T-duality,nLab,topological T-duality,https://ncatlab.org/nlab/show/topological+T-duality,yes
 Q633958,Permutable prime,PlanetMath,permutable prime,http://planetmath.org/permutableprime,yes
@@ -7417,6 +7523,7 @@ Q6402652,Khovanov homology,nLab,Khovanov homology,https://ncatlab.org/nlab/show/
 Q6407804,Killing tensor,nLab,Killing tensor,https://ncatlab.org/nlab/show/Killing+tensor,yes
 Q6407805,Killing spinor,nLab,Killing spinor,https://ncatlab.org/nlab/show/Killing+spinor,yes
 Q6420195,Klein quadric,nLab,Klein quadric,https://ncatlab.org/nlab/show/Klein+quadric,yes
+Q642105,Arens–Fort space,π-Base,Arens-Fort Space,https://topology.pi-base.org/spaces/S000023,yes
 Q6421354,Kloosterman sum,PlanetMath,Kloosterman sum,http://planetmath.org/kloostermansum,yes
 Q64224457,Skolemization,PlanetMath,Skolemization,http://planetmath.org/skolemization,yes
 Q6422663,Knizhnik–Zamolodchikov equations,nLab,Knizhnik-Zamolodchikov equation,https://ncatlab.org/nlab/show/Knizhnik-Zamolodchikov+equation,yes
@@ -7528,6 +7635,7 @@ Q652941,hermitian matrix,nLab,hermitian matrix,https://ncatlab.org/nlab/show/her
 Q652941,hermitian matrix,PlanetMath,Hermitian matrix,http://planetmath.org/hermitianmatrix,yes
 Q653242,QR decomposition,nLab,QR decomposition,https://ncatlab.org/nlab/show/QR+decomposition,yes
 Q653242,QR decomposition,PlanetMath,QR decomposition,http://planetmath.org/qrdecomposition,yes
+Q6537714,Lexicographic order topology on the unit square,π-Base,"Lexicographically ordered unit square [0,1]^2",https://topology.pi-base.org/spaces/S000041,yes
 Q653850,probability amplitude,nLab,probability amplitude,https://ncatlab.org/nlab/show/probability+amplitude,yes
 Q654081,Spin network,nLab,spin network,https://ncatlab.org/nlab/show/spin+network,yes
 Q6543306,Lichnerowicz formula,nLab,Lichnerowicz formula,https://ncatlab.org/nlab/show/Lichnerowicz+formula,yes
@@ -7539,6 +7647,7 @@ Q6543824,Lie groupoid,nLab,Lie groupoid,https://ncatlab.org/nlab/show/Lie+groupo
 Q6543824,Lie groupoid,PlanetMath,Lie groupoid,http://planetmath.org/liegroupoid,yes
 Q6549441,Limit comparison test,PlanetMath,limit comparison test,http://planetmath.org/limitcomparisontest,yes
 Q6549451,Limit point compact,nLab,limit point compact space,https://ncatlab.org/nlab/show/limit+point+compact+space,yes
+Q6549451,Limit point compact,π-Base,Weakly countably compact,https://topology.pi-base.org/properties/P000021,yes
 Q6549544,limited principle of omniscience,nLab,limited principle of omniscience,https://ncatlab.org/nlab/show/limited+principle+of+omniscience,yes
 Q655275,Cusp (singularity),nLab,cusp,https://ncatlab.org/nlab/show/cusp,yes
 Q6553407,linear algebraic group,nLab,linear algebraic group,https://ncatlab.org/nlab/show/linear+algebraic+group,yes
@@ -7625,12 +7734,14 @@ Q6664609,localization of a module,nLab,localization of a module,https://ncatlab.
 Q6664609,localization of a module,PlanetMath,localization of a module,http://planetmath.org/localizationofamodule,yes
 Q6664610,localization of a category,nLab,localization of a category,https://ncatlab.org/nlab/show/localization+of+a+category,yes
 Q6664613,Localization of a topological space,nLab,localization of a space,https://ncatlab.org/nlab/show/localization+of+a+space,yes
+Q6664659,Locally Hausdorff space,π-Base,Locally Hausdorff,https://topology.pi-base.org/properties/P000084,yes
 Q6664671,Locally compact quantum group,PlanetMath,locally compact quantum group,http://planetmath.org/locallycompactquantumgroup,yes
 Q6664673,Locally cyclic group,PlanetMath,locally cyclic group,http://planetmath.org/locallycyclicgroup,yes
 Q6664682,Locally finite group,PlanetMath,locally finite group,http://planetmath.org/locallyfinitegroup,yes
 Q6664687,Locally finite poset,PlanetMath,locally finite poset,http://planetmath.org/locallyfiniteposet,yes
 Q6664699,Locally free sheaf,PlanetMath,locally free,http://planetmath.org/locallyfree,yes
 Q6664703,Locally simply connected space,PlanetMath,locally simply connected,http://planetmath.org/locallysimplyconnected,yes
+Q6664703,Locally simply connected space,π-Base,Locally simply connected,https://topology.pi-base.org/properties/P000230,yes
 Q6666857,Log structure,nLab,logarithmic geometry,https://ncatlab.org/nlab/show/logarithmic+geometry,yes
 Q6667306,Logarithmic convolution,PlanetMath,logarithmic convolution,http://planetmath.org/logarithmicconvolution,yes
 Q6667502,Logical framework,nLab,logical framework,https://ncatlab.org/nlab/show/logical+framework,yes
@@ -7641,6 +7752,7 @@ Q66707394,Countably infinite,Mathlib,Countably infinite,https://leanprover-commu
 Q66707394,Countably infinite,nLab,countable,https://ncatlab.org/nlab/show/countable,yes
 Q66707394,Countably infinite,nLab,countable set,https://ncatlab.org/nlab/show/countable+set,no
 Q66707394,Countably infinite,PlanetMath,countable,http://planetmath.org/countable,yes
+Q66707394,Countably infinite,π-Base,Countable,https://topology.pi-base.org/properties/P000057,yes
 Q6675827,loop group,nLab,loop group,https://ncatlab.org/nlab/show/loop+group,yes
 Q66809604,Reduced row echelon form,PlanetMath,reduced row echelon form,http://planetmath.org/reducedrowechelonform,yes
 Q668113,Hexahedron,PlanetMath,hexahedron,http://planetmath.org/hexahedron,yes
@@ -7722,12 +7834,14 @@ Q679903,Magma (algebra),PlanetMath,groupoid,http://planetmath.org/groupoid,yes
 Q680081,Separable space,nLab,separable space,https://ncatlab.org/nlab/show/separable+space,yes
 Q680081,Separable space,PlanetMath,separable space,http://planetmath.org/separablespace,yes
 Q680081,Separable space,PlanetMath,separable,http://planetmath.org/separable,no
+Q680081,Separable space,π-Base,Separable,https://topology.pi-base.org/properties/P000026,yes
 Q6803696,Meaning and Necessity,nLab,Meaning and Necessity,https://ncatlab.org/nlab/show/Meaning+and+Necessity,yes
 Q6813106,Mellin inversion theorem,Mathlib,Mellin inversion theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/MellinInversion.html#mellinInv_mellin_eq,yes
 Q6822327,metabelian group,nLab,metabelian group,https://ncatlab.org/nlab/show/metabelian+group,yes
 Q6822327,metabelian group,PlanetMath,metabelian group,http://planetmath.org/metabeliangroup,yes
 Q6822437,metacompact space,nLab,metacompact space,https://ncatlab.org/nlab/show/metacompact+space,yes
 Q6822437,metacompact space,PlanetMath,metacompact,http://planetmath.org/metacompact,yes
+Q6822437,metacompact space,π-Base,Metacompact,https://topology.pi-base.org/properties/P000031,yes
 Q6822469,Metacyclic group,PlanetMath,metacyclic group,http://planetmath.org/metacyclicgroup,yes
 Q6822975,Metamath,nLab,Metamath,https://ncatlab.org/nlab/show/Metamath,yes
 Q6823154,metaplectic structure,nLab,metaplectic structure,https://ncatlab.org/nlab/show/metaplectic+structure,yes
@@ -7756,11 +7870,13 @@ Q6901642,monoidal functor,nLab,monoidal functor,https://ncatlab.org/nlab/show/mo
 Q6901644,Monoidal natural transformation,nLab,monoidal natural transformation,https://ncatlab.org/nlab/show/monoidal+natural+transformation,yes
 Q6901645,Monoidal monad,nLab,monoidal monad,https://ncatlab.org/nlab/show/monoidal+monad,yes
 Q6902008,Monothetic group,nLab,topologically cyclic group,https://ncatlab.org/nlab/show/topologically+cyclic+group,yes
+Q6902034,Monotonically normal space,π-Base,Monotonically normal,https://topology.pi-base.org/properties/P000109,yes
 Q6902035,Non-negative responsiveness,PlanetMath,monotonicity criterion,http://planetmath.org/monotonicitycriterion,yes
 Q6902593,Monsky–Washnitzer cohomology,nLab,Monsky-Washnitzer cohomology,https://ncatlab.org/nlab/show/Monsky-Washnitzer+cohomology,yes
 Q690494,Homoclinic orbit,PlanetMath,homoclinic,http://planetmath.org/homoclinic,yes
 Q6906125,Montonen–Olive duality,nLab,electric-magnetic duality,https://ncatlab.org/nlab/show/electric-magnetic+duality,yes
 Q6906971,monus,nLab,monus,https://ncatlab.org/nlab/show/monus,yes
+Q6908267,Moore space (topology),π-Base,Moore space,https://topology.pi-base.org/properties/P000113,yes
 Q6909307,Morava K-theory,nLab,Morava K-theory,https://ncatlab.org/nlab/show/Morava+K-theory,yes
 Q6912366,Morita equivalence,nLab,Morita equivalence,https://ncatlab.org/nlab/show/Morita+equivalence,yes
 Q6912366,Morita equivalence,PlanetMath,Morita equivalence,http://planetmath.org/moritaequivalence,yes
@@ -7791,6 +7907,7 @@ Q697181,Riemann integral,Chicago,Riemann integrable,https://mathgloss.github.io/
 Q697181,Riemann integral,nLab,Riemann integration,https://ncatlab.org/nlab/show/Riemann+integration,yes
 Q697181,Riemann integral,PlanetMath,Riemann integral,http://planetmath.org/riemannintegral,yes
 Q6980740,Natural numbers object,nLab,natural numbers object,https://ncatlab.org/nlab/show/natural+numbers+object,yes
+Q6997817,Nested interval topology,π-Base,Nested interval topology,https://topology.pi-base.org/spaces/S000044,yes
 Q7017933,inverse,BCT,inverse,https://arxiv.org/pdf/1612.09375#page=20,yes
 Q7017933,inverse,nLab,inverse,https://ncatlab.org/nlab/show/inverse,yes
 Q7031665,Niemeier lattice,nLab,Niemeier lattice,https://ncatlab.org/nlab/show/Niemeier+lattice,yes
@@ -7829,6 +7946,7 @@ Q7106411,Oscillation (mathematics),nLab,oscillation,https://ncatlab.org/nlab/sho
 Q7106417,Oscillator representation,nLab,metaplectic representation,https://ncatlab.org/nlab/show/metaplectic+representation,yes
 Q7106440,Osculating curve,PlanetMath,osculating curve,http://planetmath.org/osculatingcurve,yes
 Q7113620,Overdispersion,PlanetMath,overdispersion,http://planetmath.org/overdispersion,yes
+Q7113765,Overlapping interval topology,π-Base,Overlapping interval topology,https://topology.pi-base.org/spaces/S000045,yes
 Q7116911,P-adic Hodge theory,nLab,p-adic Hodge theory,https://ncatlab.org/nlab/show/p-adic+Hodge+theory,yes
 Q7116914,p-adic Teichmüller theory,nLab,p-adic Teichmüller theory,https://ncatlab.org/nlab/show/p-adic+Teichm%C3%BCller+theory,yes
 Q7116918,P-adic modular form,nLab,p-adic modular form,https://ncatlab.org/nlab/show/p-adic+modular+form,yes
@@ -7981,8 +8099,10 @@ Q7253243,Prym variety,nLab,Prym variety,https://ncatlab.org/nlab/show/Prym+varie
 Q7254426,pseudo-abelian category,nLab,Karoubian category,https://ncatlab.org/nlab/show/Karoubian+category,yes
 Q7254439,Pseudo-order,nLab,pseudo-order,https://ncatlab.org/nlab/show/pseudo-order,yes
 Q7254653,pseudocircle,nLab,pseudocircle,https://ncatlab.org/nlab/show/pseudocircle,yes
+Q7254653,pseudocircle,π-Base,Pseudocircle,https://topology.pi-base.org/spaces/S000213,yes
 Q7254693,Pseudoconvexity,PlanetMath,pseudoconvex,http://planetmath.org/pseudoconvex,yes
 Q7254693,Pseudoconvexity,PlanetMath,Levi pseudoconvex,http://planetmath.org/levipseudoconvex,no
+Q7255183,Pseudonormal space,π-Base,Pseudonormal,https://topology.pi-base.org/properties/P000165,yes
 Q7255474,Pseudorandom generator,PlanetMath,pseudorandom generator,http://planetmath.org/pseudorandomgenerator,yes
 Q7258945,Pugh's closing lemma,PlanetMath,Pugh’s closing lemma,http://planetmath.org/pughsclosinglemma,yes
 Q725939,Solid of revolution,PlanetMath,solid of revolution,http://planetmath.org/solidofrevolution,yes
@@ -8061,12 +8181,14 @@ Q7293308,Rankin–Selberg method,nLab,Rankin-Selberg method,https://ncatlab.org/
 Q729359,Hadamard three-circle theorem,PlanetMath,Hadamard three-circle theorem,http://planetmath.org/hadamardthreecircletheorem,yes
 Q729471,Cantor's diagonal argument,PlanetMath,Cantor’s diagonal argument,http://planetmath.org/cantorsdiagonalargument,yes
 Q729523,Geometric distribution,PlanetMath,geometric distribution,http://planetmath.org/geometricdistribution,yes
+Q7295781,Rational sequence topology,π-Base,Rational sequence topology,https://topology.pi-base.org/spaces/S000057,yes
 Q7295782,Rational set,PlanetMath,rational set,http://planetmath.org/rationalset,yes
 Q7296445,Ravenel conjectures,nLab,telescope conjecture,https://ncatlab.org/nlab/show/telescope+conjecture,yes
 Q7296445,Ravenel conjectures,nLab,Ravenel's conjectures,https://ncatlab.org/nlab/show/Ravenel%27s+conjectures,no
 Q7301156,Real form,nLab,real form,https://ncatlab.org/nlab/show/real+form,yes
 Q7301156,Real form,PlanetMath,real form,http://planetmath.org/realform,yes
 Q7301171,Real structure,nLab,real structure,https://ncatlab.org/nlab/show/real+structure,yes
+Q7301190,Realcompact space,π-Base,Realcompact,https://topology.pi-base.org/properties/P000162,yes
 Q730222,Ham sandwich theorem,PlanetMath,ham sandwich theorem,http://planetmath.org/hamsandwichtheorem,yes
 Q7302492,Reciprocity law,nLab,reciprocity law,https://ncatlab.org/nlab/show/reciprocity+law,yes
 Q7303259,Recurrent point,PlanetMath,recurrent point,http://planetmath.org/recurrentpoint,yes
@@ -8205,6 +8327,7 @@ Q7448760,Selmer group,PlanetMath,Selmer group,http://planetmath.org/selmergroup,
 Q7449309,Semi-local ring,PlanetMath,semi-local ring,http://planetmath.org/semilocalring,yes
 Q7449310,Semi-locally simply connected,Chicago,semi locally simply connected,https://mathgloss.github.io/MathGloss/chicago/semi-locally_simply_connected,yes
 Q7449310,Semi-locally simply connected,PlanetMath,semilocally simply connected,http://planetmath.org/semilocallysimplyconnected,yes
+Q7449310,Semi-locally simply connected,π-Base,Semilocally simply connected,https://topology.pi-base.org/properties/P000229,yes
 Q7449354,semialgebraic set,nLab,semialgebraic set,https://ncatlab.org/nlab/show/semialgebraic+set,yes
 Q7449354,semialgebraic set,PlanetMath,semialgebraic set,http://planetmath.org/semialgebraicset,yes
 Q7449422,Semigroup with involution,PlanetMath,semigroup with involution,http://planetmath.org/semigroupwithinvolution,yes
@@ -8250,6 +8373,7 @@ Q749773,Menger sponge,PlanetMath,Menger sponge,http://planetmath.org/mengerspong
 Q749893,Continuation-passing style,nLab,continuation-passing style,https://ncatlab.org/nlab/show/continuation-passing+style,yes
 Q750099,Iwasawa decomposition,nLab,Iwasawa decomposition,https://ncatlab.org/nlab/show/Iwasawa+decomposition,yes
 Q750099,Iwasawa decomposition,PlanetMath,Iwasawa decomposition,http://planetmath.org/iwasawadecomposition,yes
+Q7504155,Shrinking space,π-Base,Shrinking,https://topology.pi-base.org/properties/P000193,yes
 Q750432,Differential of a function,PlanetMath,total differential,http://planetmath.org/totaldifferential,yes
 Q751048,dual number,nLab,dual number,https://ncatlab.org/nlab/show/dual+number,yes
 Q7510567,Siegel modular form,nLab,Siegel modular form,https://ncatlab.org/nlab/show/Siegel+modular+form,yes
@@ -8335,6 +8459,7 @@ Q7574878,Special values of L-functions,nLab,special values of L-functions,https:
 Q7575173,Spectral network,nLab,spectral network,https://ncatlab.org/nlab/show/spectral+network,yes
 Q7575210,Spectral space,nLab,coherent space,https://ncatlab.org/nlab/show/coherent+space,yes
 Q7575210,Spectral space,PlanetMath,spectral space,http://planetmath.org/spectralspace,yes
+Q7575210,Spectral space,π-Base,Spectral,https://topology.pi-base.org/properties/P000075,yes
 Q7575269,Spectrum (topology),nLab,spectrum,https://ncatlab.org/nlab/show/spectrum,yes
 Q7575269,Spectrum (topology),nLab,Spectrum,https://ncatlab.org/nlab/show/Spectrum,no
 Q7576231,Spencer cohomology,nLab,Spencer cohomology,https://ncatlab.org/nlab/show/Spencer+cohomology,yes
@@ -8345,6 +8470,7 @@ Q7576710,Spherical mean,PlanetMath,spherical mean,http://planetmath.org/spherica
 Q7577346,Spin(7)-manifold,nLab,Spin(7) manifold,https://ncatlab.org/nlab/show/Spin%287%29+manifold,yes
 Q7577346,Spin(7)-manifold,nLab,Spin(7),https://ncatlab.org/nlab/show/Spin%287%29,no
 Q7577418,spin structure,nLab,spin structure,https://ncatlab.org/nlab/show/spin+structure,yes
+Q7578693,Split interval,π-Base,Double arrow space,https://topology.pi-base.org/spaces/S000093,yes
 Q7578720,Split supersymmetry,nLab,split supersymmetry,https://ncatlab.org/nlab/show/split+supersymmetry,yes
 Q7578745,Splitting principle,nLab,splitting principle,https://ncatlab.org/nlab/show/splitting+principle,yes
 Q7580874,Springer correspondence,nLab,Springer correspondence,https://ncatlab.org/nlab/show/Springer+correspondence,yes
@@ -8559,6 +8685,7 @@ Q782566,automorphism,Context,automorphism,https://emilyriehl.github.io/files/con
 Q782566,automorphism,nLab,automorphism,https://ncatlab.org/nlab/show/automorphism,yes
 Q7825777,Toric code,nLab,toric code,https://ncatlab.org/nlab/show/toric+code,yes
 Q78265144,hyperbolic plane,nLab,hyperbolic plane,https://ncatlab.org/nlab/show/hyperbolic+plane,yes
+Q7826673,Toronto space,π-Base,Toronto,https://topology.pi-base.org/properties/P000219,yes
 Q78271410,cochain complex,nLab,cochain complex,https://ncatlab.org/nlab/show/cochain+complex,yes
 Q7827200,torsion-free module,Chicago,torsion free module,https://mathgloss.github.io/MathGloss/chicago/torsion_free_module,yes
 Q7827200,torsion-free module,nLab,torsion-free module,https://ncatlab.org/nlab/show/torsion-free+module,yes
@@ -8616,6 +8743,7 @@ Q7877856,Picard–Fuchs equation,nLab,Picard-Fuchs equation,https://ncatlab.org/
 Q7879936,Clifford module,nLab,Clifford module,https://ncatlab.org/nlab/show/Clifford+module,yes
 Q788009,Autonomous system (mathematics),PlanetMath,autonomous system,http://planetmath.org/autonomoussystem,yes
 Q7880520,Ultraconnected space,PlanetMath,ultraconnected space,http://planetmath.org/ultraconnectedspace,yes
+Q7880520,Ultraconnected space,π-Base,Ultraconnected,https://topology.pi-base.org/properties/P000040,yes
 Q7880722,Weak* operator topology,nLab,ultraweak topology,https://ncatlab.org/nlab/show/ultraweak+topology,yes
 Q7881229,Material conditional,PlanetMath,implication,http://planetmath.org/implication,yes
 Q7881385,umbral moonshine,nLab,umbral moonshine,https://ncatlab.org/nlab/show/umbral+moonshine,yes
@@ -8667,10 +8795,12 @@ Q7963169,Wallman compactification,nLab,Wallman compactification,https://ncatlab.
 Q797428,BaBar experiment,nLab,BaBar experiment,https://ncatlab.org/nlab/show/BaBar+experiment,yes
 Q7975304,Wave front set,nLab,wavefront set,https://ncatlab.org/nlab/show/wavefront+set,yes
 Q7977932,weak Hausdorff space,Chicago,weak Hausdorff,https://mathgloss.github.io/MathGloss/chicago/weak_Hausdorff,yes
+Q7977932,weak Hausdorff space,π-Base,Weak Hausdorff,https://topology.pi-base.org/properties/P000143,yes
 Q7977933,Weak Hopf algebra,PlanetMath,weak Hopf algebra,http://planetmath.org/weakhopfalgebra,yes
 Q7977954,Weak inverse,nLab,weak inverse,https://ncatlab.org/nlab/show/weak+inverse,yes
 Q7977967,weak topology,nLab,weak topology,https://ncatlab.org/nlab/show/weak+topology,yes
 Q7977967,weak topology,PlanetMath,weak-* topology,http://planetmath.org/weaktopology,yes
+Q7977980,Weakly contractible space,π-Base,Weakly contractible,https://topology.pi-base.org/properties/P000242,yes
 Q7979826,Weierstrass product inequality,PlanetMath,Weierstrass product inequality,http://planetmath.org/weierstrassproductinequality,yes
 Q7979858,Weight (representation theory),nLab,weight,https://ncatlab.org/nlab/show/weight,yes
 Q7979858,Weight (representation theory),PlanetMath,weight (Lie algebras),http://planetmath.org/weightliealgebras,yes
@@ -8702,6 +8832,7 @@ Q8028565,Witten conjecture,nLab,Witten conjecture,https://ncatlab.org/nlab/show/
 Q8031858,Wonderful compactification,nLab,wonderful compactification,https://ncatlab.org/nlab/show/wonderful+compactification,yes
 Q803531,Quadratic integer,Chicago,quadratic integers,https://mathgloss.github.io/MathGloss/chicago/quadratic_integers,yes
 Q803931,property of Baire,Chicago,Baire property,https://mathgloss.github.io/MathGloss/chicago/Baire_property,yes
+Q803936,Baire space (set theory),π-Base,Irrational numbers ℝ∖ℚ,https://topology.pi-base.org/spaces/S000028,yes
 Q804316,Baker–Campbell–Hausdorff formula,PlanetMath,Baker-Campbell-Hausdorff formula(e),http://planetmath.org/bakercampbellhausdorffformulae,yes
 Q8045719,Y-homeomorphism,PlanetMath,y-homeomorphism,http://planetmath.org/yhomeomorphism,yes
 Q8045719,Y-homeomorphism,PlanetMath,crosscap slide,http://planetmath.org/crosscapslide,no
@@ -8855,6 +8986,7 @@ Q838611,Ball (mathematics),nLab,ball,https://ncatlab.org/nlab/show/ball,yes
 Q839490,Substructural logic,nLab,substructural logic,https://ncatlab.org/nlab/show/substructural+logic,yes
 Q839528,Hyperperfect number,PlanetMath,hyperperfect number,http://planetmath.org/hyperperfectnumber,yes
 Q839999,Moore plane,PlanetMath,Niemytzki plane,http://planetmath.org/niemytzkiplane,yes
+Q839999,Moore plane,π-Base,Niemytzki plane,https://topology.pi-base.org/spaces/S000074,yes
 Q840023,Nilpotent,Chicago,nilpotent,https://mathgloss.github.io/MathGloss/chicago/nilpotent,yes
 Q840023,Nilpotent,nLab,nilpotent element,https://ncatlab.org/nlab/show/nilpotent+element,yes
 Q840057,Decimal fraction,PlanetMath,decimal fraction,http://planetmath.org/decimalfraction,yes
@@ -9037,6 +9169,7 @@ Q859254,Substructure,Mathlib,substructure,https://leanprover-community.github.io
 Q859254,Substructure,PlanetMath,substructure,http://planetmath.org/substructure,yes
 Q859275,countably compact space,nLab,countably compact topological space,https://ncatlab.org/nlab/show/countably+compact+topological+space,yes
 Q859275,countably compact space,PlanetMath,countably compact,http://planetmath.org/countablycompact,yes
+Q859275,countably compact space,π-Base,Countably compact,https://topology.pi-base.org/properties/P000019,yes
 Q860609,Generating function,Chicago,ordinary generating function,https://mathgloss.github.io/MathGloss/chicago/ordinary_generating_function,yes
 Q860609,Generating function,nLab,generating function,https://ncatlab.org/nlab/show/generating+function,yes
 Q860611,International Congress of Mathematicians,nLab,ICM,https://ncatlab.org/nlab/show/ICM,yes
@@ -9091,6 +9224,7 @@ Q865811,Distribution (mathematics),nLab,distribution,https://ncatlab.org/nlab/sh
 Q865811,Distribution (mathematics),PlanetMath,distribution,http://planetmath.org/distribution,yes
 Q865967,Locally connected,nLab,locally connected topological space,https://ncatlab.org/nlab/show/locally+connected+topological+space,yes
 Q865967,Locally connected,PlanetMath,locally connected,http://planetmath.org/locallyconnected,yes
+Q865967,Locally connected,π-Base,Locally connected,https://topology.pi-base.org/properties/P000041,yes
 Q866099,stereographic projection,nLab,stereographic projection,https://ncatlab.org/nlab/show/stereographic+projection,yes
 Q866099,stereographic projection,PlanetMath,stereographic projection,http://planetmath.org/stereographicprojection,yes
 Q866116,Hahn–Banach theorem,Mathlib,Hahn-Banach theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/NormedSpace/HahnBanach/Extension.html#exists_extension_norm_eq,yes
@@ -9155,6 +9289,7 @@ Q877802,integral transform,nLab,integral transform,https://ncatlab.org/nlab/show
 Q877802,integral transform,PlanetMath,integral transform,http://planetmath.org/integraltransform,yes
 Q8778429,Sober space,nLab,sober topological space,https://ncatlab.org/nlab/show/sober+topological+space,yes
 Q8778429,Sober space,PlanetMath,sober space,http://planetmath.org/soberspace,yes
+Q8778429,Sober space,π-Base,Sober,https://topology.pi-base.org/properties/P000073,yes
 Q877945,recursive set,nLab,recursive set,https://ncatlab.org/nlab/show/recursive+set,yes
 Q877945,recursive set,nLab,computable set,https://ncatlab.org/nlab/show/computable+set,no
 Q877945,recursive set,PlanetMath,recursive set,http://planetmath.org/recursiveset,yes
@@ -9276,6 +9411,7 @@ Q91198359,Completion (metric space),Mathlib,completion,https://leanprover-commun
 Q912058,simply connected space,Chicago,simply connected,https://mathgloss.github.io/MathGloss/chicago/simply_connected,yes
 Q912058,simply connected space,nLab,simply connected space,https://ncatlab.org/nlab/show/simply+connected+space,yes
 Q912058,simply connected space,PlanetMath,simply connected,http://planetmath.org/simplyconnected,yes
+Q912058,simply connected space,π-Base,Simply connected,https://topology.pi-base.org/properties/P000200,yes
 Q912083,ideal class group,Mathlib,ideal class group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/ClassGroup/Basic.html#ClassGroup,yes
 Q912083,ideal class group,nLab,ideal class group,https://ncatlab.org/nlab/show/ideal+class+group,yes
 Q91251069,partial sum,nLab,partial sum,https://ncatlab.org/nlab/show/partial+sum,yes
@@ -9391,6 +9527,7 @@ Q925617,Wall–Sun–Sun prime,PlanetMath,Wall-Sun-Sun prime,http://planetmath.o
 Q926996,first-countable space,nLab,first-countable space,https://ncatlab.org/nlab/show/first-countable+space,yes
 Q926996,first-countable space,PlanetMath,first axiom of countability,http://planetmath.org/firstaxiomofcountability,yes
 Q926996,first-countable space,PlanetMath,first countable,http://planetmath.org/firstcountable,no
+Q926996,first-countable space,π-Base,First countable,https://topology.pi-base.org/properties/P000028,yes
 Q927051,Riemann mapping theorem,PlanetMath,Riemann mapping theorem,http://planetmath.org/riemannmappingtheorem,yes
 Q928481,Kempner series,PlanetMath,Kempner series,http://planetmath.org/kempnerseries,yes
 Q928884,Robinson arithmetic,nLab,Robinson arithmetic,https://ncatlab.org/nlab/show/Robinson+arithmetic,yes
@@ -9420,6 +9557,7 @@ Q935273,Semisimple group,PlanetMath,semisimple group,http://planetmath.org/semis
 Q935944,Free variables and bound variables,PlanetMath,free and bound variables,http://planetmath.org/freeandboundvariables,yes
 Q936155,Lindelöf space,nLab,Lindelöf topological space,https://ncatlab.org/nlab/show/Lindel%C3%B6f+topological+space,yes
 Q936155,Lindelöf space,PlanetMath,Lindelöf space,http://planetmath.org/lindelofspace,yes
+Q936155,Lindelöf space,π-Base,Lindelöf,https://topology.pi-base.org/properties/P000018,yes
 Q9363284,Riemann–Lebesgue lemma,Mathlib,Riemann-Lebesgue lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Fourier/RiemannLebesgueLemma.html#tendsto_integral_exp_inner_smul_cocompact,yes
 Q9363284,Riemann–Lebesgue lemma,PlanetMath,Riemann-Lebesgue lemma,http://planetmath.org/riemannlebesguelemma,yes
 Q936434,symplectic group,Mathlib,symplectic group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/SymplecticGroup.html#Matrix.symplecticGroup,yes
@@ -9504,6 +9642,7 @@ Q96373820,Bornology,Mathlib,Bornology,https://leanprover-community.github.io/mat
 Q96373948,Bridgeland stability condition,nLab,Bridgeland stability condition,https://ncatlab.org/nlab/show/Bridgeland+stability+condition,yes
 Q96375368,Algebraic complement,PlanetMath,topological complement,http://planetmath.org/topologicalcomplement,yes
 Q96377929,Finite game,PlanetMath,finite game,http://planetmath.org/finitegame,yes
+Q96378800,Fréchet–Urysohn space,π-Base,Fréchet Urysohn,https://topology.pi-base.org/properties/P000080,yes
 Q96379141,Gelfand–Fuks cohomology,nLab,Gelfand-Fuks cohomology,https://ncatlab.org/nlab/show/Gelfand-Fuks+cohomology,yes
 Q96382131,inductive tensor product,nLab,inductive tensor product,https://ncatlab.org/nlab/show/inductive+tensor+product,yes
 Q96385278,Kan–Thurston theorem,nLab,Kan-Thurston theorem,https://ncatlab.org/nlab/show/Kan-Thurston+theorem,yes
@@ -9525,6 +9664,7 @@ Q967972,Open mapping theorem (complex analysis),Mathlib,Open mapping theorem,htt
 Q968548,Hilbert's program,nLab,Hilbert's program,https://ncatlab.org/nlab/show/Hilbert%27s+program,yes
 Q970119,Paracompact space,nLab,paracompact topological space,https://ncatlab.org/nlab/show/paracompact+topological+space,yes
 Q970119,Paracompact space,PlanetMath,paracompact topological space,http://planetmath.org/paracompacttopologicalspace,yes
+Q970119,Paracompact space,π-Base,Paracompact,https://topology.pi-base.org/properties/P000030,yes
 Q970767,Generalized eigenvector,PlanetMath,generalized eigenvector,http://planetmath.org/generalizedeigenvector,yes
 Q971039,Discrete sine transform,PlanetMath,discrete sine transform,http://planetmath.org/discretesinetransform,yes
 Q97175856,Kato–Rellich theorem,PlanetMath,Kato-Rellich theorem,http://planetmath.org/katorellichtheorem,yes

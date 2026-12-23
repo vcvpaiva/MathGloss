@@ -63,6 +63,7 @@ SOURCE_NAME_ALIASES = {
     'mathlib': 'Mathlib',
     'nlab': 'nLab',
     'planetmath': 'PlanetMath',
+    'pibase': 'π-Base',
 }
 
 SOURCE_SUFFIXES = (
