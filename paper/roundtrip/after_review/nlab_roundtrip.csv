@@ -516,7 +516,7 @@ compactification,https://ncatlab.org/nlab/show/compactification,Q546145,Q546145,
 compactly generated topological space,https://ncatlab.org/nlab/show/compactly+generated+topological+space,Q1738274,Q1738274,yes,1,shared words,yes
 compactly supported cohomology,https://ncatlab.org/nlab/show/compactly+supported+cohomology,Q5141400,,,,,
 compactness theorem,https://ncatlab.org/nlab/show/compactness+theorem,Q1149458,Q1149458,yes,1,equal names,yes
-comparison theorem,https://ncatlab.org/nlab/show/comparison+theorem,Q5156040,Q5156040,yes,1,equal names,no
+comparison theorem,https://ncatlab.org/nlab/show/comparison+theorem,Q5156040,,,,,
 complemented lattice,https://ncatlab.org/nlab/show/complemented+lattice,Q5156434,Q5156434,yes,1,equal names,yes
 complete algebraic variety,https://ncatlab.org/nlab/show/complete+algebraic+variety,Q5156516,Q5156516,yes,1,corrected,yes
 complete Boolean algebra,https://ncatlab.org/nlab/show/complete+Boolean+algebra,Q5156447,Q5156447,yes,1,equal names,yes
@@ -2034,7 +2034,7 @@ preon,https://ncatlab.org/nlab/show/preon,Q1141611,Q1141611,yes,1,title lookup,y
 preorder,https://ncatlab.org/nlab/show/preorder,Q1425985,Q1425985,yes,1,title lookup,yes
 Presburger arithmetic,https://ncatlab.org/nlab/show/Presburger+arithmetic,Q956059,Q956059,yes,1,equal names,yes
 preserved limit,https://ncatlab.org/nlab/show/preserved+limit,Q140156619,,,,,
-preset,https://ncatlab.org/nlab/show/preset,Q4377407,Q4377407,yes,1,title lookup,no
+preset,https://ncatlab.org/nlab/show/preset,Q4377407,,,,,
 presheaf,https://ncatlab.org/nlab/show/presheaf,Q7241077,Q7241077,yes,1,equal names,yes
 presheaf with transfer,https://ncatlab.org/nlab/show/presheaf+with+transfer,Q55643322,,,,,
 pressure,https://ncatlab.org/nlab/show/pressure,Q39552,Q39552,yes,1,corrected,yes
@@ -2451,7 +2451,7 @@ snake lemma,https://ncatlab.org/nlab/show/snake+lemma,Q1064342,Q1064342,yes,2,eq
 SO(3),https://ncatlab.org/nlab/show/SO%283%29,Q1256500,Q1256500,yes,1,title lookup,yes
 sober topological space,https://ncatlab.org/nlab/show/sober+topological+space,Q8778429,Q8778429,yes,1,title lookup,yes
 Sobolev space,https://ncatlab.org/nlab/show/Sobolev+space,Q1501536,Q1501536,yes,1,equal names,yes
-socle,https://ncatlab.org/nlab/show/socle,Q7553048,Q7553048,yes,1,title lookup,no
+socle,https://ncatlab.org/nlab/show/socle,Q7553048,Q7553048,yes,1,corrected,no
 soft sheaf,https://ncatlab.org/nlab/show/soft+sheaf,Q130728922,Q130728922,yes,1,equal names,yes
 solenoid,https://ncatlab.org/nlab/show/solenoid,Q3489713,Q3489713,yes,1,equal names,yes
 solid torus,https://ncatlab.org/nlab/show/solid+torus,Q2039192,Q2039192,yes,1,equal names,yes
@@ -2700,7 +2700,7 @@ topological insulator,https://ncatlab.org/nlab/show/topological+insulator,Q14886
 topological K-theory,https://ncatlab.org/nlab/show/topological+K-theory,Q2111307,Q2111307,yes,2,equal names,no
 topological manifold,https://ncatlab.org/nlab/show/topological+manifold,Q2721559,Q2721559,yes,1,equal names,yes
 topological map,https://ncatlab.org/nlab/show/topological+map,Q573980,Q573980,yes,1,title lookup,yes
-topological modular form,https://ncatlab.org/nlab/show/topological+modular+form,Q7825037,Q7825037,yes,1,equal names,yes
+topological modular form,https://ncatlab.org/nlab/show/topological+modular+form,Q7825037,Q7825037,yes,2,equal names,yes
 topological monoid,https://ncatlab.org/nlab/show/topological+monoid,Q25098802,Q25098802,yes,1,equal names,yes
 topological order,https://ncatlab.org/nlab/show/topological+order,Q17165159,Q17165159,yes,2,title lookup,yes
 topological property,https://ncatlab.org/nlab/show/topological+property,Q625948,Q625948,yes,1,equal names,yes

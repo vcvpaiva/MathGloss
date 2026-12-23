@@ -7,7 +7,7 @@ Q1003025,formal power series,,,,,,,,,power series,https://leanprover-community.g
 Q1003136,Forcing (mathematics),,,,,,,,,,,forcing,https://ncatlab.org/nlab/show/forcing,forcing,http://planetmath.org/forcing
 Q1003162,simple Lie group,,,,,,,,,,,simple Lie group,https://ncatlab.org/nlab/show/simple+Lie+group,,
 Q1003225,Measure-preserving dynamical system,,,,,,,,,,,,,measure-preserving,http://planetmath.org/measurepreserving
-Q1006450,reductive group,,,,,,,,,,,reductive group,https://ncatlab.org/nlab/show/reductive+group,,
+Q1006450,reductive group,,,,,,,,,,,reductive group,https://ncatlab.org/nlab/show/reductive+group,reductive,http://planetmath.org/reductive
 Q1008566,Gauss–Lucas theorem,,,,,,,,,Gauss–Lucas theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Polynomial/GaussLucas.html#Polynomial.eq_centerMass_of_eval_derivative_eq_zero,,,Gauss–Lucas theorem,http://planetmath.org/gausslucastheorem
 Q100981463,de Broglie wavelength,,,,,,,,,,,de Broglie wavelength,https://ncatlab.org/nlab/show/de+Broglie+wavelength,,
 Q1010269,Burali-Forti paradox,,,,,,,,,,,Burali-Forti's paradox,https://ncatlab.org/nlab/show/Burali-Forti%27s+paradox,Burali-Forti paradox,http://planetmath.org/buralifortiparadox
@@ -66,7 +66,8 @@ Q1046232,Szemerédi's theorem,,,,,,,,,,,,,Szemerédi’s theorem,http://planetma
 Q1046291,topological group,topological group,https://arxiv.org/pdf/1612.09375#page=44,topological group,https://mathgloss.github.io/MathGloss/chicago/topological_group,,,,,topological group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/Group/Defs.html#IsTopologicalGroup,topological group,https://ncatlab.org/nlab/show/topological+group,topological group,http://planetmath.org/topologicalgroup
 Q1046569,Seven-segment display,,,,,,,,,,,,,seven-segment display,http://planetmath.org/sevensegmentdisplay
 Q1046711,Chebyshev function,,,,,,,,,,,,,Chebyshev functions,http://planetmath.org/chebyshevfunctions
-Q1047080,Differential form,,,,,,,,,,,differential form,https://ncatlab.org/nlab/show/differential+form,differential form,http://planetmath.org/differentialform
+Q1047000,Validity (logic),,,,,,,,,,,validity,https://ncatlab.org/nlab/show/validity,,
+Q1047080,Differential form,,,differential k form,https://mathgloss.github.io/MathGloss/chicago/differential_k-form,,,,,,,differential form,https://ncatlab.org/nlab/show/differential+form,differential form,http://planetmath.org/differentialform
 Q1047307,bundle,,,,,,,,,,,bundle,https://ncatlab.org/nlab/show/bundle,,
 Q1047475,Casimir element,,,,,,,,,,,Casimir operator,https://ncatlab.org/nlab/show/Casimir+operator,Casimir operator,http://planetmath.org/casimiroperator
 Q104752,Coprime integers,,,coprime,https://mathgloss.github.io/MathGloss/chicago/coprime,,,,,Coprime integers,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Coprime/Basic.html#IsCoprime,coprime integers,https://ncatlab.org/nlab/show/coprime+integers,mutually coprime,http://planetmath.org/mutuallycoprime
@@ -85,6 +86,7 @@ Q104841721,Jacobson–Morozov theorem,,,,,,,,,,,Jacobson-Morozov theorem,https:/
 Q104841945,Scattered space,,,,,,,,,,,scattered space,https://ncatlab.org/nlab/show/scattered+space,scattered space,http://planetmath.org/scatteredspace
 Q104842536,Complete topological vector space,,,,,,,,,,,complete topological vector space,https://ncatlab.org/nlab/show/complete+topological+vector+space,,
 Q1048447,Multiplicative function,,,,,,,,,,,,,multiplicative function,http://planetmath.org/multiplicativefunction
+Q104853026,Focused proof,,,,,,,,,,,focusing,https://ncatlab.org/nlab/show/focusing,,
 Q1048589,Density functional theory,,,,,,,,,,,density functional theory,https://ncatlab.org/nlab/show/density+functional+theory,,
 Q104864167,Slice category,slice category,https://arxiv.org/pdf/1612.09375#page=67,,,,,slice category,https://emilyriehl.github.io/files/context.pdf#page=26,,,,,,
 Q104869809,Tau function (integrable systems),,,,,,,,,,,tau-function,https://ncatlab.org/nlab/show/tau-function,,
@@ -112,8 +114,9 @@ Q1051696,NS5-brane,,,,,,,,,,,NS5-brane,https://ncatlab.org/nlab/show/NS5-brane,,
 Q1051921,String field theory,,,,,,,,,,,string field theory,https://ncatlab.org/nlab/show/string+field+theory,,
 Q1051983,cyclotomic polynomial,,,cyclotomic polynomial,https://mathgloss.github.io/MathGloss/chicago/cyclotomic_polynomial,,,,,,,,,cyclotomic polynomial,http://planetmath.org/cyclotomicpolynomial
 Q1052021,Craig interpolation,,,,,,,,,,,Craig interpolation theorem,https://ncatlab.org/nlab/show/Craig+interpolation+theorem,,
+Q1052034,Positive-definite matrix,,,positive definite,https://mathgloss.github.io/MathGloss/chicago/positive_definite,,,,,,,,,positive definite,http://planetmath.org/positivedefinite
 Q1052451,orientation,,,orientation,https://mathgloss.github.io/MathGloss/chicago/orientation,,,,,,,orientation,https://ncatlab.org/nlab/show/orientation,orientation,http://planetmath.org/orientation1
-Q1052579,Unique factorization domain,,,unique factorization domain,https://mathgloss.github.io/MathGloss/chicago/unique_factorization_domain,,,,,unique factorisation domain,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/UniqueFactorizationDomain/Defs.html#UniqueFactorizationMonoid,unique factorization domain,https://ncatlab.org/nlab/show/unique+factorization+domain,,
+Q1052579,Unique factorization domain,,,unique factorization domain,https://mathgloss.github.io/MathGloss/chicago/unique_factorization_domain,,,,,unique factorisation domain,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/UniqueFactorizationDomain/Defs.html#UniqueFactorizationMonoid,unique factorization domain,https://ncatlab.org/nlab/show/unique+factorization+domain,UFD,http://planetmath.org/ufd
 Q1052674,symmetric algebra,,,,,,,,,,,symmetric algebra,https://ncatlab.org/nlab/show/symmetric+algebra,symmetric algebra,http://planetmath.org/symmetricalgebra
 Q1052678,Baire category theorem,,,,,,,,,Baire theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Baire/Lemmas.html#dense_iInter_of_isOpen,Baire category theorem,https://ncatlab.org/nlab/show/Baire+category+theorem,Baire category theorem,http://planetmath.org/bairecategorytheorem
 Q1052692,Filter (mathematics),,,,,,,,,filter,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/Filter/Defs.html#Filter,filter,https://ncatlab.org/nlab/show/filter,filter,http://planetmath.org/filter
@@ -164,7 +167,7 @@ Q1064218,Schur decomposition,,,,,,,,,,,,,Schur decomposition,http://planetmath.o
 Q1064276,full and faithful functor,full and faithful functor,https://arxiv.org/pdf/1612.09375#page=42,,,fully-faithful-functors,https://www.clowderproject.com/tag/0129.html,,,,,full and faithful functor,https://ncatlab.org/nlab/show/full+and+faithful+functor,,
 Q106432207,relative entropy,,,,,,,,,,,relative entropy,https://ncatlab.org/nlab/show/relative+entropy,relative entropy,http://planetmath.org/relativeentropy
 Q1064342,snake lemma,,,,,,,,,,,snake lemma,https://ncatlab.org/nlab/show/snake+lemma,,
-Q1064405,Parity of a permutation,,,,,,,,,,,signature of a permutation,https://ncatlab.org/nlab/show/signature+of+a+permutation,signature of a permutation,http://planetmath.org/signatureofapermutation
+Q1064405,Parity of a permutation,,,sign of permutation,https://mathgloss.github.io/MathGloss/chicago/sign_of_permutation,,,,,,,signature of a permutation,https://ncatlab.org/nlab/show/signature+of+a+permutation,signature of a permutation,http://planetmath.org/signatureofapermutation
 Q1064500,symplectic manifold,,,,,,,,,,,symplectic manifold,https://ncatlab.org/nlab/show/symplectic+manifold,symplectic manifold,http://planetmath.org/symplecticmanifold
 Q1065144,matching,,,,,,,,,matching,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Matching.html#SimpleGraph.Subgraph.IsMatching,,,matching,http://planetmath.org/matching
 Q1065257,Squeeze theorem,,,,,,,,,Squeeze theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Order/Basic.html#tendsto_of_tendsto_of_tendsto_of_le_of_le',,,squeeze rule,http://planetmath.org/squeezerule
@@ -227,7 +230,7 @@ Q1084766,abstract nonsense,,,,,,,abstract nonsense,https://emilyriehl.github.io/
 Q10851797,strict n-category,,,,,,,,,,,strict n-category,https://ncatlab.org/nlab/show/strict+n-category,,
 Q10859910,First-order theory,,,,,,,,,,,first-order theory,https://ncatlab.org/nlab/show/first-order+theory,first-order theory,http://planetmath.org/firstordertheory
 Q10861254,Generalized Stokes theorem,,,,,,,,,,,Stokes theorem,https://ncatlab.org/nlab/show/Stokes+theorem,general Stokes theorem,http://planetmath.org/generalstokestheorem
-Q1086961,bilinear map,bilinear map,https://arxiv.org/pdf/1612.09375#page=12,,,,,,,,,bilinear map,https://ncatlab.org/nlab/show/bilinear+map,bilinear map,http://planetmath.org/bilinearmap
+Q1086961,bilinear map,bilinear map,https://arxiv.org/pdf/1612.09375#page=12,,,,,bilinear,https://emilyriehl.github.io/files/context.pdf#page=81,,,bilinear map,https://ncatlab.org/nlab/show/bilinear+map,bilinear map,http://planetmath.org/bilinearmap
 Q1087609,Chromatic polynomial,,,,,,,,,,,,,chromatic polynomial,http://planetmath.org/chromaticpolynomial
 Q10879018,MathematicalIntuitionism,,,,,,,,,,,intuitionistic mathematics,https://ncatlab.org/nlab/show/intuitionistic+mathematics,,
 Q10886678,Perturbation theory,,,,,,,,,,,perturbation theory,https://ncatlab.org/nlab/show/perturbation+theory,,
@@ -298,6 +301,7 @@ Q111454257,Constant functor,,,,,,,constant functor,https://emilyriehl.github.io/
 Q111485852,unital magma,,,,,,,,,,,unital magma,https://ncatlab.org/nlab/show/unital+magma,,
 Q1115699,Hamilton's equations,,,,,,,,,,,Hamilton's equations,https://ncatlab.org/nlab/show/Hamilton%27s+equations,Hamilton equations,http://planetmath.org/hamiltonequations
 Q111652279,contact manifold,,,,,,,,,,,contact manifold,https://ncatlab.org/nlab/show/contact+manifold,contact manifold,http://planetmath.org/contactmanifold
+Q111783780,linear dependence,,,linearly dependent,https://mathgloss.github.io/MathGloss/chicago/linearly_dependent,,,,,,,,,,
 Q111797330,reducible representation,,,,,,,,,,,reducible representation,https://ncatlab.org/nlab/show/reducible+representation,,
 Q1119050,Fodor's lemma,,,,,,,,,Fodor's lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/Cofinality/Club.html#exists_isStationary_preimage_singleton,,,Fodor’s lemma,http://planetmath.org/fodorslemma
 Q1119094,Paley–Wiener theorem,,,,,,,,,,,,,Paley-Wiener theorem,http://planetmath.org/paleywienertheorem
@@ -378,12 +382,13 @@ Q11379,energy,,,,,,,,,,,energy,https://ncatlab.org/nlab/show/energy,,
 Q1137903,light cone,,,,,,,,,,,light cone,https://ncatlab.org/nlab/show/light+cone,,
 Q11387554,Proof assistant,,,,,,,,,,,proof assistant,https://ncatlab.org/nlab/show/proof+assistant,,
 Q1138810,Cramer-Rao inequality,,,,,,,,,,,Cramer-Rao inequality,https://ncatlab.org/nlab/show/Cramer-Rao+inequality,,
-Q1138961,quotient group,,,,,,,,,quotient group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/QuotientGroup/Defs.html#QuotientGroup.Quotient.group,quotient group,https://ncatlab.org/nlab/show/quotient+group,quotient group,http://planetmath.org/quotientgroup
+Q1138961,quotient group,,,quotient by normal subgroup,https://mathgloss.github.io/MathGloss/chicago/quotient_by_normal_subgroup,,,,,quotient group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/QuotientGroup/Defs.html#QuotientGroup.Quotient.group,quotient group,https://ncatlab.org/nlab/show/quotient+group,quotient group,http://planetmath.org/quotientgroup
 Q1138992,Lucas–Lehmer primality test,,,,,,,,,Lucas-Lehmer primality test,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/LucasLehmer.html#lucas_lehmer_sufficiency,,,Lucas-Lehmer primality test,http://planetmath.org/lucaslehmerprimalitytest
 Q1139041,Cauchy's theorem (group theory),,,,,,,,,Cauchy's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Perm/Cycle/Type.html#exists_prime_orderOf_dvd_card,Cauchy theorem,https://ncatlab.org/nlab/show/Cauchy+theorem,Cauchy’s theorem,http://planetmath.org/cauchystheorem
-Q1139111,Quotient space (topology),,,,,,,gluing,https://emilyriehl.github.io/files/context.pdf#page=91,,,,,,
+Q1139111,Quotient space (topology),,,quotient of topological spaces,https://mathgloss.github.io/MathGloss/chicago/quotient_of_topological_spaces,,,gluing,https://emilyriehl.github.io/files/context.pdf#page=91,,,,,,
 Q1139334,almost everywhere,,,almost everywhere,https://mathgloss.github.io/MathGloss/chicago/almost_everywhere,,,,,almost everywhere,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/OuterMeasure/AE.html#MeasureTheory.ae,,,almost everywhere,http://planetmath.org/almosteverywhere
-Q1139583,inner automorphism,,,,,,,,,,,inner automorphism,https://ncatlab.org/nlab/show/inner+automorphism,inner automorphism,http://planetmath.org/innerautomorphism
+Q1139430,Hurwitz's theorem (composition algebras),,,,,,,,,,,Hurwitz theorem,https://ncatlab.org/nlab/show/Hurwitz+theorem,,
+Q1139583,inner automorphism,,,inner automorphism of a group,https://mathgloss.github.io/MathGloss/chicago/inner_automorphism_of_a_group,,,,,,,inner automorphism,https://ncatlab.org/nlab/show/inner+automorphism,inner automorphism,http://planetmath.org/innerautomorphism
 Q11397,Newtonian physics,,,,,,,,,,,classical mechanics,https://ncatlab.org/nlab/show/classical+mechanics,,
 Q1139715,Causal set,,,,,,,,,,,causet,https://ncatlab.org/nlab/show/causet,,
 Q1140119,Morera's theorem,,,,,,,,,Morera's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/HasPrimitives.html#Complex.isConservativeOn_and_continuousOn_iff_isDifferentiableOn,,,Morera’s theorem,http://planetmath.org/morerastheorem
@@ -419,7 +424,7 @@ Q114326,Antiderivative,,,,,,,,,,,,,antiderivative,http://planetmath.org/antideri
 Q1143328,chain complex,,,,,,,chain complex,https://emilyriehl.github.io/files/context.pdf#page=22,chain complex,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Homology/HomologicalComplex.html#ChainComplex,chain complex,https://ncatlab.org/nlab/show/chain+complex,,
 Q1143737,bump function,,,,,,,,,,,bump function,https://ncatlab.org/nlab/show/bump+function,,
 Q1143773,Vacuum energy,,,,,,,,,,,vacuum energy,https://ncatlab.org/nlab/show/vacuum+energy,,
-Q1143969,principal ideal domain,,,principal ideal domain,https://mathgloss.github.io/MathGloss/chicago/principal_ideal_domain,,,,,principal ideal domain,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Span/Defs.html#Submodule.IsPrincipal,principal ideal domain,https://ncatlab.org/nlab/show/principal+ideal+domain,,
+Q1143969,principal ideal domain,,,principal ideal domain,https://mathgloss.github.io/MathGloss/chicago/principal_ideal_domain,,,,,principal ideal domain,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Span/Defs.html#Submodule.IsPrincipal,principal ideal domain,https://ncatlab.org/nlab/show/principal+ideal+domain,PID,http://planetmath.org/pid
 Q1144029,Cunningham chain,,,,,,,,,,,,,Cunningham chain,http://planetmath.org/cunninghamchain
 Q1144125,Cuntz algebra,,,,,,,,,,,Cuntz algebra,https://ncatlab.org/nlab/show/Cuntz+algebra,,
 Q1144319,predicate,predicate,https://arxiv.org/pdf/1612.09375#page=65,,,,,,,,,,,,
@@ -537,7 +542,7 @@ Q117375236,Quasi-free algebra,,,,,,,,,,,quasi-free algebra,https://ncatlab.org/n
 Q117384190,complex quadrilateral,,,,,,,,,,,,,crossed quadrilateral,http://planetmath.org/crossedquadrilateral
 Q117388679,Q-category,,,,,,,,,,,Q-category,https://ncatlab.org/nlab/show/Q-category,,
 Q117443049,convex space,,,,,,,,,,,convex space,https://ncatlab.org/nlab/show/convex+space,,
-Q11756524,p-adic integer,,,,,,,,,$p$-adic integer,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Padics/PadicIntegers.html#PadicInt,p-adic integer,https://ncatlab.org/nlab/show/p-adic+integer,,
+Q11756524,p-adic integer,,,p adic integers,https://mathgloss.github.io/MathGloss/chicago/p-adic_integers,,,,,$p$-adic integer,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Padics/PadicIntegers.html#PadicInt,p-adic integer,https://ncatlab.org/nlab/show/p-adic+integer,,
 Q117679663,Mantel's theorem,,,,,,,,,,,,,Mantel’s theorem,http://planetmath.org/mantelstheorem
 Q117705912,Topological Yang–Mills theory,,,,,,,,,,,topological Yang-Mills theory,https://ncatlab.org/nlab/show/topological+Yang-Mills+theory,,
 Q117713552,meet,meet,https://arxiv.org/pdf/1612.09375#page=119,,,,,,,,,meet,https://ncatlab.org/nlab/show/meet,meet,http://planetmath.org/meet
@@ -546,7 +551,7 @@ Q117921997,Sorgenfrey line,,,,,,,,,,,Sorgenfrey line,https://ncatlab.org/nlab/sh
 Q117922447,Perfectly normal space,,,,,,,,,,,perfectly normal space,https://ncatlab.org/nlab/show/perfectly+normal+space,,
 Q117927,Amicable numbers,,,,,,,,,,,,,amicable numbers,http://planetmath.org/amicablenumbers
 Q1179446,De Rham cohomology,,,,,,,,,,,de Rham complex,https://ncatlab.org/nlab/show/de+Rham+complex,de Rham cohomology,http://planetmath.org/derhamcohomology
-Q118084,unit,,,,,,,,,,,unit,https://ncatlab.org/nlab/show/unit,unit,http://planetmath.org/unit
+Q118084,unit,,,unit of a ring,https://mathgloss.github.io/MathGloss/chicago/unit_of_a_ring,,,,,,,unit,https://ncatlab.org/nlab/show/unit,unit,http://planetmath.org/unit
 Q11812678,bottom,,,,,,,,,,,bottom,https://ncatlab.org/nlab/show/bottom,,
 Q118133395,Ordinal exponentiation,,,,,,,,,,,,,ordinal exponentiation,http://planetmath.org/ordinalexponentiation
 Q118176576,Mertens' first theorem,,,,,,,,,,,,,Mertens’ first theorem,http://planetmath.org/mertensfirsttheorem
@@ -580,6 +585,7 @@ Q1191211,cosmic censorship hypothesis,,,,,,,,,,,cosmic censorship hypothesis,htt
 Q1191271,Conformal field theory,,,,,,,,,,,conformal field theory,https://ncatlab.org/nlab/show/conformal+field+theory,,
 Q1191319,Radon–Nikodym theorem,,,,,,,,,Radon–Nikodym theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Measure/Decomposition/RadonNikodym.html#MeasureTheory.Measure.absolutelyContinuous_iff_withDensity_rnDeriv_eq,Radon–Nikodym derivative,https://ncatlab.org/nlab/show/Radon%E2%80%93Nikodym+derivative,Radon-Nikodym theorem,http://planetmath.org/radonnikodymtheorem
 Q1191433,Tychonov space,,,,,,,,,,,Tychonoff space,https://ncatlab.org/nlab/show/Tychonoff+space,Tychonoff space,http://planetmath.org/tychonoffspace
+Q11917068,matrix diagonalization,,,,,,,,,,,,,diagonalization,http://planetmath.org/diagonalization
 Q1191709,Egorov's theorem,,,,,,,,,Egorov's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Function/Egorov.html#MeasureTheory.tendstoUniformlyOn_of_ae_tendsto,,,Egorov’s theorem,http://planetmath.org/egorovstheorem
 Q1191722,Matrix exponential,,,,,,,,,,,,,matrix exponential,http://planetmath.org/matrixexponential
 Q1191836,Probabilistic Turing machine,,,,,,,,,,,,,random Turing machine,http://planetmath.org/randomturingmachine
@@ -649,6 +655,7 @@ Q1208187,diagonal functor,diagonal functor,https://arxiv.org/pdf/1612.09375#page
 Q120868055,cofiltered category,,,,,,,,,,,cofiltered category,https://ncatlab.org/nlab/show/cofiltered+category,,
 Q120868099,lower set,,,,,,,,,,,lower set,https://ncatlab.org/nlab/show/lower+set,,
 Q1208706,Newman's lemma,,,,,,,,,,,Newman's lemma,https://ncatlab.org/nlab/show/Newman%27s+lemma,diamond lemma,http://planetmath.org/diamondlemma
+Q120907267,Jordan decomposition theorem,,,,,,,,,,,,,Jordan decomposition,http://planetmath.org/jordandecomposition
 Q1209467,Density on a manifold,,,,,,,,,,,density,https://ncatlab.org/nlab/show/density,,
 Q120976,factorial,,,,,,,,,factorial,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Factorial/Basic.html#Nat.factorial,factorial,https://ncatlab.org/nlab/show/factorial,factorial,http://planetmath.org/factorial
 Q1210082,Tree traversal,,,,,,,,,,,,,tree traversals,http://planetmath.org/treetraversals
@@ -757,7 +764,6 @@ Q1248241,Converse relation,,,,,the-converse-of-a-relation,https://www.clowderpro
 Q12483,AppliedStatistics,,,,,,,,,,,statistics,https://ncatlab.org/nlab/show/statistics,,
 Q124846096,classifying space,,,,,,,,,,,BSO(n),https://ncatlab.org/nlab/show/BSO%28n%29,,
 Q124846097,Classifying space for SU(n),,,,,,,,,,,BSU(n),https://ncatlab.org/nlab/show/BSU%28n%29,,
-Q12485,Symmetry,,,symmetric,https://mathgloss.github.io/MathGloss/chicago/symmetric,,,,,,,,,,
 Q12503,integer,,,,,,,,,integer,https://leanprover-community.github.io/mathlib4_docs/Init/Data/Int/Basic.html#Int,integer,https://ncatlab.org/nlab/show/integer,integer,http://planetmath.org/integer
 Q12507,sphere,sphere,https://arxiv.org/pdf/1612.09375#page=140,,,,,,,sphere,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/Instances/Sphere.html#EuclideanSpace.instIsManifoldSphere,SPHERE,https://ncatlab.org/nlab/show/SPHERE,,
 Q12510,torus,,,,,,,torus,https://emilyriehl.github.io/files/context.pdf#page=99,,,torus,https://ncatlab.org/nlab/show/torus,torus,http://planetmath.org/torus
@@ -775,6 +781,7 @@ Q125977,vector space,vector space,https://arxiv.org/pdf/1612.09375#page=11,vecto
 Q1259814,Nielsen–Schreier theorem,,,,,,,,,Nielsen–Schreier theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/FreeGroup/NielsenSchreier.html#Subgroup.isFreeGroupOfIsFreeGroup,Nielsen-Schreier theorem,https://ncatlab.org/nlab/show/Nielsen-Schreier+theorem,Nielsen-Schreier theorem,http://planetmath.org/nielsenschreiertheorem
 Q126002,concatenation,,,,,,,,,,,concatenation,https://ncatlab.org/nlab/show/concatenation,concatenation,http://planetmath.org/concatenation
 Q12608025,Euler's polyhedron theorem,,,,,,,,,,,,,Euler’s polyhedron theorem,http://planetmath.org/eulerspolyhedrontheorem
+Q1260803,Rank of an abelian group,,,rank of a finitely generated abelian group,https://mathgloss.github.io/MathGloss/chicago/rank_of_a_finitely_generated_abelian_group,,,,,,,,,,
 Q12609547,Wigner's classification,,,,,,,,,,,Wigner classification,https://ncatlab.org/nlab/show/Wigner+classification,,
 Q12621713,Peano's theorem,,,,,,,,,,,,,Peano’s theorem,http://planetmath.org/peanostheorem
 Q1262627,rigged Hilbert space,,,,,,,,,,,rigged Hilbert space,https://ncatlab.org/nlab/show/rigged+Hilbert+space,rigged Hilbert space,http://planetmath.org/riggedhilbertspace
@@ -826,8 +833,8 @@ Q130240262,Erdős-Heilbronn conjecture,,,,,,,,,,,,,Erdős-Heilbronn conjecture,h
 Q130243373,Directed line segment,,,,,,,,,,,,,directed segment,http://planetmath.org/directedsegment
 Q1303223,eigenspace,,,,,,,,,,,eigenspace,https://ncatlab.org/nlab/show/eigenspace,eigenspace,http://planetmath.org/eigenspace
 Q1303310,Atlas (topology),,,atlas,https://mathgloss.github.io/MathGloss/chicago/atlas,,,,,,,atlas,https://ncatlab.org/nlab/show/atlas,,
+Q130344267,Positive-semidefinite matrix,,,,,,,,,,,,,positive semidefinite,http://planetmath.org/positivesemidefinite
 Q130349201,Algebraic homotopy,,,,,,,,,,,algebraic homotopy,https://ncatlab.org/nlab/show/algebraic+homotopy,,
-Q130369375,nullity,,,nullity,https://mathgloss.github.io/MathGloss/chicago/nullity,,,,,,,,,nullity,http://planetmath.org/nullity
 Q130402,Boson star,,,,,,,,,,,boson star,https://ncatlab.org/nlab/show/boson+star,,
 Q130417051,content,,,,,,,,,,,content,https://ncatlab.org/nlab/show/content,,
 Q130529047,graph spectrum,,,,,,,,,,,spectrum of a graph,https://ncatlab.org/nlab/show/spectrum+of+a+graph,,
@@ -929,6 +936,7 @@ Q1333055,semiring,,,,,,,,,Semiring,https://leanprover-community.github.io/mathli
 Q133327,spacetime,,,,,,,,,,,spacetime,https://ncatlab.org/nlab/show/spacetime,,
 Q1333611,manifold with boundary,,,,,,,,,,,manifold with boundary,https://ncatlab.org/nlab/show/manifold+with+boundary,,
 Q1333681,Trial division,,,,,,,,,,,,,trial division,http://planetmath.org/trialdivision
+Q1333956,Carry (arithmetic),,,,,,,,,,,carrying,https://ncatlab.org/nlab/show/carrying,,
 Q1334417,Lorentz group,,,Lorentz group,https://mathgloss.github.io/MathGloss/chicago/Lorentz_group,,,,,,,Lorentz group,https://ncatlab.org/nlab/show/Lorentz+group,,
 Q1334758,Crookes radiometer,,,,,,,,,,,light mill,https://ncatlab.org/nlab/show/light+mill,,
 Q133500529,Brandenberger–Vafa mechanism,,,,,,,,,,,Brandenberger-Vafa mechanism,https://ncatlab.org/nlab/show/Brandenberger-Vafa+mechanism,,
@@ -1117,7 +1125,7 @@ Q1414271,Total preorder,,,,,,,,,,,total preorder,https://ncatlab.org/nlab/show/t
 Q1414564,Kempner function,,,,,,,,,,,,,Smarandache function,http://planetmath.org/smarandachefunction
 Q141488,graph,,,,,,,,,graph,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SimpleGraph/Basic.html#SimpleGraph,graph,https://ncatlab.org/nlab/show/graph,graph,http://planetmath.org/graph1
 Q141495,Mathematical programming,,,,,,,,,,,optimization theory,https://ncatlab.org/nlab/show/optimization+theory,,
-Q1415372,Path (graph theory),,,,,,,,,,,,,path,http://planetmath.org/path1
+Q1415372,Path (graph theory),,,edge path,https://mathgloss.github.io/MathGloss/chicago/edge_path,,,,,,,,,path,http://planetmath.org/path1
 Q1416088,Seminorm,,,,,,,,,,,,,seminorm,http://planetmath.org/seminorm
 Q1417809,Universal property,,,,,,,universal property,https://emilyriehl.github.io/files/context.pdf#page=69,,,universal construction,https://ncatlab.org/nlab/show/universal+construction,,
 Q1418132,Smith number,,,,,,,,,,,,,Smith number,http://planetmath.org/smithnumber
@@ -1139,21 +1147,22 @@ Q1424012,Nerve complex,,,,,,,,,,,Čech nerve,https://ncatlab.org/nlab/show/%C4%8
 Q1424496,Hensel's lemma,,,,,,,,,,,Hensel's lemma,https://ncatlab.org/nlab/show/Hensel%27s+lemma,Hensel’s lemma,http://planetmath.org/henselslemma
 Q1425077,spectral theorem,,,,,,,,,diagonalization of self-adjoint endomorphisms,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/Spectrum.html#LinearMap.IsSymmetric.eigenvectorBasis_apply_self_apply,spectral theorem,https://ncatlab.org/nlab/show/spectral+theorem,spectral theorem,http://planetmath.org/spectraltheorem1
 Q142517127,double limit,,,,,,,,,,,double limit,https://ncatlab.org/nlab/show/double+limit,,
+Q1425280,Pivot element,,,,,,,,,,,,,pivoting,http://planetmath.org/pivoting
 Q142535268,Power object,,,,,,,,,,,power object,https://ncatlab.org/nlab/show/power+object,,
 Q1425985,Preorder,preorder,https://arxiv.org/pdf/1612.09375#page=23,,,,,preorder,https://emilyriehl.github.io/files/context.pdf#page=23,,,preorder,https://ncatlab.org/nlab/show/preorder,,
 Q1426191,flat module,,,,,,,,,,,flat module,https://ncatlab.org/nlab/show/flat+module,flat module,http://planetmath.org/flatmodule
 Q1426292,Uniform boundedness principle,,,,,,,,,Banach-Steinhaus theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Operator/BanachSteinhaus.html#banach_steinhaus,Banach-Steinhaus theorem,https://ncatlab.org/nlab/show/Banach-Steinhaus+theorem,Banach-Steinhaus theorem,http://planetmath.org/banachsteinhaustheorem
-Q1426722,Resolvent formalism,,,,,,,,,,,,,resolvent matrix,http://planetmath.org/resolventmatrix
+Q1426722,Resolvent formalism,,,,,,,,,,,resolvent,https://ncatlab.org/nlab/show/resolvent,resolvent matrix,http://planetmath.org/resolventmatrix
 Q1427965,busy beaver,,,,,,,,,,,busy beaver function,https://ncatlab.org/nlab/show/busy+beaver+function,,
 Q1428097,radius of convergence,,,radius of convergence,https://mathgloss.github.io/MathGloss/chicago/radius_of_convergence,,,,,,,convergence radius,https://ncatlab.org/nlab/show/convergence+radius,radius of convergence,http://planetmath.org/radiusofconvergence
-Q1428110,Regular measure,,,,,,,,,,,,,regular measure,http://planetmath.org/regularmeasure
+Q1428110,Regular measure,,,regular,https://mathgloss.github.io/MathGloss/chicago/regular,,,,,,,,,regular measure,http://planetmath.org/regularmeasure
 Q1428157,Lucky number,,,,,,,,,,,,,lucky number,http://planetmath.org/luckynumber
 Q1428923,profinite group,,,,,,,,,,,profinite group,https://ncatlab.org/nlab/show/profinite+group,profinite group,http://planetmath.org/profinitegroup
 Q1429339,Quantum Biology,,,,,,,,,,,quantum biology,https://ncatlab.org/nlab/show/quantum+biology,,
 Q1430282,Context-sensitive language,,,,,,,,,,,,,context-sensitive language,http://planetmath.org/contextsensitivelanguage
 Q1430845,chain homotopy,,,,,,,,,,,chain homotopy,https://ncatlab.org/nlab/show/chain+homotopy,,
 Q1431196,Cosmic string,,,,,,,,,,,cosmic string,https://ncatlab.org/nlab/show/cosmic+string,,
-Q1432554,quotient module,,,,,,,,,,,quotient module,https://ncatlab.org/nlab/show/quotient+module,quotient module,http://planetmath.org/quotientmodule
+Q1432554,quotient module,,,quotient of modules,https://mathgloss.github.io/MathGloss/chicago/quotient_of_modules,,,,,,,quotient module,https://ncatlab.org/nlab/show/quotient+module,quotient module,http://planetmath.org/quotientmodule
 Q1433067,Formalism (philosophy of mathematics),,,,,,,,,,,formalism,https://ncatlab.org/nlab/show/formalism,,
 Q1433083,Rényi entropy,,,,,,,,,,,Rényi entropy,https://ncatlab.org/nlab/show/R%C3%A9nyi+entropy,,
 Q1434158,fluctuation-dissipation theorem,,,,,,,,,,,fluctuation-dissipation theorem,https://ncatlab.org/nlab/show/fluctuation-dissipation+theorem,,
@@ -1226,7 +1235,7 @@ Q1488689,Topological insulator,,,,,,,,,,,topological insulator,https://ncatlab.o
 Q14915286,Secant method,,,,,,,,,,,,,secant method,http://planetmath.org/secantmethod
 Q1491747,Galois connection,,,,,,,,,Galois correspondence,https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/Galois/Basic.html#IsGalois.intermediateFieldEquivSubgroup,Galois connection,https://ncatlab.org/nlab/show/Galois+connection,Galois connection,http://planetmath.org/galoisconnection
 Q14917576,Irrationality measure,,,,,,,,,,,,,irrationality measure,http://planetmath.org/irrationalitymeasure
-Q1491995,Connected space,connectedness,https://arxiv.org/pdf/1612.09375#page=164,,,,,,,connectedness,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Connected/Basic.html#ConnectedSpace,connected space,https://ncatlab.org/nlab/show/connected+space,connected space,http://planetmath.org/connectedspace
+Q1491995,Connected space,connectedness,https://arxiv.org/pdf/1612.09375#page=164,connected,https://mathgloss.github.io/MathGloss/chicago/connected,,,,,connectedness,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Connected/Basic.html#ConnectedSpace,connected space,https://ncatlab.org/nlab/show/connected+space,connected space,http://planetmath.org/connectedspace
 Q14928243,amplituhedron,,,,,,,,,,,amplituhedron,https://ncatlab.org/nlab/show/amplituhedron,,
 Q1493740,Integral element,,,,,,,,,,,,,integral element,http://planetmath.org/integralelement
 Q1493952,sheaf cohomology,,,,,,,,,,,sheaf cohomology,https://ncatlab.org/nlab/show/sheaf+cohomology,sheaf cohomology,http://planetmath.org/sheafcohomology
@@ -1252,6 +1261,7 @@ Q1503766,nonstandard analysis,,,,,,,,,,,nonstandard analysis,https://ncatlab.org
 Q15054459,Irrotational field,,,,,,,,,,,,,irrotational field,http://planetmath.org/irrotationalfield
 Q1505529,Runge's theorem,,,,,,,,,,,,,Runge’s theorem,http://planetmath.org/rungestheorem
 Q1506253,Euclid's theorem,,,,,,,,,Euclid's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Prime/Infinite.html#Nat.exists_infinite_primes,,,,
+Q15079592,strategic game,,,game,https://mathgloss.github.io/MathGloss/chicago/game,,,,,,,,,,
 Q1509647,Adjoint operator,,,,,,,,,adjoint operator,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/LinearPMap.html#LinearPMap.adjoint,adjoint operator,https://ncatlab.org/nlab/show/adjoint+operator,,
 Q1509762,line bundle,,,,,,,,,,,line bundle,https://ncatlab.org/nlab/show/line+bundle,line bundle,http://planetmath.org/linebundle
 Q1510587,pseudo-Riemannian manifold,,,,,,,,,,,pseudo-Riemannian manifold,https://ncatlab.org/nlab/show/pseudo-Riemannian+manifold,pseudo-Riemannian manifold,http://planetmath.org/pseudoriemannianmanifold
@@ -1397,7 +1407,7 @@ Q1622692,Hodge star operator,,,,,,,,,,,Hodge star operator,https://ncatlab.org/n
 Q1625040,injective object,injective object,https://arxiv.org/pdf/1612.09375#page=148,,,,,,,,,injective object,https://ncatlab.org/nlab/show/injective+object,,
 Q1625065,Domain of holomorphy,,,,,,,,,,,domain of holomorphy,https://ncatlab.org/nlab/show/domain+of+holomorphy,domain of holomorphy,http://planetmath.org/domainofholomorphy
 Q16251580,Diophantine set,,,,,,,,,,,,,Diophantine set,http://planetmath.org/diophantineset
-Q162608,algebraic element,,,,,,,,,,,algebraic element,https://ncatlab.org/nlab/show/algebraic+element,,
+Q162608,algebraic element,,,,,,,,,,,algebraic element,https://ncatlab.org/nlab/show/algebraic+element,algebraic,http://planetmath.org/algebraic1
 Q1626409,homotopy equivalence,,,,,,,homotopy equivalence,https://emilyriehl.github.io/files/context.pdf#page=226,,,homotopy equivalence,https://ncatlab.org/nlab/show/homotopy+equivalence,homotopy equivalence,http://planetmath.org/homotopyequivalence
 Q1626416,homotopy group,,,,,,,,,,,homotopy group,https://ncatlab.org/nlab/show/homotopy+group,homotopy groups,http://planetmath.org/homotopygroups
 Q1626444,Cut (graph theory),,,,,,,,,,,,,cut,http://planetmath.org/cut
@@ -1418,7 +1428,7 @@ Q1635267,cone,,,,,,,,,,,cone,https://ncatlab.org/nlab/show/cone,cone,http://plan
 Q1636327,Reidemeister move,,,,,,,,,,,Reidemeister move,https://ncatlab.org/nlab/show/Reidemeister+move,,
 Q163875,Cardinal numbers,,,cardinal number,https://mathgloss.github.io/MathGloss/chicago/cardinal_number,,,,,cardinal,https://leanprover-community.github.io/mathlib4_docs/Mathlib/SetTheory/Cardinal/Defs.html#Cardinal,cardinal number,https://ncatlab.org/nlab/show/cardinal+number,cardinal number,http://planetmath.org/cardinalnumber
 Q164,Square,,,,,,,,,,,square,https://ncatlab.org/nlab/show/square,square,http://planetmath.org/square
-Q1640811,fiber,,,,,,,fiber,https://emilyriehl.github.io/files/context.pdf#page=97,,,fiber,https://ncatlab.org/nlab/show/fiber,,
+Q1640811,fiber,,,,,,,fiber,https://emilyriehl.github.io/files/context.pdf#page=97,,,fiber,https://ncatlab.org/nlab/show/fiber,fibre,http://planetmath.org/fibre
 Q164262,Lebesgue covering dimension,,,,,,,,,,,covering dimension,https://ncatlab.org/nlab/show/covering+dimension,,
 Q164307,binary operation,,,binary operation,https://mathgloss.github.io/MathGloss/chicago/binary_operation,,,,,,,,,binary operation,http://planetmath.org/binaryoperation
 Q164321,law of cosines,,,,,,,,,,,Law of Cosines,https://ncatlab.org/nlab/show/Law+of+Cosines,cosines law,http://planetmath.org/cosineslaw
@@ -1540,7 +1550,7 @@ Q170043,Perfect number,,,,,,,,,,,,,perfect number,http://planetmath.org/perfectn
 Q17004315,Asymptotic safety,,,,,,,,,,,asymptotic safety,https://ncatlab.org/nlab/show/asymptotic+safety,,
 Q17004665,Atiyah–Hirzebruch spectral sequence,,,,,,,,,,,Atiyah–Hirzebruch spectral sequence,https://ncatlab.org/nlab/show/Atiyah%E2%80%93Hirzebruch+spectral+sequence,,
 Q17005116,Birkhoff's representation theorem,,,,,,,,,Birkhoff's representation theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/Birkhoff.html#LatticeHom.birkhoffSet,,,,
-Q170058,continuous function,,,,,,,continuous function,https://emilyriehl.github.io/files/context.pdf#page=36,continuous function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#Continuous,continuous map,https://ncatlab.org/nlab/show/continuous+map,,
+Q170058,continuous function,,,continuous,https://mathgloss.github.io/MathGloss/chicago/continuous,,,continuous function,https://emilyriehl.github.io/files/context.pdf#page=36,continuous function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#Continuous,continuous map,https://ncatlab.org/nlab/show/continuous+map,continuous,http://planetmath.org/continuous
 Q17006880,List of academic journals,,,,,,,,,,,lists of journals,https://ncatlab.org/nlab/show/lists+of+journals,,
 Q17006942,Classifying topos,,,,,,,,,,,classifying topos,https://ncatlab.org/nlab/show/classifying+topos,,
 Q17007663,differential,,,,,,,,,,,differential,https://ncatlab.org/nlab/show/differential,differential,http://planetmath.org/differential
@@ -1594,6 +1604,7 @@ Q17097900,formally real field,,,,,,,,,,,formally real field,https://ncatlab.org/
 Q17098109,Motivic L-function,,,,,,,,,,,motivic L-function,https://ncatlab.org/nlab/show/motivic+L-function,,
 Q17098136,Intermediate Jacobian,,,,,,,,,,,intermediate Jacobian,https://ncatlab.org/nlab/show/intermediate+Jacobian,,
 Q17098198,irreducible ideal,,,,,,,,,,,irreducible ideal,https://ncatlab.org/nlab/show/irreducible+ideal,irreducible ideal,http://planetmath.org/irreducibleideal
+Q17098238,Isotypic component,,,isotypic component,https://mathgloss.github.io/MathGloss/chicago/isotypic_component,,,,,,,,,,
 Q17098259,J-multiplicity,,,,,,,,,,,,,j-multiplicity,http://planetmath.org/jmultiplicity
 Q17098298,Jacobson density theorem,,,,,,,,,Jacobson density theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/SimpleModule/Basic.html#jacobson_density,,,,
 Q17098305,Jaffard ring,,,,,,,,,,,,,Jaffard ring,http://planetmath.org/jaffardring
@@ -1650,12 +1661,14 @@ Q17105415,quantum inverse scattering method,,,,,,,,,,,quantum inverse scattering
 Q17105423,Quantum sensing,,,,,,,,,,,quantum sensing,https://ncatlab.org/nlab/show/quantum+sensing,,
 Q17105514,Resummation,,,,,,,,,,,resummation,https://ncatlab.org/nlab/show/resummation,,
 Q17118682,P-space,,,,,,,,,,,P-space,https://ncatlab.org/nlab/show/P-space,P-space,http://planetmath.org/pspace
+Q17119376,Wigner quasiprobability distribution,,,,,,,,,,,Wigner function,https://ncatlab.org/nlab/show/Wigner+function,,
 Q17123743,inverse matrix,,,inverse matrix,https://mathgloss.github.io/MathGloss/chicago/inverse_matrix,,,,,,,inverse matrix,https://ncatlab.org/nlab/show/inverse+matrix,matrix inverse,http://planetmath.org/matrixinverse
 Q17126077,Quillen's theorems A and B,,,,,,,,,,,Quillen's theorem,https://ncatlab.org/nlab/show/Quillen%27s+theorem,,
 Q17130880,induced topology,,,,,,,,,induced topology,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Induced.html#TopologicalSpace.induced,,,,
 Q17131030,Separated morphism,,,,,,,,,,,separated morphism,https://ncatlab.org/nlab/show/separated+morphism,,
 Q17144166,Ran space,,,,,,,,,,,Ran space,https://ncatlab.org/nlab/show/Ran+space,,
 Q17144402,Laver table,,,,,,,,,,,,,Laver table,http://planetmath.org/lavertable
+Q17144832,Naturalness (physics),,,,,,,,,,,naturalness,https://ncatlab.org/nlab/show/naturalness,,
 Q17149634,Matrix product state,,,,,,,,,,,matrix product state,https://ncatlab.org/nlab/show/matrix+product+state,,
 Q17156650,Sauer–Shelah lemma,,,,,,,,,Sauer-Shelah lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Combinatorics/SetFamily/Shatter.html#Finset.card_shatterer_le_sum_vcDim,,,,
 Q17160413,Mutually unbiased bases,,,,,,,,,,,mutually unbiased bases,https://ncatlab.org/nlab/show/mutually+unbiased+bases,,
@@ -1695,7 +1708,7 @@ Q173853,quaternion,,,,,,,,,,,quaternion,https://ncatlab.org/nlab/show/quaternion
 Q1744580,class field theory,,,,,,,,,,,class field theory,https://ncatlab.org/nlab/show/class+field+theory,,
 Q174733,bipartite graph,,,,,,,,,,,bipartite graph,https://ncatlab.org/nlab/show/bipartite+graph,bipartite graph,http://planetmath.org/bipartitegraph
 Q1747439,Kolmogorov's inequality,,,,,,,,,,,,,Kolmogorov’s inequality,http://planetmath.org/kolmogorovsinequality
-Q1747745,Second category,,,,,,,,,Second category,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/GDelta/Basic.html#IsMeagre,meager set,https://ncatlab.org/nlab/show/meager+set,,
+Q1747745,Second category,,,meager,https://mathgloss.github.io/MathGloss/chicago/meager,,,,,Second category,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/GDelta/Basic.html#IsMeagre,meager set,https://ncatlab.org/nlab/show/meager+set,meager,http://planetmath.org/meager
 Q1748671,semimodular lattice,,,,,,,,,,,semimodular lattice,https://ncatlab.org/nlab/show/semimodular+lattice,semimodular lattice,http://planetmath.org/semimodularlattice
 Q1748985,pseudoscalar,,,,,,,,,,,pseudoscalar,https://ncatlab.org/nlab/show/pseudoscalar,,
 Q174955,Catalan's conjecture,,,,,,,,,,,,,Catalan’s conjecture,http://planetmath.org/catalansconjecture
@@ -1706,7 +1719,7 @@ Q1751577,Gergonne point,,,,,,,,,,,,,Gergonne point,http://planetmath.org/gergonn
 Q1751685,solution set,,,,,,,solution set,https://emilyriehl.github.io/files/context.pdf#page=165,,,,,,
 Q1751823,no-cloning theorem,,,,,,,no cloning theorem,https://emilyriehl.github.io/files/context.pdf#page=44,,,no-cloning theorem,https://ncatlab.org/nlab/show/no-cloning+theorem,,
 Q175199,Variance,,,,,,,,,variance of a real-valued random variable,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Moments/Variance.html#ProbabilityTheory.variance,,,variance,http://planetmath.org/variance
-Q17521172,general linear Lie algebra,,,,,,,,,,,general linear Lie algebra,https://ncatlab.org/nlab/show/general+linear+Lie+algebra,,
+Q17521172,general linear Lie algebra,,,general linear algebra,https://mathgloss.github.io/MathGloss/chicago/general_linear_algebra,,,,,,,general linear Lie algebra,https://ncatlab.org/nlab/show/general+linear+Lie+algebra,,
 Q1752516,Riemann series theorem,,,,,,,,,,,Riemann series theorem,https://ncatlab.org/nlab/show/Riemann+series+theorem,,
 Q1752621,Sylvester's law of inertia,,,,,,,,,Sylvester's law of inertia,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/QuadraticForm/Real.html#QuadraticForm.equivalent_one_zero_neg_one_weighted_sum_squared,,,,
 Q1752667,Linear code,,,,,,,,,,,linear code,https://ncatlab.org/nlab/show/linear+code,linear code,http://planetmath.org/linearcode
@@ -1729,13 +1742,14 @@ Q1757451,Prismatoid,,,,,,,,,,,,,prismatoid,http://planetmath.org/prismatoid
 Q175751,Tunneling effect,,,,,,,,,,,quantum tunneling,https://ncatlab.org/nlab/show/quantum+tunneling,,
 Q1757587,Ornstein–Uhlenbeck process,,,,,,,,,,,,,Ornstein-Uhlenbeck process,http://planetmath.org/ornsteinuhlenbeckprocess
 Q1757948,Formality,,,,,,,,,,,formality,https://ncatlab.org/nlab/show/formality,,
+Q175821,Micrometre,,,,,,,,,,,micrometer,https://ncatlab.org/nlab/show/micrometer,,
 Q1758767,Leptoquark,,,,,,,,,,,leptoquark,https://ncatlab.org/nlab/show/leptoquark,,
 Q17591375,regulator,,,,,,,,,,,,,regulator,http://planetmath.org/regulator
 Q1759811,Wilson prime,,,,,,,,,,,,,Wilson prime,http://planetmath.org/wilsonprime
 Q1760309,Pitch class,,,,,,,,,,,pitch-class,https://ncatlab.org/nlab/show/pitch-class,,
 Q1760728,Link (knot theory),,,,,,,,,,,link,https://ncatlab.org/nlab/show/link,,
 Q1761084,Length of a module,,,,,,,,,,,,,length of a module,http://planetmath.org/lengthofamodule
-Q1761121,normalizer,,,,,,,,,,,normalizer,https://ncatlab.org/nlab/show/normalizer,normalizer,http://planetmath.org/normalizer
+Q1761121,normalizer,,,normalizer of a group,https://mathgloss.github.io/MathGloss/chicago/normalizer_of_a_group,,,,,,,normalizer,https://ncatlab.org/nlab/show/normalizer,normalizer,http://planetmath.org/normalizer
 Q1762213,Locally constant function,,,,,,,,,,,locally constant function,https://ncatlab.org/nlab/show/locally+constant+function,,
 Q176244,Frattini subgroup,,,Frattini subgroup,https://mathgloss.github.io/MathGloss/chicago/Frattini_subgroup,,,,,,,,,Frattini subgroup,http://planetmath.org/frattinisubgroup
 Q17638184,Weyl's theorem,,,,,,,,,,,,,Weyl’s theorem,http://planetmath.org/weylstheorem
@@ -1784,10 +1798,11 @@ Q1780005,Comma category,comma category,https://arxiv.org/pdf/1612.09375#page=67,
 Q1780131,argument,,,argument,https://mathgloss.github.io/MathGloss/chicago/argument,,,,,,,,,argument,http://planetmath.org/argument
 Q178036,Brownian motion,,,,,,,,,,,Brownian motion,https://ncatlab.org/nlab/show/Brownian+motion,Brownian motion,http://planetmath.org/brownianmotion
 Q1780664,co-monad,,,,,,,comonad,https://emilyriehl.github.io/files/context.pdf#page=173,,,comonad,https://ncatlab.org/nlab/show/comonad,,
-Q1780743,compact operator,,,,,,,,,compact operator,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Operator/Compact/Basic.html#IsCompactOperator,compact operator,https://ncatlab.org/nlab/show/compact+operator,compact operator,http://planetmath.org/compactoperator
+Q1780743,compact operator,,,compact linear transformation,https://mathgloss.github.io/MathGloss/chicago/compact_linear_transformation,,,,,compact operator,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Normed/Operator/Compact/Basic.html#IsCompactOperator,compact operator,https://ncatlab.org/nlab/show/compact+operator,compact operator,http://planetmath.org/compactoperator
 Q1780921,orthogonal complement,,,orthogonal complement,https://mathgloss.github.io/MathGloss/chicago/orthogonal_complement,,,,,orthogonal complement,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/Orthogonal.html#Submodule.orthogonal,,,,
 Q1781115,Self-descriptive number,,,,,,,,,,,,,self-descriptive number,http://planetmath.org/selfdescriptivenumber
 Q1781358,wedge sum,,,wedge sum,https://mathgloss.github.io/MathGloss/chicago/wedge_sum,,,,,,,wedge sum,https://ncatlab.org/nlab/show/wedge+sum,,
+Q178150,Insulator (electricity),,,,,,,,,,,insulator,https://ncatlab.org/nlab/show/insulator,,
 Q178192,cross product,,,,,,,,,,,cross product,https://ncatlab.org/nlab/show/cross+product,cross product,http://planetmath.org/crossproduct
 Q1782332,divisible group,,,divisible group,https://mathgloss.github.io/MathGloss/chicago/divisible_group,,,,,,,divisible group,https://ncatlab.org/nlab/show/divisible+group,divisible group,http://planetmath.org/divisiblegroup
 Q1782585,Consistent estimator,,,,,,,,,,,,,consistent estimator,http://planetmath.org/consistentestimator
@@ -1837,8 +1852,9 @@ Q1812172,empty product,empty product,https://arxiv.org/pdf/1612.09375#page=119,,
 Q1812503,Legendre's conjecture,,,,,,,,,,,,,Legendre’s conjecture,http://planetmath.org/legendresconjecture
 Q181296,abelian group,,,abelian group,https://mathgloss.github.io/MathGloss/chicago/abelian_group,,,,,abelian group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Defs.html#CommGroup,abelian group,https://ncatlab.org/nlab/show/abelian+group,abelian group,http://planetmath.org/abeliangroup
 Q1813177,Lehmer mean,,,,,,,,,,,,,Lehmer mean,http://planetmath.org/lehmermean
-Q181365,Dot product,,,,,,,,,,,,,dot product,http://planetmath.org/dotproduct
+Q181365,Dot product,,,Euclidean inner product,https://mathgloss.github.io/MathGloss/chicago/Euclidean_inner_product,,,,,,,,,dot product,http://planetmath.org/dotproduct
 Q1814838,parallel transport,,,,,,,,,,,parallel transport,https://ncatlab.org/nlab/show/parallel+transport,,
+Q181551,RSA cryptosystem,,,,,,,,,,,,,RSA,http://planetmath.org/rsa
 Q1816943,Schanuel's lemma,,,,,,,,,,,Schanuel's lemma,https://ncatlab.org/nlab/show/Schanuel%27s+lemma,,
 Q1816952,Schur's lemma,,,,,,,,,Schur's lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/CategoryTheory/Preadditive/Schur.html#CategoryTheory.finrank_endomorphism_simple_eq_one,Schur's lemma,https://ncatlab.org/nlab/show/Schur%27s+lemma,Schur’s lemma,http://planetmath.org/schurslemma
 Q1816967,Urysohn's lemma,,,,,,,,,Urysohn's lemma,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UrysohnsLemma.html#exists_continuous_zero_one_of_isClosed,Urysohn's lemma,https://ncatlab.org/nlab/show/Urysohn%27s+lemma,Urysohn’s lemma,http://planetmath.org/urysohnslemma
@@ -2006,11 +2022,11 @@ Q190546,Cauchy–Schwarz inequality,,,,,,,,,Cauchy-Schwarz inequality,https://le
 Q190556,De Moivre's formula,,,,,,,,,De Moivre's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Complex/Trigonometric.html#Complex.cos_add_sin_mul_I_pow,,,de Moivre identity,http://planetmath.org/demoivreidentity
 Q190557,L'Hôpital's rule,,,,,,,,,,,,,l’Hôpital’s rule,http://planetmath.org/lhopitalsrule
 Q190573,gamma function,,,,,,,,,,,Gamma function,https://ncatlab.org/nlab/show/Gamma+function,gamma function,http://planetmath.org/gammafunction
-Q190629,centralizer,,,,,,,,,,,centralizer,https://ncatlab.org/nlab/show/centralizer,centralizer,http://planetmath.org/centralizer1
+Q190629,centralizer,,,centralizer of a subset,https://mathgloss.github.io/MathGloss/chicago/centralizer_of_a_subset,,,,,,,centralizer,https://ncatlab.org/nlab/show/centralizer,centralizer,http://planetmath.org/centralizer1
 Q190763,Venn diagram,,,,,,,,,,,,,Venn diagram,http://planetmath.org/venndiagram
 Q190899,Centered hexagonal number,,,,,,,,,,,,,centered hexagonal number,http://planetmath.org/centeredhexagonalnumber
 Q190913,Chomsky hierarchy,,,,,,,,,,,Chomsky hierarchy,https://ncatlab.org/nlab/show/Chomsky+hierarchy,Chomsky hierarchy,http://planetmath.org/chomskyhierarchy
-Q191081,logical conjunction,,,,,,,,,,,logical conjunction,https://ncatlab.org/nlab/show/logical+conjunction,,
+Q191081,logical conjunction,,,,,,,,,,,logical conjunction,https://ncatlab.org/nlab/show/logical+conjunction,conjunction,http://planetmath.org/conjunction
 Q191166,Center (algebra),,,,,,,,,,,center,https://ncatlab.org/nlab/show/center,,
 Q1912126,Max-plus algebra,,,,,,,,,,,max-plus algebra,https://ncatlab.org/nlab/show/max-plus+algebra,,
 Q191290,Ordered pair,,,,,ordered-pairs,https://www.clowderproject.com/tag/0035.html,,,,,orderedpair,https://ncatlab.org/nlab/show/orderedpair,ordered pair,http://planetmath.org/orderedpair
@@ -2072,12 +2088,13 @@ Q1945067,monomorphism,monomorphism,https://arxiv.org/pdf/1612.09375#page=131,mon
 Q1946642,h-cobordism,,,,,,,,,,,h-cobordism,https://ncatlab.org/nlab/show/h-cobordism,h-cobordism,http://planetmath.org/hcobordism
 Q194699,Dense order,,,,,,,,,,,dense relation,https://ncatlab.org/nlab/show/dense+relation,,
 Q194737,Frame (linear algebra),,,,,,,,,,,frame of a vector space,https://ncatlab.org/nlab/show/frame+of+a+vector+space,,
+Q1948259,Ε-net (metric spaces),,,,,,,,,,,,,ε-net,http://planetmath.org/varepsilonnet
 Q1948412,morphism,morphism,https://arxiv.org/pdf/1612.09375#page=18,,,,,hom-set,https://emilyriehl.github.io/files/context.pdf#page=25,,,morphism,https://ncatlab.org/nlab/show/morphism,,
 Q1948965,Hecke character,,,,,,,,,,,,,grössencharacter,http://planetmath.org/grossencharacter
 Q1949963,statistic,,,,,,,,,,,statistic,https://ncatlab.org/nlab/show/statistic,statistic,http://planetmath.org/statistic
 Q1950188,Moufang plane,,,,,,,,,,,,,Moufang plane,http://planetmath.org/moufangplane
 Q195076,Hough transform,,,,,,,,,,,,,Hough transform,http://planetmath.org/houghtransform
-Q1952404,multilinear map,,,,,,,,,multilinear map,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Multilinear/Basic.html#MultilinearMap,,,multi-linear,http://planetmath.org/multilinear
+Q1952404,multilinear map,,,multilinear,https://mathgloss.github.io/MathGloss/chicago/multilinear,,,,,multilinear map,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Multilinear/Basic.html#MultilinearMap,,,multi-linear,http://planetmath.org/multilinear
 Q1952516,Multiresolution analysis,,,,,,,,,,,,,multiresolution analysis,http://planetmath.org/multiresolutionanalysis
 Q1956793,Category of abelian groups,,,,,,,,,,,Ab,https://ncatlab.org/nlab/show/Ab,,
 Q19572089,Higher Topos Theory,,,,,,,,,,,higher topos theory,https://ncatlab.org/nlab/show/higher+topos+theory,,
@@ -2103,6 +2120,7 @@ Q1969721,K3 surface,,,,,,,,,,,K3 surface,https://ncatlab.org/nlab/show/K3+surfac
 Q1969983,pushforward,,,,,,,,,,,pushforward,https://ncatlab.org/nlab/show/pushforward,,
 Q1970172,von Neumann algebra,,,,,,,,,,,von Neumann algebra,https://ncatlab.org/nlab/show/von+Neumann+algebra,von Neumann algebra,http://planetmath.org/vonneumannalgebra
 Q1970286,Process calculus,,,,,,,,,,,process algebra,https://ncatlab.org/nlab/show/process+algebra,,
+Q1970975,Singular matrix,,,,,,,,,,,,,singular,http://planetmath.org/singular
 Q1972021,Plateau's problem,,,,,,,,,,,,,Plateau’s Problem,http://planetmath.org/plateausproblem
 Q1972470,unitary operator,,,,,,,,,,,unitary operator,https://ncatlab.org/nlab/show/unitary+operator,,
 Q1972803,Perfect power,,,,,,,,,,,,,perfect power,http://planetmath.org/perfectpower
@@ -2137,6 +2155,7 @@ Q2000614,linking number,,,,,,,,,,,linking number,https://ncatlab.org/nlab/show/l
 Q2000912,Standard basis,,,,,,,,,,,,,standard basis,http://planetmath.org/standardbasis
 Q200125,Expected value,,,,,,,,,,,expectation value,https://ncatlab.org/nlab/show/expectation+value,expected value,http://planetmath.org/expectedvalue
 Q200227,Negative number,,,,,,,,,,,,,negative number,http://planetmath.org/negativenumber
+Q200286,Kinetic theory of gases,,,,,,,,,,,kinetic theory,https://ncatlab.org/nlab/show/kinetic+theory,,
 Q2004664,Kolmogorov's zero–one law,,,,,,,,,Kolmogorov's $0$-$1$ law,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Independence/ZeroOne.html#ProbabilityTheory.measure_zero_or_one_of_measurableSet_limsup_atTop,,,Kolmogorov zero-one law,http://planetmath.org/kolmogorovzeroonelaw
 Q2004761,Zero vector space,,,,,,,,,,,,,zero vector space,http://planetmath.org/zerovectorspace
 Q2004951,Cartan matrix,,,,,,,,,,,,,Cartan matrix,http://planetmath.org/cartanmatrix
@@ -2191,6 +2210,7 @@ Q20479,Agda (programming language),,,,,,,,,,,Agda,https://ncatlab.org/nlab/show/
 Q2048257,Nontotient,,,,,,,,,,,,,nontotient,http://planetmath.org/nontotient
 Q204884,Löb's theorem,,,,,,,,,,,Löb's theorem,https://ncatlab.org/nlab/show/L%C3%B6b%27s+theorem,Löb’s theorem,http://planetmath.org/lobstheorem
 Q205,Infinity,,,,,,,,,,,infinity,https://ncatlab.org/nlab/show/infinity,,
+Q205084,Computational complexity theory,,,,,,,,,,,complexity theory,https://ncatlab.org/nlab/show/complexity+theory,,
 Q205124,Fuchsian group,,,,,,,,,,,Fuchsian group,https://ncatlab.org/nlab/show/Fuchsian+group,,
 Q205140,infinite set,,,,,,,,,,,infinite set,https://ncatlab.org/nlab/show/infinite+set,,
 Q20514253,blockchain,,,,,,,,,,,blockchain,https://ncatlab.org/nlab/show/blockchain,,
@@ -2208,7 +2228,7 @@ Q2063099,Poincaré duality,,,,,,,,,,,Poincaré duality,https://ncatlab.org/nlab/
 Q206310,curl,,,,,,,,,,,curl,https://ncatlab.org/nlab/show/curl,curl,http://planetmath.org/curl
 Q2063121,Refactorable number,,,,,,,,,,,,,refactorable number,http://planetmath.org/refactorablenumber
 Q20641813,flabby sheaf,,,,,,,,,,,flabby sheaf,https://ncatlab.org/nlab/show/flabby+sheaf,,
-Q2064647,Ring of sets,,,,,,,,,,,,,ring of sets,http://planetmath.org/ringofsets
+Q2064647,Ring of sets,,,ring of subsets,https://mathgloss.github.io/MathGloss/chicago/ring_of_subsets,,,,,,,,,ring of sets,http://planetmath.org/ringofsets
 Q206552,Wilson loop,,,,,,,,,,,Wilson loop,https://ncatlab.org/nlab/show/Wilson+loop,,
 Q2066070,loop space,,,,,,,loop space,https://emilyriehl.github.io/files/context.pdf#page=151,,,loop space,https://ncatlab.org/nlab/show/loop+space,loop space,http://planetmath.org/loopspace
 Q2067112,del Pezzo surface,,,,,,,,,,,del Pezzo surface,https://ncatlab.org/nlab/show/del+Pezzo+surface,,
@@ -2230,7 +2250,7 @@ Q207440,Hash table,,,,,,,,,hash map,https://leanprover-community.github.io/mathl
 Q207455,Chain rule,,,,,,,chain rule,https://emilyriehl.github.io/files/context.pdf#page=32,,,chain rule,https://ncatlab.org/nlab/show/chain+rule,chain rule,http://planetmath.org/chainrule
 Q207476,holomorphic function,holomorphic function,https://arxiv.org/pdf/1612.09375#page=161,holomorphic,https://mathgloss.github.io/MathGloss/chicago/holomorphic,,,,,,,holomorphic function,https://ncatlab.org/nlab/show/holomorphic+function,holomorphic,http://planetmath.org/holomorphic
 Q207505,Lemma (mathematics),,,,,,,,,,,,,lemma,http://planetmath.org/lemma
-Q207522,probability density function,,,,,,,,,probability density function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Density.html#MeasureTheory.HasPDF,probability density,https://ncatlab.org/nlab/show/probability+density,continuous density function,http://planetmath.org/continuousdensityfunction
+Q207522,probability density function,,,,,,,,,probability density function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Density.html#MeasureTheory.HasPDF,probability density,https://ncatlab.org/nlab/show/probability+density,probability distribution function,http://planetmath.org/probabilitydistributionfunction
 Q207527,Sine wave,,,,,,,,,,,,,sinusoid,http://planetmath.org/sinusoid
 Q207643,Linear map,,,linear transformation,https://mathgloss.github.io/MathGloss/chicago/linear_transformation,,,,,linear map,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/LinearMap/Defs.html#LinearMap,linear map,https://ncatlab.org/nlab/show/linear+map,linear transformation,http://planetmath.org/lineartransformation
 Q2078098,Superincreasing sequence,,,,,,,,,,,,,superincreasing sequence,http://planetmath.org/superincreasingsequence
@@ -2246,7 +2266,7 @@ Q208225,Pythagorean triple,,,,,,,,,,,Pythagorean triple,https://ncatlab.org/nlab
 Q2082317,Cesàro summation,,,,,,,,,,,,,Cesàro summability,http://planetmath.org/cesarosummability
 Q208237,monoid,monoid,https://arxiv.org/pdf/1612.09375#page=23,monoid,https://mathgloss.github.io/MathGloss/chicago/monoid,,,monoid,https://emilyriehl.github.io/files/context.pdf#page=23,monoid,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Defs.html#Monoid,monoid,https://ncatlab.org/nlab/show/monoid,monoid,http://planetmath.org/monoid
 Q20827113,G-space,,,G space,https://mathgloss.github.io/MathGloss/chicago/G-space,,,G-space,https://emilyriehl.github.io/files/context.pdf#page=36,,,,,,
-Q20827138,Absolutely continuous measure,,,,,,,,,,,absolutely continuous measure,https://ncatlab.org/nlab/show/absolutely+continuous+measure,absolutely continuous,http://planetmath.org/absolutelycontinuous
+Q20827138,Absolutely continuous measure,,,absolute continuity of measure,https://mathgloss.github.io/MathGloss/chicago/absolute_continuity_of_measure,,,,,,,absolutely continuous measure,https://ncatlab.org/nlab/show/absolutely+continuous+measure,absolutely continuous,http://planetmath.org/absolutelycontinuous
 Q2083446,Sextic equation,,,,,,,,,,,,,sextic equation,http://planetmath.org/sexticequation
 Q208395,Spheroid,,,,,,,,,,,,,spheroid,http://planetmath.org/spheroid
 Q208416,continuum hypothesis,,,,,,,,,,,continuum hypothesis,https://ncatlab.org/nlab/show/continuum+hypothesis,continuum hypothesis,http://planetmath.org/continuumhypothesis
@@ -2317,7 +2337,7 @@ Q211981,Hartman–Grobman theorem,,,,,,,,,,,,,Hartman-Grobman theorem,http://pla
 Q21199,Natural numbers,natural numbers,https://arxiv.org/pdf/1612.09375#page=23,,,,,natural numbers,https://emilyriehl.github.io/files/context.pdf#page=68,natural number,https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#Nat,natural number,https://ncatlab.org/nlab/show/natural+number,natural number,http://planetmath.org/naturalnumber
 Q2120067,Pythagorean field,,,,,,,,,,,,,Pythagorean field,http://planetmath.org/pythagoreanfield
 Q212074,Dodecagon,,,,,,,,,,,,,dodecagon,http://planetmath.org/dodecagon
-Q212130,cyclic permutation,,,,,,,,,,,cyclic permutation,https://ncatlab.org/nlab/show/cyclic+permutation,cyclic permutation,http://planetmath.org/cyclicpermutation
+Q212130,cyclic permutation,,,cycle,https://mathgloss.github.io/MathGloss/chicago/cycle,,,,,,,cyclic permutation,https://ncatlab.org/nlab/show/cyclic+permutation,cyclic permutation,http://planetmath.org/cyclicpermutation
 Q212177,Duodecimal,,,,,,,,,,,,,duodecimal,http://planetmath.org/duodecimal
 Q2122176,quantum channel,,,,,,,,,,,quantum channel,https://ncatlab.org/nlab/show/quantum+channel,,
 Q2122223,quantum group,,,,,,,,,,,quantum group,https://ncatlab.org/nlab/show/quantum+group,quantum groups,http://planetmath.org/quantumgroups
@@ -2337,6 +2357,7 @@ Q2136420,Abstract reduction system,,,,,,,,,,,abstract rewriting system,https://n
 Q2136464,Reeb graph,,,,,,,,,,,Reeb graph,https://ncatlab.org/nlab/show/Reeb+graph,,
 Q2136937,locally finite measure,,,locally finite measure,https://mathgloss.github.io/MathGloss/chicago/locally_finite_measure,,,,,,,,,,
 Q213723,hypercube,,,,,,,,,,,hypercube,https://ncatlab.org/nlab/show/hypercube,,
+Q2138760,Differentiability class,,,class,https://mathgloss.github.io/MathGloss/chicago/class,,,,,,,,,,
 Q2138875,regular local ring,,,,,,,,,,,regular local ring,https://ncatlab.org/nlab/show/regular+local+ring,regular local ring,http://planetmath.org/regularlocalring
 Q214070,Physical law,,,,,,,,,,,physical law,https://ncatlab.org/nlab/show/physical+law,,
 Q2140900,special linear group,,,special linear group,https://mathgloss.github.io/MathGloss/chicago/special_linear_group,,,,,,,special linear group,https://ncatlab.org/nlab/show/special+linear+group,special linear group,http://planetmath.org/speciallineargroup
@@ -2359,7 +2380,7 @@ Q214967,equation of state,,,,,,,,,,,equation of state,https://ncatlab.org/nlab/s
 Q214975,Einstein–Podolsky–Rosen paradox,,,,,,,,,,,EPR paradox,https://ncatlab.org/nlab/show/EPR+paradox,,
 Q215067,orthogonality,,,,,,,,,,,orthogonality,https://ncatlab.org/nlab/show/orthogonality,,
 Q215071,supremum,supremum,https://arxiv.org/pdf/1612.09375#page=136,supremum,https://mathgloss.github.io/MathGloss/chicago/supremum,,,supremum,https://emilyriehl.github.io/files/context.pdf#page=31,,,,,supremum,http://planetmath.org/supremum
-Q215084,analytic function,,,analytic function,https://mathgloss.github.io/MathGloss/chicago/analytic_function,,,,,analytic function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Analytic/Basic.html#AnalyticAt,analytic function,https://ncatlab.org/nlab/show/analytic+function,,
+Q215084,analytic function,,,analytic function,https://mathgloss.github.io/MathGloss/chicago/analytic_function,,,,,analytic function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Analytic/Basic.html#AnalyticAt,analytic function,https://ncatlab.org/nlab/show/analytic+function,analytic,http://planetmath.org/analytic
 Q215111,homomorphism,,,,,,,,,,,homomorphism,https://ncatlab.org/nlab/show/homomorphism,,
 Q215169,Rhumb line,,,,,,,,,,,,,loxodrome,http://planetmath.org/loxodrome
 Q215206,NP-completeness,,,,,,,,,,,,,NP-complete,http://planetmath.org/npcomplete
@@ -2373,10 +2394,11 @@ Q2160418,complex integral,,,complex integral,https://mathgloss.github.io/MathGlo
 Q2164293,Telescoping series,,,,,,,,,,,,,telescoping sum,http://planetmath.org/telescopingsum
 Q2165111,alternative algebra,,,,,,,,,,,alternative algebra,https://ncatlab.org/nlab/show/alternative+algebra,alternative algebra,http://planetmath.org/alternativealgebra
 Q2166240,Osculating circle,,,,,,,,,,,,,circle of curvature,http://planetmath.org/circleofcurvature
+Q216906,Multiplicative inverse,,,,,,,,,,,,,inverse number,http://planetmath.org/inversenumber
 Q2171178,Isogonal trajectory,,,,,,,,,,,,,isogonal trajectory,http://planetmath.org/isogonaltrajectory
 Q217219,Continuity equation,,,,,,,,,,,,,continuity equation,http://planetmath.org/continuityequation
 Q2173405,Normal morphism,,,,,,,,,,,normal monomorphism,https://ncatlab.org/nlab/show/normal+monomorphism,,
-Q217357,sigma-algebra,,,,,,,,,sigma-algebra,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/MeasurableSpace/Defs.html#MeasurableSpace,sigma-algebra,https://ncatlab.org/nlab/show/sigma-algebra,σ-algebra,http://planetmath.org/sigmaalgebra1
+Q217357,sigma-algebra,,,σ algebra,https://mathgloss.github.io/MathGloss/chicago/σ-algebra,,,,,sigma-algebra,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/MeasurableSpace/Defs.html#MeasurableSpace,sigma-algebra,https://ncatlab.org/nlab/show/sigma-algebra,σ-algebra,http://planetmath.org/sigmaalgebra1
 Q217594,Class (set theory),class,https://arxiv.org/pdf/1612.09375#page=19,,,,,,,,,class,https://ncatlab.org/nlab/show/class,class,http://planetmath.org/class
 Q217608,fixed point,fixed point,https://arxiv.org/pdf/1612.09375#page=65,,,,,fixed point,https://emilyriehl.github.io/files/context.pdf#page=105,fixed points,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Dynamics/FixedPoints/Basic.html#Function.fixedPoints,fixed point,https://ncatlab.org/nlab/show/fixed+point,fixed point,http://planetmath.org/fixedpoint
 Q217616,meromorphic function,,,,,,,,,,,meromorphic function,https://ncatlab.org/nlab/show/meromorphic+function,meromorphic,http://planetmath.org/meromorphic
@@ -2476,7 +2498,7 @@ Q2287715,covariant derivative,,,,,,,,,,,covariant derivative,https://ncatlab.org
 Q22893904,Zonotope,,,,,,,,,,,,,zonotope,http://planetmath.org/zonotope
 Q22907407,Nuprl,,,,,,,,,,,NuPRL,https://ncatlab.org/nlab/show/NuPRL,,
 Q229102,Surjective function,surjection,https://arxiv.org/pdf/1612.09375#page=141,surjective,https://mathgloss.github.io/MathGloss/chicago/surjective,surjective-functions,https://www.clowderproject.com/tag/02RX.html,,,,,surjection,https://ncatlab.org/nlab/show/surjection,surjective,http://planetmath.org/surjective
-Q2291918,Skeleton (category theory),,,,,skeletal-categories,https://www.clowderproject.com/tag/00XK.html,skeletal category,https://emilyriehl.github.io/files/context.pdf#page=52,,,skeleton,https://ncatlab.org/nlab/show/skeleton,,
+Q2291918,Skeleton (category theory),,,skeleton of a category,https://mathgloss.github.io/MathGloss/chicago/skeleton_of_a_category,skeletal-categories,https://www.clowderproject.com/tag/00XK.html,skeletal category,https://emilyriehl.github.io/files/context.pdf#page=52,,,skeleton,https://ncatlab.org/nlab/show/skeleton,,
 Q2292874,Pumping lemma for regular languages,,,,,,,,,,,,,pumping lemma (regular languages),http://planetmath.org/pumpinglemmaregularlanguages
 Q2293126,Landau's problems,,,,,,,,,,,,,Landau’s problems,http://planetmath.org/landausproblems
 Q2293759,torsion subgroup,,,torsion subgroup,https://mathgloss.github.io/MathGloss/chicago/torsion_subgroup,,,torsion subgroup,https://emilyriehl.github.io/files/context.pdf#page=44,,,torsion subgroup,https://ncatlab.org/nlab/show/torsion+subgroup,,
@@ -2542,6 +2564,7 @@ Q2358071,inverse Galois problem,,,,,,,,,,,inverse Galois problem,https://ncatlab
 Q2359161,Precision and recall,,,,,,,,,,,,,precision recall,http://planetmath.org/precisionrecall
 Q2360148,rule of sum,,,rule of sum,https://mathgloss.github.io/MathGloss/chicago/rule_of_sum,,,,,,,,,,
 Q2361277,Lusternik–Schnirelmann category,,,,,,,,,,,Lusternik-Schnirelmann category,https://ncatlab.org/nlab/show/Lusternik-Schnirelmann+category,Lusternik-Schnirelmann category,http://planetmath.org/lusternikschnirelmanncategory
+Q2361385,Dual (category theory),principle of duality,https://arxiv.org/pdf/1612.09375#page=24,,,,,,,,,,,,
 Q2361983,Subnormal subgroup,,,,,,,,,,,,,subnormal subgroup,http://planetmath.org/subnormalsubgroup
 Q2362312,Subsystem,,,,,,,,,,,subsystem,https://ncatlab.org/nlab/show/subsystem,,
 Q2362762,Search problem,,,,,,,,,,,,,search problem,http://planetmath.org/searchproblem
@@ -2549,7 +2572,7 @@ Q2362924,complete lattice,,,,,,,complete lattice,https://emilyriehl.github.io/fi
 Q2363730,distributive lattice,,,,,,,,,,,distributive lattice,https://ncatlab.org/nlab/show/distributive+lattice,distributive lattice,http://planetmath.org/distributivelattice
 Q23638,Klein bottle,,,,,,,,,,,Klein bottle,https://ncatlab.org/nlab/show/Klein+bottle,Klein bottle,http://planetmath.org/kleinbottle
 Q2364925,Space-like,,,,,,,,,,,causal structure,https://ncatlab.org/nlab/show/causal+structure,,
-Q2365325,Orthonormal basis,,,,,,,,,,,,,orthonormal basis,http://planetmath.org/orthonormalbasis
+Q2365325,Orthonormal basis,,,Hamel basis,https://mathgloss.github.io/MathGloss/chicago/Hamel_basis,,,,,,,,,orthonormal basis,http://planetmath.org/orthonormalbasis
 Q2366896,semisimple Lie algebra,,,semisimple Lie algebra,https://mathgloss.github.io/MathGloss/chicago/semisimple_Lie_algebra,,,,,,,semisimple Lie algebra,https://ncatlab.org/nlab/show/semisimple+Lie+algebra,,
 Q2366982,Fractional part,,,,,,,,,,,,,fractional part,http://planetmath.org/fractionalpart
 Q2367171,Volunteer computing,,,,,,,,,,,,,distributed computing project,http://planetmath.org/distributedcomputingproject
@@ -2592,7 +2615,7 @@ Q24041773,Eff,,,,,,,,,,,Eff,https://ncatlab.org/nlab/show/Eff,,
 Q240464,Minimum spanning tree,,,,,,,,,,,,,minimum spanning tree,http://planetmath.org/minimumspanningtree
 Q2405012,Planar ternary ring,,,,,,,,,,,,,ternary ring,http://planetmath.org/ternaryring
 Q2405805,associator,,,,,,,,,,,associator,https://ncatlab.org/nlab/show/associator,associator,http://planetmath.org/associator
-Q240651,prime element,,,,,,,,,,,prime element,https://ncatlab.org/nlab/show/prime+element,prime element,http://planetmath.org/primeelement
+Q240651,prime element,,,prime element of an integral domain,https://mathgloss.github.io/MathGloss/chicago/prime_element_of_an_integral_domain,,,,,,,prime element,https://ncatlab.org/nlab/show/prime+element,prime element,http://planetmath.org/primeelement
 Q240950,Faltings's theorem,,,,,,,,,,,Mordell conjecture,https://ncatlab.org/nlab/show/Mordell+conjecture,Faltings’ theorem,http://planetmath.org/faltingstheorem
 Q2409999,Andrews–Curtis conjecture,,,,,,,,,,,Andrews–Curtis conjecture,https://ncatlab.org/nlab/show/Andrews%E2%80%93Curtis+conjecture,,
 Q241015,Jacobi symbol,,,,,,,,,,,Jacobi symbol,https://ncatlab.org/nlab/show/Jacobi+symbol,Jacobi symbol,http://planetmath.org/jacobisymbol
@@ -2622,6 +2645,7 @@ Q245463,Cyclic number,,,,,,,,,,,,,cyclic number,http://planetmath.org/cyclicnumb
 Q245464,Cyclic code,,,,,,,,,,,,,cyclic code,http://planetmath.org/cycliccode
 Q2456981,underlying set,,,,,,,,,,,underlying set,https://ncatlab.org/nlab/show/underlying+set,,
 Q2462350,Kripke semantics,,,,,,,,,,,Kripke frame,https://ncatlab.org/nlab/show/Kripke+frame,Kripke semantics,http://planetmath.org/kripkesemantics
+Q246506,Field of sets,,,algebra of subsets,https://mathgloss.github.io/MathGloss/chicago/algebra_of_subsets,,,,,,,,,,
 Q2466486,Recursive definition,,,,,,,,,,,inductive definition,https://ncatlab.org/nlab/show/inductive+definition,,
 Q246672,mathematical object,,,,,,,,,,,mathematical object,https://ncatlab.org/nlab/show/mathematical+object,,
 Q2467095,Uniformly hyperfinite algebra,,,,,,,,,,,uniformly hyperfinite algebra,https://ncatlab.org/nlab/show/uniformly+hyperfinite+algebra,,
@@ -2693,7 +2717,7 @@ Q25203218,Cosmos (category theory),,,,,,,,,,,cosmos,https://ncatlab.org/nlab/sho
 Q2520842,Germ (mathematics),,,,,,,,,,,germ,https://ncatlab.org/nlab/show/germ,germ,http://planetmath.org/germ
 Q2523239,Multiple zeta function,,,,,,,,,,,multiple zeta values,https://ncatlab.org/nlab/show/multiple+zeta+values,,
 Q2524691,Corecursion,,,,,,,,,,,corecursion,https://ncatlab.org/nlab/show/corecursion,,
-Q2525646,composition series,,,,,,,,,,,composition series,https://ncatlab.org/nlab/show/composition+series,composition series,http://planetmath.org/compositionseries
+Q2525646,composition series,,,composition series of a group,https://mathgloss.github.io/MathGloss/chicago/composition_series_of_a_group,,,,,,,composition series,https://ncatlab.org/nlab/show/composition+series,composition series,http://planetmath.org/compositionseries
 Q25276,Isotopes,,,,,,,,,,,isotope,https://ncatlab.org/nlab/show/isotope,,
 Q2528262,upper set,,,,,,,,,,,upper set,https://ncatlab.org/nlab/show/upper+set,upper set,http://planetmath.org/upperset
 Q2528476,Ascending chain condition,,,,,,,,,,,ascending chain condition,https://ncatlab.org/nlab/show/ascending+chain+condition,ascending chain condition,http://planetmath.org/ascendingchaincondition
@@ -2891,6 +2915,7 @@ Q274089,Heap (data structure),,,,,,,,,,,,,heap,http://planetmath.org/heap
 Q2742711,graph distance,,,,,,,,,,,distance (graph theory),https://ncatlab.org/nlab/show/distance+%28graph+theory%29,,
 Q274502,Degrees of freedom (physics and chemistry),,,,,,,,,,,degree of freedom,https://ncatlab.org/nlab/show/degree+of+freedom,,
 Q2745944,regular polytope,,,,,,,,,,,regular polytope,https://ncatlab.org/nlab/show/regular+polytope,,
+Q274808,Éléments de géométrie algébrique,,,,,,,,,,,EGA,https://ncatlab.org/nlab/show/EGA,,
 Q2748415,Orientability,,,oriented manifold,https://mathgloss.github.io/MathGloss/chicago/oriented_manifold,,,,,,,,,,
 Q2748910,Vector meson,,,,,,,,,,,vector meson,https://ncatlab.org/nlab/show/vector+meson,,
 Q2752849,BRST quantization,,,,,,,,,,,BRST,https://ncatlab.org/nlab/show/BRST,,
@@ -2900,6 +2925,7 @@ Q2755127,wedge,,,,,,,,,,,wedge,https://ncatlab.org/nlab/show/wedge,,
 Q275596,Imperative programming,,,,,,,,,,,imperative programming,https://ncatlab.org/nlab/show/imperative+programming,,
 Q275603,Logic programming,,,,,,,,,,,logic programming,https://ncatlab.org/nlab/show/logic+programming,,
 Q276082,Wilson's theorem,,,,,,,,,Wilson's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Wilson.html#ZMod.wilsons_lemma,,,Wilson’s theorem,http://planetmath.org/wilsonstheorem
+Q2762418,Formal proof,,,,,,,,,,,,,deduction,http://planetmath.org/deduction
 Q27628,linear combination,,,,,,,,,,,linear combination,https://ncatlab.org/nlab/show/linear+combination,linear combination,http://planetmath.org/linearcombination
 Q27670,Linear Algebra/Linearly Independent Vectors,,,linearly independent,https://mathgloss.github.io/MathGloss/chicago/linearly_independent,,,,,,,,,linearly independent,http://planetmath.org/linearlyindependent
 Q27672715,commutative semigroup,,,,,,,,,,,commutative semigroup,https://ncatlab.org/nlab/show/commutative+semigroup,commutative semigroup,http://planetmath.org/commutativesemigroup
@@ -2912,6 +2938,7 @@ Q278338,pariah group,,,,,,,,,,,pariah group,https://ncatlab.org/nlab/show/pariah
 Q278770,Von Neumann–Bernays–Gödel set theory,,,,,,,,,,,von Neumann–Bernays–Gödel set theory,https://ncatlab.org/nlab/show/von+Neumann%E2%80%93Bernays%E2%80%93G%C3%B6del+set+theory,von Neumann-Bernays-Gödel set theory,http://planetmath.org/vonneumannbernaysgodelsettheory
 Q2788118,E8 manifold,,,,,,,,,,,E₈ manifold,https://ncatlab.org/nlab/show/E%E2%82%88+manifold,,
 Q2790210,binary cyclic group,,,,,,,,,,,binary cyclic group,https://ncatlab.org/nlab/show/binary+cyclic+group,,
+Q279090,Brahmagupta–Fibonacci identity,,,,,,,,,,,,,sums of two squares,http://planetmath.org/sumsoftwosquares
 Q2794475,unimodular lattice,,,,,,,,,,,,,unimodular lattice,http://planetmath.org/unimodularlattice
 Q27948,List (abstract data type),,,,,,,,,list,https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#List,list,https://ncatlab.org/nlab/show/list,,
 Q2795123,composition of relations,,,,,composition of relations,https://www.clowderproject.com/tag/00QU.html,,,,,,,relation composition,http://planetmath.org/relationcomposition
@@ -2988,14 +3015,14 @@ Q2878515,Analytical hierarchy,,,,,,,,,,,,,analytic hierarchy,http://planetmath.o
 Q2879072,tuple,,,,,,,,,,,tuple,https://ncatlab.org/nlab/show/tuple,,
 Q288465,group action,action of group,https://arxiv.org/pdf/1612.09375#page=58,group action,https://mathgloss.github.io/MathGloss/chicago/group_action,,,group action,https://emilyriehl.github.io/files/context.pdf#page=36,group action,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Action/Defs.html#MulAction,,,group action,http://planetmath.org/groupaction
 Q288764,Étale fundamental group,,,,,,,,,,,algebraic fundamental group,https://ncatlab.org/nlab/show/algebraic+fundamental+group,étale fundamental group,http://planetmath.org/etalefundamentalgroup
-Q289093,localization of a ring,,,,,,,,,localization,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/MonoidLocalization/Basic.html#Localization,localization of a ring,https://ncatlab.org/nlab/show/localization+of+a+ring,,
+Q289093,localization of a ring,,,,,,,,,localization,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/MonoidLocalization/Basic.html#Localization,localization of a ring,https://ncatlab.org/nlab/show/localization+of+a+ring,localization,http://planetmath.org/localization
 Q2893695,Cohen–Macaulay ring,,,,,,,,,,,Cohen-Macaulay ring,https://ncatlab.org/nlab/show/Cohen-Macaulay+ring,,
 Q289411,Sequence space,,,,,,,,,,,sequence space,https://ncatlab.org/nlab/show/sequence+space,,
 Q2894153,Well partial order,,,,,,,,,,,well-quasi-order,https://ncatlab.org/nlab/show/well-quasi-order,well quasi ordering,http://planetmath.org/wellquasiordering
 Q2894292,Diagonal intersection,,,,,,,,,,,,,diagonal intersection,http://planetmath.org/diagonalintersection
 Q2894873,Prüfer domain,,,,,,,,,,,,,Prüfer domain,http://planetmath.org/pruferdomain
 Q2895315,von Neumann regular ring,,,,,,,,,,,von Neumann regular ring,https://ncatlab.org/nlab/show/von+Neumann+regular+ring,absolutely flat,http://planetmath.org/absolutelyflat
-Q2895824,definable set,,,,,,,,,definable set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/ModelTheory/Definability.html#Set.Definable,definable set,https://ncatlab.org/nlab/show/definable+set,,
+Q2895824,definable set,,,,,,,,,definable set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/ModelTheory/Definability.html#Set.Definable,definable set,https://ncatlab.org/nlab/show/definable+set,definable,http://planetmath.org/definable
 Q2896043,euclidean field,,,,,,,,,,,Euclidean field,https://ncatlab.org/nlab/show/Euclidean+field,Euclidean field,http://planetmath.org/euclideanfield
 Q28967,Archimedean spiral,,,,,,,,,,,,,Archimedean spiral,http://planetmath.org/archimedeanspiral
 Q2896709,endomorphism ring,,,,,,,,,,,endomorphism ring,https://ncatlab.org/nlab/show/endomorphism+ring,ring of endomorphisms,http://planetmath.org/ringofendomorphisms
@@ -3030,6 +3057,7 @@ Q2917249,State (functional analysis),,,,,,,,,,,,,state,http://planetmath.org/sta
 Q29175,derivative,,,,,,,,,,,derivative,https://ncatlab.org/nlab/show/derivative,derivative,http://planetmath.org/derivative
 Q2917823,Multiplicative set,,,,,,,,,,,multiplicative subset,https://ncatlab.org/nlab/show/multiplicative+subset,multiplicative set,http://planetmath.org/multiplicativeset
 Q2919059,Exponential factorial,,,,,,,,,,,,,exponential factorial,http://planetmath.org/exponentialfactorial
+Q2919100,Artinian module,,,,,,,,,,,,,artinian,http://planetmath.org/artinian
 Q2919401,Ostrowski's theorem,,,,,,,,,Ostrowski's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/RatFunc/Ostrowski.html#RatFunc.valuation_isEquiv_infty_or_adic,Ostrowski's theorem,https://ncatlab.org/nlab/show/Ostrowski%27s+theorem,Ostrowski theorem,http://planetmath.org/ostrowskitheorem
 Q2920099,projective transformation,,,,,,,,,,,projective transformation,https://ncatlab.org/nlab/show/projective+transformation,,
 Q2920412,Archimedean field,,,,,,,,,,,Archimedean field,https://ncatlab.org/nlab/show/Archimedean+field,,
@@ -3053,7 +3081,7 @@ Q29794170,extended binary tree,,,,,,,,,,,,,extended binary tree,http://planetmat
 Q2981610,Stabilizer code,,,,,,,,,,,stabilizer code,https://ncatlab.org/nlab/show/stabilizer+code,,
 Q2981889,Motivic cohomology,,,,,,,,,,,motivic cohomology,https://ncatlab.org/nlab/show/motivic+cohomology,motivic cohomology,http://planetmath.org/motiviccohomology1
 Q2983383,necklace,,,,,,,,,,,necklace,https://ncatlab.org/nlab/show/necklace,,
-Q2989575,irreducible element,,,,,,,,,irreducible element,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Irreducible/Defs.html#Irreducible,irreducible element,https://ncatlab.org/nlab/show/irreducible+element,,
+Q2989575,irreducible element,,,irreducible element of an integral domain,https://mathgloss.github.io/MathGloss/chicago/irreducible_element_of_an_integral_domain,,,,,irreducible element,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Irreducible/Defs.html#Irreducible,irreducible element,https://ncatlab.org/nlab/show/irreducible+element,irreducible,http://planetmath.org/irreducible
 Q29896155,difference,,,,,,,,,,,difference,https://ncatlab.org/nlab/show/difference,difference,http://planetmath.org/difference
 Q2989713,commutant,,,,,,,,,,,commutant,https://ncatlab.org/nlab/show/commutant,commutant,http://planetmath.org/commutant
 Q2989763,Commutator,,,,,,,,,,,,,commutator bracket,http://planetmath.org/commutatorbracket
@@ -3082,6 +3110,7 @@ Q2997914,Robinson–Schensted–Knuth correspondence,,,,,,,,,,,Robinson-Schenste
 Q3001145,Current (mathematics),,,,,,,,,,,,,current,http://planetmath.org/current
 Q3001220,modular curve,,,,,,,,,,,modular curve,https://ncatlab.org/nlab/show/modular+curve,,
 Q300159,AVL tree,,,,,,,,,,,,,AVL tree,http://planetmath.org/avltree
+Q30059111,Confocal conic sections,,,,,,,,,,,,,confocal,http://planetmath.org/confocal
 Q300901,diff,,,,,,,,,,,Diff,https://ncatlab.org/nlab/show/Diff,,
 Q3010607,Recession cone,,,,,,,,,,,,,recession cone,http://planetmath.org/recessioncone
 Q3010804,Core (group theory),,,,,,,,,,,,,core of a subgroup,http://planetmath.org/coreofasubgroup
@@ -3103,7 +3132,7 @@ Q3032223,infrared divergence,,,,,,,,,,,infrared divergence,https://ncatlab.org/n
 Q3032228,ultraviolet divergence,,,,,,,,,,,ultraviolet divergence,https://ncatlab.org/nlab/show/ultraviolet+divergence,,
 Q3032319,proper divisor,,,,,,,,,,,,,proper divisor,http://planetmath.org/properdivisor
 Q303402,rank–nullity theorem,,,,,,,,,Rank–nullity theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Dimension/RankNullity.html#LinearMap.rank_range_add_rank_ker,rank-nullity theorem,https://ncatlab.org/nlab/show/rank-nullity+theorem,rank-nullity theorem,http://planetmath.org/ranknullitytheorem1
-Q3038340,Rectifiable set,,,,,,,,,,,,,rectifiable set,http://planetmath.org/rectifiableset
+Q3038340,Rectifiable set,,,rectifiable,https://mathgloss.github.io/MathGloss/chicago/rectifiable,,,,,,,,,rectifiable set,http://planetmath.org/rectifiableset
 Q3041173,group extension,,,,,,,group extension,https://emilyriehl.github.io/files/context.pdf#page=19,,,group extension,https://ncatlab.org/nlab/show/group+extension,group extension,http://planetmath.org/groupextension
 Q3042004,Hyperbolic set,,,,,,,,,,,,,hyperbolic set,http://planetmath.org/hyperbolicset
 Q3044802,Ramanujan prime,,,,,,,,,,,,,Ramanujan prime,http://planetmath.org/ramanujanprime
@@ -3168,12 +3197,14 @@ Q30748332,Demlo number,,,,,,,,,,,,,Demlo number,http://planetmath.org/demlonumbe
 Q3075242,reciprocal function,,,,,,,,,,,reciprocal function,https://ncatlab.org/nlab/show/reciprocal+function,,
 Q3075250,Hardy–Littlewood maximal function,,,,,,,,,,,,,Hardy-Littlewood maximal operator,http://planetmath.org/hardylittlewoodmaximaloperator
 Q3075282,Selberg zeta function,,,,,,,,,,,Selberg zeta function,https://ncatlab.org/nlab/show/Selberg+zeta+function,,
+Q3075733,Fondements de la Géometrie Algébrique,,,,,,,,,,,FGA,https://ncatlab.org/nlab/show/FGA,,
 Q30765715,Kazhdan's property (T),,,,,,,,,,,Kazhdan's property (T),https://ncatlab.org/nlab/show/Kazhdan%27s+property+%28T%29,,
 Q3077468,alternating multilinear form,,,,,,,,,,,,,alternating form,http://planetmath.org/alternatingform
 Q3077649,Selberg trace formula,,,,,,,,,,,Selberg trace formula,https://ncatlab.org/nlab/show/Selberg+trace+formula,,
 Q3077823,Group with operators,,,,,,,,,,,Omega-group,https://ncatlab.org/nlab/show/Omega-group,,
 Q307889,Gelfond–Schneider constant,,,,,,,,,,,,,Gelfond-Schneider constant,http://planetmath.org/gelfondschneiderconstant
 Q3082377,hyperkähler manifold,,,,,,,,,,,hyperkähler manifold,https://ncatlab.org/nlab/show/hyperk%C3%A4hler+manifold,hyperkähler manifold,http://planetmath.org/hyperkahlermanifold
+Q3082805,Complete partial order,,,,,,,,,,,dcpo,https://ncatlab.org/nlab/show/dcpo,,
 Q3083131,strain tensor,,,,,,,,,,,strain tensor,https://ncatlab.org/nlab/show/strain+tensor,,
 Q308495,Abductive reasoning,,,,,,,,,,,abductive reasoning,https://ncatlab.org/nlab/show/abductive+reasoning,,
 Q3086987,lucky prime,,,,,,,,,,,,,lucky prime,http://planetmath.org/luckyprime
@@ -3185,7 +3216,8 @@ Q309372,Mercator projection,,,,,,,,,,,,,Mercator projection,http://planetmath.or
 Q3098707,Tessarines,,,,,,,,,,,tessarines,https://ncatlab.org/nlab/show/tessarines,,
 Q3099291,Ruth–Aaron pair,,,,,,,,,,,,,Ruth-Aaron pair,http://planetmath.org/ruthaaronpair
 Q309940,Eta and eta prime mesons,,,,,,,,,,,eta-meson,https://ncatlab.org/nlab/show/eta-meson,,
-Q3099696,monic polynomial,,,,,,,,,,,monic polynomial,https://ncatlab.org/nlab/show/monic+polynomial,,
+Q3099696,monic polynomial,,,monic,https://mathgloss.github.io/MathGloss/chicago/monic,,,,,,,monic polynomial,https://ncatlab.org/nlab/show/monic+polynomial,monic,http://planetmath.org/monic1
+Q310647,Club set,,,,,,,,,,,,,club,http://planetmath.org/club
 Q3115453,acyclic graph,,,,,,,,,,,acyclic graph,https://ncatlab.org/nlab/show/acyclic+graph,acyclic graph,http://planetmath.org/acyclicgraph
 Q3115522,Moore graph,,,,,,,,,,,,,Moore graph,http://planetmath.org/mooregraph
 Q3115551,Graph of groups,,,,,,,,,,,graph of groups,https://ncatlab.org/nlab/show/graph+of+groups,,
@@ -3269,7 +3301,7 @@ Q3257964,Separation logic,,,,,,,,,,,separation logic,https://ncatlab.org/nlab/sh
 Q3257974,Minimal logic,,,,,,,,,,,minimal logic,https://ncatlab.org/nlab/show/minimal+logic,,
 Q3258885,upper half-plane,,,,,,,,,,,upper half-plane,https://ncatlab.org/nlab/show/upper+half-plane,upper half plane,http://planetmath.org/upperhalfplane
 Q3262192,Decision problem,,,,,,,,,,,,,decision problem,http://planetmath.org/decisionproblem
-Q326908,Hausdorff space,Hausdorff topological space,https://arxiv.org/pdf/1612.09375#page=142,,,,,,,Hausdorff space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Separation/Hausdorff.html#T2Space,Hausdorff space,https://ncatlab.org/nlab/show/Hausdorff+space,Hausdorff space,http://planetmath.org/hausdorffspace
+Q326908,Hausdorff space,Hausdorff topological space,https://arxiv.org/pdf/1612.09375#page=142,Hausdorff,https://mathgloss.github.io/MathGloss/chicago/Hausdorff,,,,,Hausdorff space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Separation/Hausdorff.html#T2Space,Hausdorff space,https://ncatlab.org/nlab/show/Hausdorff+space,Hausdorff space,http://planetmath.org/hausdorffspace
 Q3269411,Notation for differentiation,,,,,,,,,,,,,derivative notation,http://planetmath.org/derivativenotation
 Q3269441,side effect,,,,,,,,,,,side effect,https://ncatlab.org/nlab/show/side+effect,,
 Q32695981,Qudit,,,,,,,,,,,qudit,https://ncatlab.org/nlab/show/qudit,,
@@ -3287,12 +3319,13 @@ Q3296857,Differentiation of trigonometric functions,,,,,,,,,,,,,derivatives of s
 Q3297804,Edge (graph theory),,,,,,,,,,,edge,https://ncatlab.org/nlab/show/edge,,
 Q3298493,MathOverflow,,,,,,,,,,,MathOverflow,https://ncatlab.org/nlab/show/MathOverflow,,
 Q3299,Gluon,,,,,,,,,,,gluon,https://ncatlab.org/nlab/show/gluon,,
-Q32998717,exponent of a group,,,,,,,,,,,exponent of a group,https://ncatlab.org/nlab/show/exponent+of+a+group,,
+Q32998717,exponent of a group,,,exponent of a finite group,https://mathgloss.github.io/MathGloss/chicago/exponent_of_a_finite_group,,,,,,,exponent of a group,https://ncatlab.org/nlab/show/exponent+of+a+group,,
 Q3303153,Axiom of dependent choice,,,,,,,,,,,dependent choice,https://ncatlab.org/nlab/show/dependent+choice,axiom of dependent choices,http://planetmath.org/axiomofdependentchoices
 Q3303275,Beltrami identity,,,,,,,,,,,,,Beltrami identity,http://planetmath.org/beltramiidentity
 Q33059348,full functor,full functor,https://arxiv.org/pdf/1612.09375#page=33,,,full-functors,https://www.clowderproject.com/tag/011S.html,full functor,https://emilyriehl.github.io/files/context.pdf#page=48,,,full functor,https://ncatlab.org/nlab/show/full+functor,,
 Q3306808,orthogonal basis,,,,,,,,,,,orthogonal basis,https://ncatlab.org/nlab/show/orthogonal+basis,,
 Q33100,Seven Bridges of Königsberg,,,,,,,,,,,,,bridges of Königsberg,http://planetmath.org/bridgesofkonigsberg
+Q331348,Overdetermined system,,,,,,,,,,,,,overdetermined,http://planetmath.org/overdetermined
 Q331350,simplex,,,,,,,,,,,simplex,https://ncatlab.org/nlab/show/simplex,,
 Q331481,cover,,,,,,,,,,,cover,https://ncatlab.org/nlab/show/cover,cover,http://planetmath.org/cover
 Q3318130,Non-standard model of arithmetic,,,,,,,,,,,nonstandard model of arithmetic,https://ncatlab.org/nlab/show/nonstandard+model+of+arithmetic,,
@@ -3316,6 +3349,7 @@ Q3333766,Minkowski metric,,,,,,,,,,,Minkowski metric,https://ncatlab.org/nlab/sh
 Q33387,Liar paradox,,,,,,,,,,,liar paradox,https://ncatlab.org/nlab/show/liar+paradox,,
 Q333871,orthogonal matrix,,,orthogonal matrix,https://mathgloss.github.io/MathGloss/chicago/orthogonal_matrix,,,,,,,orthogonal matrix,https://ncatlab.org/nlab/show/orthogonal+matrix,orthogonal matrices,http://planetmath.org/orthogonalmatrices
 Q33401,Russell's paradox,,,,,,,Russell's paradox,https://emilyriehl.github.io/files/context.pdf#page=24,,,Russell's paradox,https://ncatlab.org/nlab/show/Russell%27s+paradox,Russell’s paradox,http://planetmath.org/russellsparadox
+Q3341881,Nilradical of a ring,,,,,,,,,,,nilradical,https://ncatlab.org/nlab/show/nilradical,nilradical,http://planetmath.org/nilradical
 Q334269,Transfer function,,,,,,,,,,,,,transfer function,http://planetmath.org/transferfunction
 Q3343049,Salem number,,,,,,,,,,,,,Salem number,http://planetmath.org/salemnumber
 Q3343083,Parasitic number,,,,,,,,,,,,,parasitic number,http://planetmath.org/parasiticnumber
@@ -3325,6 +3359,7 @@ Q3343095,Full reptend prime,,,,,,,,,,,,,full reptend prime,http://planetmath.org
 Q3343131,Quasiperfect number,,,,,,,,,,,,,quasiperfect number,http://planetmath.org/quasiperfectnumber
 Q334384,Supervised learning,,,,,,,,,,,supervised learning,https://ncatlab.org/nlab/show/supervised+learning,,
 Q33442,Idealism,,,,,,,,,,,idealism,https://ncatlab.org/nlab/show/idealism,,
+Q334508,Del,,,,,,,,,,,nabla,https://ncatlab.org/nlab/show/nabla,nabla,http://planetmath.org/nabla
 Q33456,Exponentiation,,,,,,,,,,,,,exponentiation,http://planetmath.org/exponentiation
 Q3345664,Bergman kernel,,,,,,,,,,,Bergman kernel,https://ncatlab.org/nlab/show/Bergman+kernel,Bergman kernel,http://planetmath.org/bergmankernel
 Q3345669,heat kernel,,,,,,,,,,,heat kernel,https://ncatlab.org/nlab/show/heat+kernel,,
@@ -3474,7 +3509,7 @@ Q3610230,Logarithmically convex function,,,,,,,,,,,,,logarithmically convex func
 Q3611542,super-Poincaré algebra,,,,,,,,,,,super Poincaré Lie algebra,https://ncatlab.org/nlab/show/super+Poincar%C3%A9+Lie+algebra,,
 Q3611545,Supercommutative algebra,,,,,,,,,,,supercommutative algebra,https://ncatlab.org/nlab/show/supercommutative+algebra,supercommutative,http://planetmath.org/supercommutative
 Q3614673,Veneziano amplitude,,,,,,,,,,,Veneziano amplitude,https://ncatlab.org/nlab/show/Veneziano+amplitude,,
-Q36161,Set (mathematics),,,,,,,,,set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Set/Defs.html#Set,set,https://ncatlab.org/nlab/show/set,set,http://planetmath.org/set
+Q36161,Set (mathematics),,,,,sets,https://www.clowderproject.com/tag/01D1.html,,,set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Set/Defs.html#Set,set,https://ncatlab.org/nlab/show/set,set,http://planetmath.org/set
 Q36248,Triple product,,,,,,,,,,,,,triple scalar product,http://planetmath.org/triplescalarproduct
 Q36253,Length,,,,,,,,,,,length,https://ncatlab.org/nlab/show/length,length,http://planetmath.org/length
 Q36255,Unit vector,,,,,,,,,,,unit vector,https://ncatlab.org/nlab/show/unit+vector,unit vector,http://planetmath.org/unitvector
@@ -3547,6 +3582,8 @@ Q3773677,Congruence (integers),,,,,,,,,congruence of integers,https://leanprover
 Q3777935,residually finite group,,,,,,,,,,,residually finite group,https://ncatlab.org/nlab/show/residually+finite+group,,
 Q377930,Classical electromagnetism,,,,,,,,,,,classical electrodynamics,https://ncatlab.org/nlab/show/classical+electrodynamics,,
 Q378067,Keith number,,,,,,,,,,,,,Keith number,http://planetmath.org/keithnumber
+Q378078,Substance theory,,,,,,,,,,,substance,https://ncatlab.org/nlab/show/substance,,
+Q378201,Qubit,,,,,,,,,,,qbit,https://ncatlab.org/nlab/show/qbit,,
 Q3782642,ordered ring,,,,,,,,,ordered ring,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Order/Ring/Defs.html#OrderedRing,ordered ring,https://ncatlab.org/nlab/show/ordered+ring,ordered ring,http://planetmath.org/orderedring
 Q378435,Green's function,,,,,,,,,,,,,Green’s function,http://planetmath.org/greensfunction
 Q378542,I.i.d. distribution,,,,,,,,,,,iid random variables,https://ncatlab.org/nlab/show/iid+random+variables,,
@@ -3646,12 +3683,13 @@ Q3941838,Supersymmetry breaking,,,,,,,,,,,supersymmetry breaking,https://ncatlab
 Q3944788,Event Horizon Telescope,,,,,,,,,,,Event Horizon Telescope,https://ncatlab.org/nlab/show/Event+Horizon+Telescope,,
 Q39486222,commutative loop,,,,,,,,,,,commutative loop,https://ncatlab.org/nlab/show/commutative+loop,,
 Q395,Math,,,,,,,,,,,mathematics,https://ncatlab.org/nlab/show/mathematics,,
+Q3952743,Informant function,,,,,,,,,,,,,score function,http://planetmath.org/scorefunction
 Q39552,Pressure,,,,,,,,,,,pressure,https://ncatlab.org/nlab/show/pressure,,
 Q3962243,Natural unit,,,,,,,,,,,natural units,https://ncatlab.org/nlab/show/natural+units,,
 Q3962249,Pi-system,,,,,,,,,,,,,pi-system,http://planetmath.org/pisystem
 Q39653372,commutative quasigroup,,,,,,,,,,,commutative quasigroup,https://ncatlab.org/nlab/show/commutative+quasigroup,,
 Q3966083,pp-wave spacetime,,,,,,,,,,,pp-wave spacetime,https://ncatlab.org/nlab/show/pp-wave+spacetime,,
-Q3966112,quotient set,of set quotient,https://arxiv.org/pdf/1612.09375#page=78,,,,,,,,,quotient set,https://ncatlab.org/nlab/show/quotient+set,,
+Q3966112,quotient set,of set quotient,https://arxiv.org/pdf/1612.09375#page=78,quotient by equivalence relation,https://mathgloss.github.io/MathGloss/chicago/quotient_by_equivalence_relation,,,,,,,quotient set,https://ncatlab.org/nlab/show/quotient+set,,
 Q3966116,static spacetime,,,,,,,,,,,static spacetime,https://ncatlab.org/nlab/show/static+spacetime,,
 Q3966119,stationary spacetime,,,,,,,,,,,stationary spacetime,https://ncatlab.org/nlab/show/stationary+spacetime,,
 Q3976569,Mian–Chowla sequence,,,,,,,,,,,,,Mian-Chowla sequence,http://planetmath.org/mianchowlasequence
@@ -3674,6 +3712,7 @@ Q40007,Pontryagin class,,,,,,,,,,,Pontryagin class,https://ncatlab.org/nlab/show
 Q400083,Aharonov–Bohm effect,,,,,,,,,,,Aharonov-Bohm effect,https://ncatlab.org/nlab/show/Aharonov-Bohm+effect,,
 Q4001197,type checking,,,,,,,,,,,type checking,https://ncatlab.org/nlab/show/type+checking,,
 Q4001392,U-duality,,,,,,,,,,,U-duality,https://ncatlab.org/nlab/show/U-duality,,
+Q40056,Computer program,,,,,,,,,,,program,https://ncatlab.org/nlab/show/program,,
 Q4008396,P-adic valuation,,,,,,,,,,,,,p-adic valuation,http://planetmath.org/padicvaluation
 Q4008398,Partial evaluation,,,,,,,,,,,partial evaluation,https://ncatlab.org/nlab/show/partial+evaluation,,
 Q40112,Ellipse,,,,,,,,,,,ellipse,https://ncatlab.org/nlab/show/ellipse,ellipse,http://planetmath.org/ellipse
@@ -3688,6 +3727,7 @@ Q4049983,Cardinality,cardinality,https://arxiv.org/pdf/1612.09375#page=82,,,,,,,
 Q4053718,Hedgehog space,,,,,,,,,,,,,hedgehog space,http://planetmath.org/hedgehogspace
 Q40549622,local extremum,,,,,,,,,local extrema,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/LocalExtr/Basic.html#IsLocalMin.fderiv_eq_zero,,,,
 Q4055684,first-order logic,,,,,,,,,,,predicate logic,https://ncatlab.org/nlab/show/predicate+logic,first order logic,http://planetmath.org/firstorderlogic
+Q4057455,Additive set function,,,,,,,,,,,,,additive,http://planetmath.org/additive
 Q4059942,Axiom A,,,,,,,,,,,,,Axiom A,http://planetmath.org/axioma
 Q40605,Large Hadron Collider,,,,,,,,,,,LHC,https://ncatlab.org/nlab/show/LHC,,
 Q4060645,Temperley–Lieb algebra,,,,,,,,,,,Temperley-Lieb algebra,https://ncatlab.org/nlab/show/Temperley-Lieb+algebra,,
@@ -3779,6 +3819,7 @@ Q43097389,Chevalley–Eilenberg algebra,,,,,,,,,,,Chevalley-Eilenberg algebra,ht
 Q43101,Bosons,,,,,,,,,,,boson,https://ncatlab.org/nlab/show/boson,,
 Q431078,free group,free group,https://arxiv.org/pdf/1612.09375#page=27,free group,https://mathgloss.github.io/MathGloss/chicago/free_group,,,free group,https://emilyriehl.github.io/files/context.pdf#page=32,free group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/FreeGroup/Basic.html#FreeGroup,free group,https://ncatlab.org/nlab/show/free+group,free group,http://planetmath.org/freegroup
 Q43116,Elementary particle,,,,,,,,,,,fundamental particle,https://ncatlab.org/nlab/show/fundamental+particle,,
+Q4316110,Underdetermined system,,,,,,,,,,,,,under determined,http://planetmath.org/underdetermined
 Q431617,partial fraction decomposition,,,,,,,,,,,partial fraction decomposition,https://ncatlab.org/nlab/show/partial+fraction+decomposition,partial fractions,http://planetmath.org/partialfractions
 Q431672,isobar,,,,,,,,,,,isobar,https://ncatlab.org/nlab/show/isobar,,
 Q4317424,Frobenius inequality,,,,,,,,,,,,,Frobenius inequality,http://planetmath.org/frobeniusinequality
@@ -3841,10 +3882,10 @@ Q4455016,Reeb sphere theorem,,,,,,,,,,,Reeb sphere theorem,https://ncatlab.org/n
 Q4455037,Hardy's theorem,,,,,,,,,,,,,Hardy’s theorem,http://planetmath.org/hardystheorem
 Q4455046,Monodromy theorem,,,,,,,,,,,,,monodromy theorem,http://planetmath.org/monodromytheorem
 Q4455095,Regge theory,,,,,,,,,,,Regge trajectory,https://ncatlab.org/nlab/show/Regge+trajectory,,
-Q445569,Complexification,,,,,,,,,,,complexification,https://ncatlab.org/nlab/show/complexification,complexification,http://planetmath.org/complexification
+Q445569,Complexification,,,complexification of a vector space,https://mathgloss.github.io/MathGloss/chicago/complexification_of_a_vector_space,,,,,,,complexification,https://ncatlab.org/nlab/show/complexification,complexification,http://planetmath.org/complexification
 Q4456448,Schur test,,,,,,,,,,,,,Schur’s Test,http://planetmath.org/schurstest
 Q4459373,Capelli's identity,,,,,,,,,,,Capelli identity,https://ncatlab.org/nlab/show/Capelli+identity,,
-Q44649,Ideal (ring theory),,,,,,,,,,,ideal,https://ncatlab.org/nlab/show/ideal,ideal,http://planetmath.org/ideal1
+Q44649,Ideal (ring theory),,,ring ideal,https://mathgloss.github.io/MathGloss/chicago/ring_ideal,,,,,,,ideal,https://ncatlab.org/nlab/show/ideal,ideal,http://planetmath.org/ideal1
 Q4474437,Countably generated space,,,,,,,,,,,countably tight space,https://ncatlab.org/nlab/show/countably+tight+space,,
 Q44746,Uncertainty principle,,,,,,,,,,,uncertainty principle,https://ncatlab.org/nlab/show/uncertainty+principle,uncertainty principle,http://planetmath.org/uncertaintyprinciple
 Q4475749,universal cover,,,,,,,,,,,universal covering space,https://ncatlab.org/nlab/show/universal+covering+space,universal covering space,http://planetmath.org/universalcoveringspace
@@ -3894,6 +3935,7 @@ Q46303,Trapezoid,,,,,,,,,,,,,trapezoid,http://planetmath.org/trapezoid
 Q4639668,5-manifold,,,,,,,,,,,5-manifold,https://ncatlab.org/nlab/show/5-manifold,,
 Q464100,Harmonic series (mathematics),,,,,,,,,,,harmonic series,https://ncatlab.org/nlab/show/harmonic+series,harmonic series,http://planetmath.org/harmonicseries
 Q464118,Improper integral,,,,,,,,,,,,,improper integral,http://planetmath.org/improperintegral
+Q464590,Lightest supersymmetric particle,,,,,,,,,,,LSP,https://ncatlab.org/nlab/show/LSP,,
 Q4646988,A-group,,,,,,,,,,,A-group,https://ncatlab.org/nlab/show/A-group,,
 Q464794,Minkowski spacetime,,,,,,,,,,,Minkowski space,https://ncatlab.org/nlab/show/Minkowski+space,Minkowski space,http://planetmath.org/minkowskispace
 Q4651121,ADHM construction,,,,,,,,,,,ADHM construction,https://ncatlab.org/nlab/show/ADHM+construction,,
@@ -3912,7 +3954,7 @@ Q4669982,Abstraction (mathematics),,,,,,,,,,,abstraction,https://ncatlab.org/nla
 Q4672496,Accessible category,,,,,,,,,,,accessible category,https://ncatlab.org/nlab/show/accessible+category,,
 Q467511,Deficient number,,,,,,,,,,,,,deficient number,http://planetmath.org/deficientnumber
 Q467606,model theory,,,,,,,,,,,model theory,https://ncatlab.org/nlab/show/model+theory,model theory,http://planetmath.org/modeltheory
-Q467699,line integral,,,,,,,,,,,line integral,https://ncatlab.org/nlab/show/line+integral,,
+Q467699,line integral,,,,,,,,,,,line integral,https://ncatlab.org/nlab/show/line+integral,path integral,http://planetmath.org/pathintegral
 Q4677987,acyclic object,,,,,,,,,,,acyclic object,https://ncatlab.org/nlab/show/acyclic+object,,
 Q467980,Geometric optics,,,,,,,,,,,geometrical optics,https://ncatlab.org/nlab/show/geometrical+optics,,
 Q4680478,Adams operation,,,,,,,,,,,Adams operation,https://ncatlab.org/nlab/show/Adams+operation,,
@@ -3924,6 +3966,7 @@ Q4681343,additive category,,,,,,,,,,,additive category,https://ncatlab.org/nlab/
 Q4681349,Additively indecomposable ordinal,,,,,,,,,,,,,additively indecomposable,http://planetmath.org/additivelyindecomposable
 Q4682344,Equivalence relations on algebraic cycles,,,,,,,,,,,adequate equivalence relation,https://ncatlab.org/nlab/show/adequate+equivalence+relation,,
 Q4682635,Adiabatic Quantum Computing,,,,,,,,,,,adiabatic quantum computation,https://ncatlab.org/nlab/show/adiabatic+quantum+computation,,
+Q4682912,Adinkra symbols (physics),,,,,,,,,,,adinkra,https://ncatlab.org/nlab/show/adinkra,,
 Q4683171,adjoint bundle,,,,,,,,,,,adjoint bundle,https://ncatlab.org/nlab/show/adjoint+bundle,,
 Q4683190,Adjunction space,,,,,,,,,,,,,adjunction space,http://planetmath.org/adjunctionspace
 Q468391,Bolzano–Weierstrass theorem,,,,,,,,,Bolzano–Weierstrass theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/MetricSpace/Sequences.html#tendsto_subseq_of_bounded,,,Bolzano-Weierstrass theorem,http://planetmath.org/bolzanoweierstrasstheorem
@@ -3970,6 +4013,7 @@ Q474715,partially ordered set,partially ordered set,https://arxiv.org/pdf/1612.0
 Q4747369,amnestic functor,,,,,,,,,,,amnestic functor,https://ncatlab.org/nlab/show/amnestic+functor,,
 Q4748472,Ample vector bundle,,,,,,,,,,,ample sheaf,https://ncatlab.org/nlab/show/ample+sheaf,ample,http://planetmath.org/ample
 Q474881,Cantor's theorem,,,,,,,,,Cantor's theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Logic/Function/Basic.html#Function.cantor_surjective,Cantor's theorem,https://ncatlab.org/nlab/show/Cantor%27s+theorem,Cantor’s theorem,http://planetmath.org/cantorstheorem
+Q4751094,Analysis Situs (paper),,,,,,,,,,,Analysis Situs,https://ncatlab.org/nlab/show/Analysis+Situs,,
 Q4751134,analytic manifold,,,,,,,,,,,analytic manifold,https://ncatlab.org/nlab/show/analytic+manifold,,
 Q4751135,Analytic polyhedron,,,,,,,,,,,,,analytic polyhedron,http://planetmath.org/analyticpolyhedron
 Q4751141,analytic space,,,,,,,,,,,analytic space,https://ncatlab.org/nlab/show/analytic+space,analytic space,http://planetmath.org/analyticspace
@@ -4060,7 +4104,7 @@ Q48970634,globular set,,,,,,,,,,,globular set,https://ncatlab.org/nlab/show/glob
 Q48971638,Strong monomorphism,,,,,,,,,,,strong monomorphism,https://ncatlab.org/nlab/show/strong+monomorphism,,
 Q4897191,Scalene triangle,,,,,,,,,,,,,scalene triangle,http://planetmath.org/scalenetriangle
 Q4897670,Beth definability,,,,,,,,,,,Beth definability theorem,https://ncatlab.org/nlab/show/Beth+definability+theorem,,
-Q48995828,tensor product of representations,,,,,,,,,,,tensor product of representations,https://ncatlab.org/nlab/show/tensor+product+of+representations,,
+Q48995828,tensor product of representations,,,tensor product of group representations,https://mathgloss.github.io/MathGloss/chicago/tensor_product_of_group_representations,,,,,,,tensor product of representations,https://ncatlab.org/nlab/show/tensor+product+of+representations,,
 Q48996306,Density theorem,,,,,,,density theorem,https://emilyriehl.github.io/files/context.pdf#page=232,,,,,,
 Q48996495,Ziegler spectrum,,,,,,,,,,,Ziegler spectrum,https://ncatlab.org/nlab/show/Ziegler+spectrum,,
 Q48998319,Frobenius reciprocity,,,,,,,Frobenius reciprocity,https://emilyriehl.github.io/files/context.pdf#page=140,,,Frobenius reciprocity,https://ncatlab.org/nlab/show/Frobenius+reciprocity,Frobenius reciprocity,http://planetmath.org/frobeniusreciprocity
@@ -4127,6 +4171,7 @@ Q5005965,C-theorem,,,,,,,,,,,c-theorem,https://ncatlab.org/nlab/show/c-theorem,,
 Q500623,Emirp,,,,,,,,,,,,,emirp,http://planetmath.org/emirp
 Q5013617,CPCTC,,,,,,,,,,,,,CPCTC,http://planetmath.org/cpctc
 Q5014001,CR manifold,,,,,,,,,,,CR manifold,https://ncatlab.org/nlab/show/CR+manifold,,
+Q5016227,Cadabra (computer program),,,,,,,,,,,Cadabra,https://ncatlab.org/nlab/show/Cadabra,,
 Q501747,Naming and Necessity,,,,,,,,,,,Naming and Necessity,https://ncatlab.org/nlab/show/Naming+and+Necessity,,
 Q5018894,Calculus of functors,,,,,,,,,,,Goodwillie calculus,https://ncatlab.org/nlab/show/Goodwillie+calculus,,
 Q5018904,Calculus on Manifolds (book),,,,,,,,,,,Calculus on Manifolds,https://ncatlab.org/nlab/show/Calculus+on+Manifolds,,
@@ -4152,6 +4197,7 @@ Q5051849,category of relations,,,,,the category of relations,https://www.clowder
 Q5051852,category of small categories,category of categories,https://arxiv.org/pdf/1612.09375#page=26,,,,,category of categories,https://emilyriehl.github.io/files/context.pdf#page=38,,,Cat,https://ncatlab.org/nlab/show/Cat,,
 Q5051857,Module category,,,,,,,,,,,module category,https://ncatlab.org/nlab/show/module+category,,
 Q5051859,category of rings,category of rings,https://arxiv.org/pdf/1612.09375#page=19,,,,,,,,,Ring,https://ncatlab.org/nlab/show/Ring,,
+Q505356,Antipodal point,,,,,,,,,,,,,antipodal,http://planetmath.org/antipodal
 Q5054343,Cauchy surface,,,,,,,,,,,Cauchy surface,https://ncatlab.org/nlab/show/Cauchy+surface,,
 Q5054344,Cauchy space,,,,,,,,,,,Cauchy space,https://ncatlab.org/nlab/show/Cauchy+space,,
 Q505735,Interaction Lagrangian,,,,,,,,,,,Lagrangian density,https://ncatlab.org/nlab/show/Lagrangian+density,,
@@ -4266,6 +4312,7 @@ Q5161158,Conjugate points,,,,,,,,,,,,,conjugate points,http://planetmath.org/con
 Q5161408,Connected category,,,,,connected-categories,https://www.clowderproject.com/tag/00YH.html,connected category,https://emilyriehl.github.io/files/context.pdf#page=51,,,connected category,https://ncatlab.org/nlab/show/connected+category,,
 Q5163158,Conserved current,,,,,,,,,,,conserved current,https://ncatlab.org/nlab/show/conserved+current,,
 Q5163667,constant sheaf,,,,,,,,,,,constant sheaf,https://ncatlab.org/nlab/show/constant+sheaf,,
+Q5164405,Constructible function,,,,,,,,,,,,,constructible,http://planetmath.org/constructible
 Q5164407,constructible sheaf,,,,,,,,,,,constructible sheaf,https://ncatlab.org/nlab/show/constructible+sheaf,,
 Q5164498,Constructive quantum field theory,,,,,,,,,,,constructive quantum field theory,https://ncatlab.org/nlab/show/constructive+quantum+field+theory,,
 Q5164501,constructive set theory,,,,,,,,,,,constructive set theory,https://ncatlab.org/nlab/show/constructive+set+theory,,
@@ -4497,6 +4544,7 @@ Q5457856,flat vector bundle,,,,,,,,,,,flat vector bundle,https://ncatlab.org/nla
 Q546145,compactification,,,,,,,,,,,compactification,https://ncatlab.org/nlab/show/compactification,compactification,http://planetmath.org/compactification
 Q5463860,Focal subgroup theorem,,,,,,,,,Focal subgroup theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/GroupTheory/Focal.html#Subgroup.commutator_inf_eq_focalSubgroup,,,,
 Q54640195,factor,,,,,,,,,,,factor,https://ncatlab.org/nlab/show/factor,,
+Q5469822,Forking extension,,,,,,,,,,,forking,https://ncatlab.org/nlab/show/forking,,
 Q5469967,formal scheme,,,,,,,,,,,formal scheme,https://ncatlab.org/nlab/show/formal+scheme,,
 Q5469970,formal group,,,,,,,,,,,formal group,https://ncatlab.org/nlab/show/formal+group,,
 Q5469989,formally étale morphism,,,,,,,,,,,formally étale morphism,https://ncatlab.org/nlab/show/formally+%C3%A9tale+morphism,,
@@ -4558,6 +4606,7 @@ Q5532468,Generalized dihedral group,,,,,,,,,,,,,generalized dihedral group,http:
 Q5532500,Generalized permutation matrix,,,,,,,,,,,monomial matrix,https://ncatlab.org/nlab/show/monomial+matrix,monomial matrix,http://planetmath.org/monomialmatrix
 Q5532504,generalized quantifier,,,,,,,,,,,generalized quantifier,https://ncatlab.org/nlab/show/generalized+quantifier,generalized quantifier,http://planetmath.org/generalizedquantifier
 Q5532674,Specific interval,,,,,,,,,,,generic interval,https://ncatlab.org/nlab/show/generic+interval,,
+Q5532678,Generic property,,,typical,https://mathgloss.github.io/MathGloss/chicago/typical,,,,,,,,,generic,http://planetmath.org/generic
 Q5533830,Genus-two surface,,,,,,,,,,,double torus,https://ncatlab.org/nlab/show/double+torus,,
 Q5533980,geodesic convexity,,,,,,,,,,,geodesic convexity,https://ncatlab.org/nlab/show/geodesic+convexity,,
 Q5535474,Geometric analysis,,,,,,,,,,,geometric analysis,https://ncatlab.org/nlab/show/geometric+analysis,,
@@ -4591,6 +4640,7 @@ Q5580171,Goldie's theorem,,,,,,,,,,,,,Goldie’s theorem,http://planetmath.org/g
 Q558339,dihedral group,,,,,,,,,,,dihedral group,https://ncatlab.org/nlab/show/dihedral+group,dihedral group,http://planetmath.org/dihedralgroup
 Q5583904,Google matrix,,,,,,,,,,,,,Google matrix,http://planetmath.org/googlematrix
 Q5586177,Gorenstein ring,,,,,,,,,,,Gorenstein ring,https://ncatlab.org/nlab/show/Gorenstein+ring,,
+Q55869394,Coherent algebraic sheaves,,,,,,,,,,,FAC,https://ncatlab.org/nlab/show/FAC,,
 Q5587463,Goss zeta function,,,,,,,,,,,Goss zeta function,https://ncatlab.org/nlab/show/Goss+zeta+function,,
 Q5591875,graded manifold,,,,,,,,,,,graded manifold,https://ncatlab.org/nlab/show/graded+manifold,,
 Q5591878,Graded poset,,,,,,,,,,,,,graded poset,http://planetmath.org/gradedposet
@@ -4659,7 +4709,6 @@ Q571124,simple group,,,simple group,https://mathgloss.github.io/MathGloss/chicag
 Q5711485,hemicompact space,,,,,,,,,,,hemicompact space,https://ncatlab.org/nlab/show/hemicompact+space,hemicompact space,http://planetmath.org/hemicompactspace
 Q571787,near-field,,,,,,,,,,,near-field,https://ncatlab.org/nlab/show/near-field,,
 Q572090,Toda lattice,,,,,,,,,,,Toda lattice,https://ncatlab.org/nlab/show/Toda+lattice,,
-Q5721625,Hamel basis,,,Hamel basis,https://mathgloss.github.io/MathGloss/chicago/Hamel_basis,,,,,,,,,,
 Q573509,Taxicab geometry,,,,,,,,,,,,,city-block metric,http://planetmath.org/cityblockmetric
 Q573631,Fredholm operator,,,,,,,,,,,Fredholm operator,https://ncatlab.org/nlab/show/Fredholm+operator,Fredholm operator,http://planetmath.org/fredholmoperator
 Q5737811,hereditarily finite set,,,,,,,,,,,hereditarily finite set,https://ncatlab.org/nlab/show/hereditarily+finite+set,,
@@ -4679,6 +4728,7 @@ Q5757956,Higher-order abstract syntax,,,,,,,,,,,higher-order abstract syntax,htt
 Q5758403,Higher local field,,,,,,,,,,,higher local field,https://ncatlab.org/nlab/show/higher+local+field,,
 Q575857,antihomomorphism,,,,,,,,,,,antihomomorphism,https://ncatlab.org/nlab/show/antihomomorphism,,
 Q57605839,retraction,,,,,,,retraction,https://emilyriehl.github.io/files/context.pdf#page=30,,,,,,
+Q576072,Student's t-distribution,,,,,,,,,,,,,t distribution,http://planetmath.org/tdistribution
 Q5761142,Hilbert's irreducibility theorem,,,,,,,,,,,,,Hilbert’s irreducibility theorem,http://planetmath.org/hilbertsirreducibilitytheorem
 Q5761182,Hilbert C*-module,,,,,,,,,,,Hilbert module,https://ncatlab.org/nlab/show/Hilbert+module,Hilbert module,http://planetmath.org/hilbertmodule
 Q5761218,Hilbert modular form,,,,,,,,,,,Hilbert modular form,https://ncatlab.org/nlab/show/Hilbert+modular+form,,
@@ -4705,9 +4755,9 @@ Q581505,S-matrix,,,,,,,,,,,S-matrix,https://ncatlab.org/nlab/show/S-matrix,,
 Q582271,noetherian ring,,,Noetherian ring,https://mathgloss.github.io/MathGloss/chicago/Noetherian_ring,,,,,Noetherian ring,https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Noetherian/Defs.html#IsNoetherianRing,noetherian ring,https://ncatlab.org/nlab/show/noetherian+ring,noetherian ring,http://planetmath.org/noetherianring
 Q583034,locally compact space,,,,,,,,,,,locally compact topological space,https://ncatlab.org/nlab/show/locally+compact+topological+space,locally compact,http://planetmath.org/locallycompact
 Q583147,Sard's theorem,,,,,,,,,,,Sard's theorem,https://ncatlab.org/nlab/show/Sard%27s+theorem,Sard’s theorem,http://planetmath.org/sardstheorem1
-Q583760,antisymmetric relation,,,,,,,,,,,antisymmetric relation,https://ncatlab.org/nlab/show/antisymmetric+relation,,
+Q583760,antisymmetric relation,,,,,,,,,,,antisymmetric relation,https://ncatlab.org/nlab/show/antisymmetric+relation,antisymmetric,http://planetmath.org/antisymmetric
 Q58392,Plasmon,,,,,,,,,,,plasmon,https://ncatlab.org/nlab/show/plasmon,,
-Q583960,Homothety,,,,,,,,,,,homothety,https://ncatlab.org/nlab/show/homothety,,
+Q583960,Homothety,,,,,,,,,,,homothety,https://ncatlab.org/nlab/show/homothety,homothetic,http://planetmath.org/homothetic
 Q58437145,trigonometric identity,,,,,,,,,,,trigonometric identity,https://ncatlab.org/nlab/show/trigonometric+identity,,
 Q584537,Langevin equation,,,,,,,,,,,Langevin equation,https://ncatlab.org/nlab/show/Langevin+equation,,
 Q584910,Neumann series,,,,,,,,,,,,,Neumann series,http://planetmath.org/neumannseries
@@ -4746,10 +4796,11 @@ Q5923177,Hořava–Lifshitz gravity,,,,,,,,,,,Hořava–Lifshitz gravity,https:/
 Q5923180,Hořava–Witten theory,,,,,,,,,,,Hořava-Witten theory,https://ncatlab.org/nlab/show/Ho%C5%99ava-Witten+theory,,
 Q592634,Planck mass,,,,,,,,,,,Planck mass,https://ncatlab.org/nlab/show/Planck+mass,,
 Q592651,non-abelian group,,,,,,,,,,,non-abelian group,https://ncatlab.org/nlab/show/non-abelian+group,nonabelian group,http://planetmath.org/nonabeliangroup
-Q592911,Quantifier (logic),,,,,,,,,,,,,quantifier,http://planetmath.org/quantifier
+Q592911,Quantifier (logic),,,,,,,,,,,quantification,https://ncatlab.org/nlab/show/quantification,quantifier,http://planetmath.org/quantifier
 Q5931208,Metzler matrix,,,,,,,,,,,,,quasipositive matrix,http://planetmath.org/quasipositivematrix
 Q593203,Goormaghtigh conjecture,,,,,,,,,,,,,Goormaghtigh conjecture,http://planetmath.org/goormaghtighconjecture
 Q593418,Proth number,,,,,,,,,,,,,Proth number,http://planetmath.org/prothnumber
+Q593810,Minimal Supersymmetric Standard Model,,,,,,,,,,,MSSM,https://ncatlab.org/nlab/show/MSSM,,
 Q594001,Edge cover,,,,,,,,,,,,,edge covering,http://planetmath.org/edgecovering
 Q594135,Lissajous curve,,,,,,,,,,,,,Lissajous curves,http://planetmath.org/lissajouscurves
 Q594452,functional equation,,,,,,,,,,,functional equation,https://ncatlab.org/nlab/show/functional+equation,functional equation,http://planetmath.org/functionalequation
@@ -4767,7 +4818,7 @@ Q5957788,hyperbolic link,,,,,,,,,,,hyperbolic link,https://ncatlab.org/nlab/show
 Q5957904,hypercomplex manifold,,,,,,,,,,,hypercomplex manifold,https://ncatlab.org/nlab/show/hypercomplex+manifold,,
 Q5957938,Hyperdeterminant,,,,,,,,,,,hyperdeterminant,https://ncatlab.org/nlab/show/hyperdeterminant,,
 Q5958057,Hyperhomology,,,,,,,,,,,hypercohomology,https://ncatlab.org/nlab/show/hypercohomology,,
-Q5958543,hyperreal number,,,,,,,,,hyper-real number,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Real/Hyperreal.html#Hyperreal,,,,
+Q5958543,hyperreal number,,,,,,,,,hyper-real number,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Real/Hyperreal.html#Hyperreal,,,hyperreal,http://planetmath.org/hyperreal
 Q5958653,Hyperstructure,,,,,,,,,,,hyperstructure,https://ncatlab.org/nlab/show/hyperstructure,hypergroup,http://planetmath.org/hypergroup
 Q596077,counterexample,,,,,,,,,,,counterexample,https://ncatlab.org/nlab/show/counterexample,counterexample,http://planetmath.org/counterexample
 Q5961083,Canonical quantization,,,,,,,,,,,,,canonical quantization,http://planetmath.org/canonicalquantization
@@ -4825,6 +4876,7 @@ Q60519967,Schwinger effect,,,,,,,,,,,Schwinger effect,https://ncatlab.org/nlab/s
 Q60520101,Tamagawa number,,,,,,,,,,,Tamagawa number,https://ncatlab.org/nlab/show/Tamagawa+number,,
 Q6056535,Interprime,,,,,,,,,,,,,interprime,http://planetmath.org/interprime
 Q6056721,Intersection homology,,,,,,,,,,,intersection cohomology,https://ncatlab.org/nlab/show/intersection+cohomology,,
+Q6059504,Invariant basis number,,,,,,,,,,,,,IBN,http://planetmath.org/ibn
 Q6059532,Invariant subspace problem,,,,,,,,,,,,,invariant subspace problem,http://planetmath.org/invariantsubspaceproblem
 Q6060386,Inverse image functor,,,,,,,,,,,inverse image,https://ncatlab.org/nlab/show/inverse+image,,
 Q6060434,Pro-object,,,,,,,,,,,pro-object,https://ncatlab.org/nlab/show/pro-object,,
@@ -4832,6 +4884,7 @@ Q606254,Farkas' lemma,,,,,,,,,,,,,Farkas lemma,http://planetmath.org/farkaslemma
 Q606387,Tetraquark,,,,,,,,,,,tetraquark,https://ncatlab.org/nlab/show/tetraquark,,
 Q60679,Harmonic divisor number,,,,,,,,,,,,,Ore number,http://planetmath.org/orenumber
 Q606934,Mellin transform,,,,,,,,,,,Mellin transform,https://ncatlab.org/nlab/show/Mellin+transform,Mellin transform,http://planetmath.org/mellintransform
+Q60727552,Section (category theory),right inverse,https://arxiv.org/pdf/1612.09375#page=79,,,,,left inverse,https://emilyriehl.github.io/files/context.pdf#page=30,,,,,,
 Q6073574,irreducible component,,,,,,,,,,,irreducible component,https://ncatlab.org/nlab/show/irreducible+component,irreducible component,http://planetmath.org/irreduciblecomponent1
 Q60748035,cyclic vector,,,,,,,,,,,cyclic vector,https://ncatlab.org/nlab/show/cyclic+vector,,
 Q60764404,Amitsur complex,,,,,,,,,,,Amitsur complex,https://ncatlab.org/nlab/show/Amitsur+complex,,
@@ -4850,13 +4903,14 @@ Q6086096,Isomorphism-closed,,,,,,,,,,,replete subcategory,https://ncatlab.org/nl
 Q6086107,isomorphism of categories,of categories isomorphism,https://arxiv.org/pdf/1612.09375#page=34,,,isomorphisms-of-categories,https://www.clowderproject.com/tag/0149.html,,,,,,,,
 Q6086323,Isospectral,,,,,,,,,,,,,isospectral,http://planetmath.org/isospectral
 Q60864,Bubble sort,,,,,,,,,,,,,bubblesort,http://planetmath.org/bubblesort
+Q6086407,Isothetic polygon,,,,,,,,,,,,,isothetic,http://planetmath.org/isothetic
 Q6094400,Iterated integral,,,,,,,,,,,iterated integral,https://ncatlab.org/nlab/show/iterated+integral,,
 Q609566,elementary matrix,,,elementary matrix,https://mathgloss.github.io/MathGloss/chicago/elementary_matrix,,,,,,,elementary matrix,https://ncatlab.org/nlab/show/elementary+matrix,elementary matrix,http://planetmath.org/elementarymatrix
 Q609612,Knaster–Tarski theorem,,,,,,,,,Knaster–Tarski theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/FixedPoints.html#fixedPoints.completeLattice,,,Tarski-Knaster theorem,http://planetmath.org/tarskiknastertheorem
 Q60982364,perfectoid field,,,,,,,,,,,perfectoid field,https://ncatlab.org/nlab/show/perfectoid+field,,
 Q6100701,Iwasawa algebra,,,,,,,,,,,Iwasawa algebra,https://ncatlab.org/nlab/show/Iwasawa+algebra,,
 Q6101219,reflective subcategory,,,,,,,reflective sub category,https://emilyriehl.github.io/files/context.pdf#page=160,,,reflective subcategory,https://ncatlab.org/nlab/show/reflective+subcategory,,
-Q610232,relatively compact subspace,,,,,,,,,,,relatively compact subspace,https://ncatlab.org/nlab/show/relatively+compact+subspace,,
+Q610232,relatively compact subspace,,,,,,,,,,,relatively compact subspace,https://ncatlab.org/nlab/show/relatively+compact+subspace,precompact set,http://planetmath.org/precompactset
 Q6103838,J-homomorphism,,,,,,,,,,,J-homomorphism,https://ncatlab.org/nlab/show/J-homomorphism,,
 Q61040808,quasicoherent sheaf,,,,,,,,,,,quasicoherent sheaf,https://ncatlab.org/nlab/show/quasicoherent+sheaf,,
 Q611375,GSO projection,,,,,,,,,,,GSO projection,https://ncatlab.org/nlab/show/GSO+projection,,
@@ -4887,13 +4941,13 @@ Q620595,Dirichlet series,,,,,,,,,,,,,Dirichlet series,http://planetmath.org/diri
 Q620614,Assignment problem,,,,,,,,,,,,,assignment problem,http://planetmath.org/assignmentproblem
 Q620622,Kernel trick,,,,,,,,,,,kernel method,https://ncatlab.org/nlab/show/kernel+method,,
 Q620702,Stable matching problem,,,,,,,,,,,,,stable marriage problem,http://planetmath.org/stablemarriageproblem
-Q621461,symmetric relation,,,,,symmetric-relations,https://www.clowderproject.com/tag/00U6.html,,,,,symmetric relation,https://ncatlab.org/nlab/show/symmetric+relation,symmetric relation,http://planetmath.org/symmetricrelation
+Q621461,symmetric relation,,,symmetric,https://mathgloss.github.io/MathGloss/chicago/symmetric,symmetric-relations,https://www.clowderproject.com/tag/00U6.html,,,,,symmetric relation,https://ncatlab.org/nlab/show/symmetric+relation,symmetric relation,http://planetmath.org/symmetricrelation
 Q621476,Pseudovector,,,,,,,,,,,,,axial vector,http://planetmath.org/axialvector
 Q621542,commutative diagram,commutative diagram,https://arxiv.org/pdf/1612.09375#page=19,,,,,commutative diagram,https://emilyriehl.github.io/files/context.pdf#page=54,,,commutative diagram,https://ncatlab.org/nlab/show/commutative+diagram,,
 Q621673,Search tree,,,,,,,,,,,,,search tree,http://planetmath.org/searchtree
 Q621743,Approximate identity,,,,,,,,,,,approximation of the identity,https://ncatlab.org/nlab/show/approximation+of+the+identity,approximate identity,http://planetmath.org/approximateidentity
 Q621744,Approximation property,,,,,,,,,,,,,approximation property,http://planetmath.org/approximationproperty
-Q621850,reflexive relation,,,,,reflexive-relations,https://www.clowderproject.com/tag/00TM.html,,,,,reflexive relation,https://ncatlab.org/nlab/show/reflexive+relation,reflexive relation,http://planetmath.org/reflexiverelation
+Q621850,reflexive relation,,,reflexive,https://mathgloss.github.io/MathGloss/chicago/reflexive,reflexive-relations,https://www.clowderproject.com/tag/00TM.html,,,,,reflexive relation,https://ncatlab.org/nlab/show/reflexive+relation,reflexive relation,http://planetmath.org/reflexiverelation
 Q622185,Martin's axiom,,,,,,,,,,,,,Martin’s axiom,http://planetmath.org/martinsaxiom
 Q622679,Lie group,,,Lie group,https://mathgloss.github.io/MathGloss/chicago/Lie_group,,,,,Lie group,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/Algebra/LieGroup.html#LieGroup,Lie group,https://ncatlab.org/nlab/show/Lie+group,Lie group,http://planetmath.org/liegroup
 Q622682,Apéry's constant,,,,,,,,,,,,,Apéry’s constant,http://planetmath.org/aperysconstant
@@ -4910,7 +4964,7 @@ Q624025,Sophie Germain prime,,,,,,,,,,,,,Sophie Germain prime,http://planetmath.
 Q624580,Eulerian path,,,,,,,,,,,,,Euler path,http://planetmath.org/eulerpath
 Q62494,Polar coordinate system,,,,,,,,,,,polar coordinates,https://ncatlab.org/nlab/show/polar+coordinates,polar coordinates,http://planetmath.org/polarcoordinates
 Q624990,Positronium,,,,,,,,,,,positronium,https://ncatlab.org/nlab/show/positronium,,
-Q625303,independent events,,,,,,,,,independent events,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Independence/Basic.html#ProbabilityTheory.iIndepSet,,,,
+Q625303,independent events,,,,,,,,,independent events,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Probability/Independence/Basic.html#ProbabilityTheory.iIndepSet,,,independent,http://planetmath.org/independent
 Q62542,phase space,,,,,,,,,,,phase space,https://ncatlab.org/nlab/show/phase+space,,
 Q62577207,7-sphere,,,,,,,,,,,7-sphere,https://ncatlab.org/nlab/show/7-sphere,,
 Q625948,topological property,,,,,,,,,,,topological property,https://ncatlab.org/nlab/show/topological+property,topological invariant,http://planetmath.org/topologicalinvariant
@@ -4993,13 +5047,14 @@ Q6445654,Kuratowski's closure-complement problem,,,,,,,,,,,,,Kuratowski closure-
 Q644719,half-space,,,,,,,,,half-space,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Geometry/Manifold/Instances/Real.html#EuclideanHalfSpace,,,,
 Q644758,Statistical field theory,,,,,,,,,,,Euclidean field theory,https://ncatlab.org/nlab/show/Euclidean+field+theory,,
 Q6453393,Kähler–Einstein manifold,,,,,,,,,,,Kähler-Einstein manifold,https://ncatlab.org/nlab/show/K%C3%A4hler-Einstein+manifold,,
+Q6453739,Primitive notion,,,,,,,,,,,,,primitive,http://planetmath.org/primitive
 Q6454025,Köthe conjecture,,,,,,,,,,,,,Koethe conjecture,http://planetmath.org/koetheconjecture
 Q6456169,L-theory,,,,,,,,,,,L-theory,https://ncatlab.org/nlab/show/L-theory,,
 Q646245,Algebraic integer,,,algebraic integer,https://mathgloss.github.io/MathGloss/chicago/algebraic_integer,,,,,,,algebraic integer,https://ncatlab.org/nlab/show/algebraic+integer,algebraic integer,http://planetmath.org/algebraicinteger
 Q646523,Pick's theorem,,,,,,,,,,,,,Pick’s theorem,http://planetmath.org/pickstheorem
 Q647227,Super-Kamiokande,,,,,,,,,,,Super-Kamiokande,https://ncatlab.org/nlab/show/Super-Kamiokande,,
 Q647547,Maclaurin's inequality,,,,,,,,,,,,,MacLaurin’s inequality,http://planetmath.org/maclaurinsinequality
-Q64861,transitive relation,,,,,transitive-relations,https://www.clowderproject.com/tag/00UR.html,,,,,transitive relation,https://ncatlab.org/nlab/show/transitive+relation,transitive relation,http://planetmath.org/transitiverelation
+Q64861,transitive relation,,,transitive,https://mathgloss.github.io/MathGloss/chicago/transitive,transitive-relations,https://www.clowderproject.com/tag/00UR.html,,,,,transitive relation,https://ncatlab.org/nlab/show/transitive+relation,transitive relation,http://planetmath.org/transitiverelation
 Q6486188,Langlands dual group,,,,,,,,,,,Langlands dual group,https://ncatlab.org/nlab/show/Langlands+dual+group,,
 Q6489148,Large gauge transformation,,,,,,,,,,,large gauge transformation,https://ncatlab.org/nlab/show/large+gauge+transformation,,
 Q648995,algebraic variety,,,,,,,,,,,algebraic variety,https://ncatlab.org/nlab/show/algebraic+variety,,
@@ -5142,7 +5197,7 @@ Q6732,Up quark,,,,,,,,,,,up quark,https://ncatlab.org/nlab/show/up+quark,,
 Q6732207,Magnus expansion,,,,,,,,,,,Magnus expansion,https://ncatlab.org/nlab/show/Magnus+expansion,,
 Q673253,Einstein notation,,,,,,,,,,,Einstein summation convention,https://ncatlab.org/nlab/show/Einstein+summation+convention,Einstein summation convention,http://planetmath.org/einsteinsummationconvention
 Q6733278,Maharam's theorem,,,,,,,,,,,Maharam's theorem,https://ncatlab.org/nlab/show/Maharam%27s+theorem,,
-Q673444,Dense subspace,,,,,,,,,Dense subspace,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#Dense,dense subspace,https://ncatlab.org/nlab/show/dense+subspace,dense set,http://planetmath.org/denseset
+Q673444,Dense subspace,,,dense,https://mathgloss.github.io/MathGloss/chicago/dense,,,,,Dense subspace,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#Dense,dense subspace,https://ncatlab.org/nlab/show/dense+subspace,dense set,http://planetmath.org/denseset
 Q6741225,Malament–Hogarth spacetime,,,,,,,,,,,Malament–Hogarth spacetime,https://ncatlab.org/nlab/show/Malament%E2%80%93Hogarth+spacetime,,
 Q6742129,Malcev-Lie algebra,,,,,,,,,,,Malcev Lie algebra,https://ncatlab.org/nlab/show/Malcev+Lie+algebra,,
 Q6745,Down quark,,,,,,,,,,,down quark,https://ncatlab.org/nlab/show/down+quark,,
@@ -5308,6 +5363,7 @@ Q719602,prevalence,,,,,,,,,,,prevalence,https://ncatlab.org/nlab/show/prevalence
 Q7199658,Pivot theorem,,,,,,,,,,,,,pivot theorem,http://planetmath.org/pivottheorem
 Q7200954,Planar algebra,,,,,,,,,,,planar algebra,https://ncatlab.org/nlab/show/planar+algebra,,
 Q7200979,Plancherel measure,,,,,,,,,,,Plancherel measure,https://ncatlab.org/nlab/show/Plancherel+measure,,
+Q720341,Arccosine,,,,,,,,,,,arccos,https://ncatlab.org/nlab/show/arccos,,
 Q720469,Chevalley–Warning theorem,,,,,,,,,Chevalley-Warning theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/ChevalleyWarning.html#char_dvd_card_solutions,,,Chevalley-Warning Theorem,http://planetmath.org/chevalleywarningtheorem
 Q7204726,Plethysm,,,,,,,,,,,plethysm,https://ncatlab.org/nlab/show/plethysm,,
 Q7205562,Pluripolar set,,,,,,,,,,,,,pluripolar set,http://planetmath.org/pluripolarset
@@ -5395,8 +5451,8 @@ Q7261158,Pure subgroup,,,,,,,,,,,,,pure subgroup,http://planetmath.org/puresubgr
 Q7261160,pure spinor,,,,,,,,,,,pure spinor,https://ncatlab.org/nlab/show/pure+spinor,,
 Q7261163,pure type system,,,,,,,,,,,pure type system,https://ncatlab.org/nlab/show/pure+type+system,,
 Q7261176,Purely inseparable extension,,,,,,,,,,,,,purely inseparable,http://planetmath.org/purelyinseparable
-Q726210,Normed vector space,,,,,,,,,,,,,normed vector space,http://planetmath.org/normedvectorspace
-Q726212,Bounded set,,,,,,,,,Bounded set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Bornology/Basic.html#Bornology.IsBounded,bounded set,https://ncatlab.org/nlab/show/bounded+set,bounded set,http://planetmath.org/boundedset
+Q726210,Normed vector space,,,normed linear space,https://mathgloss.github.io/MathGloss/chicago/normed_linear_space,,,,,,,,,normed vector space,http://planetmath.org/normedvectorspace
+Q726212,Bounded set,,,bounded,https://mathgloss.github.io/MathGloss/chicago/bounded,,,,,Bounded set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Bornology/Basic.html#Bornology.IsBounded,bounded set,https://ncatlab.org/nlab/show/bounded+set,bounded set,http://planetmath.org/boundedset
 Q7265420,QED manifesto,,,,,,,,,,,The QED Project,https://ncatlab.org/nlab/show/The+QED+Project,,
 Q7268353,Quadratic Lie algebra,,,,,,,,,,,metric Lie algebra,https://ncatlab.org/nlab/show/metric+Lie+algebra,quadratic Lie algebra,http://planetmath.org/quadraticliealgebra
 Q7268354,quadratic algebra,,,,,,,,,,,quadratic algebra,https://ncatlab.org/nlab/show/quadratic+algebra,quadratic algebra,http://planetmath.org/quadraticalgebra
@@ -5433,7 +5489,7 @@ Q7272004,Quillen–Suslin theorem,,,,,,,,,,,Quillen-Suslin theorem,https://ncatl
 Q7272896,quotient category,,,,,,,,,,,quotient category,https://ncatlab.org/nlab/show/quotient+category,,
 Q7273278,R-algebroid,,,,,,,,,,,,,R-algebroid,http://planetmath.org/ralgebroid
 Q72755,Schwarzschild radius,,,,,,,,,,,Schwarzschild radius,https://ncatlab.org/nlab/show/Schwarzschild+radius,,
-Q7279807,Racks and quandles,,,,,,,,,,,quandle,https://ncatlab.org/nlab/show/quandle,quandles,http://planetmath.org/quandles
+Q7279807,Racks and quandles,,,,,,,,,,,rack,https://ncatlab.org/nlab/show/rack,quandles,http://planetmath.org/quandles
 Q7280274,radial set,,,,,,,,,,,radial set,https://ncatlab.org/nlab/show/radial+set,,
 Q728415,On-Line Encyclopedia of Integer Sequences,,,,,,,,,,,On-Line Encyclopedia of Integer Sequences,https://ncatlab.org/nlab/show/On-Line+Encyclopedia+of+Integer+Sequences,On-Line Encyclopedia of Integer Sequences,http://planetmath.org/onlineencyclopediaofintegersequences
 Q728435,Linear Algebra/Subspace,,,vector subspace,https://mathgloss.github.io/MathGloss/chicago/vector_subspace,,,,,,,linear subspace,https://ncatlab.org/nlab/show/linear+subspace,vector subspace,http://planetmath.org/vectorsubspace
@@ -5553,7 +5609,7 @@ Q7447525,Selberg integral,,,,,,,,,,,Selberg integral,https://ncatlab.org/nlab/sh
 Q7448009,Self-adjoint element,,,self adjoint,https://mathgloss.github.io/MathGloss/chicago/self-adjoint,,,,,,,self-adjoint,https://ncatlab.org/nlab/show/self-adjoint,,
 Q7448760,Selmer group,,,,,,,,,,,Selmer group,https://ncatlab.org/nlab/show/Selmer+group,Selmer group,http://planetmath.org/selmergroup
 Q7449309,Semi-local ring,,,,,,,,,,,,,semi-local ring,http://planetmath.org/semilocalring
-Q7449310,Semi-locally simply connected,,,,,,,,,,,,,semilocally simply connected,http://planetmath.org/semilocallysimplyconnected
+Q7449310,Semi-locally simply connected,,,semi locally simply connected,https://mathgloss.github.io/MathGloss/chicago/semi-locally_simply_connected,,,,,,,,,semilocally simply connected,http://planetmath.org/semilocallysimplyconnected
 Q7449354,semialgebraic set,,,,,,,,,,,semialgebraic set,https://ncatlab.org/nlab/show/semialgebraic+set,semialgebraic set,http://planetmath.org/semialgebraicset
 Q7449422,Semigroup with involution,,,,,,,,,,,,,semigroup with involution,http://planetmath.org/semigroupwithinvolution
 Q7449423,Semigroup with two elements,,,,,,,,,,,,,semigroup with two elements,http://planetmath.org/semigroupwithtwoelements
@@ -5665,6 +5721,7 @@ Q760170,Enumerated type,,,,,,,,,,,enumerated type,https://ncatlab.org/nlab/show/
 Q7604400,Statistical learning theory,,,,,,,,,,,statistical learning theory,https://ncatlab.org/nlab/show/statistical+learning+theory,,
 Q7605884,Steenrod algebra,,,,,,,,,,,Steenrod algebra,https://ncatlab.org/nlab/show/Steenrod+algebra,,
 Q7605885,Steenrod homology,,,,,,,,,,,Steenrod homology,https://ncatlab.org/nlab/show/Steenrod+homology,,
+Q7606830,Steinberg group (K-theory),,,,,,,,,,,Steinberg group,https://ncatlab.org/nlab/show/Steinberg+group,Steinberg group,http://planetmath.org/steinberggroup
 Q7606897,Steinitz's theorem,,,,,,,,,,,,,Steinitz theorem,http://planetmath.org/steinitztheorem
 Q761631,Clique (graph theory),,,,,,,,,,,,,clique,http://planetmath.org/clique
 Q7616373,Stiefel manifold,,,,,,,,,,,Stiefel manifold,https://ncatlab.org/nlab/show/Stiefel+manifold,,
@@ -5829,7 +5886,7 @@ Q7835403,Transvectant,,,,,,,,,,,transvectant,https://ncatlab.org/nlab/show/trans
 Q7835639,Trapped-ion quantum computer,,,,,,,,,,,trapped-ion quantum computing,https://ncatlab.org/nlab/show/trapped-ion+quantum+computing,,
 Q7840150,triangulated category,,,,,,,,,,,triangulated category,https://ncatlab.org/nlab/show/triangulated+category,,
 Q7840154,Triangulation (topology),,,,,,,,,,,triangulation,https://ncatlab.org/nlab/show/triangulation,,
-Q7844662,trivial representation,,,,,,,,,,,trivial representation,https://ncatlab.org/nlab/show/trivial+representation,,
+Q7844662,trivial representation,,,trivial group representation,https://mathgloss.github.io/MathGloss/chicago/trivial_group_representation,,,,,,,trivial representation,https://ncatlab.org/nlab/show/trivial+representation,,
 Q7848077,truss,,,,,,,,,,,truss,https://ncatlab.org/nlab/show/truss,,
 Q78484790,compact symplectic group,,,compact symplectic group,https://mathgloss.github.io/MathGloss/chicago/compact_symplectic_group,,,,,,,compact symplectic group,https://ncatlab.org/nlab/show/compact+symplectic+group,,
 Q78497118,closed subgroup,,,,,,,,,,,closed subgroup,https://ncatlab.org/nlab/show/closed+subgroup,,
@@ -5851,6 +5908,7 @@ Q7879936,Clifford module,,,,,,,,,,,Clifford module,https://ncatlab.org/nlab/show
 Q788009,Autonomous system (mathematics),,,,,,,,,,,,,autonomous system,http://planetmath.org/autonomoussystem
 Q7880520,Ultraconnected space,,,,,,,,,,,,,ultraconnected space,http://planetmath.org/ultraconnectedspace
 Q7880722,Weak* operator topology,,,,,,,,,,,ultraweak topology,https://ncatlab.org/nlab/show/ultraweak+topology,,
+Q7881229,Material conditional,,,,,,,,,,,,,implication,http://planetmath.org/implication
 Q7881385,umbral moonshine,,,,,,,,,,,umbral moonshine,https://ncatlab.org/nlab/show/umbral+moonshine,,
 Q7885096,Uniform algebra,,,,,,,,,,,,,Uniform Algebra,http://planetmath.org/uniformalgebra
 Q7885110,uniform module,,,,,,,,,,,uniform module,https://ncatlab.org/nlab/show/uniform+module,uniform module,http://planetmath.org/uniformmodule
@@ -5945,7 +6003,7 @@ Q8083981,Ε-quadratic form,,,,,,,,,,,quadratic refinement,https://ncatlab.org/nl
 Q8083988,Λ-ring,,,,,,,,,,,Lambda-ring,https://ncatlab.org/nlab/show/Lambda-ring,,
 Q808463,Barnes G-function,,,,,,,,,,,Barnes G-function,https://ncatlab.org/nlab/show/Barnes+G-function,,
 Q80903301,near-square prime,,,,,,,,,,,,,near-square prime,http://planetmath.org/nearsquareprime
-Q809690,barycenter,,,barycenter,https://mathgloss.github.io/MathGloss/chicago/barycenter,,,,,barycenter,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/AffineSpace/Combination.html#Finset.affineCombination,barycenter,https://ncatlab.org/nlab/show/barycenter,,
+Q809690,barycenter,,,,,,,,,barycenter,https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/AffineSpace/Combination.html#Finset.affineCombination,barycenter,https://ncatlab.org/nlab/show/barycenter,,
 Q810214,Topological base,,,topological basis,https://mathgloss.github.io/MathGloss/chicago/topological_basis,,,,,,,topological base,https://ncatlab.org/nlab/show/topological+base,,
 Q810255,Change of basis,,,,,,,,,,,,,change of basis,http://planetmath.org/changeofbasis
 Q810431,Basel problem,,,,,,,,,Basel problem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/ZetaValues.html#hasSum_zeta_two,,,Basel problem,http://planetmath.org/baselproblem
@@ -5993,7 +6051,7 @@ Q830791,quantum superposition,,,,,,,,,,,quantum superposition,https://ncatlab.or
 Q831092,Beth number,,,,,,,,,,,,,beth numbers,http://planetmath.org/bethnumbers
 Q831226,Bethe ansatz,,,,,,,,,,,Bethe ansatz,https://ncatlab.org/nlab/show/Bethe+ansatz,,
 Q831390,wavelet,,,,,,,,,,,wavelet,https://ncatlab.org/nlab/show/wavelet,wavelet,http://planetmath.org/wavelet
-Q831672,Spanning tree,,,,,,,,,,,,,spanning tree,http://planetmath.org/spanningtree
+Q831672,Spanning tree,,,maximal subtree,https://mathgloss.github.io/MathGloss/chicago/maximal_subtree,,,,,,,,,spanning tree,http://planetmath.org/spanningtree
 Q831774,density matrix,,,,,,,,,,,density matrix,https://ncatlab.org/nlab/show/density+matrix,,
 Q831933,Dini derivative,,,,,,,,,,,,,Dini derivative,http://planetmath.org/diniderivative
 Q832289,Gauge transformation,,,,,,,,,,,gauge fixing,https://ncatlab.org/nlab/show/gauge+fixing,,
@@ -6070,11 +6128,12 @@ Q845691,Logicism,,,,,,,,,,,,,logicism,http://planetmath.org/logicism
 Q845729,Jacobian variety,,,,,,,,,,,Jacobian variety,https://ncatlab.org/nlab/show/Jacobian+variety,,
 Q845789,Observable,,,,,,,,,,,observable,https://ncatlab.org/nlab/show/observable,,
 Q846537,generalized function,,,,,,,,,,,generalized function,https://ncatlab.org/nlab/show/generalized+function,,
+Q846564,Conjunctive normal form,,,,,,,,,,,,,CNF,http://planetmath.org/cnf
 Q846862,Involution (mathematics),,,,,,,,,,,involution,https://ncatlab.org/nlab/show/involution,,
 Q847073,Euclidean distance,,,,,,,,,Euclidean distance,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/InnerProductSpace/PiL2.html#EuclideanSpace.dist_eq,,,Euclidean distance,http://planetmath.org/euclideandistance
 Q847204,limit of a sequence,,,,,,,limit of a sequence,https://emilyriehl.github.io/files/context.pdf#page=131,,,,,,
 Q847535,Uniformly convex space,,,,,,,,,,,,,uniformly convex space,http://planetmath.org/uniformlyconvexspace
-Q847600,entire function,,,,,,,,,,,entire function,https://ncatlab.org/nlab/show/entire+function,entire function,http://planetmath.org/entirefunction
+Q847600,entire function,,,entire,https://mathgloss.github.io/MathGloss/chicago/entire,,,,,,,entire function,https://ncatlab.org/nlab/show/entire+function,entire function,http://planetmath.org/entirefunction
 Q847816,Christoffel symbol,,,,,,,,,,,Christoffel symbols,https://ncatlab.org/nlab/show/Christoffel+symbols,Christoffel symbols,http://planetmath.org/christoffelsymbols
 Q847887,Hereditary ring,,,,,,,,,,,,,hereditary ring,http://planetmath.org/hereditaryring
 Q848092,Borsuk–Ulam theorem,,,,,,,,,,,,,Borsuk-Ulam theorem,http://planetmath.org/borsukulamtheorem
@@ -6181,7 +6240,7 @@ Q867707,special function,,,,,,,,,,,special function,https://ncatlab.org/nlab/sho
 Q868169,group homomorphism,,,group homomorphism,https://mathgloss.github.io/MathGloss/chicago/group_homomorphism,,,,,group morphism,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Hom/Defs.html#MonoidHom,,,group homomorphism,http://planetmath.org/grouphomomorphism
 Q868437,law of noncontradiction,,,,,,,,,,,law of non-contradiction,https://ncatlab.org/nlab/show/law+of+non-contradiction,,
 Q868454,Euler's method,,,,,,,,,,,Euler integration,https://ncatlab.org/nlab/show/Euler+integration,,
-Q868473,Smooth function,,,,,,,,,$C^k$ function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/ContDiff/Defs.html#ContDiff,smooth map,https://ncatlab.org/nlab/show/smooth+map,,
+Q868473,Smooth function,,,smooth,https://mathgloss.github.io/MathGloss/chicago/smooth,,,,,$C^k$ function,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/ContDiff/Defs.html#ContDiff,smooth map,https://ncatlab.org/nlab/show/smooth+map,,
 Q868732,Aliasing,,,,,,,,,,,,,aliasing,http://planetmath.org/aliasing
 Q868967,Klein–Gordon equation,,,,,,,,,,,Klein-Gordon equation,https://ncatlab.org/nlab/show/Klein-Gordon+equation,Klein-Gordon equation,http://planetmath.org/kleingordonequation
 Q869077,F4 (mathematics),,,,,,,,,,,F₄,https://ncatlab.org/nlab/show/F%E2%82%84,,
@@ -6211,6 +6270,7 @@ Q8778429,Sober space,,,,,,,,,,,sober topological space,https://ncatlab.org/nlab/
 Q877945,recursive set,,,,,,,,,,,recursive set,https://ncatlab.org/nlab/show/recursive+set,recursive set,http://planetmath.org/recursiveset
 Q878259,Quadratic residue,,,,,,,,,,,,,quadratic residue,http://planetmath.org/quadraticresidue
 Q8789,CryptologY,,,,,,,,,,,cryptography,https://ncatlab.org/nlab/show/cryptography,cryptography,http://planetmath.org/cryptography
+Q879021,Philosophical pluralism,,,,,,,,,,,pluralism,https://ncatlab.org/nlab/show/pluralism,,
 Q8805,Bit,,,,,,,,,,,binary digit,https://ncatlab.org/nlab/show/binary+digit,,
 Q884772,Block matrix,,,,,,,,,,,partitioned matrix,https://ncatlab.org/nlab/show/partitioned+matrix,partitioned matrix,http://planetmath.org/partitionedmatrix
 Q889019,Bochner integral,,,,,,,,,Bochner integral,https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/Bochner/Basic.html#MeasureTheory.integral,,,,
@@ -6221,7 +6281,7 @@ Q894008,bornological space,,,,,,,,,,,bornological space,https://ncatlab.org/nlab
 Q894014,Born rule,,,,,,,,,,,Born rule,https://ncatlab.org/nlab/show/Born+rule,,
 Q894166,Borromean rings,,,,,,,,,,,Borromean link,https://ncatlab.org/nlab/show/Borromean+link,,
 Q895815,Scott-continuous,,,,,,,,,,,,,Scott continuous,http://planetmath.org/scottcontinuous
-Q898323,Path-integral formulation,,,,,,,,,,,,,Feynman path integral,http://planetmath.org/feynmanpathintegral
+Q898323,Path-integral formulation,,,,,,,,,,,path integral,https://ncatlab.org/nlab/show/path+integral,Feynman path integral,http://planetmath.org/feynmanpathintegral
 Q898440,Dissipation,,,,,,,,,,,dissipation,https://ncatlab.org/nlab/show/dissipation,,
 Q898521,Hidden variable theories,,,,,,,,,,,hidden variable theory,https://ncatlab.org/nlab/show/hidden+variable+theory,,
 Q898535,statistical ensemble,,,,,,,,,,,statistical ensemble,https://ncatlab.org/nlab/show/statistical+ensemble,,
@@ -6249,6 +6309,7 @@ Q902052,Gödel's completeness theorem,,,,,,,,,,,completeness theorem,https://nca
 Q902199,Rarita-Schwinger action,,,,,,,,,,,Rarita-Schwinger field,https://ncatlab.org/nlab/show/Rarita-Schwinger+field,,
 Q902630,Furstenberg's proof of the infinitude of primes,,,,,,,,,,,,,Fürstenberg’s proof of the infinitude of primes,http://planetmath.org/furstenbergsproofoftheinfinitudeofprimes
 Q902708,Normal number,,,,,,,,,,,,,normal number,http://planetmath.org/normalnumber
+Q903789,Disjunctive normal form,,,,,,,,,,,,,DNF,http://planetmath.org/dnf
 Q903820,field theory,,,,,,,,,,,field theory,https://ncatlab.org/nlab/show/field+theory,,
 Q904849,Partial isometry,,,,,,,,,,,,,partial isometry,http://planetmath.org/partialisometry
 Q904927,Tensor density,,,,,,,,,,,,,tensor density,http://planetmath.org/tensordensity
@@ -6375,7 +6436,7 @@ Q927051,Riemann mapping theorem,,,,,,,,,,,,,Riemann mapping theorem,http://plane
 Q928481,Kempner series,,,,,,,,,,,,,Kempner series,http://planetmath.org/kempnerseries
 Q928884,Robinson arithmetic,,,,,,,,,,,Robinson arithmetic,https://ncatlab.org/nlab/show/Robinson+arithmetic,,
 Q9289328,holomorphic vector bundle,,,,,,,,,,,holomorphic vector bundle,https://ncatlab.org/nlab/show/holomorphic+vector+bundle,,
-Q929302,dimension of a vector space,,,,,,,,,,,,,dimension (vector space),http://planetmath.org/dimensionvectorspace
+Q929302,dimension of a vector space,,,dimension of vector space,https://mathgloss.github.io/MathGloss/chicago/dimension_of_vector_space,,,,,,,,,dimension (vector space),http://planetmath.org/dimensionvectorspace
 Q929536,subring,,,,,,,,,subring,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Subring/Defs.html#Subring,subring,https://ncatlab.org/nlab/show/subring,subring,http://planetmath.org/subring
 Q930499,Symmetric polynomial,,,,,,,,,,,,,symmetric polynomial,http://planetmath.org/symmetricpolynomial
 Q931001,inverse function theorem,,,,,,,,,inverse function theorem,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/Calculus/InverseFunctionTheorem/FDeriv.html#HasStrictFDerivAt.to_localInverse,inverse function theorem,https://ncatlab.org/nlab/show/inverse+function+theorem,inverse function theorem,http://planetmath.org/inversefunctiontheorem
@@ -6425,6 +6486,7 @@ Q947015,Euler number,,,,,,,,,,,Euler number,https://ncatlab.org/nlab/show/Euler+
 Q947053,Itô calculus,,,,,,,,,,,,,Itô integral,http://planetmath.org/itointegral
 Q9471,EpistemOlogy,,,,,,,,,,,epistemology,https://ncatlab.org/nlab/show/epistemology,,
 Q947922,Frenet–Serret formulas,,,,,,,,,,,Frenet-Serret formulas,https://ncatlab.org/nlab/show/Frenet-Serret+formulas,Serret-Frenet equations,http://planetmath.org/serretfrenetequations
+Q948010,Primitive root modulo n,,,,,,,,,,,,,primitive root,http://planetmath.org/primitiveroot
 Q948320,Thue's lemma,,,,,,,,,,,,,Thue’s lemma,http://planetmath.org/thueslemma
 Q948386,Dirichlet function,,,,,,,,,,,,,Dirichlet’s function,http://planetmath.org/dirichletsfunction
 Q948887,Wheel graph,,,,,,,,,,,,,wheel graph,http://planetmath.org/wheelgraph
@@ -6488,7 +6550,7 @@ Q974295,Fibonacci polynomials,,,,,,,,,,,,,Fibonacci polynomials,http://planetmat
 Q975166,Tetrahedral number,,,,,,,,,,,,,tetrahedral number,http://planetmath.org/tetrahedralnumber
 Q975734,Curry–Howard correspondence,,,,,,,,,,,propositions as types,https://ncatlab.org/nlab/show/propositions+as+types,,
 Q976033,Gelfond–Schneider theorem,,,,,,,,,,,Gelfond's theorem,https://ncatlab.org/nlab/show/Gelfond%27s+theorem,,
-Q97623888,Comeagre set,,,,,,,,,comeagre set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/GDelta/Basic.html#residual,,,,
+Q97623888,Comeagre set,,,comeager,https://mathgloss.github.io/MathGloss/chicago/comeager,,,,,comeagre set,https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/GDelta/Basic.html#residual,,,,
 Q976607,Erdős–Szekeres theorem,,,,,,,,,Erdős–Szekeres theorem,https://leanprover-community.github.io/mathlib4_docs/Archive/Wiedijk100Theorems/AscendingDescendingSequences.html#Theorems100.erdos_szekeres,,,,
 Q976981,formula,,,,,,,,,,,formula,https://ncatlab.org/nlab/show/formula,,
 Q977297,Trace class,,,,,,,,,,,trace-class operator,https://ncatlab.org/nlab/show/trace-class+operator,,

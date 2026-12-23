@@ -11084,3 +11084,192 @@ Q4718108,Alexander's trick,P2283,uses,Q13424747,isotopy
 Q522216,commutator subgroup,P2670,has part(s) of the class,Q94578760,commutator
 Q2989763,commutator,P921,main subject,Q94578760,commutator
 Q17176512,commutator,P1889,different from,Q94578760,commutator
+Q118084,unit,P1552,has characteristic,Q216906,multiplicative inverse
+Q1052034,positive-definite matrix,P279,subclass of,Q130344267,positive-semidefinite matrix
+Q1052034,positive-definite matrix,P1889,different from,Q2655506,Copositive matrix
+Q1064405,parity of a permutation,P1889,different from,Q236813,sign function
+Q1347208,epimorphism,P14540,P14540,Q1945067,monomorphism
+Q1425280,pivot element,P527,has part(s),Q11563,number
+Q1139430,Hurwitz's theorem,P31,instance of,Q65943,theorem
+Q111783780,linear dependence,P31,instance of,Q3924032,mathematical property
+Q111783780,linear dependence,P461,opposite of,Q27670,linear independence
+Q111783780,linear dependence,P1269,facet of,Q27628,linear combination
+Q120907267,Jordan decomposition theorem,P31,instance of,Q65943,theorem
+Q130344267,positive-semidefinite matrix,P279,subclass of,Q2655506,Copositive matrix
+Q11917068,matrix diagonalization,P279,subclass of,Q8366,algorithm
+Q11917068,matrix diagonalization,P1568,definition domain,Q1767080,diagonalizable matrix
+Q11917068,matrix diagonalization,P2283,uses,Q1767080,diagonalizable matrix
+Q11917068,matrix diagonalization,P2396,image of function,Q332791,diagonal matrix
+Q175821,micrometre,P111,measured physical quantity,Q36253,Length
+Q175821,micrometre,P9059,subdivision of this unit,Q178674,Nanometre
+Q190629,centralizer,P361,part of,Q1761121,normalizer
+Q181551,RSA cryptosystem,P2283,uses,Q4846249,integer factorization
+Q216906,multiplicative inverse,P279,subclass of,Q338057,inverse element
+Q216906,multiplicative inverse,P1889,different from,Q338057,inverse element
+Q216906,multiplicative inverse,P1889,different from,Q715358,opposite number
+Q216906,multiplicative inverse,P1889,different from,Q3075242,reciprocal function
+Q217357,sigma-algebra,P279,subclass of,Q246506,field of sets
+Q1761121,normalizer,P279,subclass of,Q466109,subgroup
+Q246506,field of sets,P1889,different from,Q1000660,algebra over a field
+Q1945067,monomorphism,P14540,P14540,Q1347208,epimorphism
+Q1970975,singular matrix,P279,subclass of,Q2739329,square matrix
+Q1970975,singular matrix,P461,opposite of,Q242188,invertible matrix
+Q1970975,singular matrix,P1552,has characteristic,Q178546,determinant
+Q17119376,Wigner quasiprobability distribution,P31,instance of,Q200726,probability distribution
+Q2138760,differentiability class,P279,subclass of,Q7754,Mathematical analysis
+Q2138760,differentiability class,P1269,facet of,Q783507,differentiable function
+Q2138760,differentiability class,P1269,facet of,Q3552958,differentiable manifold
+Q2762418,formal proof,P155,follows,Q319141,conjecture
+Q2762418,formal proof,P279,subclass of,Q1156402,reasoning
+Q2762418,formal proof,P460,said to be the same as,Q11538,mathematical proof
+Q2762418,formal proof,P527,has part(s),Q65943,theorem
+Q17098238,Isotypic component,P31,instance of,Q976981,formula
+Q36161,Set (mathematics),P31,instance of,Q6453739,primitive notion
+Q40056,computer program,P1552,has characteristic,Q9143,programming language
+Q279090,Brahmagupta–Fibonacci identity,P31,instance of,Q65943,theorem
+Q326908,Hausdorff space,P1552,has characteristic,Q1140985,separation axiom
+Q445569,complexification,P31,instance of,Q976981,formula
+Q331348,overdetermined system,P279,subclass of,Q735660,system of equations
+Q331348,overdetermined system,P461,opposite of,Q4316110,underdetermined system
+Q505356,antipodal point,P279,subclass of,Q44946,point
+Q505356,antipodal point,P361,part of,Q17278,Circle
+Q505356,antipodal point,P361,part of,Q306610,n-sphere
+Q505356,antipodal point,P1552,has characteristic,Q1419761,collinearity
+Q505356,antipodal point,P1889,different from,Q319909,antipode
+Q334508,nabla operator,P31,instance of,Q131030,operator
+Q334508,nabla operator,P1889,different from,Q173582,gradient
+Q2895824,definable set,P2579,studied by,Q467606,model theory
+Q3341881,nilradical of a ring,P279,subclass of,Q44649,ideal
+Q3952743,score,P279,subclass of,Q173582,gradient
+Q3966112,quotient set,P279,subclass of,Q36161,Set (mathematics)
+Q511093,centroid,P279,subclass of,Q44946,point
+Q4057455,additive set function,P1889,different from,Q95744479,additive function
+Q4316110,underdetermined system,P279,subclass of,Q735660,system of equations
+Q4316110,underdetermined system,P461,opposite of,Q331348,overdetermined system
+Q4682912,Adinkra symbols,P279,subclass of,Q174733,bipartite graph
+Q4682912,Adinkra symbols,P279,subclass of,Q230655,connected graph
+Q4682912,Adinkra symbols,P279,subclass of,Q826467,regular graph
+Q5164405,constructible function,P279,subclass of,Q11348,function
+Q5532678,generic property,P279,subclass of,Q3924032,mathematical property
+Q3082805,complete partial order,P279,subclass of,Q1069998,partial order
+Q593810,Minimal Supersymmetric Standard Model,P361,part of,Q3526767,supersymmetric gauge theory
+Q720341,arccosine,P31,instance of,Q674533,inverse trigonometric function
+Q720341,arccosine,P8865,mathematical inverse,Q1256164,cosine
+Q846564,conjunctive normal form,P527,has part(s),Q191081,logical conjunction
+Q868473,smooth function,P1269,facet of,Q2138760,differentiability class
+Q929302,dimension of a vector space,P1269,facet of,Q4440864,dimension
+Q929302,dimension of a vector space,P13044,characteristic of,Q125977,vector space
+Q929302,dimension of a vector space,P14299,‎value type of this mathematical property,Q163875,cardinal number
+Q879021,pluralism,P461,opposite of,Q178801,monism
+Q948010,primitive root modulo n,P279,subclass of,Q4349566,primitive nth root of unity
+Q948010,primitive root modulo n,P1889,different from,Q4349566,primitive nth root of unity
+Q7606830,Steinberg group,P279,subclass of,Q114145346,universal central extension
+Q7881229,material conditional,P279,subclass of,Q108163,proposition
+Q7881229,material conditional,P1889,different from,Q374182,logical implication
+Q60727552,section and retraction,P527,has part(s),Q17103180,section
+Q60727552,section and retraction,P527,has part(s),Q57605839,retraction
+Q7881229,material conditional,P31,instance of,Q211790,logical operator
+Q7881229,material conditional,P31,instance of,Q942353,Boolean function
+Q11471,Time,P279,subclass of,Q378078,substance
+Q11538,mathematical proof,P460,said to be the same as,Q2762418,formal proof
+Q11538,mathematical proof,P1552,has characteristic,Q1047000,validity
+Q1069099,normal-form game,P279,subclass of,Q15079592,strategic game
+Q1096079,vacuous truth,P279,subclass of,Q7881229,material conditional
+Q1131652,Rocq,P366,has use,Q2762418,formal proof
+Q1134404,Covariance matrix,P279,subclass of,Q130344267,positive-semidefinite matrix
+Q1139334,almost everywhere,P279,subclass of,Q5532678,generic property
+Q1143737,bump function,P279,subclass of,Q868473,smooth function
+Q1169249,multiplicative group of integers modulo n,P2670,has part(s) of the class,Q948010,primitive root modulo n
+Q128751,source code,P1542,has effect,Q40056,computer program
+Q130998,equivalence relation,P279,subclass of,Q64861,transitive relation
+Q130998,equivalence relation,P279,subclass of,Q621850,reflexive relation
+Q133250,sequence,P461,opposite of,Q170058,continuous function
+Q133871,normal distribution,P279,subclass of,Q576072,Student's t-distribution
+Q152415,sine,P31,instance of,Q847600,entire function
+Q1253682,hyperbolic cosine,P31,instance of,Q847600,entire function
+Q1256164,cosine,P31,instance of,Q847600,entire function
+Q1256164,cosine,P8865,mathematical inverse,Q720341,arccosine
+Q1292101,hyperbolic sine,P31,instance of,Q847600,entire function
+Q1303310,atlas,P279,subclass of,Q36161,Set (mathematics)
+Q1319773,consistency,P13044,characteristic of,Q10859910,theory
+Q1326388,iterator,P1552,has characteristic,Q7881229,material conditional
+Q1409400,Gramian matrix,P279,subclass of,Q130344267,positive-semidefinite matrix
+Q1434353,almost surely,P279,subclass of,Q5532678,generic property
+Q1488689,Topological insulator,P279,subclass of,Q178150,insulator
+Q168698,exponential function,P279,subclass of,Q847600,entire function
+Q173582,gradient,P1889,different from,Q334508,nabla operator
+Q178801,monism,P461,opposite of,Q879021,pluralism
+Q191884,inverse function,P1889,different from,Q216906,multiplicative inverse
+Q1767080,diagonalizable matrix,P1535,used by,Q11917068,matrix diagonalization
+Q1780005,comma category,P279,subclass of,Q719395,category
+Q16977077,linear Lie algebra,P361,part of,Q17521172,general linear Lie algebra
+Q17103180,section,P361,part of,Q60727552,section and retraction
+Q200694,propositional calculus,P1552,has characteristic,Q1047000,validity
+Q236813,sign function,P1889,different from,Q1064405,parity of a permutation
+Q242188,invertible matrix,P461,opposite of,Q1970975,singular matrix
+Q2000555,category of topological spaces,P14614,morphisms,Q170058,continuous function
+Q25098845,Cubical set,P279,subclass of,Q124662529,contravariant functor
+Q25098934,Indiscrete category,P279,subclass of,Q719395,category
+Q27628,linear combination,P1552,has characteristic,Q111783780,linear dependence
+Q27670,linear independence,P461,opposite of,Q111783780,linear dependence
+Q300901,diff,P31,instance of,Q40056,computer program
+Q319909,antipode,P279,subclass of,Q505356,antipodal point
+Q319909,antipode,P1889,different from,Q505356,antipodal point
+Q338028,zero matrix,P279,subclass of,Q130344267,positive-semidefinite matrix
+Q338057,inverse element,P1889,different from,Q216906,multiplicative inverse
+Q2655506,Copositive matrix,P1889,different from,Q1052034,positive-definite matrix
+Q3075242,reciprocal function,P1056,product or material produced,Q216906,multiplicative inverse
+Q3075242,reciprocal function,P1889,different from,Q216906,multiplicative inverse
+Q3504926,Superinsulator,P279,subclass of,Q178150,insulator
+Q3552958,differentiable manifold,P1552,has characteristic,Q2138760,differentiability class
+Q37221,diameter,P2670,has part(s) of the class,Q505356,antipodal point
+Q44946,point,P31,instance of,Q6453739,primitive notion
+Q374182,logical implication,P1889,different from,Q7881229,material conditional
+Q379825,element,P361,part of,Q36161,Set (mathematics)
+Q381060,partition of a set,P279,subclass of,Q36161,Set (mathematics)
+Q449470,Generic point,P1557,manifestation of,Q5532678,generic property
+Q474715,partially ordered set,P12322,underlying structure(s),Q36161,Set (mathematics)
+Q4349566,primitive nth root of unity,P1889,different from,Q948010,primitive root modulo n
+Q4820423,augmentation ideal,P279,subclass of,Q44649,ideal
+Q5161408,connected category,P279,subclass of,Q719395,category
+Q5283210,distributive category,P279,subclass of,Q719395,category
+Q5419218,Exact category,P279,subclass of,Q719395,category
+Q5637899,preimage,P279,subclass of,Q36161,Set (mathematics)
+Q5737878,Hereditary set,P1889,different from,Q36161,Set (mathematics)
+Q6033616,inhabited set,P31,instance of,Q36161,Set (mathematics)
+Q6047933,internal set,P279,subclass of,Q36161,Set (mathematics)
+Q57605839,retraction,P361,part of,Q60727552,section and retraction
+Q59489332,proper subset,P1568,definition domain,Q36161,Set (mathematics)
+Q59489332,proper subset,P1571,codomain,Q36161,Set (mathematics)
+Q65943,theorem,P361,part of,Q2762418,formal proof
+Q650670,nilpotent matrix,P279,subclass of,Q1970975,singular matrix
+Q652446,uniform space,P527,has part(s),Q36161,Set (mathematics)
+Q656416,Extensive-form game,P279,subclass of,Q15079592,strategic game
+Q671944,transitive set,P279,subclass of,Q36161,Set (mathematics)
+Q715358,opposite number,P1889,different from,Q216906,multiplicative inverse
+Q739925,family of sets,P527,has part(s),Q36161,Set (mathematics)
+Q746007,cumulant,P279,subclass of,Q36161,Set (mathematics)
+Q6549451,Limit point compact,P279,subclass of,Q36161,Set (mathematics)
+Q7134470,Paradoxical set,P279,subclass of,Q36161,Set (mathematics)
+Q7140366,Partial equivalence relation,P279,subclass of,Q130901,binary relation
+Q7280274,radial set,P279,subclass of,Q36161,Set (mathematics)
+Q7449354,semialgebraic set,P279,subclass of,Q36161,Set (mathematics)
+Q7456758,setoid,P527,has part(s),Q36161,Set (mathematics)
+Q66707394,countable set,P279,subclass of,Q36161,Set (mathematics)
+Q83478,group,P527,has part(s),Q36161,Set (mathematics)
+Q772067,Laplacian matrix,P279,subclass of,Q130344267,positive-semidefinite matrix
+Q778785,balanced set,P279,subclass of,Q36161,Set (mathematics)
+Q831774,density matrix,P279,subclass of,Q130344267,positive-semidefinite matrix
+Q849512,symmetric group,P31,instance of,Q36161,Set (mathematics)
+Q860623,image,P279,subclass of,Q36161,Set (mathematics)
+Q875267,necessity and sufficiency,P279,subclass of,Q7881229,material conditional
+Q898535,statistical ensemble,P279,subclass of,Q36161,Set (mathematics)
+Q906456,Comparison of topologies,P279,subclass of,Q130901,binary relation
+Q909412,ordered field,P12322,underlying structure(s),Q36161,Set (mathematics)
+Q7544035,smart contract,P31,instance of,Q40056,computer program
+Q7544035,smart contract,P279,subclass of,Q40056,computer program
+Q7825035,topological game,P279,subclass of,Q15079592,strategic game
+Q7848077,truss,P31,instance of,Q40056,computer program
+Q7961511,Waldhausen category,P279,subclass of,Q719395,category
+Q9388290,coimage,P279,subclass of,Q36161,Set (mathematics)
+Q91602659,group of units,P527,has part(s),Q118084,unit

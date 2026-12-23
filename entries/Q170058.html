@@ -35,12 +35,20 @@
         <dd>continuous function</dd>
       </dl>
     </section>
-    <section class="sources">
+        <section class="mathgloss-definition">
+      <h2>MathGloss Definition</h2>
+<p>Let $f: X\to Y$ be a function between <a href="../entries/Q179899.html" target="_blank" rel="noopener">topological spaces</a> $X$ and $Y$. Then $f$ is <strong>continuous</strong> if and only if the <a href="https://mathgloss.github.io/MathGloss/chicago/preimage" target="_blank" rel="noopener">preimage</a> of an <a href="../entries/Q213363.html" target="_blank" rel="noopener">open</a> set in $Y$ is <a href="../entries/Q213363.html" target="_blank" rel="noopener">open</a> in $X$.</p>
+<p>A function $f: X\to Y$ between <a href="../entries/Q180953.html" target="_blank" rel="noopener">metric spaces</a> $(X,\rho)$ and $(Y,\sigma)$ is <strong>continuous</strong> at $x\in X$ if and only if for every $\varepsilon &gt; 0$, there exists $\delta&gt; 0$ such that $\sigma(f(x),f(x')) &lt; \varepsilon$ whenever $\rho(x,x') &lt; \delta$.</p>
+<p>A function $f: X\to Y$ between <a href="../entries/Q180953.html" target="_blank" rel="noopener">metric spaces</a> $(X,\rho)$ and $(Y,\sigma)$ is <strong>continuous</strong> at $x\in X$ if and only if for any sequence $\{x_n\}_{n\in\mathbb N}$ in $X$ <a href="https://mathgloss.github.io/MathGloss/chicago/sequence_convergence" target="_blank" rel="noopener">converging</a> to $x$, $\{f(x_n)\}_{n\in \mathbb N}$ converges to $f(x)$.</p>
+<p>These three definitions are all equivalent in their respective contexts.</p>
+    </section>
+<section class="sources">
       <h2>Sources</h2>
       <ul>
         <li><strong>Context</strong>: <a href="https://emilyriehl.github.io/files/context.pdf#page=36" target="_blank" rel="noopener">continuous function</a></li>
         <li><strong>Mathlib</strong>: <a href="https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#Continuous" target="_blank" rel="noopener">continuous function</a></li>
         <li><strong>nLab</strong>: <a href="https://ncatlab.org/nlab/show/continuous+map" target="_blank" rel="noopener">continuous map</a></li>
+        <li><strong>PlanetMath</strong>: <a href="http://planetmath.org/continuous" target="_blank" rel="noopener">continuous</a></li>
       </ul>
     </section>
 

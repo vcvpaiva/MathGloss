@@ -1,0 +1,421 @@
+Page,Item in the notes,Item now in Wikidata,Label,MathGloss item before,Same,MathGloss item now
+Baire_class,Q2976036,Q2976036,Baire class,Q2976036,yes,Q2976036
+Baire_property,Q803931,Q803931,property of Baire,Q803931,yes,Q803931
+Banach-Mazur_game,Q3459695,Q3459695,Banach–Mazur game,Q3459695,yes,Q3459695
+Banach_space,Q194397,Q194397,Banach space,Q194397,yes,Q194397
+Borel_space,Q3058218,Q3058218,measurable space,Q91578938,no,Q91578938
+Borel_σ-algebra,Q1080067,Q1080067,Borel algebra,Q1080067,yes,Q1080067
+Cantor_set,Q273188,Q273188,Cantor set,Q273188,yes,Q273188
+Cauchy_sequence,Q217847,Q217847,cauchy sequence,Q217847,yes,Q217847
+Euclidean_domain,Q867345,Q867345,Euclidean domain,Q867345,yes,Q867345
+Euclidean_inner_product,Q181365,Q181365,scalar product,,,Q181365
+Euler's_totient_function,Q190026,Q190026,Euler's totient function,Q190026,yes,Q190026
+Euler_characteristic_of_a_graph,Q852973,Q852973,Euler characteristic,,,
+Frattini_subgroup,Q176244,Q176244,Frattini subgroup,Q176244,yes,Q176244
+G-invariant_subspace,Q2706744,Q2706744,invariant subspace,,,
+G-invariant_vectors,Q2706744,Q2706744,invariant subspace,,,
+Gale-Stewart_game,Q4944906,Q4944906,Borel determinacy theorem,,,
+Gaussian_integers,Q724975,Q724975,Gaussian integer,Q724975,yes,Q724975
+Hamel_basis,Q189569,Q189569,basis,Q5721625,no,Q2365325
+Hausdorff,Q326908,Q326908,Hausdorff space,Q417130,no,Q326908
+Hermitian_inner_product,Q77583424,Q77583424,Hermitian inner product,Q77583424,yes,Q77583424
+Hessian_matrix,Q620495,Q620495,Hessian matrix,Q620495,yes,Q620495
+Hilbert_space,Q190056,Q190056,Hilbert space,Q190056,yes,Q190056
+Jacobian_determinant,Q1474543,Q1474543,Jacobian determinant,Q1474543,yes,Q1474543
+Jacobian_matrix,Q506041,Q506041,Jacobian matrix,Q506041,yes,Q506041
+Kronecker_delta,Q192826,Q192826,Kronecker delta,Q192826,yes,Q192826
+Laplacian,Q203484,Q203484,Laplace operator,Q203484,yes,Q203484
+Lebesgue_measurable_function,Q516776,Q516776,measurable function,Q516776,yes,Q516776
+Lebesgue_measure,Q827230,Q827230,Lebesgue measure,Q827230,yes,Q827230
+Lebesgue_outer_measure,Q25447455,Q25447455,Lebesgue outer measure,Q25447455,yes,Q25447455
+Lie_algebra,Q664495,Q664495,Lie algebra,Q664495,yes,Q664495
+Lie_algebra_homomorphism,Q3882299,Q3882299,algebra homomorphism,,,
+Lie_algebra_representation,Q1136782,Q1136782,Lie algebra representation,Q1136782,yes,Q1136782
+Lie_group,Q622679,Q622679,Lie group,Q622679,yes,Q622679
+Lorentz_group,Q1334417,Q1334417,Lorentz group,Q1334417,yes,Q1334417
+Lp_space,Q305936,Q305936,Lp space,Q305936,yes,Q305936
+Lusin_function,Q1361393,Q1361393,Lusin's theorem,,,
+Noetherian_module,Q2444982,Q2444982,Noetherian module,Q2444982,yes,Q2444982
+Noetherian_ring,Q582271,Q582271,noetherian ring,Q582271,yes,Q582271
+Pontryagin_dual,Q1632419,Q1632419,Pontryagin duality,Q1632419,yes,Q1632419
+Radon-Nikodym_derivative,Q1191319,Q1191319,Radon–Nikodym theorem,,,
+Radon_measure,Q2126650,Q2126650,Radon measure,Q2126650,yes,Q2126650
+Riemann_integrable,Q697181,Q697181,Riemann integral,Q697181,yes,Q697181
+Schwartz_space,Q1369621,Q1369621,Schwartz space,Q1369621,yes,Q1369621
+Stirling_numbers_of_the_second_kind,Q2601117,Q2601117,Stirling number of the second kind,Q2601117,yes,Q2601117
+Sylow_p-subgroup,Q78269866,Q10686808,Sylow subgroup,Q10686808,yes,Q10686808
+Vitali_covering,Q3229352,Q3229352,Vitali covering lemma,Q3229352,yes,Q3229352
+Weyl_group,Q768074,Q768074,Weyl group,Q768074,yes,Q768074
+abelian_group,Q181296,Q181296,abelian group,Q181296,yes,Q181296
+abelianization,Q318598,Q318598,abelianization,Q318598,yes,Q318598
+absolute_continuity,Q332504,Q332504,absolute continuity,Q332504,yes,Q332504
+absolute_continuity_of_measure,Q20827138,Q20827138,absolutely continuous measure,,,Q20827138
+absolute_convergence,Q332465,Q332465,absolute convergence,Q332465,yes,Q332465
+absolute_value,Q120812,Q120812,absolute value,Q120812,yes,Q120812
+adjoint_of_a_linear_transformation,Q2858846,Q2858846,transpose of a linear map,,,
+adjoint_representation_of_a_Lie_algebra,Q4379157,Q4379157,adjoint representation of a Lie algebra,Q4379157,yes,Q4379157
+adjoint_representation_of_a_Lie_group,Q1017106,Q1017106,adjoint representation,Q1017106,yes,Q1017106
+adjugate,Q225107,Q225107,adjugate matrix,Q225107,yes,Q225107
+affine_transformations,Q382497,Q382497,affine transformation,Q382497,yes,Q382497
+algebra_homomorphism,Q382497,Q382497,affine transformation,Q3882299,no,Q3882299
+algebra_of_subsets,Q246506,Q246506,field of sets,,,Q246506
+algebra_over_a_field,Q1000660,Q1000660,algebra over a field,Q1000660,yes,Q1000660
+almost_everywhere,Q1139334,Q1139334,almost everywhere,Q1139334,yes,Q1139334
+almost_uniform_convergence,Q25377974,Q25377974,almost uniform convergence,Q25377974,yes,Q25377974
+alternating_group,Q438814,Q438814,alternating group,Q438814,yes,Q438814
+annihilator_of_a_submodule,Q567083,Q567083,annihilator,,,
+associative,Q177251,Q177251,associativity,Q177251,yes,Q177251
+associative_algebra,Q744960,Q744960,associative algebra,Q744960,yes,Q744960
+automorphism,Q782566,Q782566,automorphism,Q782566,yes,Q782566
+automorphism_group,Q60790315,Q60790315,automorphism group,Q60790315,yes,Q60790315
+barycenter,Q511093,Q511093,centroid,Q809690,no,Q511093
+basis,Q189569,Q189569,basis,Q189569,yes,Q189569
+basis_for_abelian_group,Q810193,Q810193,basis,,,
+bijective,Q180907,Q180907,bijection,Q180907,yes,Q180907
+binary_operation,Q164307,Q164307,binary operation,Q164307,yes,Q164307
+binary_relation,Q130901,Q130901,binary relation,Q130901,yes,Q130901
+boundary,Q875399,Q875399,boundary,Q875399,yes,Q875399
+boundary_points_of_a_manifold,Q875399,Q875399,boundary,,,
+bounded,Q726212,Q726212,bounded set,,,Q726212
+bounded_variation,Q829653,Q829653,function of bounded variation,Q829653,yes,Q829653
+category,Q719395,Q719395,category,Q719395,yes,Q719395
+category_of_sets,Q2518298,Q2518298,category of sets,Q2518298,yes,Q2518298
+center_of_a_group,Q1195852,Q1195852,center,Q1195852,yes,Q1195852
+centralizer_of_a_subset,Q190629,Q190629,centralizer,,,Q190629
+centroid,Q511093,Q511093,centroid,Q511093,yes,Q511093
+character_table,Q11498021,Q11498021,character table,Q11498021,yes,Q11498021
+characteristic_polynomial,Q849705,Q849705,characteristic polynomial,Q849705,yes,Q849705
+characteristic_subgroup,Q747027,Q747027,characteristic subgroup,Q747027,yes,Q747027
+chart,Q3828144,Q3828144,chart,Q3828144,yes,Q3828144
+circle_group,Q105356493,Q105356493,complex unit circle,Q105356493,yes,Q105356493
+class,Q2138760,Q2138760,differentiability class,,,Q2138760
+closed,Q320357,Q320357,closed set,Q320357,yes,Q320357
+closed_edge_path,Q4558786,Q4558786,loop,,,
+closed_half-space,Q644719,Q644719,half-space,,,
+closure,Q320346,Q320346,closure,Q320346,yes,Q320346
+comeager,Q97623888,Q97623888,comeagre set,,,Q97623888
+commutative,Q165474,Q165474,commutative property,Q165474,yes,Q165474
+commutator_subgroup,Q522216,Q522216,commutator subgroup,Q522216,yes,Q522216
+compact,Q381892,Q381892,compact space,Q381892,yes,Q381892
+compact_linear_transformation,Q1780743,Q1780743,compact operator,,,Q1780743
+compact_symplectic_group,Q78484790,Q78484790,compact symplectic group,Q78484790,yes,Q78484790
+complete_metric_space,Q848569,Q848569,complete metric space,Q848569,yes,Q848569
+complex_Lie_group,Q5156554,Q5156554,complex Lie group,Q5156554,yes,Q5156554
+complex_conjugate,Q381040,Q381040,complex conjugate,Q381040,yes,Q381040
+complexification_of_a_vector_space,Q445569,Q445569,complexification,,,Q445569
+composition_series_of_a_group,Q2525646,Q2525646,composition series,,,Q2525646
+composition_series_of_a_module,Q2525646,Q2525646,composition series,,,
+conjugacy_classes,Q1353233,Q1353233,conjugacy class,Q1353233,yes,Q1353233
+conjugate_transpose,Q2051983,Q2051983,Hermitian conjugate matrix,Q2051983,yes,Q2051983
+connected,Q1491995,Q1491995,connected space,,,Q1491995
+connected_component,Q91050456,Q91050456,connected component,Q91050456,yes,Q91050456
+connected_graph,Q230655,Q230655,connected graph,Q230655,yes,Q230655
+continuous,Q170058,Q170058,continuous function,Q5165409,no,Q170058
+contractible,Q230689,Q230689,contractible space,Q230689,yes,Q230689
+contracting_sequence_of_sets_in_a_metric_space,Q1131116,Q1131116,set-theoretic limit,,,
+contraction_mapping,Q515173,Q515173,contraction mapping,Q515173,yes,Q515173
+convergence_in_measure,Q768656,Q768656,convergence in measure,Q768656,yes,Q768656
+convex_set,Q193657,Q193657,convex set,Q193657,yes,Q193657
+coprime,Q104752,Q104752,coprime integers,Q104752,yes,Q104752
+critical_point,Q577705,Q577705,critical point,Q577705,yes,Q577705
+critical_value,Q3754024,Q3754024,critical value,Q3754024,yes,Q3754024
+cycle,Q212130,Q212130,cyclic permutation,,,Q212130
+cyclic_group,Q245462,Q245462,cyclic group,Q245462,yes,Q245462
+degree_of_polynomial,Q1473607,Q1473607,degree of a polynomial,Q1473607,yes,Q1473607
+dense,Q673444,Q673444,dense set,Q483525,no,Q673444
+derivation,Q451323,Q451323,derivation,Q451323,yes,Q451323
+descending_central_series,Q109314515,Q109314515,lower central series,,,Q109314515
+determinant,Q178546,Q178546,determinant,Q178546,yes,Q178546
+diffeomorphism,Q1058314,Q1058314,diffeomorphism,Q1058314,yes,Q1058314
+differentiable,Q636889,Q636889,total derivative,Q783507,no,Q783507
+differential_k-form,Q1047080,Q1047080,differential form,,,Q1047080
+dimension_of_group_representation,Q929302,Q929302,dimension of a vector space,,,
+dimension_of_vector_space,Q929302,Q929302,dimension of a vector space,,,Q929302
+direct_sum_decomposition_of_a_Lie_algebra,Q13582243,Q13582243,direct sum,,,
+direct_sum_of_Lie_algebras,Q13582243,Q13582243,direct sum,,,
+direct_sum_of_group_representations,Q13582243,Q13582243,direct sum,,,
+direct_sum_of_module_homomorphisms,Q13582243,Q13582243,direct sum,,,
+direct_sum_of_modules,Q1142861,Q1142861,direct sum of modules,Q1142861,yes,Q1142861
+directional_derivative,Q383851,Q383851,directional derivative,Q383851,yes,Q383851
+discrete_category,Q1228851,Q1228851,discrete category,Q1228851,yes,Q1228851
+discrete_topology,Q91267214,Q91267214,discrete topology,Q91267214,yes,Q91267214
+divisible_group,Q1782332,Q1782332,divisible group,Q1782332,yes,Q1782332
+division_algebra,Q1231309,Q1231309,division algebra,Q1231309,yes,Q1231309
+division_in_a_ring,Q1226939,Q1226939,division,,,
+division_ring,Q650741,Q650741,division ring,Q650741,yes,Q650741
+dual_representation_of_a_Lie_algebra,Q3427408,Q3427408,dual representation,,,
+dual_space,Q752487,Q752487,dual space,Q752487,yes,Q752487
+edge_path,Q1415372,Q1415372,path,,,Q1415372
+eigenvalue,Q3553768,Q3553768,eigenvalue,Q3553768,yes,Q3553768
+eigenvector,Q3555174,Q3555174,eigenvector,Q3555174,yes,Q3555174
+elementary_abelian_p-group,Q1017231,Q1017231,elementary abelian group,Q1017231,yes,Q1017231
+elementary_matrix,Q609566,Q609566,elementary matrix,Q609566,yes,Q609566
+embedded_m-dimensional_manifold,Q203920,Q203920,manifold,,,
+embedded_m-dimensional_manifold_with_boundary,Q1333611,Q1333611,manifold with boundary,,,
+embedding,Q980509,Q980509,embedding,Q980509,yes,Q980509
+endomorphism,Q1340800,Q1340800,endomorphism,Q1340800,yes,Q1340800
+entire,Q215084,Q215084,analytic function,Q3055094,no,Q847600
+epimorphism,Q1347208,Q1347208,epimorphism,Q1347208,yes,Q1347208
+equivalence_class,Q1211071,Q1211071,equivalence class,Q1211071,yes,Q1211071
+equivalence_relation,Q130998,Q130998,equivalence relation,Q130998,yes,Q130998
+equivariant_map,Q256355,Q256355,equivariant map,Q256355,yes,Q256355
+essential_infimum,Q1969054,Q1969054,essential supremum,Q20920008,no,Q20920008
+essential_supremum,Q1969054,Q1969054,essential supremum,Q1969054,yes,Q1969054
+essentially_bounded,Q1969054,Q1969054,essential supremum,Q91316547,no,Q91316547
+exponent_of_a_finite_group,Q32998717,Q32998717,exponent of a group,,,Q32998717
+exterior,Q1322786,Q1322786,exterior,Q1322786,yes,Q1322786
+exterior_power_of_a_vector_space,Q13408581,Q13408581,exterior product,,,
+exterior_power_of_group_representations,Q13408581,Q13408581,exterior product,,,
+exterior_power_of_linear_transformation,Q13408581,Q13408581,exterior product,,,
+field,Q190109,Q190109,field,Q190109,yes,Q190109
+finite_length_R-module,Q1761084,Q1761084,length,,,
+finitely_generated_R-module,Q1340572,Q1340572,finitely generated module,Q1340572,yes,Q1340572
+free_group,Q431078,Q431078,free group,Q431078,yes,Q431078
+free_module,Q1292333,Q1292333,free module,Q1292333,yes,Q1292333
+functional,Q579600,Q579600,functional,Q579600,yes,Q579600
+functor,Q864475,Q864475,functor,Q864475,yes,Q864475
+fundamental_group,Q662830,Q662830,fundamental group,Q662830,yes,Q662830
+game,Q15079592,Q15079592,strategic game,,,Q15079592
+general_linear_algebra,Q17521172,Q17521172,general linear Lie algebra,,,Q17521172
+general_linear_group,Q524607,Q524607,general linear group,Q524607,yes,Q524607
+generate_an_R-module,Q25106477,Q25106477,generating set of a module,,,
+generating_set_of_a_group,Q734209,Q734209,generating set of a group,Q734209,yes,Q734209
+gradient,Q173582,Q173582,gradient,Q173582,yes,Q173582
+graph_of_a_function,Q182598,Q182598,graph of a function,Q182598,yes,Q182598
+greatest_common_divisor,Q131752,Q131752,greatest common divisor,Q131752,yes,Q131752
+group,Q83478,Q83478,group,Q83478,yes,Q83478
+group_action,Q288465,Q288465,group action,Q288465,yes,Q288465
+group_action_invariants,Q217608,Q217608,fixed point,,,
+group_homomorphism,Q868169,Q868169,group homomorphism,Q868169,yes,Q868169
+group_representation,Q1055807,Q1055807,group representation,Q1055807,yes,Q1055807
+group_ring,Q2602722,Q2602722,group ring,Q2602722,yes,Q2602722
+harmonic_function,Q599027,Q599027,harmonic function,Q599027,yes,Q599027
+homeomorphism,Q202906,Q202906,homeomorphism,Q202906,yes,Q202906
+homomorphism_of_Lie_groups,Q868169,Q868169,group homomorphism,,,
+ideal_of_a_Lie_algebra,Q44649,Q44649,ideal,Q25488798,no,Q25488798
+idempotent,Q2243424,Q2243424,idempotent element,Q2243424,yes,Q2243424
+identity_component,Q5988368,Q5988368,identity component,Q5988368,yes,Q5988368
+identity_element,Q185813,Q185813,identity element,Q185813,yes,Q185813
+identity_matrix,Q193794,Q193794,identity matrix,Q193794,yes,Q193794
+image,Q860623,Q860623,image,Q860623,yes,Q860623
+index_of_a_subgroup,Q1464168,Q1464168,index of a subgroup,Q1464168,yes,Q1464168
+injective,Q182003,Q182003,injection,Q182003,yes,Q182003
+inner_automorphism_of_a_Lie_algebra,Q1139583,Q1139583,inner automorphism,,,
+inner_automorphism_of_a_group,Q1139583,Q1139583,inner automorphism,,,Q1139583
+inner_product,Q23924662,Q23924662,inner product,Q23924662,yes,Q23924662
+inner_product_space,Q214159,Q214159,inner product space,Q214159,yes,Q214159
+integral_domain,Q628792,Q628792,integral domain,Q628792,yes,Q628792
+interior,Q862761,Q862761,interior,Q862761,yes,Q862761
+interior_points_of_a_manifold,Q862761,Q862761,interior,,,
+interval,Q185148,Q185148,interval,Q185148,yes,Q185148
+invariant_subspace,Q2706744,Q2706744,invariant subspace,Q2706744,yes,Q2706744
+inverse_element,Q338057,Q338057,inverse element,Q338057,yes,Q338057
+inverse_function,Q191884,Q191884,inverse function,Q191884,yes,Q191884
+inverse_matrix,Q17123743,Q17123743,inverse matrix,Q17123743,yes,Q17123743
+irreducible_element_of_an_integral_domain,Q2989575,Q2989575,irreducible element,,,Q2989575
+irreducible_representation,Q13690522,Q13690522,irreducible representation,Q13690522,yes,Q13690522
+isolated_point,Q1142889,Q1142889,isolated point,Q1142889,yes,Q1142889
+isometry,Q740207,Q740207,isometry,Q740207,yes,Q740207
+isomorphism_of_Lie_groups,Q189112,Q189112,isomorphism,,,
+isomorphism_of_group_representations,Q189112,Q189112,isomorphism,,,
+isotypic_component,Q17098238,Q17098238,Isotypic component,,,Q17098238
+left_coset,Q751969,Q751969,coset,Q751969,yes,Q751969
+left_identity_element,Q185813,Q185813,identity element,,,
+left_inverse_element,Q338057,Q338057,inverse element,,,
+left_ring_ideal,Q44649,Q44649,ideal,,,
+limit_point,Q858223,Q858223,limit point,Q858223,yes,Q858223
+linear_Lie_algebra,Q16977077,Q16977077,linear Lie algebra,Q16977077,yes,Q16977077
+linear_transformation,Q207643,Q207643,linear map,Q207643,yes,Q207643
+linearly_dependent,Q111783780,Q111783780,linear dependence,Q27670,no,Q111783780
+linearly_independent,Q27670,Q27670,linear independence,Q27670,yes,Q27670
+linearly_independent_group_elements,Q27670,Q27670,linear independence,,,
+local_maximum,Q91052280,Q91052280,local maximum,Q91052280,yes,Q91052280
+local_minimum,Q91052291,Q91052291,local minimum,Q91052291,yes,Q91052291
+locally_compact_group,Q2147620,Q2147620,locally compact Hausdorff group,Q2147620,yes,Q2147620
+locally_finite_cover,Q643300,Q643300,locally finite collection,,,
+locally_finite_measure,Q2136937,Q2136937,locally finite measure,Q2136937,yes,Q2136937
+locally_path-connected,Q16671984,Q16671984,locally path-connected space,Q16671984,yes,Q16671984
+loop,Q4558786,Q4558786,loop,Q4558786,yes,Q4558786
+lower_central_series,Q109314515,Q109314515,lower central series,Q109314515,yes,Q109314515
+magma,Q679903,Q679903,magma,Q679903,yes,Q679903
+manifold,Q203920,Q203920,manifold,Q203920,yes,Q203920
+matrix,Q44337,Q44337,matrix,Q44337,yes,Q44337
+matrix_Lie_group,Q622679,Q622679,Lie group,,,
+matrix_logarithm,Q902017,Q902017,logarithm of a matrix,Q902017,yes,Q902017
+matrix_multiplication,Q1049914,Q1049914,matrix multiplication,Q1049914,yes,Q1049914
+matrix_transpose,Q223683,Q223683,transpose matrix,Q223683,yes,Q223683
+maximal_ring_ideal,Q1203540,Q1203540,maximal ideal,Q1203540,yes,Q1203540
+maximal_subgroup,Q16908484,Q16908484,maximal subgroup,Q16908484,yes,Q16908484
+maximal_subtree,Q831672,Q831672,spanning tree,,,Q831672
+meager,Q1747745,Q1747745,meagre set,Q6803482,no,Q1747745
+measurable_function,Q516776,Q516776,measurable function,Q516776,yes,Q516776
+measure_space,Q3058212,Q3058212,measure space,Q3058212,yes,Q3058212
+measure_zero,Q1201815,Q1201815,null set,Q1201815,yes,Q1201815
+metric_space,Q180953,Q180953,metric space,Q180953,yes,Q180953
+minor,Q1341061,Q1341061,minor,Q1341061,yes,Q1341061
+module_homomorphism,Q215111,Q215111,homomorphism,Q1942302,no,Q1942302
+module_over_a_Lie_algebra,Q18848,Q18848,module,,,
+module_over_a_ring,Q18848,Q18848,module,Q18848,yes,Q18848
+monoid,Q208237,Q208237,monoid,Q208237,yes,Q208237
+monomorphism,Q1945067,Q1945067,monomorphism,Q1945067,yes,Q1945067
+multiplicative_character,Q17099189,Q17099189,multiplicative character,Q17099189,yes,Q17099189
+neighborhood,Q2478475,Q2478475,neighborhood,Q2478475,yes,Q2478475
+nilpotent,Q840023,Q840023,nilpotent element,Q840023,yes,Q840023
+nilpotent_Lie_algebra,Q15148889,Q15148889,nilpotent Lie algebra,Q15148889,yes,Q15148889
+nilpotent_group,Q1755242,Q1755242,nilpotent group,Q1755242,yes,Q1755242
+nonmeager,Q97623888,Q97623888,comeagre set,,,
+norm,Q956437,Q956437,norm,Q956437,yes,Q956437
+normal-form_game,Q1069099,Q1069099,normal-form game,Q1069099,yes,Q1069099
+normal_subgroup,Q743179,Q743179,normal subgroup,Q743179,yes,Q743179
+normalizer_of_a_group,Q1761121,Q1761121,normalizer,,,Q1761121
+normed_linear_space,Q956437,Q956437,norm,,,Q726210
+nowhere_dense,Q1991405,Q1991405,nowhere dense set,Q1991405,yes,Q1991405
+nullity,Q2914509,Q2914509,kernel,Q130369375,no,
+open,Q213363,Q213363,open set,Q213363,yes,Q213363
+open_cover,Q41509136,Q41509136,open cover,Q41509136,yes,Q41509136
+opposite_category,Q7098616,Q7098616,opposite category,Q7098616,yes,Q7098616
+orbit,Q17859776,Q17859776,orbit of a group action,Q17859776,yes,Q17859776
+order_of_a_group,Q18408315,Q18408315,group order,Q18408315,yes,Q18408315
+order_of_a_group_element,Q54555759,Q54555759,order of a group element,Q54555759,yes,Q54555759
+ordinary_generating_function,Q860609,Q860609,generating function,Q860609,yes,Q860609
+orientable,Q2748415,Q2748415,orientability,Q2748415,yes,Q2748415
+orientation,Q2748415,Q2748415,orientability,Q1052451,no,Q1052451
+oriented_edge,Q1137726,Q1137726,directed graph,,,
+orthogonal,Q215067,Q215067,orthogonality,Q114044192,no,Q114044192
+orthogonal_complement,Q1780921,Q1780921,orthogonal complement,Q1780921,yes,Q1780921
+orthogonal_group,Q1783179,Q1783179,orthogonal group,Q1783179,yes,Q1783179
+orthogonal_matrix,Q333871,Q333871,orthogonal matrix,Q333871,yes,Q333871
+orthonormal,Q1411166,Q1411166,orthonormality,Q1411166,yes,Q1411166
+outer_derivation,Q451323,Q451323,derivation,,,
+outer_measure,Q258374,Q258374,outer measure,Q258374,yes,Q258374
+outer_regular,Q26851733,Q26851733,outer regular measure,Q26851733,yes,Q26851733
+outward_pointing,Q2748415,Q2748415,orientability,,,
+p-adic_integers,Q11756524,Q11756524,p-adic integer,,,Q11756524
+p-group,Q286972,Q286972,𝑝-group,Q286972,yes,Q286972
+p-primary_component_of_an_abelian_group,Q286972,Q286972,𝑝-group,,,
+paradoxical_set,Q7134470,Q7134470,Paradoxical set,Q7134470,yes,Q7134470
+partial_derivative,Q186475,Q186475,partial derivative,Q186475,yes,Q186475
+partition_of_an_integer,Q1082910,Q1082910,integer partition,Q1082910,yes,Q1082910
+partition_of_unity,Q191690,Q191690,partition of unity,Q191690,yes,Q191690
+path,Q1366002,Q1366002,path,Q1366002,yes,Q1366002
+path-connected,Q3487687,Q3487687,path-connected space,Q3487687,yes,Q3487687
+perfect_set,Q7168101,Q7168101,perfect set,Q7168101,yes,Q7168101
+permutation,Q161519,Q161519,permutation,Q161519,yes,Q161519
+polynomial_ring,Q1455652,Q1455652,polynomial ring,Q1455652,yes,Q1455652
+positive_definite,Q1052034,Q1052034,positive-definite matrix,Q7233276,no,Q1052034
+power_set,Q205170,Q205170,power set,Q205170,yes,Q205170
+pre-measure,Q1393014,Q1393014,pre-measure,Q1393014,yes,Q1393014
+prime_element_of_an_integral_domain,Q240651,Q240651,prime element,,,Q240651
+prime_ideal,Q863912,Q863912,prime ideal,Q863912,yes,Q863912
+prime_number,Q49008,Q49008,prime number,Q49008,yes,Q49008
+principal_ideal,Q44382,Q44382,principal ideal,Q44382,yes,Q44382
+principal_ideal_domain,Q1143969,Q1143969,principal ideal domain,Q1143969,yes,Q1143969
+product_measure,Q1572094,Q1572094,product measure,Q1572094,yes,Q1572094
+projection,Q519967,Q519967,projection,Q519967,yes,Q519967
+quadratic_integers,Q803531,Q803531,quadratic integer,Q803531,yes,Q803531
+quaternion_algebra,Q173853,Q173853,quaternion,Q2835967,no,Q2835967
+quotient_by_equivalence_relation,Q3966112,Q3966112,quotient set,,,Q3966112
+quotient_by_normal_subgroup,Q1138961,Q1138961,quotient group,,,Q1138961
+quotient_by_subgroup,Q1138961,Q1138961,quotient group,,,
+quotient_of_Lie_algebra_by_ideal,Q2589508,Q2589508,quotient algebra,,,
+quotient_of_modules,Q1432554,Q1432554,quotient module,,,Q1432554
+quotient_of_topological_spaces,Q1139111,Q1139111,quotient topological space,,,Q1139111
+quotient_ring,Q619436,Q619436,quotient ring,Q619436,yes,Q619436
+quotient_vector_space,Q1393796,Q1393796,quotient space,Q1393796,yes,Q1393796
+rank,Q656784,Q656784,rank,Q656784,yes,Q656784
+rank_of_a_finitely_generated_abelian_group,Q1260803,Q1260803,rank of an abelian group,,,Q1260803
+real_symplectic_group,Q936434,Q936434,symplectic group,,,
+rectangle,Q209,Q209,rectangle,Q209,yes,Q209
+rectifiable,Q3038340,Q3038340,rectifiable set,Q423113,no,Q3038340
+reflexive,Q621850,Q621850,reflexive relation,Q2136742,no,Q621850
+regular,Q1428110,Q1428110,regular measure,Q408620,no,Q1428110
+right_coset,Q751969,Q751969,coset,Q751969,yes,Q751969
+right_identity_element,Q185813,Q185813,identity element,,,
+right_inverse_element,Q338057,Q338057,inverse element,,,
+right_ring_ideal,Q44649,Q44649,ideal,,,
+ring,Q161172,Q161172,ring,Q161172,yes,Q161172
+ring_homomorphism,Q1194212,Q1194212,ring homomorphism,Q1194212,yes,Q1194212
+ring_ideal,Q44649,Q44649,ideal,,,Q44649
+ring_norm,Q110571247,Q110571247,normed ring,,,
+ring_of_subsets,Q2064647,Q2064647,ring of sets,,,Q2064647
+rng,Q17102802,Q17102802,rng,Q17102802,yes,Q17102802
+rule_of_product,Q557624,Q557624,rule of product,Q557624,yes,Q557624
+rule_of_sum,Q2360148,Q2360148,rule of sum,Q2360148,yes,Q2360148
+second-countable,Q1363919,Q1363919,second-countable space,Q1363919,yes,Q1363919
+semi-locally_simply_connected,Q7449310,Q7449310,semi-locally simply connected space,,,Q7449310
+semidirect_product,Q291126,Q291126,semidirect product,Q291126,yes,Q291126
+semigroup,Q207348,Q207348,semigroup,Q207348,yes,Q207348
+semisimple_Lie_algebra,Q2366896,Q2366896,semisimple Lie algebra,Q2366896,yes,Q2366896
+semisimple_module,Q1485102,Q1485102,semisimple module,Q1485102,yes,Q1485102
+semisimple_representation_of_a_Lie_algebra,Q81376506,Q81376506,semisimple representation,,,
+separable_metric_space,Q680081,Q680081,separable space,,,
+sequentially_compact,Q1135427,Q1135427,sequentially compact space,Q1135427,yes,Q1135427
+sign_of_permutation,Q1064405,Q1064405,parity of a permutation,,,Q1064405
+signed_measure,Q1764371,Q1764371,signed measure,Q1764371,yes,Q1764371
+simple_function,Q913022,Q913022,simple function,Q913022,yes,Q913022
+simple_group,Q571124,Q571124,simple group,Q571124,yes,Q571124
+simple_module,Q956233,Q956233,simple module,Q956233,yes,Q956233
+simply_connected,Q912058,Q912058,simply connected space,Q912058,yes,Q912058
+singular_measure,Q1824450,Q1824450,Singular measure,Q1824450,yes,Q1824450
+skeleton_of_a_category,Q2291918,Q2291918,skeleton,,,Q2291918
+small_category,Q19619110,Q10567583,small category,Q10567583,yes,Q10567583
+smooth,Q868473,Q868473,smooth function,Q15847822,no,Q868473
+smooth_topological_m-dimensional_manifold_with_boundary,Q78338964,Q78338964,smooth manifold,,,
+solvable_Lie_algebra,Q7558992,Q7558992,solvable Lie algebra,Q7558992,yes,Q7558992
+solvable_group,Q759832,Q759832,solvable group,Q759832,yes,Q759832
+span,Q209812,Q209812,linear span,Q209812,yes,Q209812
+special_linear_algebra,Q7574831,Q7574831,special linear Lie algebra,Q7574831,yes,Q7574831
+special_linear_group,Q2140900,Q2140900,special linear group,Q2140900,yes,Q2140900
+special_orthogonal_group,Q3117934,Q3117934,special orthogonal group,Q3117934,yes,Q3117934
+special_unitary_group,Q684363,Q684363,special unitary group,Q684363,yes,Q684363
+structure_constants,Q7625098,Q7625098,structure constants,Q7625098,yes,Q7625098
+subalgebra,Q629933,Q629933,subalgebra,Q629933,yes,Q629933
+subgraph,Q7631151,Q7631151,subgraph,Q7631151,yes,Q7631151
+subgroup,Q466109,Q466109,subgroup,Q466109,yes,Q466109
+submodule,Q2498094,Q2498094,submodule,Q2498094,yes,Q2498094
+subrepresentation,Q55648664,Q55648664,subrepresentation,Q55648664,yes,Q55648664
+subspace_topology,Q660730,Q660730,subspace topology,Q660730,yes,Q660730
+support,Q1136376,Q1136376,support,Q1136376,yes,Q1136376
+surface,Q484298,Q484298,surface,Q3505239,no,Q3505239
+surjective,Q229102,Q229102,surjective function,Q229102,yes,Q229102
+symmetric,Q621461,Q621461,symmetric relation,Q12485,no,Q621461
+symmetric_derivative,Q3773126,Q3773126,symmetric derivative,Q3773126,yes,Q3773126
+symmetric_difference,Q1147242,Q1147242,symmetric difference,Q1147242,yes,Q1147242
+symmetric_group,Q849512,Q849512,symmetric group,Q849512,yes,Q849512
+symmetric_power_of_group_representations,Q55643402,Q55643402,symmetric power,,,
+tangent_space,Q909601,Q909601,tangent space,Q909601,yes,Q909601
+tensor_product_of_Lie_algebra_representations,Q48995828,Q48995828,tensor product of representations,,,
+tensor_product_of_group_representations,Q48995828,Q48995828,tensor product of representations,,,Q48995828
+topological_field,Q10260753,Q10260753,topological field,Q10260753,yes,Q10260753
+topological_game,Q7825035,Q7825035,topological game,Q7825035,yes,Q7825035
+topological_group,Q1046291,Q1046291,topological group,Q1046291,yes,Q1046291
+topological_m-dimensional_manifold_with_boundary,Q203920,Q203920,manifold,,,
+topological_ring,Q922339,Q922339,topological ring,Q922339,yes,Q922339
+topological_space,Q179899,Q179899,topological space,Q179899,yes,Q179899
+torsion_free_module,Q7827200,Q7827200,torsion-free module,Q7827200,yes,Q7827200
+torsion_subgroup,Q2293759,Q2293759,torsion subgroup,Q2293759,yes,Q2293759
+total_variation,Q1936288,Q1936288,total variation,Q1936288,yes,Q1936288
+totally_bounded,Q1362228,Q1362228,totally bounded space,Q1362228,yes,Q1362228
+totally_disconnected,Q1544261,Q1544261,totally disconnected space,Q1544261,yes,Q1544261
+trace,Q321102,Q321102,trace,Q321102,yes,Q321102
+transitive,Q64861,Q64861,transitive relation,,,Q64861
+transposition,Q2666112,Q2666112,transposition,Q2666112,yes,Q2666112
+tree,Q272735,Q272735,tree,Q272735,yes,Q272735
+trivial_group_representation,Q7844662,Q7844662,trivial representation,,,Q7844662
+uniformly_continuous,Q741865,Q741865,uniform continuity,Q91256217,no,Q91256217
+unique_factorization_domain,Q1052579,Q1052579,unique factorization domain,Q1052579,yes,Q1052579
+unit_of_a_ring,Q118084,Q118084,unit,,,Q118084
+unital_subring,Q929536,Q929536,subring,,,
+unitary_group,Q1500617,Q1500617,unitary group,Q1500617,yes,Q1500617
+unitary_matrix,Q727103,Q727103,unitary matrix,Q727103,yes,Q727103
+unitary_transformation,Q2495534,Q2495534,unitary transformation,Q2495534,yes,Q2495534
+vector_space,Q125977,Q125977,vector space,Q125977,yes,Q125977
+vector_subspace,Q728435,Q728435,linear subspace,Q728435,yes,Q728435
+volume,Q39297,Q39297,volume,Q39297,yes,Q39297
+volume_of_a_rectifiable_set,Q39297,Q39297,volume,,,
+weak_Hausdorff,Q7977932,Q7977932,weak Hausdorff space,Q7977932,yes,Q7977932
+weak_convergence,Q20850777,Q11861938,weak convergence,Q11861938,yes,Q11861938
+wedge_sum,Q1781358,Q1781358,wedge sum,Q1781358,yes,Q1781358
+width,Q35059,Q35059,width,Q35059,yes,Q35059
+zero_divisor,Q828111,Q828111,zero divisor,Q828111,yes,Q828111
+σ-algebra,Q217357,Q217357,sigma-algebra,,,Q217357

@@ -23,7 +23,7 @@ These are the figures from before the pages which fail the test were reviewed.
 - `match_rule`: how MathGloss made the match; `corrected` means one of the corrections below
 - `item_in_database`: whether the item is still in `data/database.csv` after pruning
 
-`roundtrip/after_review/` has the same tables after the review of the failures described at the end. That review used the links of Wikidata, so these tables are not a test. They agree with 2,754 of 2,770 pages for the nLab and 772 of 774 for PlanetMath.
+`roundtrip/after_review/` has the same tables after the review of the failures described at the end. That review used the links of Wikidata, so these tables are not a test. They agree with 2,752 of 2,768 pages for the nLab and 772 of 774 for PlanetMath.
 
 The MathGloss items come from `data/alignments/compiled/`, the matches from which the present database was made, and not from the older files `data/alignments/*_mappings.csv`.
 
@@ -35,9 +35,9 @@ Pages of the nLab about people are left out, using their `category: people` tag 
 
 `graph/` holds the graph made by the two Neo4j loading programs of MathGloss, as tables that can be read without Neo4j. The programs were run unchanged, with a small in-memory store in place of the Neo4j server.
 
-- `concepts.csv`: 7,266 concepts, 6,516 of them in the present database
-- `mentions.csv`: 8,959 mentions of a concept in a source
-- `assertions.csv`: 11,704 relations, with their origin (11,085 from Wikidata, 48 from Mathlib, 571 from the language model)
+- `concepts.csv`: 7,318 concepts, 6,578 of them in the present database
+- `mentions.csv`: 9,098 mentions of a concept in a source
+- `assertions.csv`: 11,893 relations, with their origin (11,274 from Wikidata, 48 from Mathlib, 571 from the language model)
 - `build_graph.py`: the program which does this; run it with the path to a copy of MathGloss
 
 ## Items from the developers of Mathlib
@@ -116,8 +116,20 @@ The 110 pages for which MathGloss and Wikidata gave different items were compare
 
 The same mistake was found for 15 terms of other sources, of which 13 were corrected and two removed. Fourteen items of the alignments had been merged with others in Wikidata, and now have the new identifier. *Linear algebra* left the database in this way, because the item it was merged into is classified as an area of mathematics, and the pruning removes those.
 
+### Disambiguation pages
+
+After this 652 terms were still matched to a disambiguation page of Wikidata, and so were missing from the database. `data/disambiguation_review_dec2026.csv` lists them with the decision:
+
+- 347 are pages of the nLab about people, which now have no match
+- 130 have the item of the concept, chosen after reading the page or its data, among them *PID*, *UFD*, *noetherian* and *Hausdorff*
+- 175 are left without a match, because the page covers several notions, is not about a mathematical concept, or because no item was found for it
+
+### Items in the Chicago notes
+
+420 of the 611 pages in `chicago/` have a line with their Wikidata item, from 2023. `data/chicago_notes_items_dec2026.csv` compares them with the matches as they were before this review. Of the 316 pages with both, 289 have the same item. Of the 27 others 15 were corrected, nine of them among the disambiguation pages above. For 42 more pages, which had no match, one was added. These matches have the provenance `chicago_notes`.
+
 ### All the terms of a concept
 
-`data/database.csv` has one term for each source and concept. `data/terms.csv` has all of them, 9,424 terms, of which 465 are not in `data/database.csv`. The pages in `entries/` also show them. The table is made by `scripts/building/build_terms.py`.
+`data/database.csv` has one term for each source and concept. `data/terms.csv` has all of them, 9,587 terms, of which 489 are not in `data/database.csv`. The pages in `entries/` also show them. The table is made by `scripts/building/build_terms.py`.
 
 The reviews were made with the help of a language model, and have not yet been checked by hand.

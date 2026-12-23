@@ -35,7 +35,11 @@
         <dd>multilinear map</dd>
       </dl>
     </section>
-    <section class="sources">
+        <section class="mathgloss-definition">
+      <h2>MathGloss Definition</h2>
+<p>Let $V_1,\dots,V_n, W$ be <a href="https://mathgloss.github.io/MathGloss/chicago/definitions/vector_space" target="_blank" rel="noopener">vector spaces</a>. A <strong>multilinear</strong> map is a map $$f: V_1 \times\cdots\times V_n \to W$$ such that for all $1\leq i \leq n$ and $v_j \in V_j$ with $j \neq i$, the map $$f(v_1,\dots, v_{i-1}, -, v_{i+1}, \dots, v_n):V_i \to W$$ (which varies only in the $i$th component) given by $$V_i \ni v \mapsto f(v_1,\dots, v_{i-1}, v, v_{i+1}, \dots, v_n) \in W$$ is a <a href="../entries/Q207643.html" target="_blank" rel="noopener">linear transformation</a>.</p>
+    </section>
+<section class="sources">
       <h2>Sources</h2>
       <ul>
         <li><strong>Mathlib</strong>: <a href="https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Multilinear/Basic.html#MultilinearMap" target="_blank" rel="noopener">multilinear map</a></li>
